@@ -419,21 +419,79 @@ export async function getBinanceWeeklyAll(): Promise<Partial<Record<BinanceWeekl
   return out;
 }
 
-export function getLongShort(): Promise<Array<{ time: number; longPct: number }> | null> {
+export interface LongShortData {
+  source: string;
+  rows: Array<{ time: number; longPct: number }>;
+}
+
+function normalizeLongShort(rows: Array<{ time: number; longPct: number }>): Array<{ time: number; longPct: number }> {
+  const byDay = new Map<number, number>();
+  for (const r of rows) {
+    if (Number.isFinite(r.time) && Number.isFinite(r.longPct) && r.longPct > 0 && r.longPct < 100) {
+      byDay.set(Math.floor(r.time / 86400) * 86400, r.longPct);
+    }
+  }
+  return Array.from(byDay.entries())
+    .sort((a, b) => a[0] - b[0])
+    .map(([time, longPct]) => ({ time, longPct }));
+}
+
+async function fetchLongShortFromBinance(): Promise<LongShortData> {
+  const rows = await getJson<Array<{ longAccount: string; timestamp: number }>>(
+    "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1d&limit=30",
+    10000
+  );
+  const out = normalizeLongShort(rows.map((r) => ({ time: Math.floor(r.timestamp / 1000), longPct: Number(r.longAccount) * 100 })));
+  if (out.length < 2) throw new Error("Empty Binance long/short ratio");
+  return { source: "Binance futures", rows: out };
+}
+
+async function fetchLongShortFromOkx(): Promise<LongShortData> {
+  const json = await getJson<{ code?: string; data?: Array<[string, string]> }>(
+    "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio?ccy=BTC&period=1D",
+    12000
+  );
+  const out = normalizeLongShort(
+    (json.data ?? []).map(([tsMs, ratioStr]) => {
+      const ratio = Number(ratioStr);
+      return { time: Math.floor(Number(tsMs) / 1000), longPct: ratio > 0 ? (ratio / (1 + ratio)) * 100 : NaN };
+    })
+  );
+  if (out.length < 2) throw new Error("Empty OKX long/short ratio");
+  return { source: "OKX futures", rows: out };
+}
+
+async function fetchLongShortFromGate(): Promise<LongShortData> {
+  const rows = await getJson<Array<{ time: number; lsr_account?: number }>>(
+    "https://api.gateio.ws/api/v4/futures/usdt/contract_stats?contract=BTC_USDT&interval=1d&limit=30",
+    12000
+  );
+  const out = normalizeLongShort(
+    rows.map((r) => {
+      const ratio = Number(r.lsr_account);
+      return { time: Number(r.time), longPct: ratio > 0 ? (ratio / (1 + ratio)) * 100 : NaN };
+    })
+  );
+  if (out.length < 2) throw new Error("Empty Gate.io long/short ratio");
+  return { source: "Gate.io futures", rows: out };
+}
+
+export function getLongShort(): Promise<LongShortData | null> {
   return tracked(
-    "Binance futures long/short accounts",
-    (v) => `${v.length} days (only ~30 days are served, so history is logged locally)`,
+    "Futures long/short accounts",
+    (v) => `${v.rows.length} days via ${v.source}`,
     async () =>
       (
-        await getOrFetchCached("lab_binance_longshort_v1", HOUR, async () => {
-          const rows = await getJson<Array<{ longAccount: string; timestamp: number }>>(
-            "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1d&limit=30"
-          );
-          const out = rows
-            .map((r) => ({ time: Math.floor(r.timestamp / 86400000) * 86400, longPct: Number(r.longAccount) * 100 }))
-            .filter((r) => Number.isFinite(r.longPct));
-          if (out.length === 0) throw new Error("Empty long/short ratio");
-          return out;
+        await getOrFetchCached("lab_longshort_v2", HOUR, async () => {
+          const errs: string[] = [];
+          for (const attempt of [fetchLongShortFromBinance, fetchLongShortFromOkx, fetchLongShortFromGate]) {
+            try {
+              return await attempt();
+            } catch (err) {
+              errs.push(err instanceof Error ? err.message : "failed");
+            }
+          }
+          throw new Error(errs.join(" | "));
         })
       ).data
   );

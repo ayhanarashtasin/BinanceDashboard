@@ -12,6 +12,7 @@ import {
   getFredAll,
   getGeckoMarkets,
   getLongShort,
+  type LongShortData,
   getSpxMonthly,
   getStablecoins,
   getTrackedCaps,
@@ -73,7 +74,7 @@ export interface Ctx {
   bitstamp: LabCandle[] | null;
   fng: Pt[] | null;
   bw: Partial<Record<BinanceWeeklyKey, Pt[]>>;
-  longShort: Array<{ time: number; longPct: number }> | null;
+  longShort: LongShortData | null;
   gecko: GeckoCoin[] | null;
   apps: Array<{ app: string; rank: number }> | null;
   wiki: Pt[] | null;

@@ -105,7 +105,7 @@ async function build(): Promise<LabState> {
     top100Adv: top100.length ? top100.filter((g) => (g.ch24 ?? 0) > 0).length : null,
     top100Dec: top100.length ? top100.filter((g) => (g.ch24 ?? 0) < 0).length : null,
     coinbaseRank: c.apps?.find((a) => a.app === "Coinbase")?.rank ?? null,
-    longPct: c.longShort?.length ? c.longShort[c.longShort.length - 1].longPct : null,
+    longPct: c.longShort?.rows.length ? c.longShort.rows[c.longShort.rows.length - 1].longPct : null,
     fng: c.fng?.length ? c.fng[c.fng.length - 1][1] : null,
   });
 

@@ -184,20 +184,21 @@ export function buildRisk(c: Ctx): void {
   }
 
   // ── Crowd positioning ──
-  if (c.longShort && c.longShort.length > 1) {
-    const ls = c.longShort;
+  if (c.longShort && c.longShort.rows.length > 1) {
+    const ls = c.longShort.rows;
+    const src = c.longShort.source;
     const cur = ls[ls.length - 1].longPct;
-    h.add("risk", "long-short", "time", "Crowd positioning: accounts long BTC on Binance futures", {
-      subtitle: "Share of accounts net long BTCUSDT, daily. Binance serves about 30 days, so longer history builds up in the local log",
+    h.add("risk", "long-short", "time", `Crowd positioning: accounts long BTC (${src})`, {
+      subtitle: `Share of accounts net long BTCUSDT, daily via ${src}`,
       range: "All",
       series: [h.line("long", "Accounts long (%)", COL.blue, ls.map((r): Pt => [r.time, rnd(r.longPct)]), { format: "num", type: "area" })],
       refs: [h.ref(75, "75%: lopsided", COL.red)],
       now: `${num(cur, 1)}% of accounts are long.`,
       read: "He reads a 60-70% majority as often right, and 75-80% as the point where the trend usually turns.",
-      source: "Binance futures public data",
+      source: `${src} public data`,
       items: ["crowd-sentiment", "contrarian"],
     });
-    c.now["crowd-sentiment"] = `${num(cur, 1)}% of Binance futures accounts are long BTC.`;
+    c.now["crowd-sentiment"] = `${num(cur, 1)}% of ${src} accounts are long BTC.`;
   }
 
   // ── Attention snapshot ──

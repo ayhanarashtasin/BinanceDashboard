@@ -1,0 +1,84 @@
+# #102 | Bitcoin: An Unfortunate Pattern [Update]
+Date: 2026-05-19
+Duration: 9:15
+URL: https://www.youtube.com/watch?v=mIjviu7Q4ag
+Transcript Source: show_transcript
+Segments: 71 | Words: 1579
+Crypto/TA/On-Chain Indicators (3): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Bitcoin / Stablecoin / USDT Dominance
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, an unfortunate pattern, an update. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:21] As a reminder, if you are interested in attending the first ITC conference, check that out on the website. And we actually just published a new report, a
+[0:29] macro risk memo uh for May 2026. Uh if you're interested in that, make sure you guys check that out. It's of course
+[0:37] absolutely free to read. Um let's go ahead and jump in. So we've made a couple of videos here over the last 6 months or so, four or five months about
+[0:45] this pattern for Bitcoin. And you know, it's called an unfortunate pattern. And I think one of the videos we did here uh
+[0:52] was four months ago, right? And and back then you can see stable coin dominance was at like 8 12%. Um
+[1:00] Bitcoin was like 91K and a lot of people were kind of all bowled up back then and stable coin
+[1:08] dominance at the time was was dropping locally. But what did we say? We said
+[1:15] this is pattern is an unfortunate pattern. And the unfortunate pattern is this. When you look at stable coin dominance, in this case an approximation
+[1:24] of it, USDT dominance plus USDC dominance, you can see there was this massive base that that it formed on this
+[1:33] metric, right? This massive base. And the argument is that you don't form a
+[1:39] base that holds for over two years only to have a false breakout above it, more
+[1:47] than likely. And so what we said was that, you know, you'll first sweep the high, you'll come back and back test it,
+[1:55] and then you'll go higher, right? So if you go back and look at that video, um, you know, that was that was essentially what we talked about, right?
+[2:03] You go down, back test that bullmark sport band, and then go higher.
+[2:09] And then we talked about in in the next video called an unfortunate pattern update. We talked about how after you
+[2:17] get your next move up, you then tend to come back down. And often times you will actually go slightly below the bull
+[2:25] market support band. And we've actually seen that happen with stable coin dominance a number of times in the last bare market. If you look at the last bare market, you'll notice how often
+[2:33] times stable coin dominance would come just below that 21week EMA, 20we SMA before then going back up. You can see
+[2:40] it happened in March 2022 and it also happened in August of 2022, going just below it before going right back up to
+[2:48] the upside. It also happened in October of 2022 and then we know Bitcoin bottomed somewhere around this part. And
+[2:56] so stable coin dominance, this is an unfortunate pattern because when you
+[3:03] form a base as large as this one, when you have a breakout, it tends to last for a while. And if you don't know what
+[3:12] I'm talking about, think about the Bitcoin dominance chart, right? Okay, think about the Bitcoin dominance chart and what happened after
+[3:20] Bitcoin dominance formed a similar base many many years ago where it initially broke out. We're going to look at this
+[3:28] on the weekly time frame. It initially broke out and you can see that here.
+[3:35] Had a pullback but did not quite go to the 20week SMA or 21week EMA. Just like stable coin dominance didn't quite make
+[3:43] it there, right? Like it broke out and then it didn't quite get there before ripping higher. You see that? So, if we
+[3:52] were to label these points, we'll label this one A, this one B, and then this one C.
+[3:59] And then the current one we're at is potentially D. So you can see the pattern, right? You have a you you sweep
+[4:06] above the highs, you go back, kind of retest the bull market sport bed more or less, but don't don't quite hit it.
+[4:12] Rally up, go back down, and then what what did Bitcoin dominance do? You'll see it played out in the same way. Look
+[4:20] at this. dominance, had that drop, rallied up, came back down to the 21week EMA, and then had another move higher.
+[4:31] And the trend lasted far longer than most people thought it was going to, right? I remember back then like no one
+[4:40] believed it, right? Everyone was calling for alt season and for for all that stuff and it never happened, right? like it just never happened. And it was easy
+[4:49] to, you know, sort of dunk on the on the people that were fading all season anytime any altcoin had some type of counter trend rally. But the reality is
+[4:57] that Bitcoin dominance never really stopped going up. And I know it's kind of down right now, but if you exclude stable coins,
+[5:06] if you exclude stable coins, Bitcoin dominance is continuing to go up, right? It's just
+[5:13] continuing to go up. And it's not even that far removed from the highs back in June of 2025. The reason dominance excluding stables is going up is because
+[5:21] the dominance including stables is only being suppressed by stable coin dominance going up so much. Which is why when Bitcoin gets to the next bull
+[5:28] market, Bitcoin dominance will likely go even higher as stable coins uh reserve as people sort of leave stable coins and
+[5:36] flock back into Bitcoin first because as we know Bitcoin leads the bull market, not altcoins.
+[5:42] So thinking about the Bitcoin dominance trend and applying that to say stable coin dominance, you have your A, B, C,
+[5:50] and D. Okay? Looking back at at Bitcoin dominance, just to label them for completeness, you can see what I'm
+[5:57] talking about, right? You have your A, B, C,
+[6:05] and D. And let me just remove some of these um moving averages on here just so it's a little cleaner and clean this up
+[6:14] annotations up a little bit. So what do you notice? You can see here you have the same sort of pattern playing out
+[6:23] where you first come back up to the highs and I remember when Bitcoin dominance went back up to 48 49% and it came back down a lot of people dunked, right? and like, oh, here all season.
+[6:33] And then when it went to this level and then it came back down, a lot of people dunked, but it was just back testing where it broke out from.
+[6:40] Now, look at stable coin dominance, right? It essentially just back testing where it broke out from, like from these at least from these wicks right here,
+[6:48] putting in a higher high and a higher low, right? Like stable coin dominance is structurally bullish. It has not
+[6:56] durably broken down right now. And because of where we are in the Bitcoin cycle and how Bitcoin usually gets
+[7:04] rejected from its 200 day moving average, it's hard to fade the idea from stable
+[7:12] coin dominance. If you look at Bitcoin, it just got rejected off the 200 day moving average. And what you'll notice is that it also got rejected off the 200 day in 2022 and also in 2018, right?
+[7:25] That's where Bitcoin got rejected at in the bare market from the 200 day moving average, which is exactly where
+[7:32] dominance just got or sorry, where where Bitcoin USD just got rejected from. And it happened to correspond to stable coin
+[7:40] dominance sweeping below the 21week EMA, exactly how it bottomed out in the prior bare market. So, I know there's a lot of
+[7:50] bulls all bullled off and calling for, you know, for new highs and whatnot, but to me, this still looks very much like a
+[7:58] bare market. It's obviously easy to dunk on bears in bare markets because Bitcoin generally trends up and then it just
+[8:05] breaks down quickly. And you could argue that what if that's happening now? What if we're at the beginning stages of another breakdown and people just don't
+[8:13] know it yet? Remember in the last two cycles, Bitcoin found lows in June of 2018 and June of 2022.
+[8:22] And remember in 2018, it's a very similar pattern as today. You had a low in February and then a higher low in April. Same thing, right? A low in
+[8:31] February, a higher low in April, and then you put in a high in May at the 200 day moving average. And then what happened is you formed a low in June
+[8:39] where you actually swept below the low from February.
+[8:45] So let's see if this plays out. Um I I don't think the bare market's over. I know a lot of people do. Only time will tell. But those are my thoughts. That's
+[8:54] the unfortunate pattern. Hopefully you guys enjoyed the update. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and again check out the
+[9:01] sale on Into the Cryptoverse premium at into the cryptoverse.com.
+[9:05] And if you want to read the recent macro memo, risk memo, make sure you check out bjaminc.com.
+[9:12] Thank you guys for tuning in and I'll see you next time.

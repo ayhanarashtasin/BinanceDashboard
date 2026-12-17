@@ -1,0 +1,42 @@
+{
+ "id": 88,
+ "file": "088_2026-06-10_R9vEpIpyj2s_Bitcoin_The_Cost_Basis_of_the_Network.txt",
+ "title": "Bitcoin: The Cost Basis of the Network",
+ "date": "2026-06-10",
+ "duration": "4:13",
+ "url": "https://www.youtube.com/watch?v=R9vEpIpyj2s",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen explains the realized price (realized cap divided by circulating supply) and notes that Bitcoin fell below it before every prior cycle bottom but has not yet this cycle; it now sits around $53-54K. With supply in profit/loss crossing and the terminal price suggesting the low is not in, he sees a dip below the realized price later in the midterm year as a real possibility.",
+ "key_takeaways": [
+  "The realized price is about $53-54K; BTC went below it before the cycle bottom in 2011, 2014-15, 2018 and 2020, but has not yet this cycle.",
+  "Price divided by realized price is still above 1; historically BTC does not spend much time below it.",
+  "Models disagree: optimistic ones say $60K is the low, but the terminal price argues the low is not in; he expects a bottom later in 2026."
+ ],
+ "items": [
+  {"name": "Realized Price",
+   "type": "indicator",
+   "what_it_is": "Realized cap (aggregate value of coins at the price they were acquired) divided by circulating supply: the network's average cost basis.",
+   "how_used_here": "BTC fell below it before cycle bottoms in 2011, 2014-15, 2018 and even 2020, but not yet this cycle. It sits around $53-54K; such a drop would break some models, but time spent below has historically been short.",
+   "evidence": "[1:50] right now, the realized price is around 53 to 54K."},
+  {"name": "MVRV Ratio",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's price divided by its realized price (market value to realized value); below 1 means price is under the network's cost basis.",
+   "how_used_here": "The ratio is not yet below 1, so BTC is still above its realized price; he flags a dip below 1 as a possible outcome heading into the second half of the midterm year.",
+   "evidence": "[2:19] we can look at the price of Bitcoin divided by the realized price."},
+  {"name": "Supply in Profit / Loss",
+   "type": "indicator",
+   "what_it_is": "Share of bitcoin supply held at a profit versus at a loss; a crossover signals the cycle low is near.",
+   "how_used_here": "A dip below the realized price would align with the supply in profit/loss crossover, after which the low has historically come within about 1-4 months; the chart's cadence looks somewhat promising.",
+   "evidence": "[2:37] when the supply of Bitcoin in profit and loss"},
+  {"name": "Terminal Price",
+   "type": "indicator",
+   "what_it_is": "An on-chain valuation model, historically near cycle tops, shown on Cowen's chart alongside the realized and balanced prices.",
+   "how_used_here": "Models disagree in this bear market: optimistic ones say $60K is the low, but the terminal price argues the low is not in yet.",
+   "evidence": "[3:41] And the terminal price is one that would in fact argue"},
+  {"name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Model in which Bitcoin's bear market bottom usually forms late in the US midterm year.",
+   "how_used_here": "With the second half of the midterm year approaching, a drop below the realized price is possible; if BTC bottoms later this year as usual, these indicators could align as at the end of prior midterm years.",
+   "evidence": "[3:50] if Bitcoin does bottom out later this year like it normally does in midterm years,"}
+ ]
+}

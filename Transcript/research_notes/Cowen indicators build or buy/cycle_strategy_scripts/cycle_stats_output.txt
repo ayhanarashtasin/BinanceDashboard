@@ -1,0 +1,69 @@
+data 2010-07-18 -> 2026-12-16 n= 5996 last price 43946.87
+
+== 1. Calendar-month returns 2011-01..2026-11-30 (n=191 months)
+  month  1 n=16 mean    +8.7% median   +5.2% up  56%
+  month  2 n=16 mean   +13.1% median  +11.7% up  69%
+  month  3 n=16 mean   +10.1% median   -0.9% up  50%
+  month  4 n=16 mean   +32.4% median  +10.0% up  69%
+  month  5 n=16 mean   +17.5% median   +6.9% up  56%
+  month  6 n=16 mean    +5.3% median   +2.0% up  56%
+  month  7 n=16 mean    +8.3% median   +8.0% up  69%
+  month  8 n=16 mean    +0.5% median   -7.5% up  38%
+  month  9 n=16 mean    -3.1% median   -2.4% up  44%
+  month 10 n=16 mean   +12.8% median  +10.9% up  62%
+  month 11 n=16 mean   +32.4% median   +7.5% up  56%
+  month 12 n=15 mean    +7.9% median   -3.2% up  47%
+  ANOVA-F on log monthly returns by calendar month: F=0.73, permutation p=0.709 (10k shuffles)
+  worst-month mean log ret -0.041, snooping-aware p=0.486; best-month 0.182, p=0.559
+
+== 2. Q4 return by year (Sep 30 -> Dec 31)
+  2011(pre-) -8%, 2012(halv) +9%, 2013(post) +479%, 2014(midt) -18%, 2015(pre-) +81%, 2016(halv) +59%, 2017(post) +221%, 2018(midt) -44%, 2019(pre-) -13%, 2020(halv) +169%, 2021(post) +6%, 2022(midt) -15%, 2023(pre-) +56%, 2024(halv) +48%, 2025(post) -23%
+  2026 (midterm) Q4-to-date (to 2026-12-16): -47.4%
+  Q4 mean halving      n=4 +71% (values +9, +59, +169, +48)
+  Q4 mean post-halving n=4 +171% (values +479, +221, +6, -23)
+  Q4 mean midterm      n=3 -26% (values -18, -44, -15)
+  Q4 mean pre-halving  n=4 +29% (values -8, +81, -13, +56)
+
+== 3. Calendar-year returns by 4-year phase
+  halving      2012 +187%, 2016 +126%, 2020 +305%, 2024 +121% | mean +185%
+  post-halving 2013 +5286%, 2017 +1337%, 2021 +60%, 2025 -6% | mean +1669%
+  midterm      2014 -56%, 2018 -74%, 2022 -64% | mean -65%
+  pre-halving  2011 +1471%, 2015 +34%, 2019 +94%, 2023 +155% | mean +439%
+  2026 (midterm, out-of-sample) YTD to 2026-12-16: -49.8%
+  ANOVA-F on log annual returns by phase (2011-2025, n=15): F=3.68, permutation p=0.0453
+  same incl. 2026 YTD as midterm (n=16): F=4.55, permutation p=0.0241
+  midterm 2014: H1 -12%, H2 -50% (to 2014-12-31)
+  midterm 2018: H1 -54%, H2 -42% (to 2018-12-31)
+  midterm 2022: H1 -58%, H2 -15% (to 2022-12-31)
+  midterm 2026: H1 -33%, H2 -25% (to 2026-12-16)
+
+== 4. Weekday / intra-month (daily log returns, CoinMetrics daily reference price)
+  2011-2018 mean daily log ret (bp): Mon +39 Tue +74 Wed +21 Thu +40 Fri +20 Sat +20 Sun +11
+  2019-2026 mean daily log ret (bp): Mon +38 Tue -5 Wed +42 Thu -42 Fri +12 Sat +9 Sun +6
+  weekday ANOVA-F full sample: F=0.90, permutation p=0.483 (1k shuffles)
+  weekday ANOVA-F 2019+: F=3.16, permutation p=0.004
+  day-of-month buckets (1-7, 8-14, 15-21, 22-end) mean bp: +31 +6 +13 +29 ; F=1.08 p=0.354
+
+== 5. Cycle tops / lows (CoinMetrics daily close)
+  low        2011-11-18 $2.11
+  top        2013-12-04 $1134.93 | 747 days after previous low, change +53814% | day 371 after halving 2012-11-28
+  low        2015-01-14 $175.64 | 406 days after previous top, change -85% | day 777 after halving 2012-11-28
+  top        2017-12-16 $19640.51 | 1067 days after previous low, change +11082% | day 525 after halving 2016-07-09
+  low        2018-12-15 $3185.07 | 364 days after previous top, change -84% | day 889 after halving 2016-07-09
+  top        2021-11-08 $67541.76 | 1059 days after previous low, change +2021% | day 546 after halving 2020-05-11
+  low        2022-11-09 $15758.29 | 366 days after previous top, change -77% | day 912 after halving 2020-05-11
+  top        2025-10-06 $124824.45 | 1062 days after previous low, change +692% | day 534 after halving 2024-04-20
+  low-so-far 2026-12-05 $42835.44 | 425 days after previous top, change -66% | day 959 after halving 2024-04-20
+  days since 2025 top on 2026-12-16: 436; drawdown now -64.8%
+
+== 6. BTC after first Fed hikes (close on decision day = base)
+  Dec 2015 first hike                  base $454; +30d -19%, +90d -9%, +180d +55%, +365d +71%; min within 365d -19% on 2016-01-31
+  Mar 2022 first hike                  base $41102; +30d -1%, +90d -46%, +180d -46%, +365d -39%; min within 365d -62% on 2022-11-09
+  Sep 2026 hike (date assumed 16 Sep)  base $76082; +30d +7%, +90d -42%; min within 365d -44% on 2026-12-05
+
+== 7. Fixed vs dynamic DCA: dashboard metric vs equal-budget terminal wealth (price-risk only, no fees, cash earns 0%)
+  start 2014-01-06 (676 buys, $67600 deposited): fixed ROI +2860% wealth $2000946 || dash-rule: dashboard-style ROI +3752% on $71800 invested; equal-budget wealth $1943617 (0.97x fixed, $1300 still in cash) || cowen-2026: dashboard-style ROI +5388% on $36000 invested; equal-budget wealth $1410083 (0.70x fixed, $35200 still in cash)
+  start 2018-01-01 (468 buys, $46800 deposited): fixed ROI +167% wealth $124988 || dash-rule: dashboard-style ROI +216% on $50150 invested; equal-budget wealth $129393 (1.04x fixed, $50 still in cash) || cowen-2026: dashboard-style ROI +330% on $23300 invested; equal-budget wealth $120616 (0.97x fixed, $23800 still in cash)
+  start 2020-01-06 (363 buys, $36300 deposited): fixed ROI +50% wealth $54472 || dash-rule: dashboard-style ROI +64% on $38050 invested; equal-budget wealth $56111 (1.03x fixed, $50 still in cash) || cowen-2026: dashboard-style ROI +82% on $16400 invested; equal-budget wealth $49703 (0.91x fixed, $19900 still in cash)
+  start 2022-01-03 (259 buys, $25900 deposited): fixed ROI +2% wealth $26519 || dash-rule: dashboard-style ROI +16% on $30550 invested; equal-budget wealth $26333 (0.99x fixed, $50 still in cash) || cowen-2026: dashboard-style ROI +61% on $15800 invested; equal-budget wealth $29761 (1.12x fixed, $14500 still in cash)
+  price-risk on 2026-12-16 = 0.108

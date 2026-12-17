@@ -1,0 +1,129 @@
+{
+ "id": 140,
+ "file": "140_2026-02-11_WUJwW3mf6to_How_low_will_Bitcoin_go.txt",
+ "title": "How low will Bitcoin go?",
+ "date": "2026-02-11",
+ "duration": "23:29",
+ "url": "https://www.youtube.com/watch?v=WUJwW3mf6to",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen argues that every Bitcoin bear market, especially in midterm years, ended only after price fell first below the realized price (now ~$55K) and then below the balanced price (now ~$40K), and he expects the same this cycle even though BTC topped on apathy at ~$120-126K, about half the ~$275K terminal price. He sees the February capitulation low holding into March/April before another drop in April-May, a possible ~70% drawdown, and a final low likely in Q4 unless the levels are hit by May.",
+ "key_takeaways": [
+  "Pretty good odds BTC drops below the realized price (~$55K) and then the balanced price (~$40K) before a durable bull market; a ~70% drawdown would land just below the balanced price.",
+  "The February low may hold into March/April, then another drop into April-May; historically the bear market resistance band pushes BTC down into Q4.",
+  "Expect a big ~two-month counter-trend rally that makes bears look foolish; avoid leverage, and gold remains the better asset as BTC bleeds to gold in midterm years."
+ ],
+ "items": [
+  {
+   "name": "Terminal Price",
+   "type": "indicator",
+   "what_it_is": "An on-chain top indicator Cowen describes as 21 times the 'transferred price'; Bitcoin historically tops above it in euphoric blow-off tops.",
+   "how_used_here": "Hitting it signaled caution in 2011, 2013, 2017 and early 2021. This cycle BTC topped at ~$120-126K with the terminal price ~$275K, about 50% of it, like 2019 (~$13.4K top, terminal double).",
+   "evidence": "[4:11] So in both cases, Bitcoin topped out about 50% of the terminal price."
+  },
+  {
+   "name": "Realized Price",
+   "type": "indicator",
+   "what_it_is": "The average price at which all bitcoins last moved on-chain, i.e. the network's aggregate cost basis.",
+   "how_used_here": "After every euphoric top BTC first falls below the realized price, then the balanced price. Now ~$55K (it was $33K in November 2024); he sees pretty good odds BTC drops below it before a durable bull market.",
+   "evidence": "[7:23] price which is currently at 55k K and the balance price is currently at 40K."
+  },
+  {
+   "name": "Balanced Price",
+   "type": "indicator",
+   "what_it_is": "An on-chain support level derived from the realized price and the 'transferred price'; historically where Bitcoin bear markets bottom.",
+   "how_used_here": "BTC bottomed below it in 2011, 2015, 2018, 2022 (~$15.6K, post-FTX) and the 2020 pandemic crash. Now ~$40K (was $25K in Nov 2024), a moving target; if BTC reaches it by May, that could be the bottom.",
+   "evidence": "[4:51] And when Bitcoin goes below the balance price, that is normally when Bitcoin bottoms."
+  },
+  {
+   "name": "Social Interest (YouTube Views / Google Trends / App Rank)",
+   "type": "indicator",
+   "what_it_is": "Measures of retail attention to Bitcoin, such as YouTube views, search trends and app rankings.",
+   "how_used_here": "Social interest this cycle is most similar to 2019: BTC topped on apathy, with retail not FOMOing in, which is why price never got close to the terminal price.",
+   "evidence": "[2:49] apathy rather than euphoria. If you go look at the social interest of Bitcoin,"
+  },
+  {
+   "name": "Apathy Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Cowen's distinction between cycle tops driven by retail euphoria and tops formed amid apathy, when few retail buyers are chasing price.",
+   "how_used_here": "Like mid-2019 (two months before QT ended), this top formed on apathy. Bulls say capitulation may then be avoided, which he concedes is possible, but even 2019's apathy top went below the balanced price in the pandemic crash.",
+   "evidence": "[3:08] It topped because basically no one was fomoing in."
+  },
+  {
+   "name": "Yield Curve (10Y-2Y / 10Y-3M)",
+   "type": "macro",
+   "what_it_is": "The gap between long- and short-term Treasury yields; an inversion followed by un-inversion has historically preceded recessions and market stress.",
+   "how_used_here": "In 2019 the yield curve inverted, then uninverted, then came the pandemic crash. This cycle it inverted and recently uninverted; he can't name the catalyst but guesses it plays out similarly, with BTC breaking below realized and balanced price.",
+   "evidence": "[6:51] this cycle we had an inverted yield curve that"
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "How far Bitcoin's price falls from its prior cycle peak, expressed as a percentage.",
+   "how_used_here": "Past bear drawdowns were ~93-94%, 87%, 84% and 77%, each a few percent shallower; ~70% next would put BTC just below the balanced price. The first 50% is 'the easy part'; 60-70% takes patience.",
+   "evidence": "[8:12] is it possible that the next bare market ends up being about 70%."
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model that US midterm years are Bitcoin bear-market years: an early big drop, a sideways stretch, then final capitulation late in the year.",
+   "how_used_here": "The February capitulation low may hold into March or even April, then BTC drops again in April-May. If price hasn't hit the balanced price by May, expect the usual Q4 capitulation (e.g., late 2014-early 2015).",
+   "evidence": "[8:49] we still might have that capitulation that we normally get in the fourth quarter of"
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The Bull Market Support Band (20-week SMA and 21-week EMA) acting as overhead resistance during a bear market.",
+   "how_used_here": "Going into the midterm year BTC clearly sits below the band. Typically price goes sideways until the band catches up and forces a decision; historically that pushes BTC down into Q4.",
+   "evidence": "[9:29] in this case, the bare market resistance band catches up to the price"
+  },
+  {
+   "name": "Supply in Profit / Loss",
+   "type": "indicator",
+   "what_it_is": "The share of Bitcoin supply whose last on-chain move was below (in profit) or above (in loss) the current price.",
+   "how_used_here": "A bottom checklist item for April-May: whether supply in profit and supply in loss have crossed, since the two lines cross in every bear market, even the 2020 pandemic crash.",
+   "evidence": "[17:38] lines crossed? because these two lines always cross every bare market."
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Sharp counter-trend rallies inside a bear market that draw buyers back in before prices fall again.",
+   "how_used_here": "Bear markets 'make fools of both bulls and bears': price rises on most days but drops come fast. After the mid-November to mid-January rally, he expects another ~two-month counter-trend rally that makes bears look like morons.",
+   "evidence": "[19:22] But at some point, we're probably going to have another twomonth counter trend rally."
+  },
+  {
+   "name": "Avoid Leverage / Risk Management",
+   "type": "strategy",
+   "what_it_is": "Avoiding leveraged trading so that sharp short-term moves cannot wipe out a position.",
+   "how_used_here": "Because the most insane rallies happen in bear markets and liquidate late traders, he doesn't recommend leverage: you can be directionally correct and still get wiped out.",
+   "evidence": "[20:03] I don't really recommend leverage trading and all that stuff"
+  },
+  {
+   "name": "BTC/Gold Ratio",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's price measured in gold, showing whether Bitcoin is outperforming or underperforming gold.",
+   "how_used_here": "BTC keeps bleeding to gold; on a yearly basis it bleeds every midterm year (2014, 2018, 2022, 2026), and bled in 2025 too. If it could sweep its prior-cycle high versus gold, it can probably sweep the low.",
+   "evidence": "[21:24] I've been telling you guys for a long time that Bitcoin is bleeding to gold."
+  },
+  {
+   "name": "Favor Gold over BTC in the Midterm Year",
+   "type": "strategy",
+   "what_it_is": "Placing new capital in stronger assets such as gold rather than buying Bitcoin during the early, weak part of a midterm year.",
+   "how_used_here": "He is not saying you can't buy BTC, but 'there's just better things right now', notably gold. His answer to FOMO: putting money into Bitcoin early in the midterm year is typically not the best idea.",
+   "evidence": "[21:52] typically putting it into Bitcoin in the early part of the midterm"
+  },
+  {
+   "name": "Bear Market Stages",
+   "type": "framework",
+   "what_it_is": "Cowen's view that a bear market unfolds in legs, with belief in it spreading from a few people early on to everyone by the bottom.",
+   "how_used_here": "Early on almost no one believes it, mid-way half do, and by the end everyone does, which is when to turn bullish. Former super-cycle bulls now calling the low reinforces his bearish view.",
+   "evidence": "[15:48] Half the people want to believe it when we're in the middle of it."
+  },
+  {
+   "name": "Time-Based Capitulation",
+   "type": "framework",
+   "what_it_is": "The idea that Bitcoin bottoms are better identified by cycle timing than by targeting a specific price level.",
+   "how_used_here": "He won't get married to a single price; he looks at time and Bitcoin's cyclical nature. If the indicators align by May or October, it would be hard to remain bearish.",
+   "evidence": "[20:23] I think it more so makes sense to look at it in terms of time"
+  }
+ ]
+}

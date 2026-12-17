@@ -1,0 +1,72 @@
+# #66 | Bitcoin: The End of July
+Date: 2026-07-30
+Duration: 7:41
+URL: https://www.youtube.com/watch?v=7vNA0geUryY
+Transcript Source: show_transcript
+Segments: 59 | Words: 1323
+Crypto/TA/On-Chain Indicators (3): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Cycle ROI / YTD ROI / Presidential & Seasonal Return Curves
+Macro/Liquidity Indicators (1): Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (1): DCA / Accumulation Strategy
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin as the month of July comes to an end. If you guys like the content, make sure you
+[0:13] subscribe to the channel, give the video a thumbs up, and check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:21] As a reminder, the ITC conference is coming uh November 20th through the 22nd in Miami. So, make sure you guys get
+[0:30] your ticket. We're going to be raising the prices here in just a few weeks.
+[0:33] Also, note it does include food at the conference and we're even going to have uh one of the annual ITC parties. So, if
+[0:41] you haven't been able to make one of those, hopefully I will see you there.
+[0:44] Link is in the description below. Let's go ahead and jump in. So, this July looks like basically every other midterm year July in recent history for Bitcoin.
+[0:55] If you look at monthly returns in July, you can see so far in 2026 up about 10 and a half%. Not bad. 2022 was up almost 20%. 2018 almost up 38%.
+[1:09] So July in midterm years often acts as some relief.
+[1:18] Normally, it is the month that provides the relief after you get a pretty big drop going into June, late June, early July.
+[1:29] If you're not familiar, you can pretty clearly see 2022. Bitcoin dropped into June and then found a low and then had
+[1:38] sort of this brief counter trend rally into about mid August. did not quite make it to the bare market resistance
+[1:45] band before coming back down. In 2018, we had that drop into June. Then we did make it to the bare market resistance
+[1:53] band before coming back down. And we were still at that bare market resistance band in like late July.
+[1:59] In 2014, it's a little bit different because in 2014, the low was not in June. It was actually in
+[2:08] October. There was a low in June, but it was it was sort of a higher low. So, it was a lot stronger during that period.
+[2:16] But what you'll notice is every time you get a low in June, you get a rally on the other side of it
+[2:23] going into July, as you can see, sometimes going into August. And then as you get later into Q3,
+[2:30] that's when you start to see that window of weakness come back. All right. Now, in 2018, which we have talked at length
+[2:39] about the similarities between 2026 and 2018, if you look at the year-to- date ROI of Bitcoin in 2026 and overlay that
+[2:47] with 2018, you can see how it more or less lines up. And starting in about a day or two is when Bitcoin started to
+[2:54] show that window of weakness again. But again, in 2022, it took a little bit longer, right, before that weakness came
+[3:03] back. So, a lot of people have reached out and they're like, "Well, is Bitcoin going to reach the bare market resistance band? Is it, you know, is is the rally over now that we're basically
+[3:10] through July?" The the true answer is that is that no one knows. Like, I can't with a clear authoritarian voice say one
+[3:19] way or another whether Bitcoin's going to reach the bare market resistance band and or the 200 day moving average. Okay?
+[3:25] I mean, in 2022, we did not reach them after the June low, right? Right? And by the time we reached it, the bare market
+[3:32] resistance band was all the way out in November. And we didn't even get back up to the 200 day moving average after the April rejection. We didn't get back to
+[3:39] the 200 day moving average until January of the following year. If you look at 2018,
+[3:46] we did get back up there, right? We we made it back up. Well, not even quite.
+[3:50] We got to the bare market resistance band in near the end of July and then almost the 200 day moving average by late July, early August. But we never
+[3:57] actually touched the 200 day moving average from like, you know, early from like April or so of 2018 all the way until
+[4:07] April of the following year. So, it's hard to say for sure whether we'll
+[4:14] tag it or not. But the point is is if history is any indication, the next window of weakness is going to
+[4:21] show up is going to start sometime in the next two to three weeks. In 2022, it did not really start to show up again
+[4:29] until about mid August. In 2018, it showed up early August.
+[4:38] It's it's hard to know exactly the day at which it's going to occur, but I will say this in 2023, Bitcoin started going
+[4:46] down from July and it corresponded with the with the long under the yield curve going up, right? The 10-year yield was heading
+[4:55] higher during that time. As you can see right here, the 10-year yield started going up. And you'll note that the 10-year yield is starting to make that
+[5:03] move once again. The bond the bond market is starting to revolt. the Fed's not raising rates. And if this plays out
+[5:10] like either 2023 or 2022 or 2018 or 2014, then you'd be looking at a correction
+[5:18] coming up in the latter part of Q3. So, it made sense to say that look, we were going to form a low by late June, early
+[5:26] July. We did counter trend rally in July. Check. Could it extend a little
+[5:33] bit into August? It could, but I would guess that we'll see um Bitcoin come
+[5:41] back down as we get later on uh into the month of August and and notably September. What's remarkable is when you
+[5:49] look at the monthly returns of Bitcoin in midterm years, July is often green,
+[5:57] but look at 2022. July was green and then August, September red. 2018, July was green, August, September red. Even
+[6:04] in 2014 when July was red, August and September were still red. So I'm not here to say that it you can't see it go
+[6:13] up. Even in 2022, Bitcoin finished the month negative 15%, but it started the month strong. So this is one of those
+[6:21] things where it it's hard to know the exact day, but we are we're we're readily approaching, I think, the next
+[6:28] window of weakness for Bitcoin. it usually starts to present itself in the months of August and September of
+[6:36] midterm years. So, we'll see if that comes to pass. Um, and you know, if this just plays out like every other prior bare market, then we'd be looking at a
+[6:45] low here in in just a few months. If you go to the ROI from the low chart, which we've talked about, you know, a number
+[6:52] of times on this channel, and you go out low to low, you can see that, you know, just a few more months and we'll be kind of at that same length of of prior bare
+[7:01] markets. I would encourage people, not financial advice, but normally a DCA strategy is going to work best rather than trying to time the exact bottom.
+[7:08] But this is playing out in a very familiar fashion as prior bare markets have. And so I'm hoping that by around
+[7:16] November or so, we'll be either at a market cycle bottom already or it'll be relatively close to being in. So if you
+[7:24] want to come join the discussions about that, check out the first ITC conference taking place this November in Miami. Get your tickets down in the description
+[7:32] below or the pinned comment. Uh the prices are going to go up here in just a few weeks. So thank you guys for tuning in. Subscribe and I'll see you next time. Bye.

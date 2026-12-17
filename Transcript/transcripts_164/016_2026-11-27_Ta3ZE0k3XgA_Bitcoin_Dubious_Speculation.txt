@@ -1,0 +1,162 @@
+# #16 | Bitcoin: Dubious Speculation
+Date: 2026-11-27
+Duration: 18:43
+URL: https://www.youtube.com/watch?v=Ta3ZE0k3XgA
+Transcript Source: show_transcript
+Segments: 149 | Words: 3143
+Crypto/TA/On-Chain Indicators (5): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Realized Price / Cost Basis; RSI / MACD / Fibonacci / Heikin-Ashi / Pi Cycle / Volume; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature; Cycle ROI / YTD ROI / Presidential & Seasonal Return Curves
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for dropping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin dubious speculation. If you guys like the content, make sure you subscribe to
+[0:11] the channel, give the video a thumbs up, and also check out the Black Friday sale on Into the Cryptoverse Premium at into the cryptoverse.com.
+[0:21] You can simply use the coupon code Black Friday at checkout to get 50% off of your first invoice.
+[0:30] Let's go ahead and jump in.
+[0:32] By the way, I'm still coming off sort of the highs from the inaugural ITC conference. I think it was a great
+[0:39] success and um I'm curious for anyone who went to the conference if you could let me know your thoughts about the
+[0:46] conference down in the comment section below. I thought it was great. I got to meet a lot of you guys. Um but leave
+[0:54] some feedback down below. Bitcoin is currently trading at around $59,000.
+[0:59] So, why not speculate uh dubiously, of course, about what actually is going on.
+[1:05] Now, I think there's a lot of fears right now surrounding, you know, AI and and what AI is doing and and I think
+[1:12] that might in fact be the narrative that that continues to bring this thing down.
+[1:17] But remember, narratives follow price. If price were going up right now, no one would really
+[1:25] be talking about the AI risk, but because price is going down, everyone's talking about it. The thing that matters most, right,
+[1:34] is just is Bitcoin doing now what it always does? That is the question we
+[1:43] have to ask ourselves. Is what it's doing now different?
+[1:49] Okay. Is what it's doing different? And what I would argue yet again is that this was always the most likely pattern
+[1:57] for this year. The February low, the summer low, and now we're in route to the Q4 low. Right?
+[2:07] By the way, the timing of the lows most closely matches 2018. In fact, if you
+[2:16] were to look at the year-to- date ROI of Bitcoin in 2026 compared to 2018, you'll
+[2:25] see you have your February low, you have your summer low,
+[2:32] and arguably we're sort of in this phase right here.
+[2:38] And coming up is the Q4 low. Now, if you look at the average,
+[2:47] right? If we look at the average of the last several midterm years and let's overlay one standard deviation
+[2:54] onto that average, you can see that Bitcoin tends to drop around this time.
+[2:59] In fact, we just did a video yesterday called a Bitcoin Thanksgiving where we show how two of the last three cycles Bitcoin actually continued to go down
+[3:08] after Thanksgiving. The one time it did not was under the FTX collapse. But in that
+[3:16] case, Bitcoin had already dropped a lot more than it already has this cycle, right? It had dropped 77%. Now, when you
+[3:24] look through each Bitcoin bare market, you'll notice that we had a 94% drop and then an 87% drop and then an 84% drop.
+[3:36] And then the next one was about 77. And so so far this one from the highs has
+[3:45] been about 56. Now if you look at 2019 it was about 71 including the pandemic.
+[3:54] So, what I'm saying is that whether you take the 2019 comparison or whether you
+[4:01] sort of go this route and just notice you're getting diminishing losses from one cycle to another, you could argue
+[4:09] that to go from 94 to 87 to 84 to 77 to
+[4:17] then 56. To me, this seems like quite a big jump, right? Because to go from 94
+[4:25] to 87, what that's about 7%. Right? To go from
+[4:33] 84 to 77 is about 7%.
+[4:40] Now to go from 87 to 84, that one
+[4:46] is about 3%. Right? just in terms of the the difference between what percentage drops we're looking at. So you have 7 3
+[4:55] and 7 and then so if the low is in for Bitcoin at at around 55,000 which it it
+[5:02] could be but if the low is you're going from 77 to 56,
+[5:10] right? So I mean you're talking about 21.
+[5:14] That's a big difference, right? It's a big difference. And I I think that's what leads to some of the skepticism is
+[5:21] like that's actually a fairly large jump previously. What I've said before is that
+[5:28] you know like um what like I think I said a 67 to 74% drop would be about what you would expect,
+[5:37] right? We've already dropped 56%. So it it's not like it's that archaic of a view. If you if you ignore those and you
+[5:46] just sort of look at 2019 2020, you can see we have one example and it dropped 71. So to go from 71 to 56, is that too big of a jump? Maybe. But you can kind
+[5:54] of see where I'm coming from. And especially when you consider, you know, the sort of the seasonality and what Bitcoin normally does after the first
+[6:01] rate hike in a rate hiking cycle. Kind of looking at 2026 compared to the average the last two rate hiking cycles.
+[6:08] Usually there's a drop, a bounce for a little bit, and then one more drop. Now, in 2015, obviously, this is about how much we dropped before
+[6:17] going back up. In 2022, we obviously dropped a lot more.
+[6:23] On average though, if you just kind of take the average of the two, you can see that the average drop from where the rate hike occurred to the downside is
+[6:31] about 32%.
+[6:35] And 32% um below where we got that that rate hike. I don't remember exactly where it
+[6:42] was, but it was in, you know, it was sometime in like late September. You know, that's that's going to put you a little bit lower, right, than where we
+[6:49] already already are. Um, maybe not too much lower, but a little bit lower. I mean, you can see it on here, right?
+[6:56] Like, we've already gone down about what, 22%.
+[7:01] So, the average would be about 32%.
+[7:06] So, to me, what's happening right now isn't really that out of the ordinary. And if you look at what Bitcoin normally does at the first
+[7:14] rate hike in a rate hiking cycle, or sorry, the first rate hike in September of a midterm year, we're actually tracking it fairly well.
+[7:21] sort of holding for that the first month and a half and then the sell-off happens. You can see that averaged out the last two Bitcoin bottomed out around day 80 or 81. We're currently on day 72.
+[7:34] note that we are coming up on a an FOMC meeting and I think the FOMC meeting is going to be somewhat instrumental
+[7:43] in in sort of how this bare market for Bitcoin finalizes in the sense that in 2018 it was the December FOMC where we
+[7:53] had a very hawkish Fed uh summary of economic projections and SCP calling for two rate hikes in 2019 and then Bitcoin
+[8:00] capitulated around that time. none of those rate hikes actually happened, right? So, let's suppose we get a rate
+[8:07] hike on December 9th, which we probably will.
+[8:11] What's interesting is the fact that the stock market, the NASDAQ sold off 20% and we're still looking at a rate hike.
+[8:17] The same thing happened in 2018. I think a lot of people think that just if the market sells off, there won't be a rate hike. It might affect future rate hikes in the sense that maybe there's not
+[8:25] going to be as much inflation because of the wealth effect. People feel a little bit poor because the markets are down.
+[8:31] But you could argue that what's happening right now is is it makes a lot of sense, right? We're just Bitcoin
+[8:40] on peak doubbishness coming off of three rate cuts and people pricing in more rate cuts in 2026. What if it bottoms on peak hawkishness?
+[8:50] That's what I'm looking at. And I think that's coming to a to a theater near you, you know, sometime around mid
+[8:56] December. So, we've looked at it through the lens of like what does Bitcoin do after a rate hike in the first rate hike of a rate hiking cycle? What does
+[9:04] Bitcoin normally do after a rate September rate hike in a midterm year?
+[9:08] We've looked at what does Bitcoin do in terms of seasonality in terms of a February low, a summer low, and a Q4 low in midterm years. We've looked at the
+[9:16] percent difference between all the major drawdowns that we've seen, and it all more or less align. The main things that
+[9:24] don't align are overfitted models that people to put too much faith in, right?
+[9:30] And what I'm talking about are, you know, those that put a lot of faith in terms of like bullish divergence on on
+[9:39] the RSI or the moving average convergence divergence, the MACD. A lot of people talk about that to sort of
+[9:46] confirm the low was in July and then now they're like, "Oh, well, it broke this time.
+[9:52] nothing really broke, right? I mean, if you if you overfit something and you say that it has to play out exactly this way
+[10:01] from like from a TA point of view, that often fails. And even a lot of people are talking about sort of like an inverse head and shoulders. You guys
+[10:09] will never hear me talk about that stuff because that stuff fails just as frequently as it ends up being, right?
+[10:15] It's no better than than a coin flip in my view. So that's why I don't talk about it. Now, if you look at Bitcoin,
+[10:23] it it's sort of been setting these lower lows, right? It's been setting these lower lows. And we also saw the same
+[10:30] thing happen in metals. So, if you look at, for instance, gold, we had a series of lower lows, right? A
+[10:40] series of lower lows. We bounced off the low that sort of that lower low here for a week or two and then we gave it up.
+[10:48] Same thing happened for silver, right?
+[10:51] We had a series of lower lows, a Q1 low, a summer low, and a Q4 low. We had a bounce for about one week
+[10:59] and then we gave it up. So, I know there's a lot of optimism that that says that maybe Bitcoin will hold this here.
+[11:07] And I'm not completely unsympathetic to the idea of it potentially happening, but if it still happens, you still likely see it go lower, right? Like it
+[11:14] might bounce a bit, but that would be my guess. Now, with that said, if it does not happen within the next, say, four to
+[11:22] six weeks, then or let's say four to seven weeks, then it'd be unlikely to happen for a while. Okay? So, if Bitcoin
+[11:29] is going to go lower in the current bare market, I I think it would need to do so, you know, before about mid January.
+[11:37] Mid January gets you pretty far out. I mean, that's when the 2014 bare market finally ended. That was a long bare market, by the way. you know, from the
+[11:45] highs back then to the lows, it was on a 59week bare market. Sometimes people are saying, "Well, this bare market's different because it's gone on longer
+[11:53] than a year." The one in 2013 started in November of 2013 and lasted until January
+[12:00] of 2015. If you look at the current bare market, it's currently at around 59 weeks. That's about how long the one
+[12:06] back then was. So to say that this one has played out in a way that has never happened before is just simply not
+[12:14] sticking true to history. Is it longer than the one from 2018? Yes. That one was about a year. Is it longer than the one from 2022?
+[12:22] Yes. That was about 54 weeks. What you're seeing right now is not that different from what we've seen before.
+[12:32] Right? It's about so far it's about 59 weeks. And if it were to go on a little bit longer, who cares? It's still within the confines of what you would
+[12:41] theoretically expect within that sort of like a uh this the noise around how long they are, right? Like if you have one that's 52, one that's 54, one that's 59.
+[12:50] If this one ends up being 58, let's say the lows already in, that's completely within the confines of what normally happens. If it ends up being 61 or 62,
+[12:59] that's still within kind of, you know, around what normally happens, right? You have 52 and 54. This one's 59. Maybe
+[13:06] this one's 61, right? No one really knows, but it's still more or less around the same time frame. So, I
+[13:15] wouldn't I I wouldn't lose faith on Bitcoin just because this bare market lasted longer.
+[13:22] I would just say, look, go back to 2014.
+[13:25] And while we talk more about 2018, there are some similarities between the 2014 bare market and the 2026 bare market in
+[13:32] the sense that in 2014 2015 uh I believe the ISM was generally going up
+[13:42] I believe. Let's see if we can find it on here.
+[13:46] Um, [clears throat] I'm not sure what what the ticker is on on this, but I do believe the ISM was
+[13:55] going up back in uh back in 2014 and then in 2015 it was going down, which is kind of interesting, right?
+[14:06] Because the same thing has happened this time. Let's see if we can find it here.
+[14:12] Uh, I'm not seeing it yet.
+[14:19] All right. Well, it's not that big of a deal because the the the general the general point though is that in 2014 the ISM was going up while Bitcoin is going
+[14:28] down. Same thing's happening in 2026, right? ISM went up, Bitcoin went down, and then in 2015, Bitcoin sort of based out while the ISM went down.
+[14:40] So next year if people start talking about the ISM going down as a reason for why Bitcoin went down goes why it should
+[14:48] go down remind yourself that Bitcoin went down in 2026 while the ISM went up.
+[14:54] So narrative follows price, right?
+[14:59] Narrative follows price. Do not use these soft indicators as a reason for what Bitcoin has to do. Arguably, Bitcoin has gone down this year in the
+[15:07] face of good economic data. So even if the econ even if the data were to not
+[15:14] look as great next year, that doesn't mean that Bitcoin has to go down. You know, may maybe it does what it did in 2015 and it goes it sort of bases out.
+[15:22] It it goes up, maybe back down a little, goes up, back down, and then and then goes up more. Or 2019 where it starts the year off going up for the half first half of the year, comes back down.
+[15:31] Something like that. But I I wouldn't use soft economic data next year to justify why Bitcoin has to go down when I think that we're currently sort of
+[15:39] near the end of of the Bitcoin bare market. Like I don't know exactly where it is in terms of um you know price or
+[15:47] time, but I think we are getting close in time. Hard to say about price because if again if you look at stuff like silver, you know silver was was
+[15:56] currently trading at around 55 just about a month or two ago like back in midocctober.
+[16:02] And and remember it topped at around 120 which is around where Bitcoin topped.
+[16:06] And when it set a lower low, that lower low was in the in the sort of the low 50s to high 40s. It bounced for a week
+[16:15] and then had two larger red candles to the downside. So it's hard to say. I think we're getting close in time in
+[16:22] terms of price. You know, it's hard to know. And again, when you look at at things like the realized price and whatnot, and I I there's been a lot of
+[16:29] push back on this because of of people saying that like, well, this time is different because coins have been uh lost. And again, maybe they're right,
+[16:36] but it's hard to sort of ignore it because of that argument, especially when that argument could have sufficed
+[16:43] the last two bare markets as well. So, all in all, right now, Bitcoin is doing what it normally does. Let's see if it continues to do what it normally does.
+[16:54] I'd be looking for a more durable low to form and to sort of build off that low uh sometime relatively soon. And and
+[17:03] also, by the way, I know this is not maybe the best comparison, but if you look at March of 2022, it's actually really similar, and this was also the
+[17:10] first rate hike in a rate hiking cycle where there was like several red weeks in a row, we sort of based out a little
+[17:17] bit at those lower lows. I mean, look how look how similar it is.
+[17:23] You see how this was this was like the first rate hike in a rate hiking cycle just like we got over here. You sort of
+[17:31] Bitcoin goes up after the first rate hike and then it drops sets a lower low.
+[17:36] See in both cases how it sets a lower low and then arguably we're like in this area.
+[17:45] That's where we are. And so if this were to continue to play out, the argument would be what if we get one, you know,
+[17:52] sort of one final drop, but then you don't get the the drop after that that occurs because back then the rate hiking cycle was longer and whatnot, maybe you just get one final move to the downside.
+[18:03] If that final move does not happen in the next like couple of months or so, then I I think it's unlikely to happen for like the next eight or 10 months. I
+[18:12] want to be clear, but I do think the window of weakness remains open uh until proven otherwise. I mean, again, this is just down only so far. And until this
+[18:20] breaks, I'm just going to keep assuming that more or less the same thing could continue to play out. But that'll wrap it up. Thank you guys for tuning in. Subscribe, give the video a thumbs up.
+[18:28] If you want more content, check out the Black Friday sale on ITC Premium. Links in the description below. You can use the coupon code Black Friday at checkout
+[18:37] to get 50% off your first invoice. Thank you guys for tuning in and I'll see you next time. Bye.

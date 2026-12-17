@@ -1,0 +1,94 @@
+{
+ "id": 60,
+ "file": "060_2026-08-14_3f7iDFfYAeg_Bitcoin_Whale_Watching.txt",
+ "title": "Bitcoin Whale Watching",
+ "date": "2026-08-14",
+ "duration": "15:07",
+ "url": "https://www.youtube.com/watch?v=3f7iDFfYAeg",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen walks through ITC's new Whale Watching Dashboard, whose combined Whale Activity Score is not directional but tends to spike at local or cycle tops and bottoms during volatile moves. As of August 2026 whale activity is very low (similar to August 2018), and he will watch for a spike as the midterm year nears its end to help mark when the next big move finishes.",
+ "key_takeaways": [
+  "Whale activity is clearly not spiking now; large spikes during volatile moves tend to coincide with local tops or bottoms.",
+  "The whale transaction score is better at flagging tops, while the exchange activity score is better at flagging bottoms (Jan-Feb 2015, Dec 2018, 2020).",
+  "Bitcoin supply is redistributing from 1k-10k BTC addresses (~30% to ~20%) toward 100-1k BTC addresses (~20% to ~25-26%)."
+ ],
+ "items": [
+  {
+   "name": "ITC Whale Watching Dashboard",
+   "type": "tool",
+   "what_it_is": "A newly launched Into The Cryptoverse dashboard tracking whale transactions, exchange activity, exchange inflow composition and whale holder positioning.",
+   "how_used_here": "He tours the dashboard's sub-scores, tables (transaction counts at $100K/$1M thresholds, exchange inflow/outflow size, 1,000+ BTC holder inflow share, 100-1,000 BTC address counts) and charts.",
+   "evidence": "[0:41] recently launched the whale watching dashboard and we we're actually looking"
+  },
+  {
+   "name": "Whale Activity Score",
+   "type": "indicator",
+   "what_it_is": "ITC composite combining whale transaction, exchange activity and holder data into one score; high readings mean unusually heavy whale activity, not necessarily bearish.",
+   "how_used_here": "Not a risk metric: high readings are not necessarily bad. It spikes at both tops and bottoms (end of 2013, 2017, 2018, 2022; early 2021), so a spike during a volatile move flags a nearby turn. Not spiking now.",
+   "evidence": "[5:42] single whale activity score. And the idea is that it's spiking at both tops"
+  },
+  {
+   "name": "Whale Transaction Activity Score",
+   "type": "indicator",
+   "what_it_is": "Equal-weight average of whale transaction input scores, such as counts of very large on-chain transfers.",
+   "how_used_here": "Currently benign. It tends to spike near tops: 2013, December 2017, mid-2019, early 2021, January 2025 and October 2025, so it is better at identifying tops than bottoms.",
+   "evidence": "[5:12] the whale transaction activity score is actually better for identifying tops."
+  },
+  {
+   "name": "Exchange Activity Score",
+   "type": "indicator",
+   "what_it_is": "Equal-weight average of exchange deposit, withdrawal and flow-imbalance scores for large holders.",
+   "how_used_here": "Noisy (a moving average helps). It spiked at the January-February 2015 bottom, the December 2018 low and the 2020 pandemic low, so it seems better at finding lows than highs.",
+   "evidence": "[5:24] But the exchange activity seems to be a little bit maybe better at"
+  },
+  {
+   "name": "Whale Transaction Count",
+   "type": "indicator",
+   "what_it_is": "Number of on-chain Bitcoin transactions above size thresholds ($100K+, $1M+, $10M+).",
+   "how_used_here": "$100K+ transactions are at the same level as August 2018, showing little interest; $1M+ counts are the lowest in several years and $10M+ counts are also dropping.",
+   "evidence": "[7:06] whale transaction count for 100k plus, a million plus, and 10"
+  },
+  {
+   "name": "Exchange Inflow Composition (Top-10 Inflow Share)",
+   "type": "indicator",
+   "what_it_is": "Bitcoin deposits from the 10 largest inflow transactions as a share of total exchange inflow.",
+   "how_used_here": "The share trended down for years and has essentially stabilized since 2017.",
+   "evidence": "[8:18] largest inflow transactions relative to the total inflow."
+  },
+  {
+   "name": "Advance/Decline Index (Top 100 Cryptocurrencies)",
+   "type": "indicator",
+   "what_it_is": "Breadth gauge tracking how many of the top 100 cryptocurrencies are advancing versus declining over time.",
+   "how_used_here": "It has trended down since 2017, as have Bitcoin pairs generally, so the stabilizing whale inflow share is not surprising.",
+   "evidence": "[8:53] the advanced decline index of the top 100 cryptocurrencies,"
+  },
+  {
+   "name": "Supply by Address Balance",
+   "type": "indicator",
+   "what_it_is": "Share of Bitcoin supply held by addresses in different balance bands (e.g. 100-1,000 BTC, 1,000-10,000 BTC).",
+   "how_used_here": "Supply held by 1,000-10,000 BTC addresses fell from ~30% to almost 20% since 2021, while 100-1,000 BTC rose from ~20% to ~25-26%; 10k-100k trends down and 100k-1M is flat - a redistribution.",
+   "evidence": "[12:26] by addresses with 1 and 10,000 bitcoin that's actually been dropping"
+  },
+  {
+   "name": "Address Count by Balance",
+   "type": "indicator",
+   "what_it_is": "The number of Bitcoin addresses within each balance band.",
+   "how_used_here": "Address counts for many of the larger balance bands have generally been trending down.",
+   "evidence": "[13:31] This is the address count by balance."
+  },
+  {
+   "name": "Whale Holder Positioning",
+   "type": "indicator",
+   "what_it_is": "Live view of whale positions grouped by size bucket (small whale, large whale, tidal whale, Leviathan) and their profit or bias.",
+   "how_used_here": "Shown on the dashboard to see which whale buckets are winning or losing and which lean bullish or bearish.",
+   "evidence": "[13:33] We also have live whale positioning which you can see"
+  },
+  {
+   "name": "BitInfoCharts (Rich List / Wallet Tracker)",
+   "type": "tool",
+   "what_it_is": "A public website listing the largest Bitcoin addresses with balances and first/last in-out activity dates.",
+   "how_used_here": "He browses large wallets, advising to ignore the top ones (mostly exchanges); e.g. wallet 90 holds 9,800 BTC and one unknown wallet added ~5,900 BTC in July 2026.",
+   "evidence": "[9:27] It was a bit bid info charts and you know you can look"
+  }
+ ]
+}

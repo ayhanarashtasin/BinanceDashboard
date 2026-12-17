@@ -1,0 +1,102 @@
+# #9 | Bitcoin: The Bottoming Process
+Date: 2026-12-06
+Duration: 11:29
+URL: https://www.youtube.com/watch?v=oGzMA9J2Qr0
+Transcript Source: show_transcript
+Segments: 89 | Words: 1907
+Crypto/TA/On-Chain Indicators (2): Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; ITC Risk Metric / Risk Levels (0–1 Scale)
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (1): DCA / Accumulation Strategy
+Cycle/Playbook Frameworks (2): Time-Based vs. Price-Based Capitulation & Bottom Timing; 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (1): ITC Whale Watching Dashboard
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and we're going to be discussing the bottoming process. If you guys like the
+[0:12] content, make sure you subscribe to the channel. Give the video a thumbs up and you can still use the coupon code Black Friday at checkout to get 50% off your
+[0:21] first invoice. We will be ending that very soon. Now, before we get into the video, I made a promise to you guys that
+[0:31] I would release the video from the conference on the week of December 7th.
+[0:38] It's now December 6th. So, I will start releasing those. And what I want people to do with them is to keep an open mind.
+[0:49] And one of the things that I do often when I hear people that have a different opinion than me is I I like to listen to
+[0:57] their view and use it to challenge my own view. So if you go into it and you
+[1:05] immediately roll your eyes because someone is providing a view that you disagree with, then ask yourself, have
+[1:13] you ever been wrong about something? And if the answer is yes, which it is, then
+[1:21] ask yourself again, why should you put your own view over someone else's?
+[1:30] So that's the point that I want people to sort of go into the conference talks with is to say, you know what, I don't
+[1:37] know what's going to happen in the market.
+[1:41] No one really does, but it's a market because we all have a different opinion.
+[1:47] And it's the combination of those opinions which makes it a market. And it's all those various opinions which
+[1:54] probably helps explain why we constantly feel like the market is moving in a direction that doesn't make sense to us because there's so many other people
+[2:03] that have different views. And I'm going to be wrong. I've been wrong a lot. I will continue to be wrong. The one thing
+[2:12] I'm good at over the long term is making sure that there will be things I'm wrong about. So remember that when you watch the videos and just keep an open mind.
+[2:24] So I'll start releasing those videos on December 7th. I might start releasing them um a little early like may maybe it'll be December 7th somewhere, right?
+[2:35] Like it'll be December 7th somewhere.
+[2:37] But I'd like to start releasing them relatively soon. So, you'll see those videos come out, you know, over the next several days, maybe week, maybe longer.
+[2:44] There's a lot of videos uh to release.
+[2:46] So, what I want to talk about now is is Bitcoin briefly. Uh I really don't actually have that much time um because
+[2:53] the uh our our baby's about to wake up from her nap and I need to go get her.
+[2:59] But, Bitcoin is currently in the in the in the 40s, right? About $46,000.
+[3:06] And a lot of people keep asking me like, is the bottom in? Like where is the bottom? At the end of the day, no one knows, right? Like I don't know where the bottom is. And and that's the truth.
+[3:18] What I do think I know, which I could be wrong about, is that
+[3:24] selling Bitcoin in December of a midterm year is usually not the right approach.
+[3:31] Right? I I've seen a lot of really famous people publicly announce that they're selling their Bitcoin. And you
+[3:40] know, throughout this process, Bitcoin has continued to gone down after they have sold, which then usually makes them sell even more and makes them have this
+[3:48] mentality that they're right. And sometimes in the short term, they can be right. Right. Because momentum is a hell
+[3:56] of a drug. When when Bitcoin's going up, it usually just keeps going up for a while. The most likely path when Bitcoin starts going up is just to keep going
+[4:04] up. The most likely path for when Bitcoin's going down is just to most likely just keep going down. But then at some point everything changes. Okay.
+[4:13] My guess is that people selling their Bitcoin in Q4 of the midterm year will
+[4:19] likely feel smart for a while, but I would guess that by mid 2027
+[4:29] it will look kind of silly. I mean, I could be wrong. Maybe this is something I'm wrong about, but I think it would look like look somewhat silly. I don't
+[4:36] know where the low is. What I can say is when you look at the onchain indicators,
+[4:43] we are below 0.1 risk. Last cycle we bottomed at around 0.07.
+[4:51] We're currently at 0.09. We obviously already went a little bit lower. We went to like 0079. Two cycles ago, we
+[4:57] bottomed at 0.01 onchain risk. Second before that, we bottomed at around 0.02.03.
+[5:05] And the second before that we bottomed at around 0.0075 on chain rest basically zero. So
+[5:15] we're this is sort of like the uh the territory of the bottom but it doesn't tell you like exactly what the price
+[5:22] will be. What what normally it does is when the onchain risk goes below 0.1 it means the bottoming process has begun.
+[5:32] Sometimes that can be relatively short-lived. might only last a few days or a week or two if you look at what happened in March 2020 because the
+[5:40] onchain risk back then back then did actually go further. It did go below 0.1 risk because you can see it went to 0.15 with a Bitcoin price of nearly $5,000.
+[5:49] But the intraday wick obviously went lower. So sometimes we're only there for a very brief period. Other times we're there for a few weeks to a few months.
+[6:01] But usually when the onchain risk goes below 0.1 the bottoming process has begun. If you
+[6:08] look at 2015 you can see we went below point uh 0.1 risk. Uh Bitcoin was around 270 or so and then it bottomed at like
+[6:16] 170 and then the low was in except for sweeping it in August of that year. In 2018, we went below 0.1 risk um in late
+[6:25] November when Bitcoin was trading at around 4,300 and then we bottomed just a few weeks later uh at around 3200 3,100,
+[6:34] right? Um in 2022, we went below 0.1 risk in June and we know that it took a few months for Bitcoin to bottom, but it
+[6:43] only bottomed a couple thousand dollars below that. So, I think the point and I guess also in 2011 we went below 0.1 risk. Bitcoin is trading around $4.
+[6:52] That's kind of crazy to say. Uh, and then we ended up bottoming at around $2.
+[6:56] So, it did drop by 50% but we're also a lot earlier on. So I think that the main
+[7:04] takeaway is that when the onchain risk goes below 0.1 it seems likely that the bottoming
+[7:12] process has begun, but it's hard to know exactly where that that price is, right?
+[7:19] Like it's hard to know because like most indicators say the bottom's either in or really really close. there's always a few hold outs and every cycle there's
+[7:27] like some indicator that people wait for that doesn't actually happen. So that's why I say like don't be super deterministic about any single indicator
+[7:35] because nothing has to play out in in that way. When you look at the market like this, you can see where Bitcoin
+[7:42] onchain risk is. And you know, another thing we've talked about is the whale watching dashboard. And the the whale
+[7:49] activity score is doing what it normally does into a 4-year cycle capitulation low. As we went through the video a few
+[7:57] a few days ago, normally the when the whale activity score hits 0.9, that's within striking distance of the actual
+[8:06] low. If you look at 2022, we hit 0.9 risk on the whale activity score. Uh, and that was around the low. It was a
+[8:14] little bit after the low, but within like a few hundred dollars of it. In 2018, the whale activity score hit. 893
+[8:23] when Bitcoin was trading at 3,400. And then we went just a few hundred below that. And then in 2014, the whale
+[8:30] activity score hit around 879, right? It was around 0.9, right? Uh when
+[8:38] the price of Bitcoin was around 220 and then we bottomed at like 170. So just a little bit lower. So the things that I
+[8:46] would want to see to be confident of a 4-year cycle low are in the process of happening, right?
+[8:55] They're in they're all in the process of happening. And we've also seen volume start to really increase as well, right?
+[9:02] I I can't tell you, you know, the exact day of the low. And I I would encourage people not to be so focused on being
+[9:10] right, right? It doesn't matter. You You don't have to be right to make money.
+[9:15] You can, you know, typically with Bitcoin, the best thing to do is to just DCA and then to weight those DCAs the
+[9:23] further down the risk levels you go. So to give you an example, you look at the Bitcoin risk. It's
+[9:30] currently around.3, right? So, it's currently around.3 risk and um this is a a really interesting
+[9:38] level for a lot of people, right? I've said many times before that I would start buying below.3 risk and we've
+[9:44] already gone below that. 0.25 risk is at around 40k, which is where we already went.
+[9:52] 2 is around 36, you know, and I I don't know like you can see where it goes. It even goes into the 20s. I don't I'm not
+[10:00] saying it has to go that low. Um but it is important to like recognize that no one actually knows where the low is,
+[10:08] right? Like we don't know and we can't know. But what I think that what I think is that when you combine everything and
+[10:16] you put it into say a summary risk indicator, you can see that it's dropping down to these historic lows.
+[10:23] And when those lows happen, that's where the bottoming process begins. And it's a it's a process, right? It typically
+[10:31] doesn't take place in an hour or a day, but it's a process. It takes people a little bit of time to get over the fears of what's happening. And there's a lot
+[10:40] of big bounces along the way as well. In fact, large bounces like that are often characteristic of bare markets, not not bull markets. So, there's just a lot of
+[10:48] things to consider when thinking about, you know, what Bitcoin's doing and and and the bottoming process. So, those are my views. Again, you can still use the
+[10:57] coupon code IT or uh you can use the coupon code Black Friday at checkout to get 50% off your first invoice with ITC.
+[11:03] I'll be a bit more active over there. Uh and then I hope you guys enjoy the videos from the conference, which I will
+[11:11] be posting momentarily. Please keep an open mind. Please show people respect and just treat people the way you want
+[11:19] to be treated. I know that's not always the case in the cryptoverse, but I think we can be better and and I hope we can do that soon. Thank you guys for being
+[11:27] here. Subscribe and I'll see you next time. Bye.

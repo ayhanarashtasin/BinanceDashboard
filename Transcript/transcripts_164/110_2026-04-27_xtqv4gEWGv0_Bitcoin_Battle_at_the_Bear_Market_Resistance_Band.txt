@@ -1,0 +1,109 @@
+# #110 | Bitcoin: Battle at the Bear Market Resistance Band
+Date: 2026-04-27
+Duration: 12:42
+URL: https://www.youtube.com/watch?v=xtqv4gEWGv0
+Transcript Source: show_transcript
+Segments: 96 | Words: 2348
+Crypto/TA/On-Chain Indicators (4): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Bitcoin / Stablecoin / USDT Dominance; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (1): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin battle at the bare market resistance band. If you guys like the content, make sure you subscribe to the channel, give
+[0:13] the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:20] Let's go ahead and jump in. So, Bitcoin has rallied back up to the ver market resistance band. This is not the first
+[0:29] time this has happened. Uh you can see we also checked in with the bare market resistance band back in January. And it is something very common that you see
+[0:37] happen in midterm years. Bitcoin go back to that level. And sometimes like in the case of March of 2022, we actually got
+[0:47] above it very briefly. You can also see we got above it very briefly in February of 2018 and in July of 2018.
+[0:56] and of course for actually a couple of months in May and June and July of 2014.
+[1:02] So the bare market resistance band isn't really there to say that it we can't ever get back above it, but it is something that historically in order for
+[1:11] a in order to really have a healthy uptrend, you would like to see Bitcoin really hold it as support. And
+[1:19] unfortunately, historically, it is not typically able to do that in midterm years. Now, could this time be
+[1:28] different? Yes. But it's not my base case, right? It's not my base case that it's different. And that is despite the
+[1:35] fact that we topped on apathy rather than euphoria. There is a prevailing argument that has gone around that
+[1:44] essentially is that well because we did not top on apathy or because we did not top on euphoria that doesn't mean we that that means we might not go down as
+[1:52] much. But that that actually doesn't hold water in a lot of in a lot of ways.
+[1:56] What does hold water is the idea of diminishing losses. We have diminishing losses from one cycle to another where each bare market gets a little bit more
+[2:05] bearable. But it isn't enough to say that just because we didn't go up as much that we won't go down as much
+[2:14] either because we we've seen that happen in other markets as well like with the the S&P 500 for instance has gone through periods where it'll slightly go
+[2:21] above prior highs but not by as much as it would normally and we still had bare markets. So this is a difficult test. Not to say
+[2:30] that we we can't get back above it, but to just point out that there are a lot of headwinds. And you know, one of the major headwinds that I see for Bitcoin
+[2:39] going into the summer is I I think that energy stocks will start doing well again. And if you think back to 2022, I
+[2:48] believe energy stocks actually found a top in the summer, right? If you look at like XLE back in 2022, you can see they
+[2:57] surged into June of 2022. And note that that also happened to correspond to a local low by Bitcoin back in June and
+[3:06] they came down and then ultimately they rallied up into November. So, you could argue that the drop in November was related to FTX, but it's also notable
+[3:16] that highs by XLE actually corresponded to lows for Bitcoin. And I suspect we're
+[3:25] going to see something similar again where XLE eventually comes back up to the highs uh probably sometime later
+[3:32] this summer. We'll see. And I think that will provide a macro headwind. And one of the reasons why it will provide a macro headwind is because as energy
+[3:40] prices go back up, then it's going to be harder and harder for the Fed to cut rates and crypto is very much dependent
+[3:48] on loose monetary policy. And as loose monetary policy gets kind of pushed further and further off, it makes it
+[3:55] more difficult um for the crypto markets to remain bullish for the entire midterm year as we continue to see that take
+[4:03] place. So, I I I think when looking at Bitcoin and and seeing where it is right now, like I want to believe I'm
+[4:12] open-minded to to something different than what normally happens. And the the best case the best scenario for why it's different would be if you look at the
+[4:20] 2019 comparison which we pointed out many years ago that this bull market here was sim similar to the 2019 bull market in the sense of Bitcoin dominance
+[4:28] was going up no rotation into altcoins Bitcoin USD top uh very similar and if you look at at the chart right and you
+[4:37] compare that 2019 bare market to the one now and when that uptrend began you can see that it does match up pretty well. I don't really think it will continue to.
+[4:46] Um I think eventually we will have a durable breakout, but I just wonder if it's a little too early uh in the midterm year to really call for that.
+[4:54] And you know, if you actually look at how this played out in 2018, Bitcoin had a low in February and then a higher low
+[5:01] in early April, kind of like it did in 2026, a low in February, and then a higher low in early April, late March,
+[5:09] early April. And then Bitcoin rallied up to the bare market resistance band in late April, early May and then got
+[5:18] rejected. And it it basically got rejected a few days after the FOMC meeting. And then you can see that Bitcoin then dropped into June, right?
+[5:28] Just like in 2022, Bitcoin dropped into June after um having, you know, not that different of a counter trend rally that
+[5:36] that we've just had, right? In fact, if you I if you look at at how this played out um back in 2022, like if you look at
+[5:46] that counter trend rally, that corresponded to the uh the start uh well, I guess there was more conflicts ahead of this, but that was when there
+[5:53] was a lot of stuff going on with Russia and Ukraine. There obviously still is, but that was when one of the larger conflicts broke out. It's not that different from the price action we've
+[6:02] seen. Of course, this time corresponding more to um the United States and Iran, but kind of a similar pattern, right?
+[6:10] Like where you you form a low and then you you rally up um and then you come back down for the higher low, you rally
+[6:18] up again and sweep the high and then you start to sort of sell off. So, I guess that's the risk here that we're just simply repeating.
+[6:27] And again, I, you know, I understand that the counter view of this chart. And
+[6:34] what's interesting is I tried to get people to believe in the 2019 comparison for years and told them how altcoins
+[6:42] were not worth the investment in my opinion and how there would not be a rotation into alt season. And people told me I was wrong. And then it played
+[6:49] out and and then now it's like people are using the 2019 comparison to now justify. So it it's not that I don't
+[6:57] sympathize with the 2019 view, but the reason I have a hard time believing now
+[7:05] that it's already time to sort of enter into a a durable bull market, the reason is because I would expect the digestion
+[7:14] phase after the bull market to last a little bit longer, right? So if you think about the 2019 bull market, it
+[7:21] lasted about 6 months and then the digestion phase, you know, kind of matched the length of the uptrend. To
+[7:28] me, this is far too long of an uptrend to then just have this smaller digestion
+[7:34] phase. If the low is 60K and we will not durably go below it, I would still
+[7:40] expect us to retest it um sometime uh later this year, probably in the summer or October potentially at the latest.
+[7:48] So, you know, in the short term, you know, I'm not it's not like I'm completely against uh Bitcoin ever testing the 200 day. It probably will
+[7:57] test the 200 day at some point in the bare market. And that is, you know, it's been coming down. It's now lower than
+[8:04] 85K. it's still continuing. Um, so I I I I want to make sure that that people are aware of of where things could
+[8:12] eventually get to the longer this plays out. But ultimately, my guess is that we
+[8:19] will see another surge in energy stocks and energy prices and that will then correspond to a high for Bitcoin. and
+[8:28] then the low the next low for Bitcoin could very well correspond to the next high for energy stocks. Um, so that's
+[8:38] how I think this is is is going to play out and and so we'll see. I mean, we'll see if Bitcoin can get through it. What I will say is this. If Bitcoin can't get
+[8:47] through the bare market resistance band and cannot rally up to the 200 day moving average like it did in 2022, then that would actually be a sign that
+[8:54] things are a lot weaker. You know, I know there's a lot of sort of discussion as to how things are are more bullish um
+[9:02] because we didn't have a euphoric top, but what if there's reason, you know, like what if what if there's just not a lot of interest in crypto this year, and
+[9:09] maybe it takes until next year for that interest to start to come back. So, I I also, you know, do put some weight into
+[9:18] the year-to- date ROI of Bitcoin. And when you look at 2026, which is the orange line, and compare it to 2018, you can see the similarities, right? It's
+[9:26] just 2018 is a more volatile version of 2026 because we had the euphoric top. So back then you can see we had a low in
+[9:33] February that kind of lines up. Um and then we had that higher low in April that kind of that lines up and then the rally lasted into late April, early May.
+[9:42] And you can see how that even also uh lines up and then how once we got through that and then went out in sort of late May, June, July and August, how
+[9:51] the market kind of came back down to those lows. And so I I just want to put that that on your radar and also to say look if you look at the average of prior
+[10:00] midterm years and overlay that standard deviation of those averages we're basically just at the top of the range.
+[10:06] You know it's not like what we're seeing right now is that abnormal. Um it's very common to have these. And the
+[10:13] other thing that I I mentioned a while back was we had that unfortunate pattern with stable coin dominance. And right as Bitcoin is testing its bare market
+[10:22] resistance band, stable coin dominance is testing its bull market support band.
+[10:29] You know, and this is a pattern we've seen so many times over the last few years. We've talked about it a lot. And how when you form this massive base down
+[10:38] here, right, when you form that massive base, you then sort of get your your first small breakout that then back test the bull market spread and then you get
+[10:45] a big move higher. A lot of time I've seen this pattern a lot and usually after this big move up it is not the high after the if we rally again if
+[10:54] stable coin dominance rallies again then that maybe could end up being sort of a high but I think it's a little too early
+[11:02] to call that uh with it already only being February of of the midterm year.
+[11:08] So we'll see how this plays out. Uh right now Bitcoin is still at that bare market resistance band. And by the way, if you're curious, in 2018, what
+[11:16] happened is Bitcoin sold off before FOMC, exactly how it's doing now, and then there was a rally shortly after it, and then the market found the lower
+[11:25] high, and then it kind of came back down into into the month of of June. Um, so just keep that in mind. The only
+[11:32] counterpoint is is that in in 2014, the high didn't come until until June. But the reason why I think that is unlikely to happen this time is because the rally back then didn't really start until May.
+[11:43] Okay? And this time the rally started in April, kind of like how it did in in 2018. So, Bitcoin right now at the bare
+[11:50] market resistance span. We'll see what happens. I think the time frame for it to this fight will likely last for the next week or two would be my guess and
+[11:59] then we should have some type of resolution after that going into the month of June. If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up and
+[12:07] again check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[12:13] Also sad that I won't be at the uh the Bitcoin conference this year. Uh I have been I believe I was there every year
+[12:20] 2022, 2023, 2024, and 2025. Uh but I won't be there this year. As I said, my wife uh is due with our fifth kid uh
+[12:28] really soon. So I couldn't be there this year. Um so sorry uh that I won't be able to be there this year. I always like going and meeting a lot of people.
+[12:37] Uh but hopefully hopefully another year.
+[12:38] Thank you guys for tuning in and I'll see you next time. Bye.

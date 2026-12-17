@@ -1,0 +1,36 @@
+# #42 | Bitcoin: The Beauty of Mathematics (Part 73)
+Date: 2026-10-01
+Duration: 2:54
+URL: https://www.youtube.com/watch?v=vMz4H9OK_fs
+Transcript Source: show_transcript
+Segments: 23 | Words: 500
+Crypto/TA/On-Chain Indicators (1): Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, the beauty of mathematics part 73. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and check out the upcoming ITC conference. Let's go ahead and jump in. So, as of today, the total market
+[0:20] cap of the entire class of the entire asset class is coming in at around 2.88 trillion. So it it's still well below
+[0:28] that fair fair value logarithmic aggression line. And so you may wonder well why in 2026 did you know has the
+[0:36] market been so undervalued? And I think a lot of it is just human psychology related to what normally happens in
+[0:42] midterm years. Now obviously this midterm year has played out somewhat differently than prior midterm years in the sense that it has actually been
+[0:49] moving up more um in Q3 than it normally does. But perhaps that's an artifact of it being further undervalued than it
+[0:59] normally is. For instance, if you take the percent difference from the market cap and the fair value, you get something that looks like this. So that
+[1:07] might explain some of of what you're really seeing here because according to this, we haven't seen uh the entire
+[1:14] asset class this below the fair value since all the way back in 2010,
+[1:21] you know, September and October 2010, which is near when, you know, crypto first became a thing in 2009 when
+[1:29] Bitcoin first launched. So you can see that there's like a cadence to this, right? we go from overvaluation
+[1:36] to undervaluation. And arguably the reason why last cycle we didn't durably go over valued was because of tighter
+[1:44] monetary policy that we experienced for the entire cycle. Now it's possible that in the next cycle uh we don't experience
+[1:52] tighter monetary policy for the entire cycle and therefore that might allow a period of overvaluation longer than what
+[2:00] we had in the last cycle. But that hopefully by looking at that a lot of people can say they can look at it and be like all right we learned our lesson.
+[2:09] We know that not every cycle has to go deeply overvalued because it's going to be somewhat dependent on monetary policy. Monetary policy doesn't take
+[2:17] away the bull market. Uh but it can temper expectations, right? It or it should temper expectations. And so in
+[2:26] the cycle before you can see we went sort of overvalued for a little bit but things sort of cooled back off and then once we got all the money printing and
+[2:34] much looser monetary policy then we went more durably overvalued. So those are my thoughts and ultimately I do think the
+[2:42] asset class will be heading probably to around 10 trillion or so plus or minus a few trillion and as we go to sleep at
+[2:49] night we cannot help but wonder what's a few trillion dollars among

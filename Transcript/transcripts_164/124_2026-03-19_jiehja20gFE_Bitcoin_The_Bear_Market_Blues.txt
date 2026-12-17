@@ -1,0 +1,106 @@
+# #124 | Bitcoin: The Bear Market Blues
+Date: 2026-03-19
+Duration: 11:37
+URL: https://www.youtube.com/watch?v=jiehja20gFE
+Transcript Source: show_transcript
+Segments: 93 | Words: 2058
+Crypto/TA/On-Chain Indicators (1): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA)
+Macro/Liquidity Indicators (2): Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, the bare market blues. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up,
+[0:12] and also check out into the cryptoverse premium at into the cryptoverse.com.
+[0:18] Link is in the description below. Let's go ahead and jump in. So, there's a lot of interesting things to talk about right now.
+[0:26] Bitcoin found a low in February just as it always does. Had a rally into early March
+[0:34] just as it always does. That rally was faded just as it always does, just as it
+[0:41] always has been. And then there was another rally that then swept the high.
+[0:47] Now, we also swept the high in March of 2022 as well, right? You can see there
+[0:54] was in fact a high that was set um and we ended up sweeping that high later on in March and then we ended up sort of
+[1:02] capitulating down. One of the other things though is if you don't believe we're here,
+[1:10] if instead you think we're closer to say this area, I could get on board with that. mainly because you could argue that this sort
+[1:19] of this trending back up to the 21week EMA could have been more like this pattern right there. And in terms of the breakdown
+[1:27] compared to say the low from the post having year, you could argue that this move right here looks more similar to
+[1:34] this one. And so it's difficult because it's hard to know if Bitcoin will make
+[1:41] it to the 21week EMA before the next leg down. I believe there will be another drop. I I I think Bitcoin will go back
+[1:50] down and and very likely set a new low in this bare market. Now, I know there's
+[1:56] a lot of mental gymnastics going on just like there was when Bitcoin topped back in October. And if you the mental
+[2:04] gymnastics back then that occurred all over, you know, the cryptoverse were that, well, if everyone's calling for the four-year cycle, then it won't
+[2:13] happen, right? and and a lot of people thought there would be a 5-year cycle.
+[2:16] They thought there would be a super cycle. They were basing it on things like liquidity lagged in two. The ISM
+[2:24] um lagged money supply, whatever it was, right? All sorts of things. One reason was their altcoin hadn't rallied yet,
+[2:30] and that was the reason. But the reality is that Bitcoin topped when it always tops, and that's the fourth quarter of
+[2:39] the post having year. And that it entered into a bare market. Now, if you look at the year-to- date ROI of Bitcoin
+[2:46] and look at 2026 and you compare it to 2022, looks kind of similar, right? So, we
+[2:55] can't necessarily rule out a rally to the 21week EMA. Like I I don't think you
+[3:01] can necessarily rule it out, but especially considering that every
+[3:08] prior March we did tag it. But if we're here in say the summer, if we're further along than that, then you you could very
+[3:17] well get the next leg down without tagging the 21week EMA. I want to show you an example. All right, look at the
+[3:24] year-to- date ROI of 2026, not compared to 2022, not compared to 2018,
+[3:32] but the one that it's actually tracking the closest, and that is 2014. So, in
+[3:38] 2014, Bitcoin rallied to start the year and then sold off into February, had a little bit of a counter trend rally in
+[3:46] March, and then ultimately found another low in the month of April.
+[3:51] Now, if you go back and look at 2014, you'll see what I'm talking about, right? You'll see how Bitcoin set a low
+[3:59] in February, rallied into March, new low in April, and then eventually it came
+[4:08] back up and nearly swept the high from the March rally, but didn't quite do it.
+[4:13] And what you'll notice is that it then set another low. Guess when? first first half of October. Now, back then there
+[4:22] was another low going into 20 into 2015, but you can see the pattern, right? A low in February, a low in April, and a low in October.
+[4:33] So, there is a chance here that we don't see a rally to the 21week EMA
+[4:41] before the next leg down. And if you go through all the different prior windows of weakness, you'll see that going into early April is not always the best time.
+[4:51] Now, there are some some um some evidence against that. But if you look at 2014, you can see that Bitcoin capitulated into the first half of
+[5:00] April. If you look at 2018, you'll see that Bitcoin capitulated into the first half of April. If you look at 28 or
+[5:08] sorry, 2022, it's a little different. Uh but it did capitulate into the first half of April and then just continue to go down into May. But in all prior cases
+[5:17] and midterm years, Bitcoin capitulated into the first half of April. So what if that's where we are? Like what if what
+[5:26] if we're closer to the next leg down than we think?
+[5:32] It's difficult timing counter trend rallies, right? Like it's so hard. And
+[5:38] you know, I talked about this um I I I talked about this kind of when we started the year, and that is that I I
+[5:46] wouldn't, you know, I wasn't going to spend all my time trying trying to time these counter trend rallies, right? And
+[5:53] I said that very clearly that, you know, at least with my portfolio, I'm not out here trying to time every single counter
+[6:00] trend rally in the hopes that I can I can make a quick buck. As I've said previously, there's plenty of other
+[6:06] assets in the markets that are doing just fine. And you know, I've been talking about those on ITC Premium a lot. Um, a lot of different stocks have
+[6:16] been doing very, very well. And and they're in bull markets. So, like, it's hard for me to care so much about counter trend rallies by Bitcoin because
+[6:24] the other things that have been in a bull market are just doing so much better. That's not a knock on Bitcoin. It's just what Bitcoin
+[6:32] always does in midterm years. is like, I don't control it. You don't control it.
+[6:35] None of us can control it. Trade the market you have, not the market you want. Just cuz you want a bull market in crypto doesn't mean you're going to get
+[6:41] one. Um, so I'm starting to wonder, I mean, the next leg down could be closer than we think. Um,
+[6:50] and so if if you see Bitcoin capitulating into into April, perhaps we'll find another low around that time
+[6:58] that, you know, maybe it'll then try to form a low there for a little while. You can see there was a low formed in early 2018 that held for a few months until we
+[7:06] got to June. There was a low in 2014 that held until we got to you know October. Um and in 2022 there was a low
+[7:15] that formed in in May that I mean held for one month. But um ultimately that's kind of how the bare market goes. And
+[7:24] it's easy to want to like try to time everything. And you know what's crazy is is throughout all of these rallies, you
+[7:31] know, this goes with what we said is that in bare markets, Bitcoin spends more time trending up than trending down. And you can see what happens. Like
+[7:40] you can see why, right? Because a lot of people capitulate at the low and then the market just kind of trends up for a couple of months. It gives the bulls a
+[7:50] false sense of security and then we capitulate down. and and we're we're repeating the same process. And I don't
+[7:57] know how long it's going to last. They tend to to vary. They're not usually all the same length. If you look at the last one, you can see from the low to the
+[8:04] high, it took about 54 days. Um from this low to the current high, it's been about 39. But again, you shouldn't expect them to all take around the same
+[8:12] time. I mean, if you go back to look at 2022, um, you can see that this first one took
+[8:19] around 63 days, but then the second one, you know, only took like 20. So, they're not all going to be the same length, but
+[8:27] the pattern is the same, right? The pattern is the same in that you see Bitcoin generally trend up
+[8:35] and then it breaks down. And when it breaks down, it doesn't really give people a lot of time to react. If Bitcoin were to follow 2014 and just
+[8:43] simply capitulate into April, imagine how scary that would be for people, especially the people that thought 60k was the low. That could then to lead
+[8:51] them to capitulating at these lows and then maybe then it'll form a low that'll last for a good part of the year and then we'll probably take it out later on in the fourth quarter.
+[9:03] But you can see the emotions that can form in the bare markets, right? You'll get people
+[9:10] that don't believe the bare market's happening in Q4. Some people will get on board by, you know, by Q1 or or sorry,
+[9:18] um, late Q4. Some people will get on board just in time for the bare market rally and then more people get on board just for another bare market rally. And then
+[9:26] as the year goes on, you convince more and more people. And then when there's no longer any any bulls left, that's usually when Bitcoin bottoms. Like once
+[9:33] everyone's bearish. But I gotta tell you guys, I mean, I put these videos out and every time I put one out, like five different influencers come after me. And
+[9:42] you know what I mean? Honestly, it just tells me that we probably have further down to go because the most important thing in Bitcoin
+[9:50] is not a price. It It's time base capitulation. It's It's people giving up.
+[9:57] And I don't think that's happened yet.
+[10:01] Frankly, I don't think that's happened yet. So, we'll see. Yeah, we'll see if Bitcoin has another move left in it. But
+[10:07] whether it happens now or in a couple of weeks, I I do think the next the next
+[10:14] major outcome for Bitcoin is to come back down to these lows and and likely go below those lows and I think that'll
+[10:21] scare some people and um it'll probably lead to another capitulation low for a while and then we'll just trend up for a
+[10:28] bit again until the next drop. And usually you can expect a few of these, you know, I mean in in bare markets you
+[10:35] kind of expect this to happen a lot and then eventually things change. But it
+[10:42] it's not anything new, you know? I mean, every bare market Bitcoin does basically the same thing, right? Like it'll it'll
+[10:50] kind of trend up and then it'll just break down.
+[10:55] So, shouldn't really be seen as such an archaic view because it's literally what always happens. And I know it's easy to
+[11:03] want to be a contrarian on this and say, "Well, if it always happens, maybe it'll be different this time." But the problem is everyone's been saying that the whole bare market and it just keeps playing
+[11:10] out the same way. So, maybe I just have a case of the bare market blues. I have the bear goggles on, but I don't really see a reason to
+[11:18] take the bare goggles off right now. It looks like Bitcoin is in a bare market just like it always is in midterm years and I I think that will likely continue.
+[11:25] If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, check out Into the Cryptoverse Premium at into the cryptoverse.com. You can also check out
+[11:33] benjaminc.com as well. Thank you guys for tuning in and I'll see you next time. Bye.

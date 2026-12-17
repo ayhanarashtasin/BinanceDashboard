@@ -1,0 +1,80 @@
+# #65 | Bitcoin: The Beauty of Mathematics (Part 72)
+Date: 2026-08-01
+Duration: 8:42
+URL: https://www.youtube.com/watch?v=2o0qSlwjkv8
+Transcript Source: show_transcript
+Segments: 67 | Words: 1587
+Crypto/TA/On-Chain Indicators (2): Social Risk / Social Interest; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (1): Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for dropping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, the beauty of mathematics, part 72. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and make sure to check out the upcoming ITC conference in Miami, November 20th through the 22nd. Link
+[0:20] will be in the description below. Before we move on, I'm actually speaking at a conference before the ITC conference.
+[0:29] It's actually in of all places New Zealand. So I'm actually I'm speaking at the uh Canbury Tech Summit in Christ
+[0:38] Church, New Zealand. This will be taking place September 16th of 2026. So I look
+[0:46] forward to seeing you guys there. I was actually looking at my channel analytics. This shows so over the lifetime of the channel. I started it in
+[0:54] June of 2019. Uh, you can see that if I scroll all the way down,
+[1:01] you can see that 1,599 of you that are subscribed to the channel are in fact in fact from New
+[1:09] Zealand. So almost 1,600 people that subscribe here are from New Zealand. I will be there in about a month and a
+[1:16] half. So I hope to see I hope to see some of you guys there. I'll leave a link to this conference down in the description below uh if anyone wants to
+[1:24] wants to take a look at it. All right, so it's the uh TechSummit uh 2026.
+[1:31] Um so check it out. All right, let's go ahead and jump in. So the asset class is still coming in well below the quote
+[1:40] unquote fair value logarithmic regression trend line. We have said throughout this year that this is likely going to continue and it could get worse
+[1:47] because the fair value is a monotonically increasing function that continues to go up. So even if we were just to go sideways, it would become
+[1:55] more uh undervalued relative to that value to the fair value. But the point is is this is still very similar to what
+[2:04] we saw last business cycle. It's just that the four-year cycle top happened to align with the postappathetic top digestion phase, which is unfortunate,
+[2:13] but when you think about it, it all it's all been playing out very similar to 2019. And you know, my guess is that nothing really changes this year. We've
+[2:22] talked before about how because 2026, the bare market arrived right after the apathetic top that
+[2:30] corresponded to the four-ear cycle top that we were likely going to remain very undervalued for the rest of the year.
+[2:38] And and even in line with the four-year cycle, it would suggest that things could actually get worse uh before they get better. So, you know, I'm not opposed to this thing going even lower.
+[2:49] Um, still in line with the four-year cycle. If you take the percent difference between uh the that fair
+[2:56] value regression trend line and where we are right now, you can see that it is is is pretty low, right? I mean, we have been lower before all the way back when
+[3:04] crypto first launched. Actually, it was the only time that it's been lower uh than it is right now. I mean, it kind of makes sense, you I mean, we've had a
+[3:13] long time, 17 years basically, since Bitcoin's been around since 2009.
+[3:19] And there's been a lot of dubious speculation. There's been a lot of promises. But the reality is is, you know, crypto has a problem. And the
+[3:28] problem is that so much of it is is scams, memecoin rugps, presidential
+[3:35] rugps, which is kind of crazy, but then it is what it is. Um but then recently
+[3:42] you have the you know the the hacks um in some of these cold storage devices
+[3:50] that I'm sure people have seen and you know I it's tough because you know one one company there's this security
+[3:58] vulnerability and then a lot of people lose their Bitcoin and it's sad to see.
+[4:03] I would encourage people to, you know, to um go make sure that their Bitcoin is secure and whatnot, but the asset class is going through some growing pains.
+[4:13] That's what's happening right now. It's going through some growing pains and it could become even more undervalued.
+[4:20] Remember, the market does not have to make sense at all to you or to me. But in terms of the 4-year cycle, we are
+[4:28] still likely to remain weak uh for at least a few more months would be my guess. And so
+[4:37] if you did lose money in those in those hacks, um you know, I I I truly feel for you. I feel like a lot of people did
+[4:44] what they thought was the right thing and then they still ended up losing. Um, and it's really tough to see and I I
+[4:53] think it kind of like confirms why we continue to see retail interest dwindle.
+[4:58] You know, like looking at at like if you look at YouTube views to various crypto YouTube channels, it just continues to
+[5:06] drop. And so the asset class has a problem. And you know, one of the ways that this problem is going to be fixed
+[5:12] is for the asset class to again rebuke the scams and to focus on building real
+[5:19] things rather than focus on ETFs and and strategic Bitcoin reserves and
+[5:26] all that stuff and the Clarity Act. I mean, I know people are so focused on that, but I would say focus on actually making the fundamentals better. That
+[5:35] would be a better focus than than just fil than just focusing on how do we get more people in the asset class because what we've seen is that a lot of people
+[5:44] come but then they just leave because they lose their money doing something that they don't even know is wrong and then by the time they realize it is
+[5:52] wrong, money's gone and they've lost interest. I've seen some pretty bad takes uh by by actually some people with
+[5:59] a lot of followers and what they say is that a lot of these altcoin rug pulls are actually good for Bitcoin because it brings people into the space at least. I
+[6:08] think they are so far off base and they're so blinded by their own greed and they're blinded by you know their
+[6:16] their views on the market and so they think that that's a good thing. But listen, when when someone is onboarded to the asset class and they immediately
+[6:24] lose all their money in Rugpull, that doesn't make them want to put more money in. That doesn't make them want to do research into Bitcoin and figure out like, you know, is it different than the
+[6:32] other stuff. They don't care about that stuff. They only care about the fact that they came into the market, they lost their money, and now they're gone.
+[6:39] They're not going to go figure out, you know, which one of the of the 20 million might actually be legitimate. So, I hope
+[6:47] as the asset class continues to sort of push forward through time here that uh the industry as an as a as a whole
+[6:56] rewards those that truly want to do the right thing and and you know be a
+[7:03] straight shooter rather than those that continue to just shill scam after scam after scam. And I think we're actually there now. I mean I think it is
+[7:10] happening but it's just taken a long time to get here. And now that we're here, I think it just has to go on for a long time. And then that will be sort of
+[7:18] the the the maturation pro process that we just have to go through as an industry. You could argue that every industry goes through it. And and you
+[7:26] could just simply argue that we are in that phase right now. And the reason I think we're in that phase right now is when again when you look at where we are
+[7:33] relative to the fair value, we are as low. But the last time we were this low was all the way back in 2010 when the
+[7:42] asset class was, you know, born essentially. 2009 is when it was born if you go all the way back, but 2009, 2010.
+[7:49] And it just shows you, you know, there's been a lot of speculation, but we got to actually keep people. We
+[7:56] can't bring them to the asset class, have them be exposed to the worst of things, and expect them to stay. That's
+[8:04] not going to happen. There's also a lot of security vulnerabilities that the asset class is going to have to work through. So, there's a lot of stuff and
+[8:11] you know, again, growing pain after growing pain. At the end of the day, the four-year cycle still continues to work out. I'm going to still defer to that
+[8:19] for now. I would look for the asset class to probably go even more undervalued before the year is over in line with the four-year cycle and then
+[8:27] hopefully we can come out of that into into a fresh bull market. But those are my thoughts. Again, I eventually think the asset class will hit 10 trillion,
+[8:35] plus or minus a few trillion. And as we go to sleep at night, we cannot help but wonder what's a few trillion dollars among friends.

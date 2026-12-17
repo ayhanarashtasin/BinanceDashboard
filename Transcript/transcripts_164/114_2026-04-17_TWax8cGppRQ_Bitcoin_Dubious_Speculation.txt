@@ -1,0 +1,131 @@
+# #114 | Bitcoin: Dubious Speculation
+Date: 2026-04-17
+Duration: 15:42
+URL: https://www.youtube.com/watch?v=TWax8cGppRQ
+Transcript Source: show_transcript
+Segments: 118 | Words: 2653
+Crypto/TA/On-Chain Indicators (3): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Bitcoin / Stablecoin / USDT Dominance
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): Time-Based vs. Price-Based Capitulation & Bottom Timing
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin dubious speculation. If you guys like the content, make sure you subscribe to
+[0:12] the channel, give the video a thumbs up, and check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:20] Let's go ahead and jump in. So, it's midappril now. Bitcoin is back at 75K.
+[0:27] We have notably swept the high from miday, but we haven't really gone that
+[0:33] much higher yet. Um, we did see a similar pattern in 2022 where we had sort of a high in February and then we
+[0:43] swept the high in late March. Uh, but that of course happened um, a little bit earlier, right? Like this was a late
+[0:50] March high. This is still now about midappril. Now, one of the things I I wanted to mention is just seasonality. I
+[0:57] want to be clear, seasonality is not everything, and I don't think people should treat it as such. The reason why I talk about it is because it tends to
+[1:05] work out like 70% of the time, but there will be times where it doesn't work out.
+[1:12] In this case, we talked about weakness into early February where we would find a low and then we discussed weakness into early April.
+[1:25] Now, some people are under the illusion that there was not weakness going into early April, but there was, right? You can see that Bitcoin sold off and was
+[1:34] weak going into early April where it found a higher low. Remember, windows of weakness do not always
+[1:43] accompany lower lows. Sometimes the window of weakness causes Bitcoin to go down and then allows a higher low. And
+[1:50] we've seen this before. And actually, one of the comparisons we talked about was just what happened simply in 2018
+[1:57] where Bitcoin found a low at 6K in February.
+[2:03] not that dissimilar from 2026 where Bitcoin found a low in February at 60K
+[2:10] and then Bitcoin bounced back up and then came back down and found a higher
+[2:17] low in late March, early April. Same thing here, higher low late March, early
+[2:25] April. So seasonality still played out, right? like you had weakness in going into February, you had weakness going
+[2:34] into early April, but it did not yield a lower low. So, what happened back in 2018? Well, back then, Bitcoin bounced
+[2:43] back up and then found a lower high in late April and then it swept that high in early May.
+[2:53] So, you could argue that that would be something to consider here. And I was thinking like, are there any events that
+[3:03] we might want to look towards by the end of April and early May? Well, it's a
+[3:11] good thing you asked because um there is. And before we get to that, I want people to uh if they're curious, they
+[3:18] can to sort of my thoughts, but they don't want to listen to the video, they'd rather read more of like a report and go through a lot of the charts. I
+[3:24] did just release another crypto macro risk memo. So, if you go over to
+[3:32] Benjamin Cowan.com and go to reports, we just released another one. So, we had one back on January 15th of 2026.
+[3:42] And on January 15th, that was right here at that lower high. And we just released
+[3:49] the second crypto report. Now, we've had two other reports. uh one in February 15, one on February 15th and one on
+[3:56] March 15th. Now we have another one that's just dedicated towards crypto released on April 15th. So I would encourage you to go read that. It might
+[4:05] give you some insight into into more into more what I'm thinking about about the market. So again, you can find that at benjaminc.com and it is of course
+[4:13] completely free. So go check it out if you want to check it out. Now, the thing that I want to talk about here is how
+[4:21] there's there was weakness by Bitcoin in 2018 going into early February and going
+[4:29] into early April. Now, when was the next window of weakness after that? The next
+[4:37] one, the next low we found was in June, right? It occurred in June. And note the
+[4:45] lower high occurred in like late April and then we swept that high in early May. So what event might we consider
+[4:55] that could be coming up here in late April, early May? Well, late April the next Fed meeting.
+[5:04] So the next Fed meeting is on April 29th. Okay. Now, in 2018
+[5:13] when Bitcoin had this rally, the local high was on the 25th and then we swept the high on May 5th. Now, it's
+[5:22] not only the Fed is meeting in late April, but we're also going to have a Bank of Japan meeting and we'll see what
+[5:30] they do if they keep rates constant or if they raise rates. But I just want to put that on your radar. So in the short
+[5:37] term, you could argue that Bitcoin had the window of weakness into early April.
+[5:44] It printed a higher low like it did in 2018. And now in a similar way to 2018,
+[5:52] it then rallied up to the bull market support band. Now, it hasn't actually quite made it to the bull market support band. I don't want to, you know, I don't
+[6:01] want to suggest that it has to, but that obviously has to be on your radar, right? Always in a bare market, you would say that the bare market
+[6:09] resistance band is a place that you could find resistance. And there are times like in say 2022
+[6:17] where Bitcoin got above it briefly. And so what I'd like to do is look at some other moving averages. And one of those is the 100 day moving average. So, the
+[6:26] 100 day moving average, Bitcoin, actually already found resistance at it back on January 15th when I released the
+[6:33] first report. Now, we're at the same spot that 100 day moving average. Now, you can see in the 2022 bare market,
+[6:42] Bitcoin got rejected by the 100 day moving average except for March of 2022 where it went above it and then pretty
+[6:50] quickly came back down. And you can see back then we were also printing this like higher low structure. Higher lows,
+[6:57] higher highs got people bullish and then it ultimately came back down. Now I want to be clear about something. There's
+[7:04] pricebased capitulation but in my opinion the more important aspect is timebased capitulation.
+[7:13] So if 60k is the low, then I would still expect to test it many more times. Kind
+[7:23] of like 2018. Now in 2018, Bitcoin tested 6K over and over and over again.
+[7:30] But then by the end of the year, Bitcoin broke down. Okay, 6K also came into play in 2019 and eventually we broke down below it.
+[7:40] So I do want to consider you know people to consider that timebased capitulation is more important than price based
+[7:48] capitulation and usually in bare markets I think it would make sense to assume that they're going to last for more than just a couple you know a few months and
+[7:56] that you know we likely will even if this does break through the 100 day moving average maybe it goes all the way up to the 200 day. I don't know how high
+[8:03] it'll go before it it it it starts to head back down. But these levels are often tested in bare
+[8:11] markets. I mean, even in in uh 2022 when Bitcoin broke through the 100 day, it actually got rejected at the 200 day
+[8:19] moving average. So, I guess that's the argument like if Bitcoin makes it through the 100 day, then perhaps that next major area will be the 200 day
+[8:27] moving average. But, it hasn't even really durably made it through it just yet. I mean, it's kind of above it, but we haven't yet had a daily close. Maybe
+[8:35] by the time you watch this video, we will have had one. So, I guess that is is the gap to watch. But what I think is more sort of interesting right now in in
+[8:44] terms of trying to figure out how much Bitcoin could still go up and and sort of like where we are is more of like a
+[8:52] it's a time based approach. It's a seasonality approach. and seeing that, you know, in 2018, which is kind of following a similar pattern, a low in
+[9:01] February, a higher low in April, the lower high came in late April and early May, and then we came back down in the
+[9:08] summer, and then volatility basically dried up until the very end of the year, and then we had a reset, and then the next cycle began. Now, in 2022, the next
+[9:18] sort of the the major low also occurred in June. So you have two midterm years
+[9:24] where you have a major low in June and in both cases the market went marginally lower later in the year.
+[9:35] 2014 was a little different. In this case, Bitcoin printed a high in June,
+[9:42] but when it printed the high in June, it was after Bitcoin had a lower low in April. Right? So, you had a lower low in
+[9:51] April rather than a higher low and therefore the rally ended up lasting longer. Perhaps people just got more wiped out over here and it cleared the
+[9:58] way for a larger rally. But you'll notice that that also got rejected at around the 200 day moving average. It got a little bit above it, but mostly
+[10:06] rejected at the 200 day. In 2018, Bitcoin got rejected at the 200 day moving average in late April and early
+[10:14] May. And in 2022, Bitcoin got rejected by the 200 day moving average in late March. So, I guess those are the main
+[10:21] levels to watch. The 100 day and the 200 day, those seem to be kind of major resistance levels by Bitcoin in bare
+[10:28] markets, as well as that bare market resistance band. It's hard to know exactly where Bitcoin will get to before it starts to turn back down and head
+[10:36] back down what I think will likely be back to 60K.
+[10:40] Um, but I would say the timing on it will likely be within a couple of weeks or so, right? like within a couple of weeks, probably by the end of the month
+[10:48] or early May, that is where you likely will start to see that weakness creep back in. And again, just because you might enter into another window of
+[10:57] weakness doesn't actually mean that Bitcoin has to print a lower low, right?
+[11:01] Like it could be a higher low for all we know. uh in 2014 when Bitcoin had the lower low in April,
+[11:09] it didn't actually print a lower low after the April low until October of 2014. So I I don't want people to sort
+[11:18] of assume that a window of weakness or a window of strength always means a higher price or a lower price. It's just that
+[11:24] in midterm years going into early March tends to be a time when Bitcoin shows some strength. ear going into early
+[11:32] April is where you find weakness and then going into late April, early May tends to be a little bit more strength again. And then as you get further out
+[11:40] into like sort of May and June, especially as you get further out into May, that's where you start to see the weakness kind of rise back up. And I
+[11:49] don't know what the narrative is going to be, but one of the things I draw your attention to is not just Bitcoin, but looking at the total market cap um and
+[11:58] and sort of seeing that as as another potential indicator that has not yet swept the high from March. So that might be interesting to watch. And then the
+[12:06] other thing that I think is even more important to watch is stable coin dominance. Because if you look at USDT dominance plus USDC
+[12:14] dominance, what you'll notice there, if I can hide this one, right? So what you'll notice
+[12:21] there is that Bitcoin or sorry, stable coin dominance found support at the 100 day in January and now it's sitting at
+[12:30] it again in April. Now, I'm not saying it can't go below it. In the 2022 stable coin dominance bull market, you can see
+[12:39] it did go slightly below it in late March, right? Like it did go slightly below it. But the point is is when you
+[12:47] look at sort of the a longer term moving average like maybe um or sort of a weekly moving average like the the bull market support band for stable coin
+[12:56] dominance. This might be a little bit more interesting because in late March, early April, that is where stable coin
+[13:03] dominance found support at the bull market support band. And you can see that it's not that far removed from
+[13:10] potentially finding support there again sometime over the next couple of weeks.
+[13:15] So if we see Bitcoin inch higher, then I would look towards that because if you look at at what happened in 2022, you'll
+[13:24] see there was a low set and then stable coin dominance then swept that low at the bull market support band before then
+[13:31] going higher into June. Now look, so you had a low and then you swept the low and then it led to the next expansion phase
+[13:39] by stable coin dominance. Well, stable coin dominance set the low. It hasn't yet swept the low, but you can see that
+[13:47] if it were to sweep the low, it would roughly correspond to the bull market support band, which by the way would
+[13:55] correspond to Bitcoin likely tagging its own bull market support band or in this case bare market resistance band. So the
+[14:02] way I see it is that I do not yet think that the low here can be considered a
+[14:10] durable bottom with the information that we have right now. Okay, if it is to be considered that, I think it would only
+[14:18] occur after other multiple tests of that level as the year goes on, as the midterm year goes on. But in terms of a
+[14:26] window of weakness, the entire year for Bitcoin in midterm years tends to be a weak year. It's just that the lows
+[14:35] within the midterm year, those are sort of the local windows of weakness. But the entire midterm year is a window of weakness for the crypto markets. And so
+[14:43] I I think that um I think you likely will see Bitcoin get rejected from some of these levels up here and then head
+[14:52] back down. And I I don't know. I don't know exactly where. I'm not going to pretend to know. Uh but that would be my guess. And the timing on it would likely
+[15:00] be sometime around like late April or early May, roughly coinciding with the next meeting of the, you know, of the
+[15:08] Federal Reserve. So, we'll see if that happens. We'll see. But but those are my thoughts on the market right now. Again, if you want to go into a little bit more
+[15:15] detail about things, I would encourage you to go over to my website, benjaminc.com, go over to reports, and we just released the crypto risk memo uh for Q2 of 2026.
+[15:28] You can get it absolutely free. Make sure you guys check it out, and also check out the sale on Into the Cryptoverse Premium at into the cryptoverse.com.
+[15:36] Thank you guys for tuning in. Make sure you subscribe, give the video a thumbs up, and I'll see you guys next time. Bye.

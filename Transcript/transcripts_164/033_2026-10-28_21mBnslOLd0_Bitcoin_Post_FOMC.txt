@@ -1,0 +1,175 @@
+# #33 | Bitcoin: Post-FOMC
+Date: 2026-10-28
+Duration: 20:36
+URL: https://www.youtube.com/watch?v=21mBnslOLd0
+Transcript Source: show_transcript
+Segments: 162 | Words: 3617
+Crypto/TA/On-Chain Indicators (2): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); RSI / MACD / Fibonacci / Heikin-Ashi / Pi Cycle / Volume
+Macro/Liquidity Indicators (3): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin post FOMC. If you guys like the content, make sure you subscribe to the channel,
+[0:13] give the video a thumbs up, and also check out the sale on ITC Premium at intothecryptoverse.com.
+[0:21] We also do have the upcoming ITC conference, the inaugural ITC conference. So, if you want to be there
+[0:29] uh and listen to the discussions, make sure you go ahead and get your ticket. Prices will be going up on November 1st.
+[0:34] That's just a few days from now. So, if you are going to go, if you already know you're going to go, make sure you go ahead and get your ticket. That way, it makes it makes it a little bit easier
+[0:42] for us to plan on on how many people are going to be there, you know, how much food to order, all that sort of stuff.
+[0:47] So, I think it's going to be a great conference. We got a lot of people coming and hopefully hopefully everyone enjoys it. Um, with that said, I I do want to talk a little bit now about
+[0:55] Bitcoin and uh, FOMC. So, the Fed today did not raise rates and so that was sort
+[1:04] of the base case by the markets going into FOMC. There was like a 90% chance that the Fed would hold rates steady and
+[1:12] in fact they did. And what's interesting though is if you just looked at like the inflation
+[1:20] data, it is somewhat hard to justify like not raising rates because the labor market has been relatively fine, right?
+[1:31] And and and these are like the Fed's own words, right? They talk about how robust the labor market has been, but we just
+[1:38] had the producer price index PPI come in well above expectations, right? I mean
+[1:46] way above where you know where the market was expecting.
+[1:52] So if we go take a look at that um the producer price index PPI, you look at the year-over-year change. I mean look
+[2:00] at this thing, right? I mean this is you can look at a percentage right 6.35%. I mean, this thing has been moving up.
+[2:10] And so, I think one of the somewhat puzzling things, but not really, if we're being honest, one of the puzzling
+[2:17] things is if you see inflation kind of like running out of control again, and and it looks like according to, you
+[2:26] know, the SCP from last time and what Fed officials have said, they're expecting another rate hike. like why not go ahead and do it in October? Why
+[2:36] wait until December when who knows where inflation might be at that point? Now,
+[2:43] obviously the the the most likely answer that they would of course never say is
+[2:50] because the midterms and actually the same thing happened in 2018. You know, I mean, I I I know some people think we
+[2:58] don't live in a simulation, but in 2018, we had a rate hike in September, a pause at the next meeting around the midterms, and then another rate hike in December.
+[3:08] And it it seems like that's what we're going to get this time, too. So, you know, it's hard it's hard to imagine
+[3:15] like what is the justification really for not raising rates when you can see that inflation is starting to pick back
+[3:23] up. Um, and I I think that we have I believe we have PCE tomorrow.
+[3:30] So, if we go over to the calendar and look at what's sort of up tomorrow, you can see we've got core PCE coming in and
+[3:37] headline PCE. Now, the headline expectation is 3.6.
+[3:45] Last month, it was 3.4. So, if we click on it and just take a look at it, you can see that PCE
+[3:53] had gone up into May and then it came back down. But I'm of the opinion that this stuff is going to start moving back
+[4:01] up again. The rise in oil prices has significantly contributed to rising inflation in a lot of different areas,
+[4:09] right? It it it not it doesn't just affect um you know, energy markets. It affects many many things. And if you
+[4:18] look at say WTI, you can see that it sort of found a high. This final high was in the month of May and then it went down into July.
+[4:31] So if you go back to PCE, you can see that this the high was in May and then
+[4:37] it went down into July and now it's starting to go back up. There's a lag, right? Right. I mean, there's a lag on
+[4:45] this thing. And I think there's a good chance that PCE could come in somewhat hot, just like PPI did. Just like the
+[4:54] producer price index came in hot. I think there's a good chance that PCE could also come in hot, at least probably at 3.6%. I mean, I could be
+[5:03] wrong about that. It's not like I have any, you know, insight into it other than just, you know, what what would seemingly make sense and that would be
+[5:11] to see a hot print. But it kind of all falls in line with what we've been talking about, right? Because we've kind of laid out the framework for how this
+[5:18] goes. And the first one was you get your second weekly close by Bitcoin
+[5:26] below 83K, which happened. So therefore, fake out confirmed
+[5:35] arguably happened. The next thing is the Fed holds rates, which happened today.
+[5:42] The next thing is PCE comes in hot. If it does, the long end likely spikes.
+[5:48] Long spikes. One of the reasons why I think the long end will spike is because we are around the time where it should
+[5:58] start going up if it's going to repeat like what it did in the last two midterm years. So if you look at the year-to-ate
+[6:06] ROI of something like the 10-year yield for instance, right? Just look at the 10-year yield. Uh, and if you look at it
+[6:16] in 2026 and compared to say 2018, you can see how the 10-year yield find found a top in October and then it fell. It
+[6:24] even bounced around the same time and then it fell and and back then you can see that it bottomed. It found a low
+[6:31] around October 26th to the 28th and then it rallied back up sort of into the midterms and maybe even a little after
+[6:39] the midterms and then it fell. And then if you look at 2022, you can see the same thing happened,
+[6:46] right? It topped in October, a little later in October. It dropped, found a low around October 27th, which is
+[6:54] basically right around where where we are now. And then it had one final rally into about November 7th before then
+[7:02] dropping into the end of the year. Now, we know the long end back then still went up in 2023 somewhat. Not a lot. By
+[7:10] the end of the year, I guess it was mostly flat. And then, of course, it continued to go up in 2024 and and and um if you look at like 2025, I guess it
+[7:19] dropped in 2025, but we know the long end's, you know, much higher now than it was back in 2022.
+[7:25] And so, or at least for a lot of it. So, when you look at it like this, I I I think there's a good chance the long end
+[7:32] will rally. So, then I have to ask myself, well, what is the catalyst if you need one? What is the catalyst for a
+[7:40] potential rally? The catalyst is basically you know what Wars said today and that is him kind of bragging about how the long end has come down recently.
+[7:52] Would that not be the perfect time for the long end to go back up, right? Like right after the Fed official is bragging about it coming back down. And what's
+[7:59] remarkable to me is kind of like the audacity to even say that it's coming
+[8:05] back down when it it's still higher than where it was at the September meeting.
+[8:12] Like if you look at the 10-year yield, the September meeting, the 10-year yield was at um you know, right around where
+[8:19] it is now. Maybe a little bit lower than where it is now. So it it's kind of or maybe around around the same cuz it it
+[8:26] dropped today right after the Fed meeting, but it's basically the same level. So to say that it's come down is basically just getting lost in this
+[8:35] right here. But then zooming out, it just seems a little silly to be bragging about the 10-year coming down and with
+[8:44] oil prices rising. Like what if what if the reason the long end rallies back up
+[8:50] to 53 is because the Fed is unwilling to raise rates when they should.
+[8:57] Right? That doesn't mean the long end has to go up for the rest of the year.
+[9:01] what I've said the most likely outcome if we continue along this idea is that the long end spikes and then after the
+[9:09] midterms then so but before before the we we should also see oil spike to 120
+[9:18] due to the Iran war and then after that stocks finally drop and then after that
+[9:27] or probably before that Bitcoin drops in Q4. for I mean I'm just thinking like what is
+[9:34] what is the catalyst if you need one to get the long end back up? It's probably great to see it go right back up after the Fed chair brags about it coming back
+[9:43] down and also potentially they raise they they they don't raise rates today.
+[9:48] They didn't. What if you get a hot inflation report tomorrow and then everyone's left wondering why didn't they raise rates, right? I mean why not?
+[9:57] Is it just because of the midterms?
+[9:59] Because if everyone's already penciling in a rate hike and inflation's picking back up, do you not run the risk of
+[10:06] falling behind? Now, what I think's going to happen is I think the long end rallies and then comes back down before the next FOMC. They raise rates and then
+[10:14] and then and it probably continues to come down after that. That's what I think is going to happen, but we'll we'll see. So, what about Bitcoin?
+[10:22] Well, Bitcoin, you know, had an initial rally, but you can see that it's running up against this 50-day moving average.
+[10:29] And this is a this is an area that's run up to a lot after breaking down below it. And and so I think this is going to be kind of a critical level here for for
+[10:38] Bitcoin. And I know there's a lot of, you know, I see the comments, right? I mean, obviously I've I've sort of tilted
+[10:45] with a bearish bias uh throughout all of 2026, you know, and and for the most part that bearish that that bearish vi
+[10:54] bias was correct. Obviously, with this move back up to 87K, you could argue perhaps it wasn't. Um, but at the same
+[11:02] time, you know, the longer we just continue to spin below the May high, it just seems like it's more accepting of being back below it. Now, I know
+[11:10] everyone's kind of just waiting for the the day we wake up and Bitcoin goes up to 90K or something, and I'm not going to say that it can't happen. Um, you
+[11:19] know, I wasn't expecting the move to 87K, but what I am saying is that there is just simply the the risk that
+[11:28] that Bitcoin fades back down and and there's a lot of markets that are already doing that. And I think that's
+[11:36] what really like gets me to not like completely throw in the towel on the Q4 drop idea is if you go through a lot of
+[11:43] the markets, they tend to have three separate lows in 2026. Look at gold. You have your Q1 low, your summer low, and
+[11:53] now it's trying to form the Q4 low. So there you have gold. Now look at South Korea.
+[12:00] This index, you have your Q1 low. You had a massive rally. You still had your summer low and now it's trying to form
+[12:08] the Q4 low, right? Three separate lows.
+[12:14] Completely different index. But you see it in gold. You see it in South Korea.
+[12:18] Now go look at the HSI. Go look at at China. It's it's like the same thing, right? You have your Q1 low, you have
+[12:26] your summer low, and now it's trying to form the Q4 low. So I just I see this pattern across so many different markets
+[12:33] and I struggle to to sort of say that oh no it won't happen with Bitcoin right because Bitcoin has done the same thing
+[12:40] the Q1 low the summer low we just need the Q4 low right and and and then it all matches everything else that we just
+[12:49] looked at. So I'm not saying that view has to pan out but like it's not like
+[12:55] it's completely out of the question. Um, and one of the things that I I've sort
+[13:01] of noted a couple of times is how back in May, Bitcoin sold off, started
+[13:09] selling off about a month before the SpaceX IPO, right? In fact, we just
+[13:16] added the chart, I believe, uh, to show that, let's see if I can Yeah. So if you
+[13:22] look at at Bitcoin, the blue line, so the dash line is when the SpaceX IPO
+[13:29] was. And this just shows you 30 days before the IPO and 30 days after. This is Bitcoin sort of normalized from 30 days before to 30 days after. And you
+[13:38] can see that Bitcoin's actually following what it did prior to the SpaceX IPO. I mean, the argument is that what if people just simply pull money
+[13:46] out of the crypto markets to save up to go put it in in one of these IPOs. Now, that might not make sense to you, but there's a lot of people that do that
+[13:54] type of stuff, right? There's a lot of people that will do that, especially if they bought Bitcoin in the summer and they're up 30% or something, 40%. And if
+[14:02] they want to go get the anthropic IPO, that's the reason, right? and then it just kind of fades back down and, you
+[14:09] know, bottoms sometime around the IPO and then probably goes back up after that. Right? So, this is just, you know,
+[14:16] it's playing out so far and if it continues to play out, you know, you'll you'll see it drop maybe bounce one more time and then drop into, you know, into
+[14:25] the Q4 low and then you have basically the the midterm year has played out would have played out like it always does, right?
+[14:35] So, um, [snorts] we'll see what happens, right? But I mean, you know, it'd almost be like if it if it mimic that where it,
+[14:44] you know, you drop, you rally, you drop again, maybe you rally one more time, and then you get a larger drop.
+[14:51] I know it's a lot, you know, to take in, but if you look at the Fed and what they what they said, I mean, again, they just kept rates constant.
+[15:01] And you know, I mean, if you look at if you look at expectations, let me reload this because I I do
+[15:09] believe it is it's been updated. I don't think there's as high of a probability.
+[15:12] I mean, you have like an 80 nearly an 80% chance that the Fed raises rates in December, right? And if you look at it
+[15:19] aggregated over the next several months, you can see the market is pricing in two rate hikes in 2027. I don't even know if you're going to have those rate hikes in
+[15:27] 2027. You might not need them. You know, if the stock market were to get a correction at the end of the year, before the end of the year, perhaps
+[15:34] those rate hikes get priced out. At the end of 2018, we had the the SCP that was released in December 2018, the summary
+[15:42] of the economic projections thought we they it said that we likely would have two rate hikes in 2019 and then we got zero rate hikes in 2019.
+[15:52] So, we ended up getting three rate cuts.
+[15:55] So I I think this is important to you know sort of to understand but also to be like look these things don't always
+[16:02] have to play out like the market thinks right so it's a complicated market for sure
+[16:09] there's a lot of moving parts the next thing to watch is where does PCE come in tomorrow and I could be wrong like maybe
+[16:17] it comes in cold right there's a chance of that I'd say there's probably at least a 30 40% chance that it comes in
+[16:24] softer than expectations. But if it comes in hot, then the most likely
+[16:30] outcome would be that crypto would probably sell off. The long end would
+[16:37] start to rally, right? Crypto might then bounce one more time into the midterms and then drop after the midterms. You
+[16:45] know, all of Bitcoin's prior major drops that marked market cycle bottoms have always occurred after the midterms.
+[16:52] every single one of them.
+[16:55] You look at 2022, right? The last drop was after the midterms. Same thing was true in 2018. The final drop was after
+[17:03] the midterms. And then even in 2014, uh you rallied right after the midterms, but we ended up dropping after the
+[17:11] midterms as well. So, it kind of all just lines up. Uh, and I think it's important for people to realize that,
+[17:20] yeah, this has been a great rally up to 87K. And, you know, maybe maybe the bulls are right and we don't go back
+[17:27] down, but we're seeing a lot of other markets put in the Q1 low, the summer low, and the Q4 low. And I I just think
+[17:34] that if if PCE comes in hot, the long end rallies, uh, we get the uncertainty of the midterms and what that could bring, you could easily see that Q4 low.
+[17:44] I mean, look at what happened with Brazil after their midterms. You had a very unexpected result and then Brazil like
+[17:51] dropped 20% overnight. Like the index, which seems a bit of an extreme overreaction.
+[17:57] Um I I don't, you know, I don't fully It's not like I'm that in tune as to what's going on over there, but it it
+[18:04] seems like an overreaction. And then today, uh you had we're not going to get into all of it, but you had other elections, right? And when you have
+[18:13] elections where there's a lot of uncertainty, it often call it often leads to markets dropping. And with the
+[18:20] launch of the SpaceX IPO preceding the SpaceX IPO, the stock market dropped,
+[18:27] the S&P dropped about 5%. And that was that was like the week or two leading into the SpaceX IPO. The anthropic IPO
+[18:36] is going to probably be like the week of November 16th to the 20th. So, we could start to see a drop in the stock market
+[18:44] shortly after the midterms, like a continued drop. It's already been dropping, but a continued drop after the midterms that then takes Bitcoin down
+[18:52] into the Q4 low. I know it's not a popular view at this point, right? I get that. But it is still a complete and
+[18:59] total possibility that isn't just backed up by, you know, a a sort of this
+[19:08] bearish bias, but I mean, I feel like it is somewhat backed up by some of the data, right? Not all of the data. You
+[19:15] can go find some data that looks pretty bullish. If you want to go look at like TA and the RSI and the MACD and that sort of stuff, that all looks bullish.
+[19:24] But if you want to look at like what Bitcoin normally does after a rate hike in September of a midterm year, on average, it doesn't do anything. And
+[19:32] then about 50 days after the rate hike, Bit Bitcoin then starts to drop. And we're currently on day 43. And you can
+[19:39] see we had two midterm years previously where we had a rate hike. Bitcoin just kind of popped up for a little bit, didn't do anything, and then we got the
+[19:46] final drop uh right after, you know, somewhere somewhere around the midterms, right?
+[19:54] So those that's my view and um we'll see where we'll see where PCE comes in tomorrow
+[20:02] and if it comes in hot look for the long end to rally look for Bitcoin to drop then probably one more bounce by Bitcoin uh you know at some point before the
+[20:11] midterms and then at that point if if it goes down in the Q4 low then it would be just doing what would have been the base
+[20:18] case all along. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also make sure you check out the upcoming Investing Through the Cycles
+[20:27] conference. Ticket prices are going up in just about three or four days from now, so make sure you go ahead and get your ticket before the prices increase.
+[20:33] Thank you guys for being here, and I'll see you next time. Bye.

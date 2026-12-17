@@ -1,0 +1,143 @@
+{
+ "id": 72,
+ "file": "072_2026-07-13_Wf7vUIoGQrE_Understanding_This_Bitcoin_Bear_Market.txt",
+ "title": "Understanding This Bitcoin Bear Market",
+ "date": "2026-07-13",
+ "duration": "16:22",
+ "url": "https://www.youtube.com/watch?v=Wf7vUIoGQrE",
+ "speaker": "Benjamin Cowen",
+ "summary": "With Bitcoin around $61-62K, Cowen frames the 2026 bear market as structurally a less volatile 2018 (February low, higher low, May lower high at the Bear Market Resistance Band, June-July sweep) but, from a business-cycle and liquidity view, like the 2019-2020 digestion phase after an apathetic top. He expects July gains to be given back by August and a downside resolution that sets the cycle low around late September/early October, earlier than 2018's December bottom.",
+ "key_takeaways": [
+  "Expect a mid-July dip around CPI, a possible retest of the Bear Market Resistance Band by late July/early August, then the gains given back; a stock-market correction in August-September could trigger the final drop.",
+  "ROI from the low points to a late September/early October low; a December low would need a 13-14-month bear, which is not his base case.",
+  "Altcoins bleed even while BTC holds support (TOTAL3/BTC in 2018); the four-year and business cycles coexist, so a strong manufacturing sector argues for manufacturing stocks, not altcoins."
+ ],
+ "items": [
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "The sequence of swing highs and lows that defines a market's trend.",
+   "how_used_here": "Structurally 2026 is a less volatile 2018: February low, higher low in late March/early April, lower high in May, and a late-June/early-July sweep of the February low; even the two green weeks then a red mid-July week match.",
+   "evidence": "[1:29] From a structural perspective, this is a less volatile version of the 2018 bare market."
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, overlaid across years to compare cycle paths.",
+   "how_used_here": "2026 YTD ROI aligns with 2018 down to the dip into CPI. He agrees the fractal will break, but because BTC bottoms a month or two sooner, not by going sideways until November as in 2018.",
+   "evidence": "[4:30] When you look at the year-to- date ROI of Bitcoin in 2026"
+  },
+  {
+   "name": "Business Cycle Framework",
+   "type": "framework",
+   "what_it_is": "Reading markets through the economic expansion/contraction cycle (manufacturing, liquidity, money flows) to judge which assets should do well.",
+   "how_used_here": "From a business-cycle, liquidity and flow view, 2026 looks like the 2019-2020 digestion phase after the apathetic top: alts and BTC falling, dominance sideways. It coexists with the four-year cycle rather than replacing it.",
+   "evidence": "[12:53] From a business cycle perspective, this is 2019 2020."
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year cadence: tops at the end of the post-halving year and lows in the following midterm year.",
+   "how_used_here": "From the four-year-cycle view this is 2018: BTC topped when it always does, at the end of the post-halving year, and midterm years have always been bad. Following the cycle alone was enough this year.",
+   "evidence": "[12:53] From the four-year cycle perspective, it's 2018."
+  },
+  {
+   "name": "ISM Manufacturing PMI",
+   "type": "macro",
+   "what_it_is": "Monthly survey of US manufacturing activity; above 50 signals expansion, below 50 contraction.",
+   "how_used_here": "Critics cite the ISM and M2 against the four-year cycle; he says these matter for what outperforms, but a strong manufacturing sector does not let Bitcoin escape the cycle.",
+   "evidence": "[4:03] it doesn't mean that Bitcoin escapes the four-year cycle just because the manufacturing sector"
+  },
+  {
+   "name": "Business-Cycle Sector Rotation (Manufacturing Stocks, Not Altcoins)",
+   "type": "strategy",
+   "what_it_is": "Allocating to the sectors the business cycle favors, rather than assuming macro strength will lift crypto.",
+   "how_used_here": "When he saw the manufacturing sector doing well last year, he bought manufacturing stocks rather than altcoins.",
+   "evidence": "[4:10] what I did last year was I bought manufacturing stocks."
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA / 21-week EMA band acting as overhead resistance when Bitcoin is in a bear market.",
+   "how_used_here": "BTC rallied four or five green weeks into the band and was rejected in May 2026. In 2018 BTC hit it again by late July, then gave it back in August; he expects another test by late July/early August.",
+   "evidence": "[2:33] just to go up to the bare market resistance band and get rejected."
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 200 weeks; a long-term cycle support level for Bitcoin.",
+   "how_used_here": "BTC is squeezed between the 200-week MA and the Bear Market Resistance Band; he expects a downside resolution, which would be needed to fully reset all on-chain indicators before the cycle bottom.",
+   "evidence": "[9:06] it's getting squeezed between the 200week moving average and the bare"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model of midterm years as weak for Bitcoin, with a brief July window of strength before further losses into the cycle low.",
+   "how_used_here": "BTC typically bounces in early July, puts in a higher low in mid-July around CPI, bounces again, then gives it all back by mid-to-late August, as in 2018 and 2022.",
+   "evidence": "[6:09] get a little bounce in early July, put in a higher low in mid July"
+  },
+  {
+   "name": "CPI Inflation",
+   "type": "macro",
+   "what_it_is": "The Consumer Price Index measure of US inflation, released monthly.",
+   "how_used_here": "The current dip into the mid-July CPI report matches 2018, when BTC made a higher low around CPI before bouncing.",
+   "evidence": "[4:54] the dip going into CPI, which is what we're getting right now."
+  },
+  {
+   "name": "TOTAL / TOTAL2 / TOTAL3 Market Cap",
+   "type": "indicator",
+   "what_it_is": "Aggregate crypto market caps; TOTAL3 excludes BTC and ETH and is divided by Bitcoin here to track altcoins versus BTC.",
+   "how_used_here": "TOTAL3/BTC shows that in 2018, while BTC held $6K support from June until November, altcoins bled heavily in August-October; he warns altcoins could do so again.",
+   "evidence": "[7:10] Look at total three over Bitcoin."
+  },
+  {
+   "name": "Bitcoin Dominance",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's share of total crypto market capitalization.",
+   "how_used_here": "As after the 2019 apathetic top, dominance is moving more or less sideways, slightly down if stablecoins are included, while both altcoins and BTC fall.",
+   "evidence": "[12:29] dominance was more or less going sideways, slightly down if you include stable coins."
+  },
+  {
+   "name": "ROI After Cycle Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return measured from each cycle's low, plotted by day count to compare cycle timing.",
+   "how_used_here": "Measuring the ROI from the low out to the next low points to a late September/early October bottom; waiting until December would mean a much longer bear than the last two.",
+   "evidence": "[7:46] if you look at the ROI, right, from the low and you measure it out"
+  },
+  {
+   "name": "Time from Cycle Top / Bottom",
+   "type": "indicator",
+   "what_it_is": "Measuring how long bear markets last from the cycle top to estimate when the bottom should arrive.",
+   "how_used_here": "2018 bottomed in December after a December 2017 top; this cycle topped in October. Only 2013-2014 ran longer (13-14 months, to early January), so a December low would be 'a little greedy'.",
+   "evidence": "[8:48] in December the year before. This time we topped in October."
+  },
+  {
+   "name": "S&P 500",
+   "type": "macro",
+   "what_it_is": "The US large-cap stock index, used as a gauge of broader risk appetite.",
+   "how_used_here": "In his base case a stock-market correction starts in August or September and Bitcoin drops to form the cycle bottom, rather than going sideways until November as in 2018.",
+   "evidence": "[11:59] starts August or September. Bitcoin drops to form the market cycle bottom."
+  },
+  {
+   "name": "Apathetic Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Distinguishes cycle tops driven by retail euphoria (with altcoin rotation) from quieter tops with little retail participation.",
+   "how_used_here": "BTC topped on schedule but with no altcoin rotation, as in 2019; the business cycle did not support it, since most altcoins depend on loose monetary policy, so money rolled down the risk curve.",
+   "evidence": "[13:16] there was no rotation into altcoins. That doesn't mean the four-year cycle broke."
+  },
+  {
+   "name": "Time-Based Capitulation",
+   "type": "framework",
+   "what_it_is": "A bear-market bottom reached through a long, grinding period rather than a single crash.",
+   "how_used_here": "BTC is going through time-based capitulation that cannot be sped up unless a massive catalyst causes a big crash; the answer is patience and a strategy.",
+   "evidence": "[15:08] it's going through what we call timebased capitulation."
+  },
+  {
+   "name": "Dollar-Cost Averaging (DCA)",
+   "type": "strategy",
+   "what_it_is": "Buying a fixed amount at regular intervals instead of trying to time a single entry.",
+   "how_used_here": "No need to wait for the bottom: in 2018 and 2022 he started buying in the summer and stomached short-term downside. Trying to time the bottom often means missing it; being right is not the same as making money.",
+   "evidence": "[15:32] Whether it's DCAing, whatever it is, just be patient."
+  }
+ ]
+}

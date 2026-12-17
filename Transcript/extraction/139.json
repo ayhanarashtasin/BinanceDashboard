@@ -1,0 +1,115 @@
+{
+ "id": 139,
+ "file": "139_2026-02-14_3PCBcXqTx2g_Bitcoin_Dominance.txt",
+ "title": "Bitcoin Dominance",
+ "date": "2026-02-14",
+ "duration": "18:09",
+ "url": "https://www.youtube.com/watch?v=3PCBcXqTx2g",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen argues Bitcoin dominance (~58% including stablecoins) has stalled not because altcoins are rallying (alt/BTC pairs have bled since September) but because stablecoin dominance is rising as Bitcoin enters its four-year-cycle bear market; excluding stablecoins, dominance (~66-67%) is still in a macro uptrend. He expects dominance including stables to eventually sweep its highs, possibly not until the next bull market, with no durable alt rotation while the Fed funds rate stays high relative to neutral.",
+ "key_takeaways": [
+  "BTC dominance excluding stablecoins is ~66-67% (peak ~70% in June) and still making higher lows; including stables it is ~58% versus 63% in May 2025.",
+  "Rising USDT+USDC dominance, not altcoin strength, explains the stall; aggregate alt/BTC pairs capitulated to ~0.29 in October and will likely retest or break that low.",
+  "Last cycle alts rallied after QT ended and the Fed funds rate fell below neutral (2-year yield); that has not happened yet, so he expects no major dominance moves short term."
+ ],
+ "items": [
+  {
+   "name": "Bitcoin Dominance",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's share of the total crypto market capitalization, here including stablecoins.",
+   "how_used_here": "Including stables it is ~58% (63% in May 2025), stalled since a September bounce. He expects it to eventually sweep the highs, perhaps not until the next bull market; last cycle's final dominance top came during QE.",
+   "evidence": "[12:10] Bitcoin dominance, including stables, will likely eventually come back up to sweep the highs."
+  },
+  {
+   "name": "Bitcoin Dominance (excl. Stablecoins)",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's share of the crypto market cap after removing stablecoins (USDT, USDC, DAI, BUSD), isolating Bitcoin versus altcoins.",
+   "how_used_here": "Has kept rising since September to ~66-67% (peak ~70% in June), above May 2025 levels. Its macro uptrend of higher lows is intact, so altcoins are not durably gaining on BTC.",
+   "evidence": "[6:21] that ever since September, Bitcoin dominance has been going up."
+  },
+  {
+   "name": "USDT / Stablecoin Dominance",
+   "type": "indicator",
+   "what_it_is": "The share of total crypto market cap held in stablecoins such as USDT and USDC; rising values signal money parking in safety.",
+   "how_used_here": "USDT+USDC dominance is spiking and is the main reason BTC dominance stalled. It repeated the 'unfortunate pattern' BTC dominance showed (break, final pullback, durable breakout), found support at the 20-week SMA, and likely keeps rising.",
+   "evidence": "[10:13] It's because stable coin dominance is going up."
+  },
+  {
+   "name": "BTC + Stablecoin Dominance (Flight to Safety)",
+   "type": "indicator",
+   "what_it_is": "Bitcoin dominance plus USDT and USDC dominance combined, measuring how much of the crypto market sits in the 'safer' assets.",
+   "how_used_here": "The combined chart is working its way back toward its highs, showing the flight to safety never went away; Bitcoin simply lost 'safe' status as its four-year cycle ended and the bear market began.",
+   "evidence": "[14:23] So that flight to safety has never gone away."
+  },
+  {
+   "name": "Altcoin/BTC Pairs",
+   "type": "indicator",
+   "what_it_is": "Altcoins priced in Bitcoin, individually (ETH/BTC, SOL/BTC, BNB/BTC) or in aggregate (TOTAL3 or TOTAL2 minus USDT, divided by BTC).",
+   "how_used_here": "Aggregate 'all Bitcoin pairs' capitulated in October to ~0.29 (0.25 incl. USDC), marking the bear's start; TOTAL2-USDT/BTC and ETH, SOL, BNB pairs have bled since September. He expects lower, with retests of the low.",
+   "evidence": "[1:37] the drop that we had in October where all Bitcoin pairs hit around. 29."
+  },
+  {
+   "name": "Alt/BTC Pairs Bottom First, USD Pairs Next",
+   "type": "framework",
+   "what_it_is": "Cowen's thesis that altcoins bottom against Bitcoin before bottoming in dollar terms, and act as 'oscillators at best' versus BTC.",
+   "how_used_here": "Last cycle alt/BTC pairs rose after QT ended mainly because BTC fell more than already-annihilated alts, while USD pairs kept bleeding; they still capitulated to new lows in the next bull market. Many alts are already at 2022 lows.",
+   "evidence": "[4:00] bottom first, all USD pairs, bottom next."
+  },
+  {
+   "name": "Rotate Altcoins into BTC",
+   "type": "strategy",
+   "what_it_is": "Preferring to hold Bitcoin rather than altcoins while Bitcoin dominance is in a macro uptrend.",
+   "how_used_here": "For years he said BTC was a better investment than altcoins because dominance was in a macro uptrend; that uptrend (excluding stables) still looks intact, though phases of altcoin outperformance can occur.",
+   "evidence": "[0:39] And I would frequently say that Bitcoin was a better investment than altcoins,"
+  },
+  {
+   "name": "Stablecoin Market Cap",
+   "type": "indicator",
+   "what_it_is": "The total dollar value of stablecoins in circulation, such as USDT; a gauge of capital sitting in crypto's cash equivalents.",
+   "how_used_here": "USDT market cap is starting to drop a little, as it also did in 2022. Falling stablecoin market caps would eventually be a tailwind for Bitcoin dominance.",
+   "evidence": "[11:02] USDT market cap, that is actually now starting to drop a little bit."
+  },
+  {
+   "name": "Fed Balance Sheet / QT / QE",
+   "type": "macro",
+   "what_it_is": "The size of the Federal Reserve's asset holdings; quantitative tightening (QT) shrinks it and quantitative easing (QE) expands it.",
+   "how_used_here": "Alt/BTC pairs showed some strength last cycle after QT ended, but the final Bitcoin dominance top before a durable alt rotation came later, during QE and low rates; 'the QT top was not the actual top.'",
+   "evidence": "[2:40] started to show a little bit of strength after quantitative tightening ended."
+  },
+  {
+   "name": "Fed Funds Rate / FOMC Decisions",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's policy interest rate; here compared with the 2-year Treasury yield, which Cowen uses as a neutral-rate proxy.",
+   "how_used_here": "Last cycle alts rallied against BTC after the Fed funds rate fell below the 2-year yield (neutral). Now it remains relatively high versus neutral, which may explain why dominance excluding stables keeps rising.",
+   "evidence": "[15:55] funds rate is still relatively high with respect to the 2-year yield,"
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year pattern: a top in Q4 of the post-halving year, then a bear market through the midterm year.",
+   "how_used_here": "Bitcoin reached the end of its four-year cycle and entered a bear market, so it lost its safe-haven appeal; experienced investors know BTC historically tops in Q4 of the post-halving year and midterm years aren't 'the great hold.'",
+   "evidence": "[14:33] Bitcoin reached the end of its four-year cycle and entered into a bare market"
+  },
+  {
+   "name": "Distribution Phase",
+   "type": "framework",
+   "what_it_is": "A topping process in which holders sell into strength, producing rallies that fail rather than a healthy uptrend.",
+   "how_used_here": "When BTC rallied back to ~$97K he warned it was not a healthy market but a continued distribution phase from late Q4, and that stablecoin dominance would pull back once more before breaking higher, which it did.",
+   "evidence": "[8:41] It looks like this is a distribution phase, a continued distribution phase"
+  },
+  {
+   "name": "TradingView",
+   "type": "tool",
+   "what_it_is": "A charting platform for price and market-data charts.",
+   "how_used_here": "Used to show Bitcoin dominance (~58%), an approximation of stablecoin dominance with its 20-week SMA, alt/BTC ratio charts, Fed total assets, and a Fed funds rate minus 2-year yield overlay.",
+   "evidence": "[10:13] And in Trading View, we actually have an"
+  },
+  {
+   "name": "Into The Cryptoverse (ITC) Platform",
+   "type": "tool",
+   "what_it_is": "Cowen's subscription analytics website with crypto, macro and on-chain charts.",
+   "how_used_here": "Its Bitcoin dominance chart lets him compare dominance including stablecoins (~58%, matching TradingView) with dominance excluding stablecoins (~67%), which reveals the underlying uptrend.",
+   "evidence": "[5:46] And you can see on our website, the ITC website, it"
+  }
+ ]
+}

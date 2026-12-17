@@ -1,0 +1,168 @@
+# #40 | Bitcoin: Q4 2026
+Date: 2026-10-08
+Duration: 20:28
+URL: https://www.youtube.com/watch?v=se6UlLbDTEo
+Transcript Source: show_transcript
+Segments: 155 | Words: 3441
+Crypto/TA/On-Chain Indicators (4): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature; Cycle ROI / YTD ROI / Presidential & Seasonal Return Curves; BTC Valuation Ratios (BTC/Gold, ETH/BTC, Volatility)
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (1): DCA / Accumulation Strategy
+Cycle/Playbook Frameworks (2): Time-Based vs. Price-Based Capitulation & Bottom Timing; 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:01] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:05] Today we're going to talk about Bitcoin Q4 2026. If you guys like the content,
+[0:12] make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:22] We have the investing through the cycles conference coming up next month. I think it's going to be a pretty interesting
+[0:30] conference with people who kind of sit on either side of the market, some bullish, some bearish, and I think it's
+[0:37] just going to be a good conversation for those that just want to come listen to different viewpoints and and try to use that to better articulate what their own
+[0:46] viewpoints may in fact be. Bitcoin right now is trading around 81 82,000 and we are now in the fourth quarter of 2026.
+[0:58] Now Q4 of midterm years historically hasn't been that great. And when we
+[1:05] entered into this year obviously I was fairly deterministic about that. And I I
+[1:12] talked a lot about how usually going into Q4, you see some type of like the bears show back up when people like
+[1:20] least expect them to and and then Bitcoin surprises everyone. It wakes everyone up and then it kind of sets up
+[1:28] the the next bull market. And when I was sort of talking about that this year, we
+[1:35] had these sort of these lower highs and you know, I talked about how Bitcoin normally finds a low in February uh and then it normally finds a summer low and then it typically finds a Q4 low, right?
+[1:46] And and the reason I said that was because historically you have your February low, your your summer low, and then your Q4 low, right? You can see
+[1:54] that happen in 2018. Um in 2022, basically the same thing. And and so that was sort of the the argument for
+[2:02] why Bitcoin would find that weakness during those times of the year.
+[2:08] And then from there, we also made the comparison to 2019, right? Like 2019 seemed like a relevant comparison
+[2:16] because Bitcoin topped on apathy like it did in 2019. And in 2019, there was
+[2:24] about a 54% drop, right, without the pandemic, right? It
+[2:30] was about a a 54% drop both times. And so it made sense to also talk about the
+[2:37] 2019 style move just because there was not in fact a euphoric rally, right?
+[2:44] Okay, so without a euphoric rally perhaps uh the draw down would be a little bit slower. Uh and the reason is
+[2:53] because people aren't really panic selling in the same way that they normally do. And if you look at at Bitcoin, if you look at like the ROI
+[3:00] from the low and you go the ROI from low to low,
+[3:07] you can see that historically the low would have occurred, you know, theoretically in Q4. But if you compare it to 2019 and look at the that bare
+[3:16] market, you can see that the one in 2019 ended after about 6 months. But the difference is that the 2019 bare market
+[3:23] ended in 6 months after the pandemic shot with price base capitulation.
+[3:29] So what I'm saying is that the the draw down here that lasted about 25
+[3:38] weeks back then arguably this time lasted about 38 weeks and then the move
+[3:45] that we have now seen is more similar to that move right there but with a difference of it's not like we have a
+[3:54] pandemic right so when we think about Q4 and what lies before us. I I think it's
+[4:03] important to recognize where Bitcoin is right now because where Bitcoin is right now is is somewhat dangerous level if it
+[4:11] especially if it were to close here. And and the reason I say that is because
+[4:18] to the downside to the downside, right, you could argue that there was a fake out to the downside.
+[4:27] What's interesting is that the low to the downside was around
+[4:34] 57,000 which is similar to the low that we had in the summer of 2018 just 5700
+[4:41] right it's just a 10x a 10x difference essentially and you can see that in both 2018 and in 2026
+[4:51] they both undercut the February low which was closer to around 66 6,000 or 60,000. Right? So from there, I think
+[5:01] you're sort of seeing a mix of 2018 and 2019 style rallies because, you know, in
+[5:08] this case, in 2019, we actually went back up to a prior high and in 2018 it was a lower high and in this case it was a slightly higher high. But the thing
+[5:17] that I want people to be aware of is that, you know, first of all, regardless of what happens in Q4, it won't change
+[5:25] the fact that I was wrong about the extent of this rally, right? Nothing will ever change that, right? We know
+[5:32] that. I know that, you know, we all know that. Um but at the same time I have to ask myself you know at any point is um
+[5:42] you know is there a case to be made right that in the same way that Bitcoin can fake people out to the downside
+[5:51] could it simply fake people out to the upside as well? And what could happen is
+[5:59] if Bitcoin accepts back below the range, right? If it accepts back below the range, then the argument is that could
+[6:07] it not just simply go back to the range lows? Because when it was determined that this was a fake out to the downside, we pretty quickly went back up to the range highs.
+[6:18] So, could we see the reverse of that happen again? And I I think that, you know, with with rates and yields and and
+[6:27] the dollar and everything, what I was more so originally thinking is that, you know, a rising dollar and and rising
+[6:35] rates and and um all that stuff, rising energy prices would be would be bearish for Bitcoin
+[6:43] and that it would lead into the four-year cycle low, but and and but that not that it would necessarily drop right away because normally we don't see the drop until Q4. before, but that it
+[6:52] would make Bitcoin sort of stall out as it did in, you know, as it did in 2018 and as it did in 2022, right? It just kind of stalled out. It didn't go down
+[7:01] right away, but it also didn't really go up that much either. But in this case, Bitcoin went up a lot more than what I thought it was going to, right? It it it
+[7:09] went above the prior range. And so, but when you look when you look at
+[7:16] Bitcoin and you overlay, say, the 10-year yield onto the Bitcoin chart, what you'll notice is that the lows that Bitcoin
+[7:26] experienced in um you know, in February and sort of the March time frame and the summer time
+[7:35] frame were when the 10-year yield was going down, not up.
+[7:41] You see that? In fact, while the 10-year was going up, Bitcoin was doing okay, right? It was doing okay. When the 10-year went up, Bitcoin was mostly
+[7:49] okay. It was when the 10ear started to drop and Bitcoin would sort of stall out before the 10-year top, right? Bitcoin would stall before the 10-year tops,
+[7:58] then it would drop, and then it would form a low around the time the 10-year bottoms, right? So, with this larger
+[8:06] move in the 10-year, Bitcoin's had a nice rally to the upside. But, we know from a seasonality
+[8:15] perspective, if you still believe in it, remember, seasonality works like 70% of the time. I've never promised it's going to work every time, but from a seasonality perspective, if you look at
+[8:24] the 10-year Treasury yield in 2026 and 2018 and 2022, historically, it it sort
+[8:34] of finds a top in the October to November time frame. And so what happens if if the 10-year drops into late 2026
+[8:42] like it dropped into 2022 and 2018, then is it not possible that Bitcoin finds that Q4 weakness all the same that it it
+[8:52] finds it just when people think that it can't? So I think people should be aware because it's all related because if you
+[9:00] look at commodities, if you look at like gold and silver, they are opposite. they tend to bottom earlier, right? If you
+[9:08] look at at 2022, gold bottomed in September, October, whereas Bitcoin didn't bottom until
+[9:14] November. And if you look at 2018, gold bottomed in in like August, but Bitcoin didn't bottom until December.
+[9:25] So, what you'll notice is that gold tends to bottom, right? So if here if you look at the the orange line gold
+[9:33] bottoms around the time that yields top you see that in 2018 in midterm years right you see 2018 gold bottoms around
+[9:42] the time that yields top you can see that in 2018 and in 2022 you can see something similar right in the sense
+[9:51] that uh gold was bottoming in October September October here of 2022 and around the same time the 10-year was
+[10:00] topping So, gold is likely much closer to a low
+[10:08] than Bitcoin is if Bitcoin accepts below the range low. Now, when you look at Bitcoin divided by gold,
+[10:17] what you'll see is that Bitcoin has outperformed gold over the last several months, right? It has. And I I'm not going to pretend like it hasn't. It has.
+[10:28] But there's an argument to be made that so is just because it's outperformed
+[10:36] does that mean it can't go to the range lows right like it because I still think it probably will at some point and I think there's an argument here that what
+[10:45] if the Bitcoin gold valuation is just simply in this channel and then it's about to come back here break down to
+[10:53] the lows and form a low and then start to head back up you know and I I look at this. And I don't think that that is
+[10:59] such a crazy idea because if Bitcoin if gold bottoms around the time that yields top, but Bitcoin doesn't even start
+[11:08] going down until around the time that yields top, then this could easily still play out.
+[11:15] It's just a matter of does Bitcoin accept below the range highs, and right now it is.
+[11:24] I'm not trying to get ahead of myself, but the entire move that
+[11:31] sort of proved me wrong has been completely unwound completely.
+[11:39] You see, like the move and so at what point is this just a fake out, right? At what point is it a fake out? Because in
+[11:47] a in a similar sense in 20 in May, we had a similar move, right? where there
+[11:54] was a um there was a a big move above a prior part of the range,
+[12:02] right? And then you can see that that Bitcoin sort of found support around it, right? It it it it
+[12:11] here you can kind of see like the the level, right? It it got above the prior levels, went up, came back down, back up, and then lower highs back down. And
+[12:19] so I'm wondering like, are we looking at a very similar outcome here? Um, so I'm not going to edit it out, right?
+[12:27] Certainly don't have time to do that.
+[12:29] Um, but I I I think that this deserves some attention. Like you we can't just ignore it because it's convenient to ignore it.
+[12:38] It looks like Bitcoin has is unwinding this. And I know some people are just going to going to say that this is coping and whatnot. And and maybe they're right. Right. Maybe they're
+[12:47] right. But at the same time, is it smart to just completely ignore
+[12:54] what's always happened in Q4 of midterm years just because Bitcoin put in a slightly higher high? Like, is it? I
+[13:01] mean, I don't Maybe it is, maybe it's not. But if you're going to go with the chart and
+[13:08] say price action is king, at what point at what point do we just simply say that in the same way Bitcoin
+[13:17] could fake down to the downside, it can also fake to the upside. And if Bitcoin is accepting below,
+[13:24] then I I would assume it would probably just head back down into Q4 just like it always does. Now, when you look at what
+[13:33] Bitcoin normally does after a rate hike, right? So, Bitcoin's ROI after a rate hike.
+[13:40] Here's 2020. Here's 2015 and 2022 and then here's the average and then here's
+[13:46] 2026. So, right now 2026 is actually sort of tracking what Bitcoin did in March of 2022 where it
+[13:54] kind of pops up initially and then sort of fades. If you look at what Bitcoin did after the ro after the September rate hike in prior midterm years, you
+[14:02] can see that in prior midterm years, Bitcoin did not break down for the first 40 or 50 days. It kind of held on to
+[14:10] where where Bitcoin was when that rate hike occurred in September of the midterm year and then it didn't really start to break down until later
+[14:19] about a month or so, a little over a month after the rate hike even occurred.
+[14:24] So, I I think that it's relevant to consider. I mean, the year-to- date ROI of Bitcoin in 2026
+[14:33] compared to the average of prior midterm years is well above where it normally is. And if you if you overlay like a
+[14:40] standard deviation on the chart, you can see how far above it is, but it was also above it in May as well,
+[14:49] and it it came back into that into that range. So, I just want people to put it on their radar. Um, and I', as I've said, I mean, I can't I can't completely
+[14:57] just give up the Q4 thesis as we go into Q4 just because of a higher high. I can admit I'm wrong and and say, look, I
+[15:04] didn't expect a higher high, but there's not there is a non-negligible chance
+[15:11] that this is just the polar opposite of what happened in in the summer, right?
+[15:16] where, you know, you just you go down, you make everyone believe it's going to go lower, and then you recover, and then in this case, you go up, you make
+[15:24] everyone believe it's going to go higher, and and then you just sort of head back down. So,
+[15:31] I think um when I when I sort of think about these markets and and and what's happening, I would say that gold is
+[15:38] closer to a low. And if Bitcoin accepts below this here, if it accepts below, then gold is much
+[15:47] closer to a low than Bitcoin is. And if that's the case, then the Bitcoin gold valuation will likely bleed back down to the range lows. And then what happens if
+[15:54] we're just simply sitting here at the end of Q4 and we're all just like, well, it all just played out the same exact
+[16:02] way that it always does. And and like every other midterm year, there's always a curveball that's thrown your way, right? Last cycle it was FTX, right? A
+[16:10] lot of people were thinking that last cycle the summer low was also the low and then FTX occurred. And in 2018 a lot of people thought that this was the low.
+[16:18] I was one of them in the summer and then and then we had the the 50% drop at the end of the year. So
+[16:25] it's not Q4 is not over until Q4 is over, right? Like we cannot make proclamations as to what awaits us for
+[16:32] the rest of Q4 until we actually through Q4. We just simply don't know. So perhaps we should all be a little less deterministic about things. This is a
+[16:41] difficult market, right? It is a difficult market. And as I've said before, you know, one of the charts to keep in mind is the silver chart from
+[16:49] its rally back in the 2000s where in 2011 it had a nice it had a nice top in 2011
+[16:59] and then afterwards there was this range that silver was in, right? There was this range
+[17:07] and it had this massive fake out to the upside that probably convinced everyone that the bull market was back and instead we came back down. And that was
+[17:15] why I was saying, you know what, if this is like the February low, this is the summer low and then this is the Q4 low.
+[17:20] Hopefully, this is not what happens, right? Where it just goes back up, sets a lower high, and goes down. But this is this is a a way to sort of think about
+[17:28] the market as to how you can still have like timebased capitulation, right?
+[17:34] where you go down, you go back up, you go down, you go back up, you go down, and it was a higher low, and then you go back up. And this would be kind of the
+[17:42] scarier thing that I I I I hope is not what happens because if we just go back down to 60 and then go back up, um I
+[17:50] just wonder would we have the the juice to get through at that point? Because from a technical perspective, breaking
+[17:57] through like the 50WE and putting in a higher high, there's a lot of people bowled up now. If they get wrecked,
+[18:06] are they going to get are they going to have as much confidence in the next move? I mean, the obvious move for why Bitcoin would go back up again after Q4
+[18:15] would just simply be because the four-year cycle uh the four-year cycle uh theory then comes in and people sort of step in, defend that idea. It goes
+[18:23] back up and then hopefully at that point we can we can go higher. to me. I mean,
+[18:29] either either you get a a um a drop back down to at least the bottom of the range
+[18:37] or this is or Bitcoin closes right back above it and we head higher. I don't think there's a lot of in between. I think that if this is a fake out, it's
+[18:46] going to wreck a lot of people on the way back down. So, that's why I'm saying like look like be a student of the market and and and just accept it,
+[18:55] right? If it accepts below here, then Q4 2026 is going to be what it always was.
+[19:01] It's just that the market had a way of convincing everyone that it wasn't. So, just something to consider. Um,
+[19:09] uh, that'll wrap it up for me. I'm going to be heading out of town here. So, uh, don't expect a lot of updates from me this weekend. I don't know what
+[19:16] Bitcoin's going to do. Normally, when you start to see these breakdowns, the bulls will step in at some point and try and defend it. But as it stands right now, like this doesn't look great.
+[19:26] It doesn't it just looks like it this looks like a way to just simply trap breakout traders just like it was a way
+[19:34] to trap breakout traders to the downside, you know? And this is why the DCA strategy is usually better because it you don't have to constantly worry
+[19:42] about what this is doing. And sometimes I just wonder I'm like, am I just sitting here talking about the price of Bitcoin for years and years and years and years and it just hasn't done a
+[19:51] thing, right? I mean, and you value it against the S&P or against gold, it hasn't anything in five years.
+[19:58] So, be open-minded because this here could still open us up to the Q4 weakness that
+[20:07] we've talked about previously. If you guys like the content, make sure you subscribe, give the video a thumbs up.
+[20:11] I'll try to be a little bit more active on the on the premium side this weekend as much as I can be, although it is going to be difficult because I'm not going to be here. But, make sure you guys check that out. Links in the
+[20:19] description below. and also get your ticket to the ITC conference. A lot of great discussions to have at the conference. We can talk more about this.
+[20:25] Thank you guys for tuning in. I'll see you next time. Bye.

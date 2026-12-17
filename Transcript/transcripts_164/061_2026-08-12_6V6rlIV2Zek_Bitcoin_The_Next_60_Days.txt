@@ -1,0 +1,176 @@
+# #61 | Bitcoin: The Next 60 Days
+Date: 2026-08-12
+Duration: 21:29
+URL: https://www.youtube.com/watch?v=6V6rlIV2Zek
+Transcript Source: show_transcript
+Segments: 163 | Words: 3599
+Crypto/TA/On-Chain Indicators (8): Bull Market Support / Bear Market Resistance Bands; Terminal Price / Balanced Price; MVRV / MVRV Z-Score; Puell Multiple & Thermocap Ratios; Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; ITC Risk Metric / Risk Levels (0–1 Scale); Social Risk / Social Interest; Cycle ROI / YTD ROI / Presidential & Seasonal Return Curves
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (1): DCA / Accumulation Strategy
+Cycle/Playbook Frameworks (2): Time-Based vs. Price-Based Capitulation & Bottom Timing; 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin the next 60 days. If you guys like the content, make sure you subscribe to the
+[0:11] channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com
+[0:19] where you can more closely follow along with the charts that we're going to be discussing in this video. As a reminder, make sure you guys get your ticket for
+[0:27] the ITC conference that's taking place in late November. Get your ticket before September 1st as prices will go up then.
+[0:35] Bitcoin is currently trading at around $63,000.
+[0:39] And in this video, I want to talk about why I think the next 60 days are fairly important for determining how this bare
+[0:47] market plays out and and what what eventually happens to hopefully push us into the next phase of the market cycle.
+[0:56] Now the next 60 days are important because on average from about mid August
+[1:04] to about midocctober can be a fairly weak time in markets. If you look at
+[1:11] monthly returns for Bitcoin in midterm years, you'll see that in 2022, Bitcoin
+[1:17] was red in May and June, green in July, and then red in August and September. In
+[1:23] 2018, it was red in May and June, green in July, and then again red in August and September. 2014 was a little
+[1:32] different. It was green in May, but then red June, July, August, and September.
+[1:37] And so far in 2026, again, red in May and June, green in July. And the argument probably is like, well, maybe
+[1:43] August is red and so is September. Now, there's no guarantee. I would say seasonality works maybe about 70% of the
+[1:51] time. If you look at all years on average, Bitcoin is red in August and September and all the other months on
+[1:58] average are in fact green. If you change the calculation to just say take it from 2018, then on average there are a couple of other red months like June can often
+[2:07] be read uh November has been red on average since 2018, but that's of course mainly because you had this massive drop
+[2:14] in November of 2018. If you were to change this to say 2019, you can see that it just sticks with June, August,
+[2:21] and September. So about mid August to mid-occtober can be a weaker time in the market. And you might say, well, right now, Bitcoin is actually up this month.
+[2:31] But so what, right? Like it it it also was up at the very beginning of 2022 as well, uh, or at the very beginning of August 2022. You can see that Bitcoin
+[2:40] went up in the first week or two of August 2022 and then it gave those gains back as we went into midepptember and
+[2:48] really it stayed weak even into mid-occtober. So the argument is that there's this window of weakness that has kind of creeped back up on us. We had
+[2:56] our window of strength briefly in July and then the question is is well what's going to happen over the next 60 days when Bitcoin goes through one of its
+[3:05] historically weakest periods in midterm years again on average going back all
+[3:13] years if you go all the way back to 20 2010 and you look at midterm years on average Bitcoin drops about 10 to 11% in
+[3:21] August and it drops about 8% in September. So that's not a small drop, right? I mean 10% down um from the
+[3:31] current prices would you know and if you take another 8% below that but say 10% down will put Bitcoin at at 56K or so 8%
+[3:38] below that you know puts you in the low 50s. So the question is is like is this the future that Bitcoin has? Now,
+[3:45] the next 60 days are crucial, not just because that's when the main window of weakness occurs, but also it lines up
+[3:55] with the ROI from the low of Bitcoin. If you look at the ROI from the low to the high, you can see that the last three
+[4:03] cycles topped out relatively close together. This cycle topped on approximately day 1,50.
+[4:11] Last cycle topped on day 1,059.
+[4:14] The cycle before that topped on day about 1,068.
+[4:18] So in fact two cycles ago to last cycle it it was 9 days less and then this past cycle to or
+[4:27] the two cycles ago to the last cycle it was another nine days less. So it's like where the market participants are front running it by about a week and a half,
+[4:35] right? Because they don't want to they learned their mistakes in the last cycle and they don't want to learn it again.
+[4:40] So you can see that Bitcoin topped out when it always topped out. Now if you extend this to the low, what you'll see is that two cycles ago we bottomed out on day 1432.
+[4:53] Last cycle we bottomed on day 1436. So it took four more days. We're currently on day 1360.
+[5:01] So, in 60 days, we're going to be on day 1420,
+[5:08] which is within a week or two of when prior market cycle lows occurred. And
+[5:15] remember this timing just coincidentally or maybe not coincidentally happens to align
+[5:24] with historically one of the weakest times for Bitcoin which is August and September. Now here's the thing. Here's the thing from a structural perspective.
+[5:37] We have made the comparison between this cycle and 2018 a lot. Right? Right. And and there's a lot of reasons to compare
+[5:45] it. You could say that structurally it's the same thing, right? The only difference is that we topped on Euphoria back in 2017 and we topped on apathy
+[5:54] now. But look at this. I mean, you have a low in February at 6,000, a higher low in late March, early April, and then a lower low in the summer. It's the same
+[6:02] thing this time, just 10x higher. You set your low in February of 2026. You put your higher low in late March, early April. You sweep the low in the summer.
+[6:10] the difference. We're holding at 60K rather than 6K back in 2018. Same presidents in office. We're just 10x
+[6:18] higher. Okay, that's the only only real difference. And then also, of course, the other difference I suppose is that
+[6:26] uh we topped on euphoria back then, whereas this time there was it was more of an apathetic top. If Bitcoin had had this type of blowoff top in 2025 like it
+[6:35] did in 2017, then you might have had that rotation into higher risk assets into all cocoins. But we didn't have that. And so because the apathetic top
+[6:43] occurred, there was no rotation. But the structure of the bare market looks remarkably similar. And if you look at the year-to- date ROI of Bitcoin in 2026
+[6:52] and overlay it with 2018, you can see that 2026 is kind of like a less volatile version of 2018. And maybe it's
+[7:00] a less volatile version of 2018 because we didn't have as many retail participants panic selling at the top or sorry, panic buying at the top, I should say.
+[7:09] Because remember when you look at social interest of Bitcoin this cycle it's nowhere near what it was at the end of
+[7:18] 2017. You can see that right now social risk is about 0.2 2018 social risk in
+[7:24] October about 0.2 in 2022 social risk in in or sorry in August was uh August of 2020 2018 it was about 0.2 August of
+[7:33] 2022 was about.5. So this bare market from a social interest perspective is more like 2018 than it is 2022.
+[7:45] We just got to this social interest in a very different manner, right? A very different route to get to this area, but
+[7:52] we find ourselves at the same place, right? Like had Bitcoin gone to 200K and we had a rotation into altcoins like we
+[7:59] did in 2017 when we went to 20K, we still might have find ourselves at the exact same price today. is the point I'm trying to make. Now, where it gets
+[8:08] interesting is that you have the weakest time in midterm years on average, August and September, which is where we are in
+[8:15] now. Again, yes, you could say, well, technically we're up so far in August.
+[8:19] So, what in 2022 in the first week or two, we also were up and then we still gave it away. So, the weakest time in midterm years is kind of around that
+[8:28] August September time frame in terms of setting new lows or at least kind of retesting the prior lows. that happens
+[8:34] to correspond to the ROI from the low lining up approximately to mid to late
+[8:42] October. That's why the next 60 days are crucial.
+[8:46] Now, here's the thing, and this is why we can't marry one narrative too much.
+[8:52] And again, if if you want if you don't like this stuff and and you want to join the mental gymnastics club, they meet
+[8:59] every day on Twitter. There's Twitter spaces. They meet every day and they talk about the mental gymnastics. So, go check that out. But
+[9:10] extrapolation is dangerous. If you're an engineer, they'll tell you, right? Interpolation is okay. Interpolation.
+[9:19] Extrapolation, don't get comfortable doing that because if you do, you're probably going to lose your job. But this is not engineering.
+[9:28] This is dubious speculation in the cryptoverse.
+[9:32] If you look at when Bitcoin bottomed three cycles ago, January, not even in the midterm year,
+[9:40] it was January. By the way, on some exchanges back then, we didn't actually bottom until August. I know we don't really talk about that much, but if you
+[9:47] look at this wick in January 2015, it was 166, but in August of 2015, we actually went to 162 on some of these
+[9:56] exchanges. So, it did last a little bit longer back then. But here's the thing. That cycle,
+[10:03] let's just say January. The August low was more of a recession low, not like a four-ear cycle low. Just like in the
+[10:10] last cycle, the four-year cycle low or sorry, two cycles ago, the four-ear cycle low was December, but we also had another low when the pandemic occurred.
+[10:18] And some some things put in new lows, like the stock market put in new lows below the 2018 low. So, you can go lower than your four-ear cycle low, but you
+[10:26] need some type of like global recession to cause it. 2015, we had a recession scare at the end of 2015. In fact, if you were to overlay
+[10:34] the S&P 500 onto the chart, you'll see the S&P was also struggling in late 2015, which kind of accompanied Bitcoin
+[10:42] down to retesting those lows. Okay. So, let's just say January. The next one was December.
+[10:51] The next one was November. So, what you'll see is that this is becoming earlier in time from January to
+[10:59] December, December to November. Maybe the next one is October, right? Does doesn't have to be, but again, October
+[11:07] is a candidate month. And I would say the odds of the low being in October are probably equivalent to the odds of the low being in every other month combined,
+[11:16] right? So maybe it's like 50% likelihood of October, but also 50% likelihood that it could be either, you know, in combined like July, August, September,
+[11:25] November, December, January or something like that, right? So October is a candidate month not only because the ROI from the low would line up towards then
+[11:34] but also because you can see that every cycle the low was occurring about one month sooner in the cycle in the calendar year.
+[11:44] But there's this thing that we have to think about and that's the fact that last cycle was a November top to a November low.
+[11:56] The cycle before that was a December top to a December low. So, it's not like
+[12:03] that crazy to be like, "All right, what about an October top to an October low?" Back when I mentioned this nearly a year
+[12:12] ago, some people didn't believe it, right?
+[12:16] They didn't believe we were in a bare market. But the people that did believe we were in a bare market or going into one were like, "That makes sense, right?
+[12:22] About a year, it just makes sense." But throughout the entire year, because people have this in their mind like,
+[12:28] "Okay, October, October, October." Every single time we get any type of a rally, everyone's like, "Oh, well, you know what about the guys waiting for the
+[12:36] October low?" First of all, you I don't think it makes sense to wait and try to time the market. I think DCA in the second half of the midterm year is just simply the way to go. It's a lot less
+[12:44] stressful. You don't have to worry about timing the exact bottom. But that's the narrative that gets put out there is that like every time there's a rally,
+[12:52] whether it was from 80K back to 98K or the rally from 60K back up to 83 or the
+[12:59] rally from, you know, 57 or 58 back up to the to the mid to upper 60s every single time. The general narrative that
+[13:06] you'll see is that, oh, you know, poor guys waiting for the October low. That's why it's hard to like want to put out too many predictions because people just ridicule the prediction the entire year.
+[13:17] Even if it ends up coming true or not, it doesn't really matter. It's easy to ridicule it for the permabil cheerleaders, right? You just you ridicule anyone that's not blindly
+[13:24] bullish. So, you can see that last bare market 54 weeks, bare market before that 52 weeks.
+[13:34] the 2019 bare market, which again there's reasons to look at, 37 weeks, but we had price-based capitulation due
+[13:42] to the pandemic, which arguably sped it up. The bare market before that one though
+[13:49] was a little longer, 59 weeks. So you can see that like it makes sense in my
+[13:58] mind to just look at about this year-long bare market and say look there's a reasonable chance it lasts
+[14:04] about a year. 54 weeks from the top would put you in the week of October 19th. 52 weeks would put you in the week
+[14:13] of October 5th. So it depends on you know is it more like 2022? Is it more like 2018?
+[14:21] But there's one consideration to make here that we haven't really fully made.
+[14:25] When you look at the year-to- date ROI, you can see that Bitcoin's lows have been align aligning generally. Well,
+[14:32] but if that's the case, then it means the drop doesn't occur until November, right? Like what if what if Bitcoin just
+[14:39] goes sideways for the next three months like it did in 2018? Like in 2018, Bitcoin rallied up to the bare market resistance band in July.
+[14:51] It came back down in mid August and then rallied again and then came back down and then just didn't do anything for two months.
+[15:01] So the next 60 days are instrumental because if Bitcoin were to take out the
+[15:08] low from June July, if it were to take out that low into that window of weakness, then the ROI from the low
+[15:16] chart would line up with the monthly returns chart and it would just all kind of line up.
+[15:23] Even the chart that when you look at presidential returns as measured from inauguration day would also
+[15:32] coincidentally line up. Maybe not coincidentally I mean it's all you know more or less the same thing. But when you look at returns presidential return
+[15:39] paths for Bitcoin and we load that on there and you look at Trump's uh second term compared to
+[15:48] Biden. Look where we are. same price relative to the to the inauguration day price. This is exactly where we were
+[15:56] back in 2022 as measured from inauguration day and then you can see that it took a
+[16:05] couple more months and then we got the breakdown and then we were back in business. So the next 60 days are
+[16:10] instrumental. But what if it does like what if volatility dies out
+[16:19] and we don't go up, we also don't go down like if it's if it's like 2018. In that case, the market just didn't do
+[16:28] anything in August, September, and October. And then just when people thought the coast was clear,
+[16:35] the floor fell out. So I have to have that on my radar as well.
+[16:42] because I know that if if it doesn't happen before the end of October, that doesn't necessarily mean we're in the all clear because we've already seen one
+[16:51] bare market in a midterm year that actually lasted 59 weeks. And if you were to take this bare market and say, well, what happens if it lasts 59 weeks?
+[17:02] That would actually put you in like late November, right? right? It would put you the week of November 23rd.
+[17:12] So, when I was thinking about that, I was and when I was trying to figure out like when would it make sense to do this Bitcoin conference um or doing this
+[17:19] conference? We're going to talk about Bitcoin. We're also talk about other things like, you know, commodities and stocks, but when would it make sense to do it? Obviously, Bitcoin will be a major theme. I was like, I really want
+[17:28] the low to either be in or be very close to being in. And you can see that 59 weeks from the top is the week of November 23rd.
+[17:40] Guess when the conference is November 21st.
+[17:47] So this is the mindset, right? Don't marry a specific date. The low could absolutely be October.
+[17:56] If August and September end up being weak and we go below 60K,
+[18:03] if we don't and we kind of hold 60K begrudgingly, then yeah, maybe maybe you have to be a little bit more open-minded as to when
+[18:11] it would occur. But I still think that October has to be a candidate month. The other thing that makes me think we're a
+[18:18] little bit ahead of 2018 in terms of volatility dying off is that in July, we actually rallied all the way back up to the bare market resistance band.
+[18:26] But this time we couldn't even be bothered to get there. Maybe we get there, but couldn't even be bothered to do it in July. Right? In 2018, Bitcoin
+[18:34] rallied up significantly in July. You know, I mean, from the from the June July low, about 50% rally from this low,
+[18:44] 16%. Not even 20%. So, if there's just not as many people, you
+[18:51] know, it it it might not take as long for this to play out.
+[18:57] But those are my thoughts. I would say the odds the the low for Bitcoin based on the four-year cycle low, the odds are
+[19:06] that it occurs between like late September and and and like mid December.
+[19:12] That's that's probably when like I would say there's a good chance it occurs in that window. Doesn't mean it can't be
+[19:19] January. Doesn't mean it can't be August or July, but that's when I would consider that main window to be. And
+[19:25] then the question is when exactly. And I think the next 60 days will help us
+[19:32] determine is it more likely to be, you know, October? Could it go into November? It's
+[19:39] going to depend on on how it evolves from here. Do the onchain indicators get reset, right? Does the MVRVZ score reset
+[19:49] below zero? Because it it tends to do that in midterm years. Does that reset?
+[19:53] Does the onchain risk that we have that incorporates not only the MBRVZ score, but also the PEL multiple, the MBRV
+[20:01] score, the transaction fees, terminal price, minor cap to thermocap ratio, market cap to thermal cap ratio. Does that reset below 0.1 like it normally
+[20:09] does near the end of midterm years? And so because August and September on average are weak for Bitcoin, the next 60 days are really important.
+[20:22] If price goes sideways at 60K like it did in 2018, then you could kick the can to November. It's not impossible for
+[20:31] this to go on longer. But I would say until that happens, I'm going to stick with approximately a one-year bare
+[20:40] market. October to October makes the most amount of sense to me. If the market gives us to reason to pivot, I'll
+[20:47] pivot. But I'm not as interested in joining the mental gymnastics club in the meantime. But I absolutely will
+[20:56] pivot if I have the reason to do so. So those are my views. That's what I think is why that's why I think it's the next 60 days are very important to Bitcoin.
+[21:05] If you guys like the content, subscribe, give the video a thumbs up. Again, check out the sale on into the cryptoverse premium if you want to follow along a little bit closer to this cycle uh cycle
+[21:15] behavior for Bitcoin as well as many other markets. And then also make sure you guys get your ticket. We'd love to see you guys uh down in Miami November
+[21:22] 20th through the 22nd at the ITC conference. Tickets are going out September 1st. Thank you guys for tuning in and I'll see you next time. Bye. Bye.

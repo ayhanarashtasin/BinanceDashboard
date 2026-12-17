@@ -1,0 +1,76 @@
+# #79 | Bitcoin Returns Under Various US Presidents
+Date: 2026-06-27
+Duration: 8:14
+URL: https://www.youtube.com/watch?v=OYcGIifaO4Q
+Transcript Source: show_transcript
+Segments: 63 | Words: 1269
+Crypto/TA/On-Chain Indicators (1): Cycle ROI / YTD ROI / Presidential & Seasonal Return Curves
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (1): ITC Presidential / Returns Comparison Tool
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and we're going to be discussing the path that Bitcoin has taken under
+[0:13] various presidents. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on Into the
+[0:20] Cryptoverse Premium at into the cryptoverse.com.
+[0:24] Also, don't forget to check out the upcoming ITC conference that will be held in Miami um from November 20th
+[0:34] through the 22nd. So, make sure you guys check that out. Link is in the description below. Now, we don't really talk about politics
+[0:41] here. Uh but I thought it might be interesting to look at the path that Bitcoin has taken under different
+[0:50] presidents. Now, it hasn't existed all that long, so we don't have a ton of different presidents to look at. But what's really interesting is that the
+[0:58] last two paths are very different than the first two. So, if you look at what
+[1:05] Bitcoin did under Obama in 2013 and under Trump in 2017, you can see that
+[1:14] the paths were relatively similar. Now, Bitcoin did underperform under Trump's
+[1:22] first term than Obama. However, with an increasing market cap, we know you would expect diminishing returns, right?
+[1:30] That's probably not as much of a presidential effect as as it is just, hey, as the asset gets bigger, you're not going to see as large of returns.
+[1:39] What's interesting though is that Obama's first or Obama's second term and Trump's first term, Bitcoin did really,
+[1:49] really well. But then under Biden and Trump's second term, it's like the opposite.
+[1:59] Now, what do you think about what did what changed in this term and the last one compared to the two that came before
+[2:07] it? Well, I think that the macro shifted some. Inflation wasn't as big of a concern, you know, back then. The
+[2:16] unemployment rate wasn't as big of a concern back then. We did have the pandemic, but that was not really a a durable increase in the unemployment rate.
+[2:26] So, I think that changed. But what's really fascinating is despite the different path that Bitcoin took in
+[2:35] Obama's second term versus Trump's first term, the end result was essentially the same.
+[2:43] You can see that they basically ended up with about the same return um because Bitcoin did get that surge near the end
+[2:51] of Trump's first term. Now, if you look at Biden's term and Trump's second term, you can see they look kind of similar.
+[3:03] Bitcoin didn't really do as well. Like, compare these two to either Obama's term
+[3:10] or Trump's first term. You can see that these last two have left a lot to be
+[3:16] desired. And what's interesting is that right now under Trump, this is exactly for the most part, this is where we were
+[3:25] at this point under Biden as well. After this many days, after 524 days
+[3:32] under Biden, um, Bitcoin's return was negative 43.8%.
+[3:39] Um, yeah, negative 40 40 43.8%.
+[3:46] under Trump after 524 days negative 41.1%.
+[3:52] So despite all the political differences, despite, you know, everything that's different, the return
+[4:00] for Bitcoin at this point in Trump's presidency is actually nearly the same
+[4:07] as it was under Biden's presidency. And what ended up happening is that Bitcoin
+[4:14] kind of stalled out for the summer. had a little bit of a counter trend rally in like late July, early August and then it sold off and then it had one final drop.
+[4:22] We formed the low and then we went into the next bull market.
+[4:26] So, I thought this was interesting because it really goes to show like just how remarkably similar cycles can be.
+[4:37] to expand on that. If you were to change this from Bitcoin to the dollar, you'll see something really interesting.
+[4:46] So, recently the dollar's been going up.
+[4:48] I've been calling for it to go up for all year. You see the dollar how it's been moving up under Donald Trump's second term. Look at what it was doing at this point under Trump's first term.
+[4:59] The same thing, right? When Donald Trump took president with became president back in uh his first term, the dollar
+[5:07] sold off immediately, formed a base and then went up begrudgingly for a while.
+[5:13] And that's exactly what we did this time too, right?
+[5:18] It's the same thing. Trump became president in 2017.
+[5:22] The dollar sold off for a year. We went sideways and then it started to go up.
+[5:27] It's remarkable how similar it is. In fact, if you look at the dollar, the Dixie, when you look at at where it topped,
+[5:36] like the month that it topped, it topped in January 2017. And over here it was January 2025 and then it bottomed out in
+[5:45] the early part like January, February 2018, and then you found a low here in what, February 2026. And what happened
+[5:53] is the dollar went back up, right? and then it kind of begrudgingly went higher for a while. So, you'll
+[6:01] probably see something similar. And my guess is that the dollar will likely head kind of back up to that 105 106 area. And that might continue to be a
+[6:09] macro headwind for for crypto, you know, in in sort of later in the year. But it is interesting and we'll do more videos
+[6:17] on this looking at different assets as well. If you guys want access to this tool where you can kind of go in and look at different assets and and how
+[6:25] they played out under different presidencies, you can do that again at into the cryptoverse.com. Make sure you guys check that out. But we'll wrap it up there. I mean, I I think that covered
+[6:33] what I wanted to cover. It it just shows you how for Bitcoin, you know, it's easy to let politics
+[6:42] um warp your view of certain assets. But what's fascinating is is Bitcoin's return under both Biden and Trump has
+[6:51] been really similar. And it was also really similar under Trump's first term and Obama's second term. I think the main thing that changed was just the
+[7:01] macro sort of the macro outlook on stuff and and that's kind of affected some of these sort of higher risk assets because
+[7:09] when inflation is a problem when the unemployment rate is is not as is not trending down then it calls into
+[7:16] question all right you know maybe maybe these riskier assets won't won't do as well for a little while doesn't mean they're not going to ever do well again it just means that you could probably
+[7:25] find a reason to sort of justify um why they haven't done as well. So just keep that in mind. You know, Bitcoin doesn't have to be a political
+[7:33] thing. I mean, I know it kind of sometimes kind of becomes one, but I would argue that that Bitcoin could be
+[7:41] for people who hold various political views. Um so we'll see if we'll see if
+[7:48] this continues to play out and and if it sort of mirrors what we saw in the last cycle. And if it does, then you would expect Bitcoin to bottom out later in the year. and then begin the next bull
+[7:57] market into 2027. If you guys like the content, make sure you subscribe, give the video a thumbs up, and also check out the first ITC conference again,
+[8:06] November 20th through the 22nd. You can find it at bjaminckowan.comconference. I'll see you guys next time. Bye.

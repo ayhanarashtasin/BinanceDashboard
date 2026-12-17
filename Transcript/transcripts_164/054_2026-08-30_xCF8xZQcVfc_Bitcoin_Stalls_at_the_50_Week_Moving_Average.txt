@@ -1,0 +1,119 @@
+# #54 | Bitcoin Stalls at the 50 Week Moving Average
+Date: 2026-08-30
+Duration: 13:38
+URL: https://www.youtube.com/watch?v=xCF8xZQcVfc
+Transcript Source: show_transcript
+Segments: 106 | Words: 2440
+Crypto/TA/On-Chain Indicators (1): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA)
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (1): Risk Management / Profit-Taking / Hedging / Portfolio Allocation
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone, and thanks for dropping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and how it has at least temporarily stalled out at the 50week moving
+[0:12] average. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on ITC Premium at into the cryptoverse.com.
+[0:22] As a reminder, you only have one more day to get a ticket to the ITC conference before the ticket prices go up. So, they're going to go up on
+[0:31] September 1st. So, if you are already planning on coming, make sure you guys go ahead and get your ticket. The main conference day will be November 21st,
+[0:38] but we'll have some stuff uh the night before as well. And there'll also be a party the night of the conference. So, make sure you guys check that out. Links
+[0:46] in the description below. Uh or you can just go to bjaminc.com and then go over to the conference tab.
+[0:52] It'll take place in Miami. All right, let's go ahead and jump in. So, Bitcoin rallied back up to the 50we moving average. And and this is kind of the
+[1:00] area where I've said before is oftent times the line in the sand for Bitcoin in terms of where the bears would put
+[1:09] their final stand if the bare market is to go on. And what I mean by that is
+[1:16] when you look through the context of history, every time that Bitcoin has dropped below the 50we moving average,
+[1:23] like in 2014, 2018, uh late 2021, and of course late 2025, every time that that's
+[1:31] happened, that marked the end of the bull market.
+[1:36] And then when Bitcoin has gotten above the 50we moving average
+[1:41] in 2015, in 2019, and in 2023, that has
+[1:48] always marked the beginning of the bull market and the nail in the coffin to the
+[1:55] bare market. Now, the difficult thing is the assessment that some people for sure know what's going to happen here.
+[2:03] [snorts]
+[2:03] And you know, a lot of people are are looking at at the what happened over here in 2023. And and listen, I'm not unsympathetic to the view. I mean, if
+[2:10] Bitcoin gets above the 50 moving average, happy to drop the bear goggles.
+[2:16] Happy to drop it and and let's get the bull market started. But there's this
+[2:23] reality as well, right? If you look at 2023, you can certainly say, look, we we rallied through the 200 day moving average like 2023.
+[2:31] Therefore, is it not the same thing?
+[2:36] Maybe it is. But there are times throughout history in in Bitcoin's bare markets where we rallied above the 200
+[2:44] day moving average. And I actually pointed this out earlier this year. I I was on a Twitter space with people and they were like, "Oh, well, if we get above the 200 day moving average,
+[2:51] Bitcoin has never been in a bare market above it." I'm like, "Well, that conveniently ignores 2014, which kind is kind of weak because we only barely got
+[2:58] above it. But in 2015, we had a massive breakout above the 200 day moving average and then we still came back down. But what you'll notice in 2015 is
+[3:07] when Bitcoin blasted through the 200 day moving average where it got rejected at
+[3:14] was the 50WE, right? And so that is why I say that this is the line in the sand because there there also are times in
+[3:23] Bitcoin's bare markets like in 2018 and in 2022 where we rally up to the 50we moving average and get rejected. So, you
+[3:32] know, I know that 2015 maybe isn't the best comparison. That's a preh having year. Doesn't really feel like 2015 is
+[3:39] the best comparison, but I think the 2018 comparison has some legs to it. And
+[3:45] and the the reason I say that is is just simply because of the you know this how how similar these moves have played out
+[3:54] like the low in February in both cases the slightly lower low in the summer. And again what's interesting
+[4:03] about the lower low is that Bitcoin's lower low in the summer of 2018 was at 5700 and then the lower low in the
+[4:11] summer of 2026 was at 57,000. And and so then what happened in both of those cases after Bitcoin swept the February
+[4:21] low, we got one more counter trend rally. Now earlier this year when we put in the summer low, I said, "Look, we're likely going to have a back in what?
+[4:30] Early this year, I said we'll likely have a low in February. We'll likely have a low in the summer." And you can still get counter trend rallies on either side of those. like you know the
+[4:37] the summer low can lead to a counter trend rally but it doesn't necessarily have to end the bare market. Now a lot
+[4:45] of people get upset with this but I'm just showing you guys what has happened before and this is getting a little bit into the
+[4:53] weeds admittedly but fasten your seat belt because we're going to look at the
+[4:59] 4hour chart. I know you probably wonder what fresh hell is this? But there's something that that's kind of
+[5:08] interesting that caught my eye and I don't know why, you know, this stood out to me. But what's interesting in 2018 when Bitcoin had that rally to the
+[5:16] 50week moving average if you look at you you see where the breakout started like the the the big move up the 4hour candle
+[5:25] where Bitcoin just started bolting higher from that breakout from the breakout it took uh 51 4hour candles to
+[5:34] reach the 50week moving average and then that's where Bitcoin got rejected right so 51 4hour candles from
+[5:44] from the breakout, right? So, from when Bitcoin started the move because you can see it was just kind of consolidating and then a big move up 51 4hour candles.
+[5:56] So, I was looking at that and I was like, "All right, well, I wonder what it was this time around, you know, and again, like I I this is this is one of those things where yeah, maybe you're
+[6:04] maybe I'm looking for something, right?" Okay, like you know, so maybe it's not like the fairest comparison, but you see the breakout candle right here. You I
+[6:13] mean, it's pretty clear, right? I mean, you can see like it was consolidation just like 2018 and you move up and then you get the breakout candle from the
+[6:20] breakout candle to the 50week moving average where we put in the local high was also exactly 51 4hour candles. So I
+[6:30] I think like the difficult thing for me is that there's a lot of people out there saying that like this has never happened before. Like we've never had a
+[6:38] rally like this in in a bare market. But there is some validity to the idea that
+[6:44] Bitcoin rallied to the 50we moving average in 2018 just like it did in 2026. The main difference is when the rally occurred.
+[6:56] So in 2018 the rally topped in late July. This time it was it you know we
+[7:03] find ourselves at the at the 50we moving average in late August but we have had rallies into August 2022. Bitcoin had a
+[7:12] nice rally off the summer low into August. In fact, if you were to look at a price range from the from the summer
+[7:19] low in 2018 to where it topped at, it was a little over a 40% move in 2022.
+[7:26] From the summer low to that local top, it was a little over a 40% move. And then from the 2026 low to that move that
+[7:35] we just got was just over 40%. So, like I I would have to push back a little bit on the idea that this hasn't happened before because it clearly has, right?
+[7:47] Like Bitcoin has clearly found summer lows, rallied 40%, and then still gone
+[7:55] on to go a little bit lower later on in Q4. Now, that does not mean you can't go buy Bitcoin. Like I've been saying since
+[8:02] July 1st I it's a hard game to figure out where the low is going to be. But if if you know everyone on Twitter is going
+[8:11] to come after me and and say well you know if you're still speculating about a future low you're completely left in the
+[8:18] dust. Guys like I'm not saying you can't buy. Like there's no I and by the way if you think the low is in refusing to buy
+[8:26] after just a a small move up after a market cycle low, right? Right? I mean, like it would have been like saying you're not going to buy Bitcoin in early
+[8:33] 2019 because it was at 5,000 and not 3,000 or like you're not going to buy it in 2023 because it was at, you know, uh, off the low. It was at like 23,000
+[8:41] instead of 15,000. In the time, at the time it felt hard to buy, but you look back a few years later and it's like, you know what, still buying in those
+[8:50] areas at the 50we moving average was better than not buying. Okay. So once
+[8:56] you had a weekly move above the 50week moving average, you can see that that is what kind of put the nail in the coffin
+[9:04] of the bare market. Now some people have said, well, we got rejected by the 50we.
+[9:09] And there is some validity to the idea that we've at least stalled out at it.
+[9:12] But stalling out at the 50week moving average in itself is not evidence that we are going to be rejected by it. even on attempts where Bitcoin gets through
+[9:20] the 50week moving average, it still will often stall out at it for a few weeks.
+[9:26] Okay? So, don't use Bitcoin stalling out at the 50week moving average as necessarily evidence that it can't break through.
+[9:36] But listen, I'm just here to say if if you're going to if you're going to look at these moves that we've had in 2026
+[9:43] and say that it's never happened before, that's not true, right? like every summer from every summer low that we've had right for the last couple of cycles,
+[9:52] Bitcoin has rallied 40% off the summer low and then still went lower a little bit later on. You know, one of the
+[10:00] things that I've talked about before as well is the idea of an October low. And it doesn't have to be October, right? I mean, if if the low is not in, it could
+[10:08] occur in September, could be November, December, January, who knows, right?
+[10:11] When it'll be. But there's also, you know, one thing to I just want to like kind of put it out there is that in the
+[10:18] last three market cycles, the actual drop to the market cycle bottom did not occur until after the midterm election.
+[10:27] So again, the midterms are in early November. And what you'll notice is that Bitcoin has always dropped to its market cycle low after the midterm election.
+[10:38] So, I don't know if that's what's going to happen again. Like, maybe everyone's going to sit around through October and be like, "All right, the coast is clear
+[10:47] and then, you know, and and then it happens." I would still be slightly in favor if the low is not in of of maybe October
+[10:56] and then the people that are waiting for November, December, you know, maybe they shouldn't wait. But I just want to show you guys how there's all these similarities through the cycles, right?
+[11:04] the the counter trend rally like off a summer low that then stalls out and then goes lower a little bit later. Again,
+[11:12] guys, if we get weekly closes, you know, above the 50we like we did in 2019 and
+[11:19] 2023 and 2015, I'm happy to drop the bias. But it's also sort of worth
+[11:27] acknowledging that every break above the 50we moving average after the bare market never occurred in the midterm year, right? It always occurred in the
+[11:36] pre-h having year. Now, it did occur earlier in the pre-h having year. Uh the one back over here in 2015 was in October and then this one was in April and then this one was in March, right?
+[11:48] but is going from March of the preh havinging year to August of the midterm year. Like that seems like a a kind of a
+[11:55] big jump. I'm not saying it's impossible, but again, there's like there's a reason to have some skepticism, I would say. Right. There
+[12:04] there's a reason to have some skepticism. Again, in my opinion, historically, the correct strategy, which is the strategy I've employed in
+[12:11] both 2018 and 2022, was to start buying after the summer low, and whatever comes your way, you deal with it. You don't take out your emotions on anyone else.
+[12:22] You deal with it. I started buying in the summer of 2018, and I got wrecked at the end of the year. I started buying in the summer of 2022 and I got wrecked.
+[12:31] And I thought I thought we were going to go lower back then. In fact, my biggest regret was not buying more.
+[12:37] So, we can't know until the end of the year.
+[12:41] Again, it's more of an academic exercise, but it just goes to show you that saying that this type of stuff hasn't happened before is objectively
+[12:50] not true, right? Like, it it has happened before. That doesn't mean that the way that I'm viewing the market is necessarily the correct one. But to
+[12:59] dismiss it as not having happened is in de in direct contradiction to what has
+[13:06] happened after the summer low in the last two bare markets. 40% rallies that then stalled out in July and August
+[13:15] and then we led into the market cycle bottom. So we'll see if it plays out one week at a time. If you guys like the
+[13:23] content, subscribe, give the video a thumbs up, and again, if you do want to come to the ITC conference, uh, make sure you get your ticket. September 1st is when prices are going to go up, so
+[13:31] you have at least one more day to get those tickets before prices increase.
+[13:34] Hope to see you guys there. Thank you guys for tuning in. Subscribe and I'll see you next time. Bye.

@@ -1,0 +1,151 @@
+# #23 | Bitcoin: Dubious Speculation
+Date: 2026-11-16
+Duration: 17:36
+URL: https://www.youtube.com/watch?v=HcruM-mYz5E
+Transcript Source: show_transcript
+Segments: 138 | Words: 3279
+Crypto/TA/On-Chain Indicators (1): Realized Price / Cost Basis
+Macro/Liquidity Indicators (1): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:01] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin dubious speculation. If you guys like the content, make sure you subscribe to
+[0:12] the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:20] This is the week of the inaugural ITC conference and I couldn't think of a better week to do it, you Oh, I mean I
+[0:28] when I first scheduled the uh the conference, I picked late November cuz normally November of midterm years is
+[0:35] kind of an interesting time in markets because it's often around the time of the four-year cycle low. Sometimes it
+[0:42] tends to come before November, sometimes it tends to come after November. But, you know, I thought it would be a pretty interesting time. And I I think that
+[0:51] it's going to be a good conference. Um, and I know some of you guys I know a lot of you can't make it, right? cuz not everyone can go to Miami. But uh for
+[0:59] those that that can't attend, I hope you are able to uh get something out of it and that you can go in with an open mind, hear different opinions, right?
+[1:08] Like not just mine, hear different opinions and then leave feeling like, you know, you have a better idea of like where, you know, what are the different
+[1:15] views on the market and then like why are they that way? So I really looking forward to it. So I I wanted to do a little bit of speculation here on
+[1:23] Bitcoin. We're currently trading at around 65,000.
+[1:27] And you know, one of the things we've talked about before is that when you have a fake out above a high, you're then likely going to go back down to the
+[1:36] lows, right? So, when you have a fake out move above a prior high, and it confirms below, which we said happened
+[1:43] back at $83,000, you then tend to go back down to the lows fairly quickly. And you can see that Bitcoin has dropped. I mean, it
+[1:51] dropped. It's down over 12% this week alone. Now, now it gets tricky, right? I mean, it it does get tricky.
+[2:01] And I I joined, you know, I joined a few Twitter spaces to hear what everyone had to say because sometimes, you know,
+[2:08] sometimes I will have my own thoughts about what's happening and um I'll get tunnel vision, you know, and I'll I'll
+[2:16] only look at that sort of stuff. But I I do I I've listened to a lot of people. I I have found it somewhat interesting cuz
+[2:23] there were people a year ago that were really bullish and now they're really bearish. And to me that's a sign that
+[2:33] we're getting I think we're getting close to the end of the bare market in time in in terms of price. It's really hard to say because I mean look what
+[2:41] Bitcoin did this week, right? It dropped 12 to 13%. Well really from the weekly open Bitcoin dropped se almost 17%.
+[2:49] Right? So, if Bitcoin were to drop another 17%, right? I mean, that puts you down near the realized price down at
+[2:56] like $54,000. So, like I I don't want to say that we're necessarily close to the low in price, but I I I think we're getting fairly close in time. And the
+[3:05] reason I say that is just because I've noticed a lot of people who were essentially bullish for the entire year are now bearish. And that's something
+[3:14] that you start to see at the end of bare markets, right? like they they sort of miss out on the first leg to the bare market, right? And then they miss out on
+[3:22] the second one and then they finally get the memo near the end and and it's just something to remind yourself of. So, kind of look around. But I want to talk
+[3:30] about a few ideas that I've heard other people talk about and, you know, just sort of mention them just so they're on your radar. One of which u there are a
+[3:38] lot of people talking about you know a higher low here and you know I you will never hear me talk about this stuff but
+[3:46] there are people that are calling this like an inverse head and shoulders. I am of the opinion and you've probably even almost never heard me utter those words.
+[3:53] I'm of the opinion that Head and Shoulders should stick with shampoos and not the markets because I've just seen that
+[4:01] stuff fail so many times, right? like it fails more often than not and when it does occasionally work people will use
+[4:08] it as evidence but it's not right like I mean these these patterns momentum
+[4:16] works quite well but patterns like that just simply don't they don't tend to work that often so I wouldn't put a lot
+[4:23] of faith necessarily into that view but what I would say is this Bitcoin right now there's a big argument
+[4:31] as to whether we are printing a higher higher low or whether we will go down to
+[4:37] a lower low. And I obviously put out my thoughts and back in in in the summer I
+[4:45] I said that we were likely printing a low, but that I did not think it was the low.
+[4:52] The extent of this rally took me off guard. Like I would have I I would have thought that rallying back up to maybe
+[4:58] like 75 80k could have made sense, but going all the way to 87 wasn't really on my bingo card. But when I think about
+[5:07] it, and and this is what I I feel like could make me a better investor next time, is that when I look at it through the lens of rate hikes, which I I don't
+[5:15] really think a lot of people have looked at it through that lens. Um you can see that, you know, Bitcoin is actually doing what it did after the first rate hike in the last rate hiking cycle.
+[5:26] And it it doesn't look that different from I mean I guess it does kind of look different from December 2015. But when you average those two and compare it to
+[5:33] 2026, it it actually does show you a pretty compelling view of the market, right? Kind of an initial rally and then a dump and then maybe one more rally and
+[5:42] then a final dump and then perhaps the four-year cycle low was then. And then if you look at what Bitcoin has done after September in midterm years after a
+[5:51] rate hike, you can kind of see that it has normally held up and then it dumps sometime out in like the November to December time frame. And then comparing
+[5:59] Bitcoin to the average, you can see that we're actually generally tracking the average path after prior rate hikes in
+[6:07] September of midterm years. So, what I think is happening now is I I think we're in kind of like a window of
+[6:16] weakness where over the next month or two is when a lower low could occur. If a lower low
+[6:25] does not occur by by say mid January, then I think it's not nearly as likely to occur in the short term. Right?
+[6:34] Doesn't mean it won't ever occur, but it's not as likely to occur in the short term if it doesn't happen over the next two months.
+[6:40] If it does, which would make sense to me, then I I think the levels again that you would
+[6:47] want to look at are things like the realized price. I think the hardest thing that probably the the thing that
+[6:55] I've struggled with the most throughout just being here talking with you guys is, you know, having these charts,
+[7:02] providing evidence for them. Sometimes I'm right, sometimes I'm wrong, but yet getting dunked on by so many different people for just showing a chart and
+[7:10] they're like, "Well, no, you're wrong." Okay, well, why? Why? And I do think the space would be a lot better off if we
+[7:17] had more adults in the in the rooms, in the discussions in terms of people willing to admit they're wrong,
+[7:24] [laughter]
+[7:25] but also like not being so emotionally tied to someone else's opinion, right?
+[7:31] Like someone can have an opinion that differs from yours, but that doesn't mean you have to be mad at them or villainize them or anything like that.
+[7:39] People have access to the same data I do, you know. And all I'm saying is that the realized price is something that Bitcoin has historically gone to. That
+[7:48] doesn't mean that it has to, but it it like I don't feel like I would doing you I don't feel like I'd be doing you guys
+[7:55] a great service if I just sat here and pretended like it's not something that has historically occurred. And if it
+[8:03] does end up happening, then everyone who spent a whole year telling you it wouldn't happen would probably not even admit that they were wrong. they would
+[8:12] just start talking about something else and kind of try to wash it under the rug or brush it under the rug. So, I'm just
+[8:20] putting it on your radar just because I feel like a lot of people won't. Um, and so I would say keep keep that level in mind because it it certainly could come
+[8:28] into play. Now, one of the patterns that I've noticed, and I've pointed this out a few times, is that you you you'll notice that a lot
+[8:37] of the highs in the market since about um you know, really since the second half of the year started were on the
+[8:46] 21st, right? So, if you look at like uh July, that high in July was on the 21st,
+[8:55] right? You can see right here, move this over. So that was the 21st of July and then in October we had a high on the
+[9:03] 21st and then a slightly higher high on the beginning of the month. The next month the high was on the 21st and a
+[9:10] slightly lower high at the beginning of the following month. And then in October the high that we had sort of after this
+[9:18] drop, this local high once again was on the 21st. Right?
+[9:24] So, we're either about to repeat that pattern where we rally up into the 21st
+[9:31] and probably form a lower high before going back down. Kind of like what we did in uh the end of the sort of the end of the last drop. You can see we had a
+[9:40] big drop, we rallied, and then one final drop. So, that's one potential outcome where we sort of rally into the 21st and
+[9:46] then drop. And if that were to happen, that could sort of correspond to, you know, a high around the 21st, a drop,
+[9:56] maybe another bounce into the beginning of December, and then maybe another drop into the FOMC meeting and right after the FOMC meeting potentially for the
+[10:04] final low. But if we don't bounce, because again, and and when you look at where Bitcoin has historically found local lows, it's around the middle of the month, right? Like mid mid August.
+[10:14] Um you know, here's midepptember.
+[10:17] This bounce here or sorry this bounce right here was around midocctober. We're now in mid November.
+[10:26] So what I would watch for is this because I don't have a crystal ball here. I can't tell you. I would say if Bitcoin
+[10:34] does not bounce here then what it means to me is that we are very close to the
+[10:41] final capitulation candle. Right? What I mean by that is when you go back and look at prior fake outs that Bitcoin has
+[10:49] had, right? Like if you look at 2015 where you had a fake out above a prior high and then we gave it back, Bitcoin,
+[10:58] you know, had a massive capitulation where in a single week, Bitcoin dropped about 40%.
+[11:05] And the other time where you sort of had a fake out above a prior weekly close high in uh 2019 2020, you can see that
+[11:13] Bitcoin had a massive capitulation where it dropped about 50%.
+[11:18] In a single week and then if you go back and look at March after we closed above this high and then gave it back, there was a twoe period where Bitcoin dropped
+[11:27] about 34%. And then from the wick high during that two-e period, it was closer to a 36.5% drop, right? And then another
+[11:35] twoe period right from the high where we dropped about 45% in in just two weeks.
+[11:41] So, I know some people don't like the the the pandemic comparison, but the point is is like there's plenty of other comparisons where you can see Bitcoin
+[11:48] drop, you know, 30 40% over just a twoe time period. And we just dropped,
+[11:55] you know, about 12%. But from the local high there, that was already about an 18% drop. And if you take it back from
+[12:02] the week before, right, it was already a 23% drop. So, what I'm saying is if Bitcoin does not bounce and get any type
+[12:10] of relief, then we actually could be very very close to the final capitulation candle. Because what often
+[12:18] happens is that's the way that capitulation candles play out is that the market doesn't bounce when it normally does and it like catches a lot
+[12:26] of people off guard and then that's what often can lead into, you know, uh a capitulation candle on high volume when it just does something opposite of what a lot of people are expecting.
+[12:37] So that would be kind of path one in which case it could be over really soon.
+[12:43] Uh and then the other path which is probably has even more merit to it or at least equal merit is if if we found if
+[12:52] we sort of find any type of relief, I'd be looking for a lower high, you know, within about a week or two followed by
+[13:00] another drop probably into the December FOMC. That would be my guess. And then after that, you know, I it's going to be
+[13:09] hard to remain bearish for for too much longer after that because, you know, especially if you go by the December 2018 analog um back back then, Bitcoin
+[13:19] bottomed I believe shortly after or you know, around the FOMC meeting.
+[13:25] Um in 2018, you can see that Bitcoin's bottom was on like Yeah, it was around mid mid December, right? So, I mean, this would be, you know, kind of like
+[13:34] the case is that, well, and by the way, the reason why the reason why I want people to be aware of this sort of like the middle of the
+[13:41] month, I've just seen some people talk about it is after the drop in 2014, uh, 2018, we had a big drop and then there was a low on the 15th and then we had a
+[13:50] brief rally, but then we just had another large dump and then the final low ended up being mid December. You see that? That was when the final low ended
+[13:59] up being mid December and that was right around the time of the FOMC meeting. And there's actually a couple things to put on your radar for mid December. You have
+[14:06] FOMC I believe on December 9th, but you also have a potential government shutdown on uh you know it could happen on like I think December 12th or
+[14:14] something like that. I think that they need to come to a resolution in funding by December 11th. So that's going to be about mid December or so. So, I think
+[14:23] mid December is is certainly a time sort of keep in the back of your mind. So, um
+[14:29] [laughter]
+[14:31] I this has been a difficult market, you know, and I'm honestly kind of tired at this point. I'm I'm tired of of just
+[14:38] the, you know, people just throwing shade at each other all year long. And and I and I said back a year ago, I was like, by the time this whole thing's over, I feel like everyone's going to
+[14:46] hate each other. And it's kind of sad, but that seems like what's more or less happened. But um I would tell people to, you know, try to keep your head up. Bare
+[14:55] markets are hard. You know, they are they make fools of both bulls and bears.
+[15:00] And um you know, we'll see what happens here. I also think it's interesting, too, that you know, I I know I've been covering it almost daily on my channel
+[15:08] for a few weeks now, but I don't feel like anyone cared about this comparison until now, right? like Bitcoin going into the SpaceX IPO compared to the
+[15:17] OpenAI or the Anthropic IPO and it felt, you know, it really felt like no one really cared about it and now that other
+[15:26] people are starting to notice it now it's like it's all over Twitter, right?
+[15:29] And and and it's being showcased from a bullish perspective. But I think it's one of the frustrating things about being an analyst in the market is that a
+[15:37] lot of people either have a bearish bias or a bullish bias and they're only willing to show charts when it sort of aligns with their bias, right? They're
+[15:45] they'll show it after the fact, but they're they're not willing to show it two weeks ago before the dump occurred.
+[15:54] So, I think it's just something to keep in the back of your mind that it it's always easy to find things to support
+[16:01] your bias if you look hard enough. But if you're open and and you you you try
+[16:08] to look at the data for what it is, we were showing this way back over here before this whole thing played out. I think it's just something to remember.
+[16:18] And it'll also be something to remember whenever we have the open AI IPO which will likely be happening sometime next
+[16:24] year. So I would you know I would I would certainly keep that in mind uh for you know as a as a potential catalyst
+[16:33] for a future drop in Bitcoin would be whenever that happens. Not necessarily to a lower low right but just another reason why you might see a future rotation
+[16:41] as well. Um, so I I think that's, you know, that's sort of my speculation on on Bitcoin
+[16:48] here. And, uh, we'll see what happens, right? I hope I hope I've been able to help people this year. That's been my
+[16:56] goal since I started the channel is just to really help people. And, you know, we've talked a lot about a February low,
+[17:02] a summer low, and a Q4 low. And it it seems like that's exactly what we're going to get. So, I'm proud of what we
+[17:11] accomplished here on this channel this year, and we'll go one step at a time into into 2027. But if you guys like the content,
+[17:20] subscribe, give the video a thumbs up, and also check out the sale on ITC premium at into the cryptoverse.com.
+[17:26] And lastly, I will see you guys at the first investing through the cycles conference. I look forward to seeing you guys there. I'll see you guys next time.
+[17:35] All right.

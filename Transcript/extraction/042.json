@@ -1,0 +1,42 @@
+{
+ "id": 42,
+ "file": "042_2026-10-01_vMz4H9OK_fs_Bitcoin_The_Beauty_of_Mathematics_Part_73.txt",
+ "title": "Bitcoin: The Beauty of Mathematics (Part 73)",
+ "date": "2026-10-01",
+ "duration": "2:54",
+ "url": "https://www.youtube.com/watch?v=vMz4H9OK_fs",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen notes the total crypto market cap (~$2.88T) sits well below its fair-value logarithmic regression, the furthest below fair value since September-October 2010, which he attributes partly to midterm-year psychology. He argues tight monetary policy kept last cycle from going durably overvalued and expects the asset class to eventually reach about $10T, plus or minus a few trillion.",
+ "key_takeaways": [
+  "Total crypto market cap (~$2.88T) is well below fair value; the deviation is the largest since late 2010.",
+  "Monetary policy doesn't cancel bull markets but tempers them; looser policy next cycle could allow a longer period of overvaluation.",
+  "Long-term target for the asset class: about $10T, plus or minus a few trillion."
+ ],
+ "items": [
+  {"name": "Fair Value Log Regression",
+   "type": "indicator",
+   "what_it_is": "A logarithmic regression line fitted to the total crypto market cap's history, representing its long-term 'fair value'.",
+   "how_used_here": "The total crypto market cap (~$2.88T) is still well below the fair value line. He expects the asset class to eventually head to around $10T, plus or minus a few trillion.",
+   "evidence": "[0:28] that fair fair value logarithmic aggression line."},
+  {"name": "Percent Deviation from Fair Value",
+   "type": "indicator",
+   "what_it_is": "The percentage gap between the market cap and its regression fair value, showing over- or undervaluation.",
+   "how_used_here": "The asset class hasn't been this far below fair value since September-October 2010; it cycles from overvaluation to undervaluation, which may explain this year's unusually strong Q3.",
+   "evidence": "[0:59] if you take the percent difference from the market cap and the fair value,"},
+  {"name": "TOTAL / TOTAL2 / TOTAL3 Market Cap",
+   "type": "indicator",
+   "what_it_is": "Total crypto market cap (TOTAL), excluding Bitcoin (TOTAL2), and excluding Bitcoin and Ethereum (TOTAL3).",
+   "how_used_here": "The entire crypto asset class (TOTAL) is valued at about $2.88 trillion, the input to his fair-value regression.",
+   "evidence": "[0:20] the entire asset class is coming in at around 2.88 trillion."},
+  {"name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Pattern in which Bitcoin and crypto are typically weak during US midterm-election years before the next bull phase.",
+   "how_used_here": "He attributes 2026's deep undervaluation to midterm-year psychology; unusually, this midterm year rose more in Q3 than normal, perhaps because it was more undervalued.",
+   "evidence": "[0:42] this midterm year has played out somewhat differently than prior midterm years"},
+  {"name": "Monetary Policy and Valuation Cycles",
+   "type": "framework",
+   "what_it_is": "View that monetary policy sets how overvalued crypto can get in a cycle: tight policy tempers peaks, loose policy allows durable overvaluation.",
+   "how_used_here": "Tight policy all last cycle prevented durable overvaluation; the prior cycle went durably overvalued only after money printing. If policy isn't tight all next cycle, overvaluation could last longer.",
+   "evidence": "[1:36] the reason why last cycle we didn't durably go over valued was because of tighter"}
+ ]
+}

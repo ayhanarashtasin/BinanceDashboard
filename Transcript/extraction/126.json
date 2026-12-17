@@ -1,0 +1,150 @@
+{
+ "id": 126,
+ "file": "126_2026-03-17_rKjce1jCxSM_Bitcoin_An_Unfortunate_Pattern_Update.txt",
+ "title": "Bitcoin: An Unfortunate Pattern [Update]",
+ "date": "2026-03-17",
+ "duration": "30:12",
+ "url": "https://www.youtube.com/watch?v=rKjce1jCxSM",
+ "speaker": "Benjamin Cowen",
+ "summary": "Updating a call from two months earlier (BTC ~$90K), Cowen notes stablecoin dominance (USDT+USDC) went from ~8.5% to ~12.5% as forecast, and argues its current pullback is the first pullback after a breakout from a massive base, which is usually a higher low, implying more downside for crypto (14-15% target). With BTC (~$74K) repeating the midterm-year February low and March rally, he expects a lower high below the bull market support band (~$83K) and then a lower low.",
+ "key_takeaways": [
+  "Stablecoin dominance is in a healthy uptrend; its pullback is likely a higher low, with a possible run to 14-15% (2022 highs). He is wrong if it takes out the low.",
+  "As long as BTC trades below ~$83K (bull market support band), it is still a lower-high structure; he expects a lower low.",
+  "BTC/gold could drop another ~30% this year; he avoids timing BTC rallies and invests in outperforming assets (gold, energy stocks, S&P 500)."
+ ],
+ "items": [
+  {
+   "name": "USDT / Stablecoin Dominance",
+   "type": "indicator",
+   "what_it_is": "Share of total crypto market cap held in stablecoins (here USDT dominance plus USDC dominance); rising values mean money leaving risk coins.",
+   "how_used_here": "At ~8.5% two months ago he forecast a pullback then a surge to 12-13%; it neared its 21W EMA, then hit ~12.5%. The current pullback should be a higher low (like October and January), with 14-15% possible later this year.",
+   "evidence": "[28:52] maybe stable coin dominance runs back up to 14 15% and kind of connects"
+  },
+  {
+   "name": "Base Breakout / First-Pullback Pattern",
+   "type": "framework",
+   "what_it_is": "An asset breaks out of a long accumulation range, pulls back toward its bull market support band, and that first pullback becomes a higher low.",
+   "how_used_here": "Seen in Bitcoin dominance (2022-23), palladium, the Hang Seng Index and now stablecoin dominance. Calling the stablecoin dominance top in February would be like calling BTC.D's top in June 2023 or palladium's in October 2025.",
+   "evidence": "[28:21] when you get the drop it is usually not the top for that metric."
+  },
+  {
+   "name": "Bitcoin Dominance",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's share of total crypto market capitalization.",
+   "how_used_here": "Where he first saw the pattern: after its 2022-23 breakout, many thought it topped at 52% in summer 2023, but it made a higher low at its bull market support band and kept rising; it stalled recently as stablecoins rose.",
+   "evidence": "[7:26] dominance put in a higher low at the bull market support band"
+  },
+  {
+   "name": "Bitcoin Dominance (excl. Stablecoins)",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's share of crypto market cap after removing stablecoins from the total.",
+   "how_used_here": "Still trending up long after its breakout, showing altcoins are not outperforming BTC.",
+   "evidence": "[8:46] Bitcoin dominance excluding stables continues to go up despite"
+  },
+  {
+   "name": "TOTAL / TOTAL2 / TOTAL3 Market Cap",
+   "type": "indicator",
+   "what_it_is": "Crypto market-cap aggregates; here TOTAL2 (all crypto except BTC) minus USDT, divided by Bitcoin, to measure altcoins against BTC.",
+   "how_used_here": "(TOTAL2 - USDT)/BTC is still trending down, so BTC dominance (incl. stables) struggles because stablecoins are growing, not because altcoins outperform.",
+   "evidence": "[9:24] total 2 minus USDT divided by Bitcoin, you can see that it's still"
+  },
+  {
+   "name": "Palladium",
+   "type": "macro",
+   "what_it_is": "Precious/industrial metal used here as an example of the breakout pattern.",
+   "how_used_here": "He made his first palladium video near ~$1,000 when it pulled back to its bull market support band (a little below $1,100); it shot up, pulled back in October 2025 (not the top) and then went higher again.",
+   "evidence": "[10:23] If you look at palladium, we identified this a long time ago."
+  },
+  {
+   "name": "Hang Seng Index (HSI)",
+   "type": "macro",
+   "what_it_is": "Hong Kong's main stock index.",
+   "how_used_here": "Same pattern: range, sweep of the high, pullback to the bull market support band, higher lows; breakout in March 2025 and a new all-time high about 10 months later.",
+   "evidence": "[12:26] this pattern with the HSI."
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template that US midterm years are bearish for Bitcoin, with recurring timing of lows and rallies.",
+   "how_used_here": "February lows in 2014, 2018, 2022 and 2026; March always brings a rally, usually rejected at the bull market support band. In 2022 a higher low on a geopolitical conflict (Russia-Ukraine; now US-Iran) swept the highs, then fell into summer.",
+   "evidence": "[14:08] every prior midterm year for Bitcoin, it always gets a rally in March."
+  },
+  {
+   "name": "ROI After Cycle Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return measured from each cycle's low, overlaid across cycles to compare when tops occur.",
+   "how_used_here": "This cycle topped within plus or minus one week of the prior two cycle tops (around day ~1,059 after the low in the prior cycle; captions garbled), and is tracking the prior cycle's path toward the next low.",
+   "evidence": "[16:06] topped to within plus or minus one week of the last two market cycle tops"
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year cycle: top in Q4 of the post-halving year, a bear market, then a new cycle.",
+   "how_used_here": "BTC topped and entered a bear market in Q4 of the post-halving year despite 5-year-cycle and super-cycle claims. He sees the bear-market phase now, with a new cycle starting late this year or early next year.",
+   "evidence": "[16:17] it entered into a bare market in the fourth quarter of the post-tapping year"
+  },
+  {
+   "name": "Bull Market Support Band (20W SMA + 21W EMA)",
+   "type": "indicator",
+   "what_it_is": "Band formed by the 20-week SMA and 21-week EMA; support in bull markets, resistance in bear markets.",
+   "how_used_here": "The line in the sand in bear-market years, sometimes with a fakeout above (2022). In 2018 BTC bottomed near $6K and rallied to the band in March for a lower high; in 2022 it took 30 weeks to return.",
+   "evidence": "[21:35] line in the sand in the bare market years is the bull market support ban"
+  },
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "Reading trend from the sequence of highs and lows (lower highs = downtrend, higher lows = uptrend).",
+   "how_used_here": "Below ~$83K nothing has changed: BTC is in a lower-high structure while stablecoin dominance is in a higher-low structure. BTC at ~$74K is the same price as early February; the rally is retesting the post-halving-year lows from below.",
+   "evidence": "[21:51] could argue that as long as Bitcoin is trading below $83,000, nothing's really changed"
+  },
+  {
+   "name": "BTC/Gold Ratio",
+   "type": "indicator",
+   "what_it_is": "Bitcoin priced in gold, showing whether BTC outperforms or underperforms gold.",
+   "how_used_here": "BTC is down ~26-27% against gold this year on the yearly candle. Treating it as an oscillator, the ratio swept its highs and should return to its lows, implying roughly another 30% drop versus gold this year.",
+   "evidence": "[27:04] Bitcoin will likely drop another 30% against gold at some point this year."
+  },
+  {
+   "name": "ETH/BTC",
+   "type": "indicator",
+   "what_it_is": "Ethereum's value (here market cap) relative to Bitcoin.",
+   "how_used_here": "Example of treating a BTC pair as an oscillator: he said ETH was topping against BTC in 2022 and called the low in April 2025, which held for the rest of the cycle.",
+   "evidence": "[26:11] One of those examples is the ETH Bitcoin market cap ratio."
+  },
+  {
+   "name": "BTC vs S&P 500 / Nasdaq",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's performance relative to the US stock market.",
+   "how_used_here": "Bitcoin is down 13% against the S&P 500 this year.",
+   "evidence": "[25:23] 500, Bitcoin is down 13% against the S&P 500 this year."
+  },
+  {
+   "name": "Energy Stocks",
+   "type": "macro",
+   "what_it_is": "Equities of oil, gas and energy companies.",
+   "how_used_here": "He has been vocally bullish on energy stocks; Bitcoin is down 35% against them this year.",
+   "evidence": "[25:16] Bitcoin is down 35% against energy stocks this year."
+  },
+  {
+   "name": "Silver",
+   "type": "macro",
+   "what_it_is": "Precious metal price.",
+   "how_used_here": "Silver had a massive top likely to cap it for a while, yet Bitcoin is still down 23% against silver this year.",
+   "evidence": "[25:37] down 23% against silver this year alone."
+  },
+  {
+   "name": "Avoid Timing Counter-Trend Rallies (Trade the Market You Have)",
+   "type": "strategy",
+   "what_it_is": "Not trading short bear-market bounces in BTC; investing in assets in their own bull markets instead.",
+   "how_used_here": "Timing counter-trend rallies can wash out a portfolio by the end of the midterm year. He handles FOMO by investing elsewhere (gold, energy stocks, S&P 500), noting BTC is usually a good investment at the end of midterm years.",
+   "evidence": "[24:45] But the way that I deal with it is I invest in other things, right?"
+  },
+  {
+   "name": "Business Cycle Framework",
+   "type": "framework",
+   "what_it_is": "Model of early versus late phases of the economic expansion and how risk appetite shifts between them.",
+   "how_used_here": "Explains why this cycle felt different: in a late business cycle, risk rolls down the curve, so higher-risk assets bleed to lower-risk ones (per his latest macro report).",
+   "evidence": "[29:41] In an early business cycle environment, risk rolls up the curve."
+  }
+ ]
+}

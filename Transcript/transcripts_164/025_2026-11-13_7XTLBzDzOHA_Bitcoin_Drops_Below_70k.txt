@@ -1,0 +1,198 @@
+# #25 | Bitcoin Drops Below $70k
+Date: 2026-11-13
+Duration: 24:07
+URL: https://www.youtube.com/watch?v=7XTLBzDzOHA
+Transcript Source: show_transcript
+Segments: 185 | Words: 4238
+Crypto/TA/On-Chain Indicators (7): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Realized Price / Cost Basis; MVRV / MVRV Z-Score; Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; ITC Risk Metric / Risk Levels (0–1 Scale); Social Risk / Social Interest; RSI / MACD / Fibonacci / Heikin-Ashi / Pi Cycle / Volume
+Macro/Liquidity Indicators (1): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin as it has fallen back below $70,000 and
+[0:11] is currently testing the 200E moving average. If you guys like the content, make sure you subscribe to the channel.
+[0:17] Give the video a thumbs up and also check out the sale on Into the Cryptoverse Premium at into the cryptoverse.com.
+[0:25] Link is in the description below. We also do have different options available. We have a free tier for those that just want to get access to some
+[0:32] charts and then it sort of goes up from there even to a one-on-one. So check that out. Links in the description below. And I will say the ITC conference
+[0:41] is one week away and you know I feel like this timing for the conference probably could not come at a better
+[0:49] time, right? The reason for picking it, you know, in late November was just thinking it tends to be a pretty
+[0:57] interesting point in the four-year cycle history of Bitcoin around mid November.
+[1:02] And the reason I say that is because if you if you look through history at all of Bitcoin's prior capitulations
+[1:09] that marked four-year cycle lows, one of the things you'll notice is that they always tend to occur right after the
+[1:18] midterms. So if you look at November of 2014, you can see that's where Bitcoin sort of initiated the final descent into
+[1:26] the market cycle bottom. If you look at November, early November of 2018, you can see that is where Bitcoin initiated
+[1:34] the descent into the final market cycle bottom. And if you look at November of 2022, you'll see that that is where
+[1:42] Bitcoin began its final drop into the market cycle bottom. Now, in two of those cases, Bitcoin found support near
+[1:51] the 200week moving average. In one of those cases, you can see we wicked well below it. Um, and then the other case, we found support at it. Last cycle, we
+[2:00] were already below the 200week moving average when we had the drop. So, you can't really find support on something that you're already below. But what I
+[2:08] want to draw your attention to is not exactly the 200E moving average, but it's just the nature of how Bitcoin
+[2:15] behaves when a fake out occurs. And and a fake out is essentially when you have a move to a higher high that looks like
+[2:24] that makes it look like the bare market is over. And then once you convince people that it's that it it's a fake out, what happens is that the market
+[2:33] then unwinds relatively quickly. You can see that it just happens over just a few weeks and then it's gone, right? So,
+[2:42] this is not the time to just simply get complacent. Um, it is important to observe what Bitcoin is doing and to
+[2:51] observe whether it happens on high volume or not because historically high volume capitulations are where fouryear
+[2:59] cycle lows end up occurring. There was also a fake out in 2020 when Bitcoin sort of went above the highs at least on
+[3:07] the weekly closes from October. And then you can see that once it was confirmed to be a fake out, we gave the gains back
+[3:15] relatively quickly. So what I think is happening right now, what I think is most similar, and a lot of people aren't going to like this, but listen, here's
+[3:22] the thing. If you followed this channel long enough, what you'll notice is that a lot of the things I say, people don't
+[3:29] tend to like. you know, but then a lot of times later they're like, "Okay, maybe there was some rationale
+[3:38] for it." It it's kind of like when when I missed the sort of take out of the Mayhe high, like I didn't think we're going to go up that much. And then I
+[3:46] tried to like rationalize like what actually happened and and what sort I I came to terms with. I was like, "Well, look, if you look at what Bitcoin did
+[3:54] after rate hikes in September of midterm years, it was foolish of me to think that we were going to break down right away because in the last two times that
+[4:03] we had a rate hike in September of a midterm year, the breakdown didn't even occur until about a month and a half later. And if you take what's happening
+[4:10] in 2026 compared to the average, you can see that we're actually capitulating right on schedule and that the low could easily occur in Q4 like it always does.
+[4:22] Again, it's hard to know. And like every every single day that goes by, like there's obviously a lot of bottom callers and people saying, you know, okay, it'll bottom here. And if you've
+[4:30] been on Twitter or any of the Twitter spaces uh or on YouTube, right, every single day there's it it was first it's going to find support at the 50-day,
+[4:38] then the 100 day, then the 200 day. But remember what I told you guys. I said that below 83K,
+[4:46] that's the signal. Like you don't need to wait for it to give back all of this.
+[4:50] Just getting below 83K on weekly closes is the signal that this was a fake out.
+[4:55] Just like getting below the 50we moving average back in early 202 or late 2025, that was the signal right there that we
+[5:03] were already in the bare market if you didn't already believe it before then.
+[5:07] So that's why coming up with sort of these levels that are helpful to understanding like what actually is the market going to do. when you give back a
+[5:16] range high and you and you confirm with closes below it like we did that doesn't mean that like you know you need to call
+[5:25] for the low every single time we hit a milestone right I mean yes you can say that the low is going to be at the
+[5:31] 50-day or the 100 day or the 200 day but what normally happens when you have a fake out is we first start to bounce off
+[5:40] of these key levels but then people start giving up because they realize that none of these levels are holding And then before you know it, what's happened is deja vu. The same thing I
+[5:49] talked about yesterday where you have this sort of this uptrend line that then breaks down from literally the same
+[5:58] place it broke down from a few months ago. And and I remember back in May calling for the summer low and people
+[6:07] saying that I was a complete idiot for calling for that. And then at the summer low, I remember saying we're going to have a rally in Q3.
+[6:17] My biggest mistake this year, like if I could do this year over again, I would I would be a little bit more open-minded
+[6:23] to sweeping the prior high. I I think I would have been a little bit more open-minded to that. It's not that I didn't think it could happen at all, but it just wasn't my base case by any
+[6:32] stretch of the imagination. And so and and really, you know, given what we've seen before, like given where what we've
+[6:40] seen happen in say 2015, right? Uh and and given what we saw happen in 2020, like there wasn't really a great reason
+[6:48] to assume that that couldn't happen. Um so I I think that's the biggest thing.
+[6:52] And then to remember that when you're in these capitulations that that we're in right now, you know, it's easy to like want to be a hero and call for the
+[7:00] bottom. Um, and now obviously the next logical spot to try and call for it is at the 200E moving average, right?
+[7:10] However, you should note that the two fake outs that we previously had, 2015
+[7:16] and 2020, both of them went below the 200E moving average, right? And in 2015,
+[7:24] we actually went about 30% below it. And in 2020, we went about 30% below it. So,
+[7:32] I wouldn't look at the 200E moving average and say like unilaterally that it has to hold as support. You could have a situation where maybe it holds as
+[7:40] support on the weekly time frame, but you still wick down. I mean, a 30% drop from the current level, if 2015 or 2020
+[7:48] were to repeat, a 30% drop would basically put you all the way down in the 40s, which would be well below the realized price. And one of the reasons
+[7:57] why that's interesting is because if you look at Bitcoin and you overlay silver, you look at Bitcoin and you overlay
+[8:05] silver onto the chart, what you'll notice is that silver and Bitcoin essentially
+[8:13] essentially had the same bull run. They both rallied from around 15. [snorts] So, silver
+[8:22] rallied from $17 to $120 an ounce and Bitcoin rallied
+[8:29] from 17 or 15,000 to 126,000. And guess where silver is right now? Right now,
+[8:37] silver is in the 40s, right? So, you know, like I
+[8:44] don't I'm not saying like then there anything specifically has to happen, but I would be a little cautious on those
+[8:53] that are just like bottom calling the whole way down. You know, there was a Twitter space yesterday and you know, at first they said that the bottom was 71
+[9:01] and then as the Twitter space was going on, they kept calling for lower and lower. That's the danger is that as you as you call for the low, the market just keeps making a fool of yourself, right?
+[9:11] Because that's what bare markets do.
+[9:13] They make fools of both bulls, which is what they're doing now, and bears, which is what it was doing for months from the
+[9:19] summer low to the September high. And even in October, Bitcoin was still generally trending up.
+[9:26] So bears, bare markets make fools of both bulls and bears. And when you look
+[9:34] at, you know, what Bitcoin does after September of a September rate hike in a mid-term year, like this is around the time we get capitulation. If you look at
+[9:43] what Bitcoin does after the first rate hike in a rate hiking cycle, you can see that what's happening right now is sort of mimicking what happened in March of
+[9:52] 2022. I don't think it necessarily has to go on as long as it did after the one in March of 2022 because the rate hiking
+[10:00] cycle back then lasted a lot longer. But in March of 2022, you'll notice a similarity and that is that you took out
+[10:07] a high, you went above the 50we moving average in both cases and then you had a capitulation
+[10:15] below the 200week moving average. So, there's a lot of people saying we haven't had six red weekly candles in a row in a bull market, right? Well, what what if it's not a bull market, right?
+[10:26] Like that's the thing is like everyone's assuming that it's a bull market, but what if it's not? And if it's not a bull market and it's still a bare market,
+[10:34] then we have had this happen before, right? Like this happened in March of 2022 when essentially every red candle, every candle was red for about eight or
+[10:43] nine weeks. We then had one green candle and then two more red and then the
+[10:48] [laughter]
+[10:50] and then the capitulation was over and it occurred below the 200E moving average.
+[10:56] So you know for me this is a case of the traditional technical analysis stuff
+[11:05] failing right? This was never the same breakout as 2019
+[11:13] or sorry 2023 and 2019. It was always more similar to sort of 2019, 2020 and
+[11:20] 2015 more so around apathetic tops. Um and and now looking back I think that's
+[11:28] pretty easy to understand. One of the things to remember too is that after an apathetic top, you're more likely to have fake outs because with an apathetic
+[11:37] top, you just simply don't have the retail FOMO at the top that then leads to massive selling pressure on the way
+[11:46] down. And so what happens is like you have these like windows of weakness that open up, but you never quite go low enough to really cleanse out the market.
+[11:56] And so when the window of weakness closes, which normally that closes in say the summer of midterm years for a few months, then you go back up to the
+[12:04] upside. But then when you go back into another window of weakness, like Q4 of a midterm year after the midterms, that's
+[12:11] when all of that comes into question as to whether whether this move actually meant the bull market was actually on or
+[12:19] whether it was just a fake out to believe to make people believe that the dump in Q4 wouldn't happen. And then the dump in Q4 is happening anyways, just
+[12:28] like it always does. And if you look, one of the charts we haven't looked at in a little while is the year-to- date ROI of Bitcoin. So, let me just change
+[12:35] this to 2011 as the start year. So, we can just average out prior midterm years without including 2010. If you look at
+[12:41] 2014 2018 and 2022 and then compare that to 2026, we're well above where we were
+[12:51] in the prior midterm years, but we're also dropping right now, right? And I don't I don't know exactly where this is going to go uh or how far down it will
+[12:59] go before we find support. But the point is is like this is a normal time for Bitcoin to experience weakness in Q4 of
+[13:07] midterm years. Notably, November is is a very weak time for Bitcoin. It was very weak in 2022. Uh that was when Bitcoin
+[13:16] had the final capitulation into the FTX collapse in 2018. November was what marked the beginning of the capitulation
+[13:22] that ended up finalizing in about mid December. Note that the next FOMC is around mid December and that was around
+[13:32] when it bottomed back then around the FOMC. And then in 2014, you can also see that November sort of started the capitulation that then finalized not
+[13:41] until about halfway through January of the following year. So this is a a
+[13:48] critical time. What I think is happening is I think that Bitcoin is going into its four-year cycle low. That's what I
+[13:56] think is happening. There is a chance there is a chance that it does form a
+[14:02] higher low. If it does that, then I think it means that the bull market next
+[14:09] year just won't be as good because you'll still have the onchain indicators that will have not been reset. And so
+[14:16] what I would think would happen is you would, you know, you would come down, you would form a higher low, you would then bounce, but then sometime out later in 2027, probably around like August
+[14:25] time frame, September, you would likely just go back down. Kind of like what happened in 2015, right, where you you had a rally at the beginning of the
+[14:34] year, and then the the preh havinging year just wasn't that great or like what happened in um in 2019 where you had a
+[14:41] rally for the first half of the year and then you came back down into the end of the year. So, I think you could have a bull market either way, you know, for a
+[14:49] large part of 2027. It just depends on, you know, the strength of that bull market, in my opinion, depends on what Bitcoin does here. And I I actually
+[14:57] think the lower that we go would actually be more bullish. While I know a lot of people might say the the the
+[15:04] more bullish scenario would be printing a higher low, I think the more bullish scenario would actually be printing a lower low and taking out some of the key
+[15:13] onchain indicators. Right? Let me give you a handful. And like there's a lot of people that, you know, sort of mock anytime I talk about these prices, but
+[15:20] the reality is is they were also mocking 60K back when it was at 120. So people are going to say what they're going to
+[15:27] say. And I can't stop them from saying it. And no matter whether I'm right or wrong, they'll continue to say it, right? Doesn't doesn't change anything.
+[15:35] But if you look at the last several bare markets, you can see that going below at least the realized price
+[15:43] was an expectation to have. And we have not done yet. We have not done that yet this cycle. That doesn't mean that we
+[15:49] have to, but it it's one of those things that like it's I know it would secretly be on everyone's mind if we don't do it.
+[15:57] And I think it would probably happen in the future, like sometime later in the cycle when we least expect it. If it
+[16:04] doesn't happen this year, it would be as if you have the 2018 drop, right? It would be as if you have this 2018 drop
+[16:12] without the final capitulation. And imagine if if that had happened where you didn't have this final capitulation and if Bitcoin instead just did
+[16:21] something like this where it then went up and then came down here later. that that could theoretically happen, right?
+[16:28] Where it kind of comes back down um and then finds finds support, rallies back up, and then drops later. That would be a more painful path and is not the path
+[16:36] that I'm hopeful for. I I'm more of the opinion that what would make more sense would just be a capitulation into a
+[16:44] lower low that would then reset a lot of the onchain indicators. And it's not just the realized price. I mean, you could also look at things like the MVRV
+[16:52] Zcore. This is the market value realized value zcore and what you'll notice is that historically this this resets below
+[17:00] zero and right now it's out around 0.565 and historically again it goes to below zero and normally when it does that it's
+[17:08] near the end of midterm years so I I think this is just a classic case of hey like what if this time is not different and if you take all of the onchain
+[17:17] indicators that I'm tracking here that were normalized between 0 and one and you look at where the onchain risk has previously bottomed near the end of
+[17:25] midterm years. You can see that historically the onchain risk metric has bottomed below 0.1 and we're currently at an onchain risk metric of around 21.
+[17:35] So I think it would be a lot cleaner if this resets before the end of the year or maybe in the first like week or two
+[17:43] of January. But I also recognize that you know the bare market has gone on quite a long time. Believe it or not,
+[17:51] this is still not the longest bare market that that Bitcoin has had if you assume that there's a future low, right?
+[17:57] And if you don't believe me, one of the things you could look at is is you could look at the 2013 the the 2013 top. So,
+[18:05] if you look at what Bitcoin did after the top in November of 2013, you'll notice that it actually bled for about
+[18:14] 14 months, right? And and this is why I've said before from a topping perspective, October was
+[18:21] the top. If this if the bare market had just simply lasted one year, the the low would have been in October.
+[18:28] However, it's not an exact science, right? Like sometimes it can occur sooner, sometimes it occur it can occur later. And we had a bare market before
+[18:38] that lasted, you know, over 12 months. And you can actually look at that here. If you look
+[18:46] at the this is the current bare market, the purple line compared to the one in 2014 2015.
+[18:52] And if you look at this, you can see that we're currently on day 403 of the bare market. And the one back then ended on day 46.
+[19:01] So, I I know like I know this thing stuff just seems like, you know, doom and gloom and whatnot, but
+[19:10] in time we might be getting closer to a low than people think, right? That that doesn't mean we're close in price, but
+[19:18] we could actually be getting really close in time. And and I just want people to realize that because when we had the 2015 capitulation
+[19:28] and the 2020 capitulation, they happened really quickly, right?
+[19:32] Like they they did and and then you blinked and then they were gone, right? So I I I think that like what if
+[19:42] what if it's just playing out the same way where we're we're going into the final capitulation and everyone just keeps bottom calling. But my concern is
+[19:51] that normally capitulations finalize after all the bulls have given up on bottom calling, right? Like on they once all of their lines in the sand that
+[20:00] they've drawn themselves, right? First it was, you know, 80k, then 75, then 72, then 69, then 67, you know, 63, 60. I
+[20:09] mean once all of these sort of support levels are gone and then they have to capitulate that's what normally leads to
+[20:18] that final capitulation. It's the people that spent the entire year saying it wouldn't happen and those are the guys that are often forced to sell not
+[20:26] because they want to but because they have to. So I think it makes sense here to be aware of where we are. recognize
+[20:35] that this is Q4 of a midterm year and Bitcoin is likely entering into this
+[20:42] final capitulation phase
+[20:45] [cough]
+[20:45] of the four-year cycle. And I can't tell you exactly where the low is going to be. I will say this, if Bitcoin's holding the 200E moving average by the
+[20:54] end of the year, then I probably would just flip bullish. But there is still plenty of time between now and then to
+[21:02] to sort of witness a capitulation on high volume or just continued
+[21:10] slow descent as we head into the next FOMC because in in 2018 the lows were February,
+[21:19] summer and then December about mid December and mid December that's about a month away. The next Fed meeting is
+[21:26] about a month away. And the reason that the low could be as far out as that would be because if the Fed is sort of
+[21:34] peak hawkish at the December meeting where they're calling for like another two or three rate cuts in 2027,
+[21:42] like that could be really bearish for risk assets like crypto. But then you have to ask yourself, what happens if those rate hikes don't actually occur in 2027?
+[21:53] then you have a situation where maybe the the the fear is is somewhat overblown. Okay, so remember that
+[22:03] capitulations like this are normal for Bitcoin. It wouldn't be Q4 of a midterm year if it didn't feel like the industry
+[22:11] was dying, like the crypto industry was dying. This is what it felt like in 2022. This is what it it actually feels more like 2018 to me than 2022 because
+[22:18] in 2022 there was actually still a lot of social interest. Like if you look at the social risk score that we have in 2022, social interest was like 04.5.
+[22:31] Today it's 0.07.
+[22:34] It hasn't ever been this low. The last time it was close to this low was at the end of the 2018 bare market in that
+[22:42] final capitulation. So, what I'm saying is like what if we're in that final capitulation right now yet? We don't
+[22:48] know the exact low because no one knows the exact low. But I do think it's dangerous, you know, for the people that
+[22:57] just keep calling the low every single day because if you look hard enough, you're going to find a support level.
+[23:03] But again, in my experience, when you give up a prior high in a bare market,
+[23:10] like when you give up a prior high that you took out, it then leads you into capitulation, right? That that's
+[23:19] what it leads you into. And I I think I I really do think there's a good chance that we are in fact setting up for that final capitulation. And usually that
+[23:27] final capitulation happens right after we break through the 200E moving average. So, I would not recommend being complacent. Um, if you want, you know,
+[23:36] more videos and and more alerts and whatnot, we do have ITC Premium link is in the description below or the uh or the pinned comment. Check that out. But
+[23:45] most importantly, the ITC conference could not come at a better time. I hope to see you guys there. And who knows, maybe the low will
+[23:53] be in uh by the time the conference is is here. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and again,
+[24:00] check out the sale on ITC Premium at into the cryptoverse.com. I'll see you guys next time.

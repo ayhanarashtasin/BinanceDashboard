@@ -1,0 +1,69 @@
+# #70 | Bitcoin Market Cycles
+Date: 2026-07-16
+Duration: 7:32
+URL: https://www.youtube.com/watch?v=XQN1M-sIuGs
+Transcript Source: show_transcript
+Segments: 56 | Words: 1428
+Crypto/TA/On-Chain Indicators (3): Social Risk / Social Interest; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature; Cycle ROI / YTD ROI / Presidential & Seasonal Return Curves
+Macro/Liquidity Indicators (2): Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (1): DCA / Accumulation Strategy
+Cycle/Playbook Frameworks (2): Time-Based vs. Price-Based Capitulation & Bottom Timing; 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin market cycles. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and
+[0:13] also check out the sale on into the cryptoverse premium at intothecryptoverse.com.
+[0:20] We also, as always, have the first ITC conference coming up in November, so make sure you guys check that out. I
+[0:27] also wanted to let you know that we just published the July Bitcoin cycle memo.
+[0:35] So, if you're interested in reading it, um you can go to the website and you can read the most recent report. And I would also encourage you to read the other
+[0:43] reports because this one kind of builds off of those. But I think this could be something that uh could be a nice little bit of light reading before bed if
+[0:50] you're interested in how these market how the how the different charts all tie together and what we should be looking for over the next few months. Right now
+[0:59] for Bitcoin, I mean it's currently trading around $64,000. And I just want to go through some of the cycle discussion. All right, so look at the
+[1:06] there's three main charts we can look at. So the first one is the ROI from the low. Okay, now we normally just look at the last two and then the current one.
+[1:17] And you can see how they basically all topped out out at around the same time.
+[1:22] And so the argument is like, well, if they top out around the same time, maybe they'll bottom out at around the same time. Now, currently, Bitcoin in the current cycle is on day 1333.
+[1:34] Last cycle bottomed on 1436. Cycle before that bottomed 1432. So about a 100 days out historically speaking.
+[1:43] That's one of the charts to look at. Now if you look at the ROI after the cycle
+[1:50] peak and measure that out to the low, we're currently on day 283.
+[1:58] Now the last three bare markets ended the last post, you know, sort of the ones that ended at the end of the post hopping year 364 days, 377 days, and 46
+[2:08] days. And remember, we're currently on day 283.
+[2:11] So, it kind of gives you an idea of where we are with respect um to to that last one. And if you go peak to peak, I
+[2:19] mean, you can kind of see exactly how this is is playing out and and what it would normally do from here. In fact,
+[2:26] there's another really interesting chart you can look at to help better visualize Bitcoin cycles, and that's actually look at it through the through the lens of
+[2:34] the presidential cycle, the the election cycle. If you look at the return of Bitcoin
+[2:42] under Trump's second term, it is actually pretty closely following Biden's term. Like, this is exactly
+[2:51] where we were, right? We we fell into the summer. We got a little bit of a rally. We gave it back in August, September, bottom was in Q4. So that's
+[3:00] another way that this is sort of all aligning. It all looks very, very similar. And it's not just Bitcoin, right? If if you look at at Trump's
+[3:08] second term and you compare it to his first term, Bitcoin looks very different, but there's a lot of other things that don't. For instance, if you
+[3:17] were to look at the dollar, the Dixie, the XY, you'll see that the Dixie has basically performed the same under Trump's second term as his first term.
+[3:27] And it's the dollar arguably going higher later this year, which could continue to be a headwind um for Bitcoin. Now, the other way to look at
+[3:35] the at the cycle is to look at those midterm year bare markets and and just kind of get an idea of of where Bitcoin
+[3:43] is. And you know, if you look at at 2026 and you look at 2022, 2018, and 2014, we're kind of in the middle. Like what
+[3:51] we're doing right now is not that dissimilar from what we've done previously. And when you average out prior midterm years and then overlay one
+[3:59] standard deviation to that average, often times Bitcoin is finding some relief in July. So I mean, everything a
+[4:06] lot of what we're seeing is just very similar to what we've seen before. And despite mental gymnastics being
+[4:14] preferred by a lot of people to explain why this time is different, it actually just continues to be the same. The low in February, the higher low in late
+[4:22] March, early April, the lower low in June, the the lower the lower high in May, the lower low was in June, sort of early July. It's all the same thing. It
+[4:31] all just keeps kind of playing out the same way as prior cycles. If you're new here, what I'm talking about is how we had the February low and then a sweep of
+[4:39] the February low in in the summer. kind of the same thing that happened in 2018. Um, also formed a low in June of 2022.
+[4:46] We had these July rallies every single time and you can see that's kind of where we currently are and then we gave those rallies we gave those gains back
+[4:53] come August or September. The other thing to look at is to compare it to the 2019 move and I think that's relevant as
+[5:00] well. But the window at which Bitcoin faced pricebased capitulation in terms of time back then has already kind of come and gone and that would have been
+[5:09] in June. That didn't happen, right? We didn't get a price based capitulation, which was not the base case anyways. The base case has been timebased capitulation. If you get a price based
+[5:17] capitulation like 2019, like 2020, which is not the base case right now, then you might I think it would make more sense to pivot the timing of a potential low.
+[5:26] At the end of the day, DCAing is probably going to be your best bet rather than trying to trying to time the bottom. But you can see that through the lens of these market cycles, while it
+[5:34] feels different, it's actually not that different. And a lot of the different charts kind of show that what's happening right now is very similar to what's happened in prior market cycles.
+[5:45] So think about that. The main difference is that there just wasn't a rotation in altcoins, but al also there wasn't in 2019 either. The main difference between
+[5:53] now and 2019 is that this cycle the the top near the end of QT occurred. It was the four-year cycle top back then. We still had plenty of time within the four-ear cycle to eventually go higher.
+[6:04] So I think that's the reason why it feels different. But if you look at like social interest right now, social risk is about about 0.25.
+[6:14] This is actually where it was in 2018 in July. You can see it was around 0.25 in 2018 as well. So you could argue that this is actually more like 2018 than in
+[6:22] 2022 because in 2022 in July social interest was about double what it is right now, right? It was about 0.5 risk
+[6:30] rather than about 0.25. You can also visualize that a little bit better by looking at YouTube views to various Bitcoin and crypto YouTube channels and
+[6:39] seeing that right now they're averaging around 350,000 views a day whereas in July of 2022 you know they were you know
+[6:48] over a million or around a million around a million views a day. So, more similar to 2018 in terms of social
+[6:56] interest and in terms of market structure, more similar to 2019 in terms of like liquidity and and where we are in in the business cycle. But that'll
+[7:04] wrap it up for this video. I hope you guys enjoyed it. Make sure you subscribe. Give the video a thumbs up.
+[7:09] Again, check out the sale on ITC Premium. And remember to go download uh this memo if you're if you're interested
+[7:17] in reading about it. We we go through a lot of different charts in the memo, and I think it'll help. I I think it can really help kind of tie this this
+[7:24] massive puzzle um all together. So, I look forward to seeing you guys at the conference in November and I'll see you next time. Bye.

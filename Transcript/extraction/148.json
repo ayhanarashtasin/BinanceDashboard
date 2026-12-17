@@ -1,0 +1,101 @@
+{
+ "id": 148,
+ "file": "148_2026-01-26_BhI9mS770yA_Bitcoin_Bear_Market_Resistance_Band.txt",
+ "title": "Bitcoin: Bear Market Resistance Band",
+ "date": "2026-01-26",
+ "duration": "7:29",
+ "url": "https://www.youtube.com/watch?v=BhI9mS770yA",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen argues that after a 1,062-day cycle (between the prior cycles' 1,059 and 1,068 days), Bitcoin is in a midterm-year bear market and its Bull Market Support Band has become the Bear Market Resistance Band until proven otherwise. Following a 2019-style apathy bear, he expects slightly lower lows and highs into summer 2026, a sweep of the April 2025 low, and continued weakness against gold (above $5,000) and silver (above $100).",
+ "key_takeaways": [
+  "The bull market support band is now the bear market resistance band until proven otherwise.",
+  "Expects slightly lower lows and lower highs into summer 2026 and an eventual sweep of the April 2025 low; a 50% drawdown from the highs is likely in 2026.",
+  "BTC/gold is back to November 2023 levels and BTC/silver to November 2022 lows; avoid altcoins and 'trade the market you have, not the market you want'."
+ ],
+ "items": [
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The Bull Market Support Band (20-week SMA and 21-week EMA) that Bitcoin respected in the bull market, now acting as overhead resistance.",
+   "how_used_here": "BTC mostly held the band this cycle, with three fake-outs below it (two in Q3, one on the tariff announcement). After the recent rejection he treats it as resistance until proven otherwise, as in 2019's first rejected rally.",
+   "evidence": "[4:21] this has sort of turned into the bare market resistance ban until proven otherwise."
+  },
+  {
+   "name": "Cycle Length (Days from Low to Top)",
+   "type": "indicator",
+   "what_it_is": "The number of days from a cycle's bear-market low to its bull-market peak, compared across Bitcoin cycles.",
+   "how_used_here": "The cycle that just ended lasted 1,062 days from the bottom, right between the prior cycles' 1,059 and 1,068 days, which makes it hard to dismiss that BTC is simply in a bear market.",
+   "evidence": "[1:05] this past cycle lasted 1,062 days. The cycle before that one lasted 1,059 days."
+  },
+  {
+   "name": "Avoid Altcoins in Bitcoin Bear Markets",
+   "type": "strategy",
+   "what_it_is": "Staying away from altcoins while Bitcoin is in a bear market, since most altcoins fall even harder.",
+   "how_used_here": "'Trade the market you have, not the market you want': in his opinion (not financial advice) altcoins haven't been good investments and likely won't be short term; with BTC in a bear market most alts will likely drop.",
+   "evidence": "[1:40] how altcoins are not a good investment in my opinion,"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model that US midterm years (2014, 2018, 2022) are typically Bitcoin bear-market years.",
+   "how_used_here": "Bear markets are normal and many fell in midterm years; for 2026 he expects BTC to slowly grind down with slightly lower lows and slightly lower highs into the summer, while the band caps rallies.",
+   "evidence": "[5:02] slightly lower lows and slightly lower highs going into the summer of 2026."
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "How far Bitcoin's price has fallen from its cycle peak over time, compared with prior bear markets.",
+   "how_used_here": "Measured by ROI after the peak, this potential bear market has held up a little better as a function of time than past bear markets, without as big a drop so far.",
+   "evidence": "[3:09] If you look at the ROI after the peak"
+  },
+  {
+   "name": "Days Since 50% Drawdown",
+   "type": "indicator",
+   "what_it_is": "A count of days since Bitcoin last suffered a 50% decline from a high.",
+   "how_used_here": "The count is setting new records; he thinks it's only a matter of time in 2026 before Bitcoin gets its 50% drop from the highs.",
+   "evidence": "[3:24] the number of days since Bitcoin last dropped, say 50%, it is getting up there,"
+  },
+  {
+   "name": "QT-Ending Bear Market Analog (2019)",
+   "type": "framework",
+   "what_it_is": "Comparing the current bear market with 2019, when Bitcoin topped on apathy as quantitative tightening ended.",
+   "how_used_here": "2019 also had slightly lower lows and highs and a few rallies: the first rally was rejected at the band, a later one got above it but failed in the pandemic, and price eventually swept the prior low.",
+   "evidence": "[3:48] when QT ended back then, Bitcoin topped on apathy rather than euphoria."
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Prior price lows and highs that act as targets or barriers for Bitcoin's price.",
+   "how_used_here": "Following the 2019 template, a main target is a sweep of the prior low; he thinks BTC will very likely come back down to the April 2025 low.",
+   "evidence": "[5:41] it will eventually come back down here to the low from April of 2025."
+  },
+  {
+   "name": "BTC/Gold Ratio",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's price measured in gold, a way to value Bitcoin in hard-money rather than US-dollar terms.",
+   "how_used_here": "BTC/gold is already well below its April 2025 lows, back to November 2023 levels, after only sweeping its prior-cycle highs this cycle. He prefers gold terms because the dollar's purchasing power trends toward zero.",
+   "evidence": "[5:48] Bitcoin against gold, it's already right, it's already well below the lows from April"
+  },
+  {
+   "name": "BTC/Silver Ratio",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's price measured in silver, showing Bitcoin's performance against another hard asset.",
+   "how_used_here": "Bitcoin against silver is basically back at its November 2022 lows, another sign of the shift toward harder assets.",
+   "evidence": "[6:03] against silver, it's basically back at the lows in November of 2022."
+  },
+  {
+   "name": "Gold",
+   "type": "macro",
+   "what_it_is": "The precious metal and traditional hard asset, used here as a gauge of capital rotation.",
+   "how_used_here": "Gold is above $5,000 as metals rise, reflecting a shift toward harder assets and away from altcoins while Bitcoin has moved into a bear market.",
+   "evidence": "[4:36] We have a market where metals are going up. Gold's above 5,000,"
+  },
+  {
+   "name": "Silver",
+   "type": "macro",
+   "what_it_is": "The precious metal, tracked alongside gold as part of the move into hard assets.",
+   "how_used_here": "Silver is above $100, part of the same shift toward harder assets that has coincided with Bitcoin entering a bear market.",
+   "evidence": "[4:45] silver's above 100. We have a shift to harder assets, right?"
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+# #133 | Bitcoin: The Early March Rally
+Date: 2026-03-02
+Duration: 21:27
+URL: https://www.youtube.com/watch?v=R9yYJXpYYzg
+Transcript Source: show_transcript
+Segments: 163 | Words: 3404
+Crypto/TA/On-Chain Indicators (3): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (1): Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and we're going to be discussing this early March rally that we have been
+[0:12] talking about for the last couple of weeks. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also
+[0:19] check out Into the Cryptoverse Premium at into the cryptoverse.com.
+[0:25] Let's go ahead and jump in. So, one of the things that we have identified with Bitcoin in midterm years is that Bitcoin
+[0:33] will often form a low in February and then it will tend to form a lower high
+[0:42] in March. So, we're going to go through a few examples, but before we get to those examples, I want you to look at
+[0:49] the average response of Bitcoin in midterm years around this time. Let's look at the average. Then we're going to go through and look at every single
+[0:57] example that we have. So if you look at the year-to- date ROI of Bitcoin so far this year, this is what it looks like, right? Not been that great. Bitcoin
+[1:05] popped up early in the year and that's what led to sort of the resurgence of a lot of super cycle narratives. And we
+[1:12] said, look, fade that. That narrative is wrong. And what's interesting is how that's a frequent move by Bitcoin in
+[1:18] midterm years. Look at 2018. Uh look at 2014. You can see it's very common for Bitcoin to get a move up early on in the
+[1:26] midterm year and then it drops. But what I want you to look at is the average of prior midterm years and then let's
+[1:33] overlay one standard deviation. And what you'll see is that on average, Bitcoin goes up a little bit early in the year.
+[1:41] It then drops and forms a low sometime in February and then usually in that
+[1:49] first week of March, Bitcoin gets a move back up and then it kind of starts to fade a little bit as the month goes on.
+[1:56] Now, there is a chance Bitcoin could stay bullish for a longer period in March, not just the first week, but the first week historically, you know,
+[2:05] Bitcoin has has done okay. And it's not until we get further into the spring that that Bitcoin really starts to fall
+[2:13] off. Now, I want to be clear, I'm not trading any of these short-term moves, right? I told everyone back in Q4 that
+[2:21] we were likely in a bare market, that Bitcoin was going to go a lot lower as we got further into the fourth quarter last year and especially as we got into
+[2:28] the midterm year. And that the main goal of midterm years is to not chase every single counter trend rally, but to
+[2:37] preserve what you have because at the, you know, later on this year, a lot of these rallies no longer, you know, will no longer be cared about. People won't
+[2:45] care about them. The narratives that are getting pushed today to justify them will no longer be relevant. Uh, but
+[2:52] that's the main goal. And and the way that I navigate midterm years, typically speaking, with Bitcoin, is I I don't get
+[2:59] rid of all of my Bitcoin in the in the fourth quarter of the post having year, I always keep some of it. And that way, it helps me to deal with the fear of
+[3:09] missing out, right? Like if there is a rally and you hold nothing, then you're more likely to FOMO in and be that person that buys at the lower high.
+[3:17] Whereas, if you just kind of have a small stack that you always hold no matter what, it kind of helps helps with that. So on average, Bitcoin drops into
+[3:27] February, rallies into March, and then drops into April and May in the midterm year. Now, what we're going to do is I
+[3:34] want to go look at some different examples. Okay? So, the first one we should look at is the one in 2022 where you'll see that there was actually a low
+[3:43] formed earlier. You had sort of an initial low and then you had a higher low in in February. Not that dissimilar
+[3:51] from what we just saw. It's just that this first low happened to occur about a week or so or right maybe a week after the one from last time. But you have a
+[3:59] low and a low here. So a low in ch in late January, early February 2022. Same
+[4:05] thing in 2026. A higher low in late February 2022, a higher low in late
+[4:12] February 2026. What's interesting is that in 2022 we had the conflict with
+[4:20] Ukraine and Russia starting and in 2026 we have the conflict here with the United States and and Iran. So I mean
+[4:28] it's interesting because it feels like we live in a simulation sometimes how things will play out in very similar
+[4:35] manners. And what you'll notice is that back then what Bitcoin did was it it
+[4:42] rallied for a week, got rejected, rallied again up to the bare market resistance band, even got a little bit
+[4:50] above it, but ultimately it faded into a a lower low. Ultimately, it faded into a
+[4:56] lower low. Now, what's difficult in this situation is are we here
+[5:04] or are we here? Because in terms of time, you could argue in terms of like the the seasonality, you could argue
+[5:12] that we're more like in this part. But in terms of the structure of the market breaking down, you could argue that we
+[5:21] already dropped below this primary support level and it looks closer to like that part, maybe even a little bit worse than than we had in May of 2022.
+[5:32] Now, the only counterpoint to that is to say, what if the low here that we broke down from is more comparable to say the
+[5:40] lows from from 2024? I don't know which one you want to focus on the most, but
+[5:46] either way, whether you look at the 2022 rally that happened in March or the one that happened a little bit later, they did eventually result in a lower high.
+[5:57] Okay? Now, I want you to think about what happened in 2018. 2018
+[6:04] is slightly different, but the windows of strength and the windows of weakness remain the same. So, Bitcoin sold off
+[6:12] back then into early February. Same thing as here, right? Early February. We had a rally that then topped around
+[6:21] early March. Technically, we might have wicked higher in February, but again, a local high formed in early March. And
+[6:30] then after that local high formed, Bitcoin had that window of weakness again open and which we found another low in early April. So low in February,
+[6:40] high in March, low in April. That's 2018. Now 2014, kind of similar to what we've been
+[6:47] talking about. You had your first initial low in early February, and you had a slightly lower low in late February.
+[6:56] The first week of March was bullish where Bitcoin went back up to slightly above the bare market resistance band.
+[7:03] And then we sold off again into early April.
+[7:08] Now I want to show you something. Okay, look at this on the daily time frame.
+[7:14] It's kind of eerie in a way the local high or Bitcoin in 2014 after the February capitulation.
+[7:25] So the February capitulation the low. So there's sometimes it's a lower low, sometimes it's a higher low, but there
+[7:32] usually is a low in most most of the cases in late February. So in 2014,
+[7:40] we had a low on what day?
+[7:44] February 25th. So let's say February 25th, 2014
+[7:52] was a low and the high was March 3rd.
+[8:02] Bitcoin went up a lot that day on March 3rd. It went to the It went back up to the resistance band, got rejected, came
+[8:08] back down. So March, we'll say March 3rd, 2014 was the low.
+[8:16] But you see how you have, we'll see a pattern form. So your initial low was February 10th, right? Okay, so your
+[8:25] initial low was February 10th, 2014.
+[8:30] Your secondary low was February 25th, and then your lower high was March 3rd.
+[8:37] And so let's say initial low, secondary low, sometimes it's a higher low, sometimes it's a lower low, and then the lower high.
+[8:48] Okay? So you you we're going to we're going to establish a pattern. It's not a perfect pattern and we'll there's one example where it's not perfect, but this
+[8:55] is the pattern that we're going to establish. So, what we're going to do now is we're going to highlight these.
+[9:01] Okay. And what we want to do is we want to Can I move these over? I don't know if it's going to let me move them over collectively, but what we're going to do is we're going to go look at at the next
+[9:09] one. Okay. So, we're going to take the the stuff that we have here. We're going to say, "All right, you have your initial low, your secondary low, and
+[9:18] your lower high." and we're going to just simply look at how it played out in 2018.
+[9:25] Okay, it's a little bit different. In this case, you had an initial low on
+[9:31] February 6. So, initial low, February 6, 2018. Really similar to the
+[9:41] timing of the initial low in 2014. In this case, there was not really that secondary weakness into February. So, we
+[9:48] did not get that. So in this case, we'll just say this was did not apply. Um let's change that line here to white.
+[9:56] Didn't apply the lower high. What date did it occur? If you zoom in, technically it was late February, but
+[10:04] again you did have renewed strength into early March and the top was March 5th.
+[10:09] Okay. So you had that a high form in March, early March and it ended up being
+[10:16] March 5th, 2018 and then a low formed in April. And right so the low then formed April 1st.
+[10:24] So we'll say next low was April 1st. I don't remember when it was in 2014. We can go take a quick look.
+[10:36] Looks like it was April 11th.
+[10:39] All right. Okay. So, you have April 1st, you have April 11th, and now we've started to establish a
+[10:48] pattern. We've started to establish a pattern where you have an initial low in February.
+[10:56] Sometimes you get that secondary low, you get the lower high in early March, and then a new low in April. Okay? But we have more examples that we can look
+[11:04] at. Fortunately for us, the next time was 2022. This time you had your initial low
+[11:13] January 24th. So a little bit earlier but still around the same time, right?
+[11:17] So January 24th, 2022.
+[11:22] The the secondary low occurred late February, February 24th. Okay. Now look at this. Look at this.
+[11:33] You can start to see some similarities here. The initial low is around the same time, within a couple of weeks. The
+[11:40] secondary low is within a day of the low that we had in 2014.
+[11:47] When did the lower high occur? It's a little It's slightly different, but again, there's a lot of similarities.
+[11:54] It's slightly different, though. Lower high, when did it form? You kind of have two of them. You kind of have two of them. You had one in early March. So,
+[12:03] there was a rally up to the 21week EMA in early March and the high was on March
+[12:09] 2nd and we had a drop, but we had a secondary rally with a high in late March before dropping uh into into May.
+[12:20] So, what you'll see though is that you still have the weakness form, right? the weakness forms. You have a high in early
+[12:30] March and then you get sort of that sweep of the high, right? You sweep these highs and then you sell off. But
+[12:37] again, the high did form in March. It was just a little bit later in March.
+[12:41] There was still a sell-off in early March. And in this case, the high that local that lower high in early March occurred on March 2nd.
+[12:50] So, let's go add that to the uh to the table. So, now you have March 2nd as a lower high 2022.
+[13:00] In this case, because Bitcoin stayed bullish for later in March, it swept the high. It took until May for the next low
+[13:09] to form. So, the next low didn't occur until May 12th. So, that that sort of that secondary rally by Bitcoin into late March allowed for that to happen.
+[13:18] So, then you have May 12th of 2022.
+[13:25] So, we've got April 11th, 2022.
+[13:33] We've got April 1st, 2022, and then we've got May 12th.
+[13:41] Still similar time frames. Now, what we're going to look at is is this cycle.
+[13:45] We're going to look at this cycle. So, in this case, we have two lows. The first one, February 6. The second one February 24th. Does that sound familiar?
+[13:59] Does it sound familiar at all? Cuz it really it really is. Your first one, February 6th, 2026.
+[14:08] And then your second one was what would I say? The 24th. 24th. 2026.
+[14:17] Let me just go double check because I don't want to tell you guys wrong. So the first one
+[14:23] February 6, the second one February 24th. You guys notice how similar that is, right? So your first low, your
+[14:32] second low. Look at this. This low here in 2026 occurred on the same day as the one in 2018.
+[14:42] The secondary low occurred on the same day as the one in 2022 and one day later than the one in 2014 or sorry, one day earlier than the one in 2014.
+[14:53] So in this cycle, Bitcoin established its initial low on February 6. It
+[15:01] established a secondary low on February 24th. Right now we are figuring out when
+[15:09] do we establish the lower high? When do we establish the lower high? Now in 2018
+[15:19] the lower high occurred it we didn't get one. It we sorry we didn't get a secondary low but the the lower high occurred on March 5th which would be
+[15:26] Thursday in 2022 when we had the second day low on the same day. The lower high occurred on
+[15:35] March 2nd, which is today. But in this case, Bitcoin did go higher into later March.
+[15:43] My guess is that we'll form a lower high in March and then Bitcoin will then bleed out again into the April to May time frame.
+[15:53] That is how I think this is going to play out because you can see all the prior cycles where you establish your initial low in late January or early
+[16:02] February. You establish a secondary low in late February and then you establish
+[16:09] a lower high in early March. The only time that the lower high in early March
+[16:16] wasn't the high then for a while was in 2022 where you had a little bit of a longer rally. We had a lower high in
+[16:24] March, we sold off and then we continue to rally um after that. And so I wonder if that's how it's going to play out
+[16:32] where you establish a lower high in March and then Bitcoin goes down and
+[16:39] then potentially finds a low sometime in the April to May time frame. Now if you go back to the year-to- date ROI of
+[16:47] Bitcoin and you look at the average, right? you look at the average, what you'll see is
+[16:55] that Bitcoin tends to drop into into January and February and then it rallies into March and then we hold up. Okay.
+[17:05] But then as we get further out into the spring, things start to unwind again. So that is my guess as to how this is
+[17:14] ultimately going to play out. I don't have a crystal ball. And to be completely honest, trying to predict short-term price action is a fool's
+[17:21] errand because a lot of times people try to do it and they get it wrong, you know. And I'm not trying to trade this idea. I'm just trying to look at this
+[17:30] objectively and to say, you know what, yes, Bitcoin has dropped a lot from the
+[17:36] highs, like it has. And it's it it seems reasonable to have a rally into a lower high, which we tend to get in March.
+[17:47] But then after the current rally is over in March is my guess, it'll then likely
+[17:54] lead us into a new low into the April to May time frame. Now, there is a chance
+[18:01] that if let's say we are right about Bitcoin going lower in April and May, let's say we're right about it being a window of weakness. Doesn't have to be a
+[18:09] lower low. If you look at 2018, Bitcoin found a low in uh let me see here. Let
+[18:17] me get a a price label. It found a low at 6K or so in February, but then in
+[18:26] April, in that window of weakness in April, it was a it was still holding above 6K. It took until the summer to put in a new low.
+[18:36] You see that 5700 5800? That kind of corresponds to where that 200WE moving average is just about 10x higher than it
+[18:45] was back then. If you look at where the 200WE moving average is, it's currently around 58K. What you'll notice is that
+[18:52] Bitcoin went to 5800 as we got into the summer of 2018. So again, hard to say
+[19:01] exactly how this is going to play out, but this resistance band is resistance until proven otherwise in my opinion.
+[19:10] And so what's likely going to happen is Bitcoin is going to get squeezed between these two levels and it's going to have
+[19:17] to make a decision. My guess is that it decides to go down because that's what it typically decides in midterm years.
+[19:25] Sometimes we go down into the summer, right? Sometimes, you know, we can even show more weakness into the summer, but typically this is the way the the Bitcoin cycle works.
+[19:36] And so this is how I think it will play out.
+[19:40] not a guarantee, right? There's no guarantee here. There's no free lunch.
+[19:44] And in terms of like where Bitcoin could go, um it's hard to know exactly how high. The the bare market resistance
+[19:51] band right now is around 85K, but it's moving lower and who knows where it'll be by the time we get to it. The other
+[19:59] area that you you could think about is the area that we broke down from, right? And and that was around 74,000 75,000.
+[20:08] So that that could provide some resistance as well. Like is there a chance that Bitcoin goes up to that gets rejected and then gets another rally into late March kind of like last cycle?
+[20:16] Yeah, it's possible. Regardless of what happens with Bitcoin in the short term in March, my guess is that it will then
+[20:24] prove to be a lower high and then we'll get more weakness going into April and May. So those are my thoughts on the
+[20:32] market. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out Into the Cryptoverse Premium at into the cryptoverse.com.
+[20:40] As always, narrative follows price. And one of the things I mentioned to you guys a few weeks ago was that people
+[20:48] will use things like the ISM, like the conflicts and stuff to sort of justify why price is going to do certain things.
+[20:56] But you could argue that it's been in the charts the entire time. weakness into February, strength into March, and
+[21:02] then weakness into April and May. You can also check out bjamincan.com. We'll be publish publishing another report uh
+[21:10] in mid-March that could be a very timely report considering what Bitcoin might be doing. So, make sure you guys go to benjaminc.com, read the last two
+[21:18] reports, and if you want to get signed up for the next report, make sure you go ahead and do that. Thank you guys for tuning in. Subscribe and I'll see you next time. Bye.

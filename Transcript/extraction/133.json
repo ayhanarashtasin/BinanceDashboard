@@ -1,0 +1,87 @@
+{
+ "id": 133,
+ "file": "133_2026-03-02_R9yYJXpYYzg_Bitcoin_The_Early_March_Rally.txt",
+ "title": "Bitcoin: The Early March Rally",
+ "date": "2026-03-02",
+ "duration": "21:27",
+ "url": "https://www.youtube.com/watch?v=R9yYJXpYYzg",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen maps the midterm-year pattern of an initial low (late Jan/early Feb), a secondary low (late Feb) and an early-March lower high, followed by a new low in April-May (2014, 2018, 2022); 2026 matched it with lows on Feb 6 and Feb 24. He expects the current early-March rally (resistance at $74-75K or the ~$85K bear market resistance band) to become a lower high, with BTC squeezed between that band and the ~$58K 200-week MA and likely resolving down.",
+ "key_takeaways": [
+  "2026 lows on Feb 6 and Feb 24 match 2018 (Feb 6) and 2022 (Feb 24); prior lower highs came March 2-5 and the next lows April 1 to May 12.",
+  "Resistance: the $74-75K breakdown area and the bear market resistance band (~$85K and falling); support: the 200-week MA near $58K.",
+  "Midterm-year goal: preserve capital and do not chase counter-trend rallies; keeping a small core BTC stack helps manage FOMO."
+ ],
+ "items": [
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template for Bitcoin in US midterm years: a bear market with recurring windows of strength and weakness.",
+   "how_used_here": "On average BTC falls into February, rallies into March and drops into April-May. 2022 is a close analog: a geopolitical conflict (Russia-Ukraine, now US-Iran), a rally slightly above the bear market resistance band, then a lower low.",
+   "evidence": "[3:27] February, rallies into March, and then drops into April and May in the midterm year."
+  },
+  {
+   "name": "Monthly / Quarterly Seasonality",
+   "type": "indicator",
+   "what_it_is": "Recurring calendar timing of Bitcoin's lows and highs; here a table of midterm-year pivot dates.",
+   "how_used_here": "Initial lows: Feb 10 2014, Feb 6 2018, Jan 24 2022, Feb 6 2026. Secondary lows: Feb 25, none, Feb 24, Feb 24. Lower highs: Mar 3, 5, 2. Next lows: Apr 11, Apr 1, May 12.",
+   "evidence": "[8:37] initial low, secondary low, sometimes it's a higher low, sometimes it's a lower low"
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, compared with the average of prior midterm years and a one-standard-deviation band.",
+   "how_used_here": "BTC popped early in 2026, fueling super-cycle talk, as in 2014 and 2018. On average BTC lows in February, moves up in the first week of March, holds, then unwinds further into spring.",
+   "evidence": "[0:57] if you look at the year-to- date ROI of Bitcoin so far this year"
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Bear-market counter-trend rallies that look like recoveries but usually end in lower highs.",
+   "how_used_here": "After a big drop, a March rally to a lower high is reasonable. It could be rejected near $74-75K and rally again into late March (like 2022), but he expects a lower high, then a new low in April-May.",
+   "evidence": "[17:36] to have a rally into a lower high, which we tend to get in March."
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA and 21-week EMA (Bull Market Support Band) acting as overhead resistance once price is below it.",
+   "how_used_here": "Resistance until proven otherwise; now ~$85K and falling. In 2014 and 2022 BTC poked slightly above it in March before selling off; BTC is now squeezed between the band and the 200W MA and will likely break down.",
+   "evidence": "[19:01] this resistance band is resistance until proven otherwise in my opinion."
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 200 weeks; a long-term cycle support level for Bitcoin.",
+   "how_used_here": "Currently ~$58K. In 2018 BTC held above $6K through April and only hit ~$5,800 in summer, the 10x analog of today's ~$58K 200W MA; April-May weakness need not be a lower low.",
+   "evidence": "[18:45] If you look at where the 200WE moving average is, it's currently around 58K."
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where buying or selling has repeatedly appeared; broken support often turns into resistance.",
+   "how_used_here": "BTC broke below its primary support around $74-75K, which may now act as resistance. Structurally the breakdown looks like May 2022 or worse, unless that support is compared with the 2024 lows.",
+   "evidence": "[19:59] the area that we broke down from, right? And and that was around 74,000 75,000."
+  },
+  {
+   "name": "Avoid Timing Counter-Trend Rallies",
+   "type": "strategy",
+   "what_it_is": "Not treating every bear-market bounce as the start of a new bull market; prioritizing capital preservation instead.",
+   "how_used_here": "The main goal in midterm years is to preserve what you have rather than chase counter-trend rallies; he is not trading these short-term moves, and the narratives used to justify them will soon be irrelevant.",
+   "evidence": "[2:28] the main goal of midterm years is to not chase every single counter trend rally"
+  },
+  {
+   "name": "Keep a Core BTC Position (Partial Selling in Post-Halving Q4)",
+   "type": "strategy",
+   "what_it_is": "When taking profits near a cycle top, keep a small core stack of BTC rather than selling everything.",
+   "how_used_here": "He never sells all his BTC in Q4 of the post-halving year; holding a small stack no matter what reduces FOMO, whereas holding nothing makes you more likely to buy back in at a lower high.",
+   "evidence": "[2:59] I always keep some of it. And that way, it helps me to deal with"
+  },
+  {
+   "name": "Narrative Follows Price",
+   "type": "framework",
+   "what_it_is": "Cowen's view that news narratives are attached to price moves after the fact rather than driving them.",
+   "how_used_here": "People will cite the ISM or geopolitical conflicts to explain the March move, but the pattern (weakness into February, strength into March, weakness into April-May) was in the charts all along.",
+   "evidence": "[20:40] As always, narrative follows price."
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+# #63 | Bitcoin: Where in the Cycle Are We?
+Date: 2026-08-06
+Duration: 24:00
+URL: https://www.youtube.com/watch?v=CmGkfyot8qY
+Transcript Source: show_transcript
+Segments: 185 | Words: 4158
+Crypto/TA/On-Chain Indicators (4): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bitcoin / Stablecoin / USDT Dominance; Social Risk / Social Interest; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (3): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (2): DCA / Accumulation Strategy; Risk Management / Profit-Taking / Hedging / Portfolio Allocation
+Cycle/Playbook Frameworks (2): Time-Based vs. Price-Based Capitulation & Bottom Timing; 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (1): ITC Website / Platform Interactive Charts & Metrics
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for dropping back into the cryptoverse. Today we're going to talk about Bitcoin.
+[0:07] Where in the cycle are we? If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the sale on
+[0:15] Into the Cryptoverse Premium at into the cryptoverse.com.
+[0:19] As a reminder, we do have the ITC conference coming up, the Investing Through the Cycles Conference. That'll
+[0:26] be taking place in November. or the main day of the conference will in fact be November 21st in Miami, Florida. So,
+[0:34] make sure you guys get your ticket. The ticket prices will be increasing on September 1st. So, make sure you get your ticket before then if you really
+[0:42] want to go. You can find the tickets at benjaminc.com and then just go to the conference tab. Link will be in the description below. Now, we do this
+[0:51] video, you know, I don't know, once every six months, once every 12 months, something like that. But the idea is just to say where in the cycle are we?
+[1:02] And at any given point we could be in a bull market. We could be in a bare market. But we do this video regardless of whether it's a bull market or a bare market because we are objective, right?
+[1:14] We do not dismiss an asset because it goes into into a bare market. We do not, you know,
+[1:22] cry cry crazy crazy things uh euphoric stuff in bull markets. We try to be
+[1:31] rational investors. Now, there's a few that I think have lost their way this bare market because they have kind of
+[1:39] repeated the same idea, the same the same sort of tired idea that if Bitcoin is is subject to a four-year cycle, then
+[1:46] why ever invest in it? But the simple retort to that is the stock market has
+[1:57] four-ear cycles as well. And you can pretty clearly see these four-ear cycles throughout history where the lows occur approximately every four years or so.
+[2:06] But yet buying index funds like you know that track the S&P for the last hundred years is one of the better investments
+[2:14] you could have ever made. So, the idea that Bitcoin isn't a good investment because it follows a four-year cycle is
+[2:22] just simply untrue. In fact, it is the four-year cycle that we can see observed throughout a lot of history. Even in the
+[2:30] stock market in recent years, you'll notice that you'll have lows approximately every four years. You have 2022. You also have 2018. Yeah, we had a
+[2:37] black swan pandemic where it went lower, but you ignore that. You can still see lows occurring approximately every four years.
+[2:45] The four-year cycle does not mean that assets that follow it are useless.
+[2:54] It just means there's this human psychology behavior, this liquidity aspect,
+[3:01] presidential cycle that that impacts the way in which the asset moves during certain times of that cycle. But that
+[3:09] doesn't diminish the fact that the the asset can in fact be a good asset even if it goes through a bare market. I
+[3:17] don't know of a single asset that goes up and to the right forever without occasional occasionally going down. One
+[3:26] of the few things that I could think of that generally goes up and to the right without ever going down is the US
+[3:34] national debt. Okay. But apart from that, you're going to be hardressed to find too many things that only ever go
+[3:41] up. Um, and you know, and and so I I just want people to be aware of that. Now, where are we in the current cycle?
+[3:49] Before we get into the the charts on the platform from a more from a broader view, you can
+[3:56] see that Bitcoin tops approximately every four years. It also bottoms approximately every four years as well.
+[4:05] Now, will this break eventually? Yeah.
+[4:08] Like, it it probably will, and we'll be there to talk about it when it does. But the point is is you would have gone
+[4:18] insane over the last decade and a half saying that it was going to break. And
+[4:25] if you just assumed it wasn't going to break, you would have been much more successful than anyone who thought it
+[4:32] was going to. And despite the cries for crazy price predictions in the at the end of 2025,
+[4:41] the time came and came and went without those euphoric price predictions coming
+[4:47] true. And so the argument is that you don't need to try and be really
+[4:56] really smart to outsmart what Bitcoin's doing. Just look at what the chart is telling you. And I defer to it. You can
+[5:06] see the same chart that I can see, right? And we see lows approximately every four years. We see highs
+[5:13] approximately every four years. That doesn't mean you have to have lower lows or lower highs. Doesn't mean you have to have higher highs or higher lows. What
+[5:21] it means is that approximately every four years a low in the market forms.
+[5:28] Approximately every four years a high in the market forms. The four-year cycle does not refer to the highs in the
+[5:35] market. It refers to the lows. The highs could be translated. You could have I mean if if in the last cycle Bitcoin had
+[5:42] topped in say 2024 instead of 2025 and then just slowly came down, you could still argue the four-year cycle would be
+[5:50] intact if the low still formed near the end of 2026. The four-year cycle tells you when the bottoms tend to occur.
+[6:01] So if you were to break these cycles up, you can get an idea of where in the
+[6:11] cycle are we. The first thing we're going to look at is measuring every cycle from the low. So in this case,
+[6:18] measuring the 2017 cycle from the 2015 low, the very beginning of 2015, measuring the 2021 bull market from the
+[6:25] 2018 low, measuring the prior bull market from the 2022 low, you get the idea. And when you do that, you get a chart that looks like this.
+[6:36] What's fascinating, absolutely fascinating, is that two cycles ago, we topped on day 1,069.
+[6:44] Last cycle we topped on day 1,059 right really I guess it was 168 or so
+[6:51] the cycle four so 168 1,059 and then this past cycle topped on day like,50 so
+[6:58] within about a a week or two right of topping and Bitcoin topped basically when it always tops despite
+[7:05] proclamations that this time would be different the people that meet in the mental gymnastics club on Twitter were
+[7:13] in wrong. And now they can realize that, hey, perhaps we don't have to go to the mental gymnastics club and we can just
+[7:21] simply say that Bitcoin topped when it always tops. It does not matter that there was not a rotation into altcoins.
+[7:29] It does not matter that we did not have a euphoric rally that led to that rotation. What matters is that it tops. It topped when it always does.
+[7:39] But if you want to join the mental gymnastics club, they're always accepting new members.
+[7:46] Now, from this point, we say, well, when did the last couple of cycles bottom? Well,
+[7:55] if you look at two cycles ago, it bottomed on day 1432. Last cycle about 1436. We're currently on day 1354.
+[8:05] We're getting pretty close. And I can practically guarantee you that the biggest critics of the 4-year cycle are
+[8:13] highly likely to become the biggest cheerleaders of it in just a couple of months once it aligns with their bias.
+[8:22] Once it aligns, they'll be happy to talk about the four-year cycle. They're only unhappy to talk about it this year and
+[8:29] quick to criticize those that do because they've been on the wrong side of the market and they want to find a reason for why it's wrong. But if you just
+[8:36] deferred to the four-year cycle, you would have been on the right side of this bare market the entire way down. Okay.
+[8:43] So, as measured from the low, day 1354
+[8:50] of cycles that normally take 1430 to 1440 days. Pretty close to starting a
+[8:58] new cycle. Doubtful that it started yet, right? Like we could still go a little bit lower. Doubtful. I mean, I'm not no guarantees, right? I mean, I said just
+[9:06] if you start DCAing Bitcoin in the second half of the midterm year, you're probably going to be fine long term. Not financial advice. You're probably going to be fine long term. But in the short
+[9:14] term, it would be foolish to ignore the fact that in the last two bare markets, we had capitulations that occurred a little bit later in the year. So, let's
+[9:23] measure Bitcoin from the peak. Now, you really shouldn't do this, but we're going to do it anyways. Why? Because we speculate
+[9:31] dubiously on this channel. And when you measure Bitcoin from the high, you can see this bare market has not been as bad as the last three bare markets. Probably
+[9:39] because we didn't top on Euphoria, so there wasn't as many retail participants panic selling. But still, the bare
+[9:45] market has come regardless. And right now, we're actually well above where we normally are at this time. In fact, if
+[9:54] you were to average out the last three bare markets and compare it to the current one, you can see what I'm
+[10:01] talking about, right? Like you can see where we are in the purple line relative to the average of the last several.
+[10:10] You can see that on average the bottom occurs uh on day 406 or so and we're currently on day 304.
+[10:21] So about 34s of the way through the bare market on average. Now, if you were to compare this to the having, which is not
+[10:29] something we compare it to that frequently, but I know there's a few people that like to compare it from the having. If you go from one having to another, what you'll notice is that
+[10:38] during this time, Bitcoin has always been sort of trending down or somewhat weak. The last two bare markets after those after the the peaks from the
+[10:47] havingss, you can see Bitcoin was trending down. During the same time in after the first having, Bitcoin had
+[10:54] bottomed already, but it still didn't go anywhere, right? It still just hugged the lows for a year. And on some
+[11:01] exchanges, you see this drop right here on day 1000. On some exchanges, that drop was actually a lower low, right?
+[11:08] And on on this index here, it might have even been a lower low. You can see right here the low on January 15th was
+[11:15] actually 166, but the act the low in August was actually 162. So even in that
+[11:22] case, Bitcoin still didn't really go anywhere. And technically on some exchanges didn't even bottom until further out. So I'm looking at this
+[11:30] chart thinking, all right, we're still doing what we normally do. You know, if history is an indication, the market's going to stay weak for a few more
+[11:38] months. And there's nothing wrong with that, right? Like we've already been in a bare market for 10 months. What's a couple more months now? Is there a
+[11:45] guarantee that Bitcoin comes out of it in the next couple of months and goes into a bull market?
+[11:50] No. Maybe Bitcoin bottoms sooner than October. Maybe it bottoms in September.
+[11:56] Maybe Bitcoin doesn't bottom until December, right? But the point is is that the prior bare markets have all lasted about a year. And so that's why I
+[12:04] said October. And now you have everyone sort of laughing at it like well if Ben think if Ben thinks it's October and he's telling this to all these people then it can't abs it can't be October.
+[12:14] Maybe they're right. Like maybe they're right. But I will say in Q4 of last year we said that that was likely the top and
+[12:20] it was. So again, you know, I I struggle with it too sometimes. I'm like, do I do I want to go join the mental gymnastics
+[12:28] club and and and participate or do I just want to say, well, if it's wrong, let the market prove that it's wrong. And if it's wrong, then so be it.
+[12:39] But my guess is that Bitcoin will bottom when it normally bottoms. And if you if you kind of look at the range, that would probably be like late September
+[12:47] through mid December is normally when you would expect it to bottom. In 2018, it didn't bottom till December. Last cycle it bottomed in November.
+[12:57] Three cycles ago it bottomed I believe in January.
+[13:02] So well hold on a second. Yeah. I mean think about that. If you take this as the low,
+[13:11] think about it. We went from a January bottom.
+[13:16] We're going to speculate dubiously, right? to a December bottom to a November bottom.
+[13:30] Why not October? I mean, why not? I again, I I know the Mental Gymnastics Club's having a field day with it, but why not?
+[13:42] Could very well be October.
+[13:45] We'll see, right? We'll see if it plays out like that. I will say if it is October, it would be hilarious because then it's like it just played out like every other bare market and everyone
+[13:53] just overco complicated it. But you know, you look at it as measured from the peak, from the bottom, from the having and it all aligns. You measure it
+[14:01] from the presidential terms compared compare Bitcoin and Trump's second term to to Joe Biden. Guess what was happening? We're at the same draw down
+[14:09] that we're at right now during Biden's term. And guess what? You had a little bit of a rally. you came back down and then you set your market cycle bottom
+[14:16] and the next bull market began. So it seems to me like no matter how you measure it, every chart is saying the same thing. When you look at the
+[14:26] year-to- date ROI of Bitcoin when instead of from a cycle view, from sort of a seasonal view in 2026, you can see that it's more of like a
+[14:34] less volatile version of 2018. The lows align with each other, the lower highs align. It it looks pretty similar.
+[14:42] And if you compare 2026 to the average of prior midterm years and overlay one standard deviation to that average,
+[14:51] we're still within one standard deviation ban of the average of the last three midterm years.
+[14:58] So for me, Bitcoin's doing what it always does, and maybe that'll change. But
+[15:08] people are like, well, why does the stock market keep going to new alltime highs? Why can't Bitcoin follow?
+[15:13] Bitcoin never follows the stock market in midterm years. Even in 2018, like you know, you guys remember what Bitcoin did
+[15:20] in 2018? It dropped a lot that year. The stock market, if you look at the stock market, there
+[15:28] were two corrections in 2018, right? Two corrections.
+[15:34] But when you look at a yearly candle in 2018, it wasn't that bad for the stock market, right? like it it really wasn't.
+[15:41] The stock market dropped 6%.
+[15:45] In 2018, Bitcoin dropped 73%.
+[15:51] So, so what if the stock market goes up and Bitcoin doesn't? That's what happened in 2019 as well, right? like in
+[15:58] 2019, which arguably from a macro perspective is the best comparison because Bitcoin topped out in June of
+[16:06] 2019, a couple of months before quantitative tightening ended in in August and there was no rotation into
+[16:13] alts and also there were three rate cuts from the Federal Reserve that year.
+[16:18] So this is the only other the sort of the main one you could compare it to is the 2019 one if you want to over think about the business cycle. Now, there are
+[16:26] some guys that have a problem with the four-year cycle because they believe it's only the business cycle, but the reality is both can be true. You
+[16:34] basically have Bitcoin operating within a four-year cycle that's also operating within a business cycle. And if people
+[16:42] would if people could understand that that like the reason there was no rotation into altcoins at the end of the last four year cycle, it was because we
+[16:51] were in this macro regime from 2019 when there was also no rotation into altcoins.
+[16:57] So 2025 and 2019 fundamentally are really similar. Bitcoin topped about two months where QT ended in both cases.
+[17:06] Bitcoin topped in the year there were three rate cuts around the same time.
+[17:12] Bitcoin topped and there was no rotation into altcoins and Bitcoin topped on apathy where social interest was trending down and Bitcoin dominance was
+[17:21] trending up. So if you want to compare it to 2019, you can do that. That's my favorite thing to do. My point is I'm
+[17:29] saying that this downtrend in Bitcoin after the apathetic top in 2019 just happens to align with the 2026 bare market.
+[17:39] That's the point. That's what I am sort of trying to communicate here as to as to what's happening with Bitcoin in in this midterm year. And I could be wrong.
+[17:52] Like I'm not I'm not going to sit here and say that it it has to play out like this. you know, you could have a rally before you go down. I mean, you know, I
+[18:00] don't really expect a pandemic like drop. But if you want to compare 2019 to the current bare market, you could do that as well and say that look, all
+[18:09] right, well, you know, we had this we had this draw down, we had a little rally, we continue to put in a new low, but the problem is is back then you could argue that we bottomed because we
+[18:17] had price-based capitulation. We haven't really had that. we've had where we're looking more at timebased capitulation
+[18:25] which normally takes about a year to play out. So where in the cycle are we?
+[18:29] I would say we are in the back 30% of the of the bare market. We're getting close to the end of the bare market, but we still might have a little bit further
+[18:37] to go. I don't think that accumulation is bad, right? Like I'm not saying you can't go buy Bitcoin. What I'm simply
+[18:44] saying is that look, have a strategy if you're going to buy, which I think is fine, right? Right? If you're going to buy, I started buying a little bit back
+[18:52] when we went below 60K. If you're going to buy, so what, right? Like, I mean, who cares if it goes lower later in the year, it probably will, but that doesn't
+[19:00] mean you can't start thinking about how do you how do you get positioned potentially for the next bull market.
+[19:06] And that's my point. I started buying Bitcoin in the summer of 2022. And guess what? Later that year, I got wrecked.
+[19:17] Six months later, I didn't care. I started buying Bitcoin in the summer of 2018. Guess what? Six months later, I got wrecked. Six months after that, I
+[19:25] didn't care at all. So, if your time horizon is 3 months, then maybe don't buy an asset that's going to be very
+[19:33] volatile. But if your time horizon is long enough, it doesn't really matter.
+[19:37] So, my point in this in this video is to say, look, we are nearing the end of the bare market.
+[19:44] history would suggest we might not be quite there yet, but we're we're nearing the end of it.
+[19:52] And so, it's important to keep that in mind when people are talking about why this time is different. Because I would
+[19:59] say any one of those people that dunk on the four-year cycle and think that this time is different, if you had told them in October that Bitcoin would have been
+[20:08] trading below 60K in the in the midterm year, they would have been like, "All right, the four-ear cycle was right." But because it's just
+[20:14] slowly gone down, people have a way of convincing themselves that something different is happening. When in reality,
+[20:22] the same thing has happened. In fact, if you look at it in terms of moving averages, you can see the same thing like the 50 to the 100 to the 200. Every
+[20:30] cycle, you first go below the 50 week, then you go to the 100, then you go to the two, then the next 50, 100, 2, then
+[20:37] the next 50, 100, then we went slightly below the 200. Guess what? again 50 100 now we're slightly we're right around
+[20:44] that 200 week moving average. This the same thing, right? You can't look at this chart and say this time is different. It played out the exact same
+[20:53] way it's played out the last three bare markets is that once you lose the 50 then you lose the 100 then you go to the
+[21:00] 200 and maybe we go a little bit lower right last cycle we even went to like the 300 or something but the point is is
+[21:07] it's not different. So, I will be skipping the mental gymnastics
+[21:15] club meeting and I'm going to say, you know what, I think this time is not different. And that's my view. If I'm wrong, I'm wrong.
+[21:27] But you see why I'm saying this, right?
+[21:30] Like, it's not like I'm just, you know, coming up with this out of nothing. You guys have the same, you guys can see the same charts that I'm looking at. I'm not
+[21:38] hiding them. I'm showing you guys these charts and so I've figured out what I think is going to happen. I've
+[21:46] communicated that. I have my own DCA strategy in place and I hope it works out and I hope it works out for you guys as well. For those that have been
+[21:54] impacted by some of the hacks recently, I I truly feel for you. I don't really think that's fair for a lot of people.
+[21:59] They they did what they thought was right. They still lost money. It sucks.
+[22:03] the the industry has a long way to go to mature because a lot of people are not going to differentiate between Bitcoin and the hardware wallet that people use the store. They're just going to think
+[22:11] the whole thing's a scam. So, as an industry, we still have a long way to go. There's a reason why people are are
+[22:19] leaving crypto and not coming towards it. That doesn't mean that Bitcoin is a scam. Bitcoin is just going through a bare market like it always has and like
+[22:27] it will in the future. And that doesn't mean there's anything wrong with it. It just means that it is subject to the same human psychology that makes up the
+[22:36] four-year cycle in other markets like the S&P 500. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and again, check out the sale on into the
+[22:44] cryptoverse premium at into the cryptoverse.com if you guys want to follow along with those charts. And we got the conference coming up in Miami.
+[22:51] And guess when it is? It's in late November. The reason I picked late November, I was thinking one of two things. I'm like, well, the low is either going to be in or it's not. I
+[22:59] think there's a good chance the low will be in by late late November, especially if we bottom out in like late September or like late October, you know, or in
+[23:07] that in that window. If it if we don't bottom then and we go a little bit lower, like if we continue to follow 2018 and the bottom doesn't fall out
+[23:15] until November, like you see in 2018, the bottom fell out mid November, we would we would also be pretty close to
+[23:22] the bottom. So, what I'm thinking is at this conference, we're going to be pretty close to the low if it's not
+[23:30] already in. And so, hopefully at the conference, we can have a rational discussion of what that means for Bitcoin from that point going forward.
+[23:37] We love to have you guys there. Ticket prices are going up on September 1st, so make sure you guys get your ticket. We still have space um uh for the for
+[23:46] people to go to the party on the the lower paid tier, but the space is quickly running out. So, if you do want to go to the party, make sure you guys
+[23:54] get a ticket uh sooner rather than later. Thank you guys for tuning in.
+[23:57] Subscribe and I'll see you guys next time.

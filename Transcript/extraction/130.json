@@ -1,0 +1,73 @@
+{
+ "id": 130,
+ "file": "130_2026-03-08_9uAVH56iJwk_Bitcoin_Simulation_Confirmed.txt",
+ "title": "Bitcoin: Simulation Confirmed",
+ "date": "2026-03-08",
+ "duration": "11:22",
+ "url": "https://www.youtube.com/watch?v=9uAVH56iJwk",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen says his month-old call played out: BTC stayed weak through February, rallied in the first week of March to ~$73.5K and was rejected for a lower high, still tracking the average of prior midterm years regardless of narratives (ISM, Jane Street, oil, labor data). He expects BTC to break lower as the year goes on, with April-May weakness as in 2014, 2018 and 2022, and keeps betting on the 4-year cycle until proven otherwise.",
+ "key_takeaways": [
+  "The early-March rally to ~$73.5K made the expected lower high and gave back its gains; he expects a breakdown into April-May.",
+  "Bet on the 4-year cycle until the market proves otherwise; bears are right about once every four years, from Q4 of the post-halving year for about a year.",
+  "Wealth preservation is the name of the game in midterm years; he would pivot only if BTC moves outside the midterm-year YTD ROI bands."
+ ],
+ "items": [
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, compared with the average of prior midterm years and a one-standard-deviation band.",
+   "how_used_here": "2026 fell into February, rallied into early March and sold off, matching the 2014/2018/2022 average. 2018 fell further after a euphoric top; 2022's rally only swept the early-March high. He would pivot if price leaves the bands.",
+   "evidence": "[2:03] is still following the average return in prior midterm years."
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template for Bitcoin in US midterm years: a February low, an early-March rally to fade, then weakness into April-May.",
+   "how_used_here": "The call to fade the first-week-of-March rally worked. In 2014 BTC went sideways a week and then made a lower low in April; 2018 dumped into early April; 2022 into April-May. February lows are historically not the cycle low.",
+   "evidence": "[0:42] get rejected and to fade the first week rally of March."
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Bear-market counter-trend rallies that look like recoveries but usually end in lower highs.",
+   "how_used_here": "The rally to ~$73.5K became a lower high and BTC gave back the gains to where it launched; it may bounce briefly but should break down. Bear markets can rise for months before the next leg lower.",
+   "evidence": "[7:24] bare markets make fools of both bulls and bears."
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year pattern: a top in Q4 of the post-halving year followed by about a year of bear market.",
+   "how_used_here": "It will probably break someday, but assuming it has ended gets you wrecked more often; bet on it until the market proves otherwise. Bears are right about every four years, starting Q4 of the post-halving year for about a year.",
+   "evidence": "[5:16] keep betting on the four-ear cycle keep winning."
+  },
+  {
+   "name": "Wealth Preservation in Midterm Years",
+   "type": "strategy",
+   "what_it_is": "Prioritizing protecting capital over chasing gains during the bear-market year of the cycle.",
+   "how_used_here": "The name of the game in midterm years is preserving what you have so you can live to fight another day when the bear market is over; calling a new bull market in February is premature.",
+   "evidence": "[7:55] I just think that the name of the game in midterm years is wealth"
+  },
+  {
+   "name": "Narrative Follows Price",
+   "type": "framework",
+   "what_it_is": "Cowen's view that news narratives are attached to price moves after the fact rather than driving them.",
+   "how_used_here": "He ignores the ISM, Jane Street and other weekly narratives; despite the news, macro, oil and labor data, BTC is doing what it always does in midterm years. You may not need a narrative, just the chart.",
+   "evidence": "[1:47] The news cycle is irrelevant"
+  },
+  {
+   "name": "Oil",
+   "type": "macro",
+   "what_it_is": "Crude oil price; spikes raise inflation pressure and squeeze spending.",
+   "how_used_here": "Oil is spiking like crazy, which he offers as a ready-made narrative for further Bitcoin weakness, though he says the chart alone is enough.",
+   "evidence": "[8:18] maybe oil. I mean, oil is spiking like crazy."
+  },
+  {
+   "name": "Fed Funds Rate / FOMC Decisions",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's policy interest rate.",
+   "how_used_here": "Despite the weak labor market report just released, the Fed is not much closer to cutting rates, another possible narrative for downside.",
+   "evidence": "[8:28] report we just got, Fed's not really that much closer to cutting rates."
+  }
+ ]
+}

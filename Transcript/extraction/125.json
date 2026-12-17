@@ -1,0 +1,122 @@
+{
+ "id": 125,
+ "file": "125_2026-03-18_Kx7F_EL9ocI_Bitcoin_Post_FOMC.txt",
+ "title": "Bitcoin: Post-FOMC",
+ "date": "2026-03-18",
+ "duration": "16:44",
+ "url": "https://www.youtube.com/watch?v=Kx7F_EL9ocI",
+ "speaker": "Benjamin Cowen",
+ "summary": "After the March FOMC, Cowen says the Fed is boxed in: the labor market is weakening but an oil/energy spike from the Iran conflict (and a hot 3.4% PPI) blocks rate cuts, and markets now price no cut until 2027; in a late business cycle, oil spikes historically mark the beginning of the end. BTC sold off after FOMC and he views the March rally as a counter-trend move likely to become a lower high, consistent with the midterm-year 4-year-cycle pattern.",
+ "key_takeaways": [
+  "The Fed risks being 'checkmated': unemployment rising and oil-driven inflation rising at the same time, ending the business cycle.",
+  "February lows in midterm years (2014, 2018, 2022) were never the cycle bottom; March rallies then break down.",
+  "Defer to the 4-year cycle until proven otherwise; a rally to ~$80K / the bull market support band is possible but likely a lower high."
+ ],
+ "items": [
+  {
+   "name": "Fed Funds Rate / FOMC Decisions",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's policy interest rate, set at FOMC meetings, and market expectations for future cuts or hikes.",
+   "how_used_here": "Labor weakness argues for cuts but rising energy prices block them. Markets price no cut until 2027, some traders float a hike, and Powell could be replaced as early as May. Rising unemployment plus inflation would checkmate the Fed.",
+   "evidence": "[6:23] Right now, the market's not pricing in a rate cut."
+  },
+  {
+   "name": "FOMC Summary of Economic Projections (SEP)",
+   "type": "macro",
+   "what_it_is": "The Fed's quarterly forecasts of rates, inflation, growth and unemployment from FOMC members.",
+   "how_used_here": "The median projection shows only one more rate cut this year, and markets do not even believe that; Powell said this would have been the time to skip producing an SEP given the uncertainty.",
+   "evidence": "[6:46] when they were talking about the SCP, the summary of economic projections"
+  },
+  {
+   "name": "Oil",
+   "type": "macro",
+   "what_it_is": "Crude oil and energy prices; a supply-driven spike raises inflation and squeezes consumer spending.",
+   "how_used_here": "Energy is spiking on a geopolitical supply shock (Iran war). Overlaid on the ITC business cycle chart, late-cycle oil spikes precede the cycle's end; high oil lifts inflation and curbs spending on risk assets like altcoins.",
+   "evidence": "[1:53] in a late business cycle environment, oil spiking is a very, very, very bad thing."
+  },
+  {
+   "name": "PPI (Producer Price Index)",
+   "type": "macro",
+   "what_it_is": "Measure of prices received by US producers; an upstream inflation gauge.",
+   "how_used_here": "The latest year-over-year PPI came in hot at 3.4% versus a ~2.9% consensus, tying the Fed's hands on rate cuts.",
+   "evidence": "[2:03] If you look at the recent uh producer price index"
+  },
+  {
+   "name": "JOLTS (Hires, Job Openings, Layoffs & Discharges)",
+   "type": "macro",
+   "what_it_is": "US Job Openings and Labor Turnover Survey data on hiring, open positions and layoffs.",
+   "how_used_here": "Hires and job openings are both trending down (despite a monthly uptick in openings), showing labor-market weakness; layoffs need lower asset prices first.",
+   "evidence": "[3:05] If you look at job openings, right, it's generally been trending down."
+  },
+  {
+   "name": "Nonfarm Payrolls / Jobs Report",
+   "type": "macro",
+   "what_it_is": "Monthly count of US jobs added; its year-over-year change shows labor-market momentum.",
+   "how_used_here": "Latest employment print cited as about 92,000 (caption unclear on sign); the YoY change is only 156k and close to negative, and recessions occur when this metric turns negative.",
+   "evidence": "[3:31] It's only 156,000 over the last year."
+  },
+  {
+   "name": "ITC Business Cycle Chart",
+   "type": "tool",
+   "what_it_is": "ITC chart: S&P 500 divided by unemployment rate squared, times interest rates, times YoY inflation, normalized by money supply; on ITC or recreatable in TradingView.",
+   "how_used_here": "Clearly shows each business cycle and is trending down; historically the way back to the lows is a contraction. Overlaying oil shows spikes in late cycles preceding the end of the cycle.",
+   "evidence": "[3:57] One is we have the ITC business cycle chart."
+  },
+  {
+   "name": "Business Cycle Framework",
+   "type": "framework",
+   "what_it_is": "A model placing the economy in early or late expansion; in late phases shocks like energy spikes tip it into contraction.",
+   "how_used_here": "Late business cycle: oil spiking is bad (in early cycles it signals demand). Geopolitics is the third major driver. The process may take months or a couple of years, ending in recession before a new cycle starts.",
+   "evidence": "[1:27] the beginning of the end of the business cycle historically is when energy spikes"
+  },
+  {
+   "name": "ITC Liquidity Risk Dashboard",
+   "type": "tool",
+   "what_it_is": "ITC liquidity chart built from inputs largely different from the business cycle chart (policy rates, yields, dollar, central bank liquidity).",
+   "how_used_here": "Shown as independent confirmation that we are in a late business cycle environment.",
+   "evidence": "[14:47] there's a lot of other things involved in it and that's liquidity."
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Bear-market counter-trend rallies (bear flags) that trend up slowly and then break down fast.",
+   "how_used_here": "In bears BTC spends more time trending up (the reverse of bull markets). He flagged the $80K-to-$98K rally as a counter-trend rally about to top (Jan 15 memo); the current move should also be a lower high.",
+   "evidence": "[9:19] general, Bitcoin spends more time trending up than trending down."
+  },
+  {
+   "name": "Trendlines / Chart Patterns",
+   "type": "indicator",
+   "what_it_is": "Drawn lines and recurring shapes (bear flags, fakeouts) used to frame price action.",
+   "how_used_here": "Bear flags keep appearing as in the last bear market; trendlines can be drawn either way, and the local high may already be in via a fakeout.",
+   "evidence": "[8:56] all these little bare flags that that kind of pop up along the way."
+  },
+  {
+   "name": "Bull Market Support Band (20W SMA + 21W EMA)",
+   "type": "indicator",
+   "what_it_is": "Band formed by the 20-week SMA and 21-week EMA; support in bull markets, resistance in bear markets.",
+   "how_used_here": "BTC could rally back to ~$80K and hit the band. A 2021-style path is also possible: sweep the low in April, rally to the band in May, get rejected and fall into summer.",
+   "evidence": "[12:12] goes all the way back up to 80K, hits the bull market support band."
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template that US midterm years are bearish for Bitcoin, with recurring timing of lows and rallies.",
+   "how_used_here": "BTC normally trends up in March of midterm years and then breaks down later in the year (2014, 2018, 2022); every February low in those years was not the cycle bottom.",
+   "evidence": "[10:35] Point is is Bitcoin normally trends up in March of midterm years."
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, compared with the average of prior midterm years.",
+   "how_used_here": "2026 is still tracking the average of prior midterm years to within one standard deviation.",
+   "evidence": "[11:43] still generally tracking the average of prior midterm years with to within one standard deviation"
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year cycle of a post-halving-year top followed by a bear market.",
+   "how_used_here": "It will end someday, but could keep working for a long time; rather than repeatedly predicting its end and getting wrecked, defer to it until proven otherwise.",
+   "evidence": "[16:17] I think it's better to defer to the four-year cycle until proven otherwise"
+  }
+ ]
+}

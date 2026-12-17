@@ -1,0 +1,234 @@
+{
+ "id": 73,
+ "file": "073_2026-07-10_sigSZCnSa6M_Bitcoin_Dubious_Speculation.txt",
+ "title": "Bitcoin: Dubious Speculation",
+ "date": "2026-07-10",
+ "duration": "29:53",
+ "url": "https://www.youtube.com/watch?v=sigSZCnSa6M",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen argues seasonality and the four-year cycle have been the best guides this bear market: Bitcoin bled against gold, stocks and commodities in the first half of the midterm year and set its low (so far) on July 1, tracking 2018 closely. He expects only a mild July window of strength, then a Q4 resolution of the squeeze between the 200-week MA and the Bear Market Resistance Band, likely lower to fully reset on-chain metrics, ending in a time-based capitulation with a volume spike.",
+ "key_takeaways": [
+  "In H1 2026 BTC fell ~28% vs gold, ~39% vs the S&P 500 and ~44% vs energy; ignore BTC in the first half of midterm years and DCA in the second half.",
+  "A full on-chain reset implies lower prices: realized price ~$53K, balanced price ~$38K, MVRV Z-Score below 0, plus a capitulation volume spike that has not happened yet.",
+  "ROI-from-the-low timing puts the bottom window in late September/early October; he gives ~60-65% odds the low is in by Nov 21, 2026."
+ ],
+ "items": [
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model that Bitcoin is weak in US midterm years: a February low, first-half bleeding, and a cycle low late in the year.",
+   "how_used_here": "BTC formed February lows in 2014, 2018, 2022 and 2026, then rallied into early March. Midterm years are historically weak and their bear markets last about a year; he puts ~60-65% odds on the low being in by Nov 21.",
+   "evidence": "[2:59] Bitcoin likes to form lows in February of midterm years."
+  },
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's historical monthly returns in US midterm-election years, also shown as an average path with a one-standard-deviation band.",
+   "how_used_here": "July is positive on average (2022 ~+20%, 2018 ~+38%, 2014 -5%), often after a red June, but August-September were red in 2014, 2018 and 2022. Versus the average midterm path, July is a mild, brief window of strength.",
+   "evidence": "[24:04] the return of Bitcoin in July in midterm years is positive"
+  },
+  {
+   "name": "ROI After Cycle Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return measured from each cycle's low, plotted by day count to compare the timing of tops and bottoms across cycles.",
+   "how_used_here": "This cycle topped on day 1,062 versus days 1,059 and 1,068 in the prior two cycles, all within about a week. If the bottom lines up similarly, the low would come in late September or early October.",
+   "evidence": "[3:55] it topped this past cycle on day 1,062."
+  },
+  {
+   "name": "50-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 50 weeks; a medium-term trend gauge.",
+   "how_used_here": "After the initial bear-market leg, BTC dropping below the 50-week MA was the 'final nail in the coffin' confirming the bear market; no further confirmation was needed.",
+   "evidence": "[3:36] Bitcoin drops below the um the 50week moving average right here"
+  },
+  {
+   "name": "Ignore BTC in First Half of Midterm Years",
+   "type": "strategy",
+   "what_it_is": "Avoiding Bitcoin purchases from January to June of US midterm years, when it tends to underperform, and buying in the second half instead.",
+   "how_used_here": "BTC bled against nearly every major asset in H1 2026 and its low came on July 1, so ignoring it all year and buying on July 1 would have outperformed those who dismissed the four-year cycle.",
+   "evidence": "[4:34] ignore Bitcoin for the first half of midterm years because it's going to bleed"
+  },
+  {
+   "name": "BTC/Gold Ratio",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's price divided by gold's price, showing Bitcoin's performance relative to gold.",
+   "how_used_here": "On six-month candles BTC fell about 28% against gold in the first half of the midterm year, and 18% even against silver despite silver's big pullback.",
+   "evidence": "[4:51] did Bitcoin go down against gold in the first half of the midterm year?"
+  },
+  {
+   "name": "BTC vs S&P 500 / Nasdaq",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's performance relative to US equities, here the S&P 500, the energy sector and Microsoft.",
+   "how_used_here": "On six-month candles BTC fell ~39% vs the S&P 500 and ~44% vs energy in H1 2026, and 13% even vs Microsoft, which itself dropped ~22-23%.",
+   "evidence": "[5:01] Did Bitcoin go down against the S&P in the first half of the midterm year?"
+  },
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "The sequence of swing highs and lows that defines a market's trend.",
+   "how_used_here": "2026 tracks 2018: lows line up, a lower high in May, a drop into late June/early July that swept the February low, and the current counter-trend rally; 2018 then dipped in mid-July before a larger move up.",
+   "evidence": "[8:45] In 2018, we swept the February low in late June, early July."
+  },
+  {
+   "name": "200-Day SMA",
+   "type": "indicator",
+   "what_it_is": "The average daily closing price over the last 200 days; a widely watched medium-term trend line.",
+   "how_used_here": "In 2018 BTC rallied to the 200-day MA in May and again in late July. Even a rally to $70K would leave BTC below the 200-day; BTC is squeezed between the 200-day and the 200-week.",
+   "evidence": "[8:15] we had our first rally to the 200 day moving average in May"
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 200 weeks; a long-term cycle support level for Bitcoin.",
+   "how_used_here": "The 200-week MA is trying to hold as support while the resistance band presses down; after fakeouts on both sides the two will meet soon, forcing a resolution likely in one to two months (Q4).",
+   "evidence": "[24:56] we're getting squeezed between the the 200 week and the bare market resistance band"
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The Bull Market Support Band (20-week SMA / 21-week EMA) acting as overhead resistance during a bear market.",
+   "how_used_here": "BTC keeps failing to break above the band while holding the 200-week below; a resolution is likely in Q4, and in 2018 that resolution was a breakdown.",
+   "evidence": "[9:15] the bull market support band or in this case, the bare market resistance band"
+  },
+  {
+   "name": "MVRV Z-Score",
+   "type": "indicator",
+   "what_it_is": "An on-chain valuation metric comparing market value to realized value, normalized by volatility; below zero marks deep undervaluation.",
+   "how_used_here": "To fully reset it has historically gone below zero, and it has not yet; some on-chain indicators have reset, but resetting all of them would need a somewhat lower BTC price.",
+   "evidence": "[10:52] in order for it to fully reset historically, it does go below zero"
+  },
+  {
+   "name": "Realized Price",
+   "type": "indicator",
+   "what_it_is": "The average price at which all bitcoins last moved on-chain, i.e. the network's aggregate cost basis.",
+   "how_used_here": "BTC has dropped below the realized price in every prior midterm year (and eventually in 2019-2020), so it likely will again; the realized price is currently around $53K.",
+   "evidence": "[11:17] it has gone below it every prior midterm year"
+  },
+  {
+   "name": "Balanced Price",
+   "type": "indicator",
+   "what_it_is": "An on-chain 'deep value' price floor, well below the realized price, that Bitcoin has touched at extreme bear-market lows.",
+   "how_used_here": "The balanced price is around $38K and BTC has historically gone below it too; reaching it would be 'a little greedy' but possible if fear takes over later in 2026.",
+   "evidence": "[11:28] The balance price is a lot lower. that's down at around 38K."
+  },
+  {
+   "name": "Social Interest (YouTube Views / Google Trends / App Rank)",
+   "type": "indicator",
+   "what_it_is": "Measures of public attention to crypto, here daily views on crypto YouTube channels.",
+   "how_used_here": "Social interest has trended down since May 2021: crypto YouTube channels average ~400,000 views a day versus 3-4 million in 2021, an order of magnitude less. Apathy dominates; even $70-80K BTC may not bring retail back.",
+   "evidence": "[16:30] YouTube views to various crypto YouTube channels, you can see that they're averaging around 400,000"
+  },
+  {
+   "name": "Advance/Decline Index (Top 100 Cryptocurrencies)",
+   "type": "indicator",
+   "what_it_is": "Breadth gauge tracking how many of the top 100 cryptocurrencies are advancing versus declining over time.",
+   "how_used_here": "It has been 'dropping like a rock', melting down for about five years as most cryptocurrencies keep falling; many altcoins round-tripped their gains to below 2022 lows.",
+   "evidence": "[16:55] something like the advanced decline index of the top 100 cryptocurrencies,"
+  },
+  {
+   "name": "M2 Money Supply / Global Liquidity",
+   "type": "macro",
+   "what_it_is": "The amount of money and credit in the economy, often cited as a driver of crypto prices.",
+   "how_used_here": "Dismissed as a driver: the money-supply narrative has not saved the altcoin market, and neither have QT ending, ISM/PMI data or Clarity Act hype.",
+   "evidence": "[17:08] The money supply hasn't saved the altcoin market."
+  },
+  {
+   "name": "ISM Manufacturing PMI",
+   "type": "macro",
+   "what_it_is": "Monthly survey of US manufacturing activity; above 50 signals expansion, below 50 contraction.",
+   "how_used_here": "Listed among years-old bullish narratives (with money supply and QT) that 'didn't save the altcoin market'.",
+   "evidence": "[17:17] The ISM, PMI stuff, that didn't save the altcoin market."
+  },
+  {
+   "name": "Fed Balance Sheet / QT / QE",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's asset holdings; quantitative tightening (QT) shrinks them and drains liquidity.",
+   "how_used_here": "QT ending did not save altcoins. 2019 parallel: QT ended in December 2025 and BTC topped two months earlier in October; in 2019 QT ended in August and BTC topped two months earlier in June.",
+   "evidence": "[22:05] Bitcoin topped two months earlier in October. In 2019, QT ended in August."
+  },
+  {
+   "name": "Fed Funds Rate / FOMC Decisions",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's policy interest rate and its rate decisions.",
+   "how_used_here": "Part of his 2019-2025 comparison: three rate cuts in 2025 as in 2019, both followed by an apathetic top with no rotation into altcoins.",
+   "evidence": "[21:56] Three red cuts in 2025, three rate cuts in 2019."
+  },
+  {
+   "name": "Terminal Price",
+   "type": "indicator",
+   "what_it_is": "An on-chain model of a cycle's upper price bound that Bitcoin has historically reached at euphoric tops.",
+   "how_used_here": "BTC did not reach the terminal price this cycle; the only other time that happened was 2019, which he has long compared to 2024-2025.",
+   "evidence": "[21:41] you can see that we actually did not hit the terminal"
+  },
+  {
+   "name": "Bitcoin Dominance",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's share of total crypto market capitalization.",
+   "how_used_here": "Dominance is struggling to rise because stablecoin dominance is climbing and altcoins are already annihilated, as in 2019 after an apathetic top; then it eventually broke higher on a parabolic Bitcoin rally.",
+   "evidence": "[20:33] One of the reasons why Bitcoin dominance is struggling to go up"
+  },
+  {
+   "name": "USDT / Stablecoin Dominance",
+   "type": "indicator",
+   "what_it_is": "Stablecoins' share of total crypto market cap; rising values mean money is parked on the sidelines.",
+   "how_used_here": "Rising stablecoin dominance is one reason Bitcoin dominance cannot climb much right now.",
+   "evidence": "[20:40] because of stable coin dominance going up"
+  },
+  {
+   "name": "Altcoin Season Requires Parabolic BTC Rally",
+   "type": "framework",
+   "what_it_is": "Cowen's view that altcoins only outperform Bitcoin for months after Bitcoin first goes parabolic and triggers euphoric indicators.",
+   "how_used_here": "For alts to collectively outperform for four to six months, BTC must first rally parabolically; that did not happen this cycle, so 'alt season' calls failed and many alts round-tripped below 2022 lows.",
+   "evidence": "[21:34] you first have to have a parabolic rally by Bitcoin"
+  },
+  {
+   "name": "Apathetic Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Distinguishes cycle tops driven by retail euphoria (with altcoin rotation) from quieter tops with little retail participation.",
+   "how_used_here": "This cycle ended on an apathetic top (terminal price not hit, no altcoin rotation, like 2019). BTC is in the post-drawdown digestion phase, which coincides with the historically weak midterm year.",
+   "evidence": "[22:25] after the non-uporic top. It was an apathetic top. That's where we are."
+  },
+  {
+   "name": "Time-Based Capitulation",
+   "type": "framework",
+   "what_it_is": "A bear-market bottom reached by a prolonged grind lasting about a year rather than a sudden crash.",
+   "how_used_here": "His most likely outcome for this bear; it normally takes about a year and usually ends with a big volume spike, which has not happened yet.",
+   "evidence": "[23:04] most likely outcome. But in order to have that, it normally takes about a year."
+  },
+  {
+   "name": "Price-Based Capitulation",
+   "type": "framework",
+   "what_it_is": "A bear-market bottom reached quickly through a sharp price crash.",
+   "how_used_here": "A shorter bear like 2019-2020 required price-based capitulation (the pandemic crash). That has not happened and he is not calling for it.",
+   "evidence": "[22:47] the bare market could last shorter like 2019? Yeah, if you have pricebased capitulation,"
+  },
+  {
+   "name": "Volume / Capitulation Volume",
+   "type": "indicator",
+   "what_it_is": "Trading volume; a sharp spike often marks panic selling at a market bottom.",
+   "how_used_here": "The ends of the 2014, 2018 and 2022 bear markets, and 2019-2020, came with big volume spikes; no such spike has occurred yet this cycle.",
+   "evidence": "[23:12] with a big spike in volume, which we haven't had yet."
+  },
+  {
+   "name": "Bear Market Stages",
+   "type": "framework",
+   "what_it_is": "Cowen's division of a bear market into sequential stages, with the third stage being the late phase before the bottom.",
+   "how_used_here": "BTC has been in the third stage of the bear for the last few weeks. The time to sell was late Q4 2025; those who sell this late find it much harder to flip bullish later.",
+   "evidence": "[27:07] stage of the bare market, which is where we've been for the last few weeks,"
+  },
+  {
+   "name": "Dollar-Cost Averaging (DCA)",
+   "type": "strategy",
+   "what_it_is": "Buying a fixed amount at regular intervals instead of trying to time a single entry.",
+   "how_used_here": "DCAing BTC from the second half of midterm years historically works with a long time horizon if you can stomach some downside; stop trying to time the bottom. He wants to establish positions in H2 2026.",
+   "evidence": "[1:52] DCAing Bitcoin in the second half of midterm years normally works out pretty well"
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year cadence of tops and bottoms, with lows typically late in US midterm years.",
+   "how_used_here": "He defers to the four-year cycle until proven otherwise. This is the first cycle ending without rotation into higher-risk assets; an end-of-year capitulation would set up the next bull market into 2027.",
+   "evidence": "[27:59] I'm deferring to the four-year cycle until proven otherwise."
+  }
+ ]
+}

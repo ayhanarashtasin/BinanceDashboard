@@ -1,0 +1,87 @@
+{
+ "id": 37,
+ "file": "037_2026-10-21_oYPawyUxnnE_Bitcoin_Hovers_Above_83k.txt",
+ "title": "Bitcoin Hovers Above $83k",
+ "date": "2026-10-21",
+ "duration": "6:07",
+ "url": "https://www.youtube.com/watch?v=oYPawyUxnnE",
+ "speaker": "Benjamin Cowen",
+ "summary": "Bitcoin (~$84K) is holding above $83K, the prior May high, and bouncing off its 50-day SMA (~$81.7K); with only one weekly close below $83K, Cowen says the burden of proof stays on the bears. He remains bullish on Bitcoin dominance (~61%) as altcoins lose their 50-day averages and policy likely tightens, with FOMC about a week away as the next catalyst.",
+ "key_takeaways": [
+  "$83K (the May high) is the line in the sand; it takes multiple weekly closes below it for bears to regain control.",
+  "The 50-day SMA (~$81.7K) is holding for BTC while ETH, TOTAL2 and TOTAL3 have lost theirs; BTC dominance is near 61% and likely to keep rising.",
+  "BTC has been bottoming mid-month and topping around the 21st; he sketches strength into the Nov 3 midterms, with FOMC (~1 week away) the next catalyst."
+ ],
+ "items": [
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where buying or selling has repeatedly appeared, used to judge whether bulls or bears are in control.",
+   "how_used_here": "$83K, the prior May high, is the line in the sand bulls must defend. BTC (~$84K) has held it, so the burden of proof stays on the bears.",
+   "evidence": "[3:24] 83K is that's essentially where the prior the May high was, right?"
+  },
+  {
+   "name": "Weekly / Monthly Candle Close",
+   "type": "indicator",
+   "what_it_is": "The closing price of a weekly or monthly candle, used to confirm whether a level has truly been lost or reclaimed.",
+   "how_used_here": "BTC had only one weekly close below $83K, which he says is not enough; multiple weekly closes below it are needed before bears regain control.",
+   "evidence": "[0:44] one weekly close is not really sufficient. I think you need multiple weekly closes"
+  },
+  {
+   "name": "50-Day SMA",
+   "type": "indicator",
+   "what_it_is": "Average of the last 50 daily closing prices; a short-term trend line used as support or resistance.",
+   "how_used_here": "BTC is bouncing off its 50-day, at about $81.7K (~$3K below price). BTC holds above its 50-day while ETH, TOTAL2 and TOTAL3 have lost theirs, showing BTC's relative strength.",
+   "evidence": "[1:17] 50-day moving average right here. So 50-day moving average is currently at around"
+  },
+  {
+   "name": "Bitcoin Dominance",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's share of total crypto market capitalization; rising dominance means altcoins are underperforming Bitcoin.",
+   "how_used_here": "Dominance is approaching 61% and he expects it to keep rising, since most altcoins show less strength and monetary policy is likely heading tighter.",
+   "evidence": "[1:42] Bitcoin dominance is now approaching 61%."
+  },
+  {
+   "name": "Ethereum Price (ETH/USD)",
+   "type": "indicator",
+   "what_it_is": "Ether's price in US dollars; the second-largest crypto asset.",
+   "how_used_here": "ETH remains well below its 50-day moving average while BTC holds above its own, which he reads as underlying weakness in altcoins.",
+   "evidence": "[1:57] If you look at Ethereum, it's still well below the"
+  },
+  {
+   "name": "TOTAL / TOTAL2 / TOTAL3 Market Cap",
+   "type": "indicator",
+   "what_it_is": "Total crypto market cap (TOTAL), excluding Bitcoin (TOTAL2), and excluding Bitcoin and Ethereum (TOTAL3).",
+   "how_used_here": "TOTAL2 and TOTAL3 both gave up their 50-day moving averages while Bitcoin did not, showing Bitcoin's relative strength against altcoins.",
+   "evidence": "[2:13] Total 2 gave up the 50-day as well as Total 3."
+  },
+  {
+   "name": "Fed Funds Rate / FOMC Decisions",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's policy interest rate, set at FOMC meetings; higher rates mean tighter monetary policy.",
+   "how_used_here": "Comparing the Fed funds rate with the 2-year yield, he sees a good chance of tighter policy in coming weeks; the FOMC meeting about a week away is the next major catalyst.",
+   "evidence": "[3:42] FOMC which is about a week from now."
+  },
+  {
+   "name": "2-Year Treasury Yield",
+   "type": "macro",
+   "what_it_is": "Yield on 2-year US Treasury notes; closely tracks market expectations for the Fed's policy rate.",
+   "how_used_here": "Where the 2-year yield sits relative to the Fed funds rate suggests the most likely outcome over the next several weeks is tighter monetary policy, favoring rising Bitcoin dominance.",
+   "evidence": "[2:45] where the two-year yield is and and you know, the most likely outcome there"
+  },
+  {
+   "name": "10-Year Treasury Yield",
+   "type": "macro",
+   "what_it_is": "Yield on long-dated US government bonds (the 'long end' of the yield curve), with the 10-year as the benchmark.",
+   "how_used_here": "He notes the long end normally starts falling more durably after the midterms; he sketches BTC strength into the Nov 3 midterms, then the long end dropping afterward.",
+   "evidence": "[5:09] it's after the midterms which is when the long end starts to more"
+  },
+  {
+   "name": "Intra-Month Timing Pattern (Mid-Month Lows / 21st Highs)",
+   "type": "indicator",
+   "what_it_is": "A date-based timing observation: recent Bitcoin lows formed mid-month and impulsive rallies ended around the 21st.",
+   "how_used_here": "Local lows came on Aug 14, Sep 15 and Oct 15; impulsive moves up ended on Aug 21 and Sep 21, with residual strength into early the following month.",
+   "evidence": "[4:11] this pattern emerging where Bitcoin's forming these lows around the middle part of the month."
+  }
+ ]
+}

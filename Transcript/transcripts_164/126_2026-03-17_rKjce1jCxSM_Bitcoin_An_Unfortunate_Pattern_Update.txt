@@ -1,0 +1,239 @@
+# #126 | Bitcoin: An Unfortunate Pattern [Update]
+Date: 2026-03-17
+Duration: 30:12
+URL: https://www.youtube.com/watch?v=rKjce1jCxSM
+Transcript Source: show_transcript
+Segments: 226 | Words: 4973
+Crypto/TA/On-Chain Indicators (4): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Bitcoin / Stablecoin / USDT Dominance; BTC Valuation Ratios (BTC/Gold, ETH/BTC, Volatility)
+Macro/Liquidity Indicators (1): Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (1): DCA / Accumulation Strategy
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin an unfortunate pattern update. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and also check out into the cryptoverse premium at into the cryptoverse.com.
+[0:20] Couple of reminders. If you would like to participate in the ITC bracket challenge and the winner gets a one-year
+[0:28] subscription to ITC Premium, make sure you check that out in the link below in the description below. Let's go ahead and jump in. So, I have a feeling a lot
+[0:37] of people think that when I talk about an unfortunate pattern, you probably for good reason would think that I might
+[0:45] just simply compare to prior midterm years or compare to how Bitcoin's price action is playing out in a similar
+[0:53] fashion as 2022, right? where you had a low um then you had a higher low that occurred on a ma major geopolitical
+[1:01] conflict Russia Russia Ukraine and then you ended up coming up to these highs and then selling off. So I could be
+[1:09] talking about that. I'm not talking about that in this video. I'm going to be providing an update to the video we
+[1:16] did two months ago called Bitcoin an unfortunate pattern. And when we made this video,
+[1:25] Bitcoin was trading at like 90K or something like that. It was it was trading much higher than it is now. This
+[1:34] was back a couple of months ago. And the unfortunate pattern does not stem
+[1:40] directly from Bitcoin price action, but it's more of an indirect thing. So what
+[1:47] is it is stable coin dominance? So, in this video that we put out a couple of months ago, we were looking at the
+[1:55] stable coin dominance chart, noting that it was current, it was trading at around 8.5% at the time. This is just simply
+[2:05] USDT dominance plus USDC dominance and saying that the most likely outcome was that stable coin dominance after
+[2:14] breaking after sweeping these prior highs would get a pullback and then explode higher to around 12 13% or so
+[2:23] and then we talked about you know how it would sort of stair step after that. Now remember back then stable coin dominance
+[2:30] was at around 8 1/2%. Did it go down and then did it explode higher? If you go look at USDT dominance plus USDC
+[2:39] dominance and we just simply look at these prior highs and just kind of recreate the chart that we showed back
+[2:47] then. What you'll notice is that there was a pullback. You can see that there there was this little pullback right
+[2:55] there that occurred. And when it occurred, you can see that stable coin dominance came close to testing its
+[3:02] 21week EMA and then it ultim ultimately exploded higher and stable coin dominance went all the way up to about 12 1.5%.
+[3:13] So it's very similar to what we were drawing over here. Stable coin dominance getting that drop to the bull market support banner maybe close to it and
+[3:22] then exploding higher to around 12 and a half%. So the difficult part now is is
+[3:32] basically watching the whole thing play out over a long time period. And so what I want to do in this video is just make
+[3:40] the same comparisons we made back then to try to figure out if we can get an idea of of how this will ultimately play
+[3:48] out. So back then what made us call for a pullback and then for an
+[3:56] explosion higher? Well, this pattern is a pattern that we have seen play out
+[4:03] many times over the last four years in many different assets. And it it goes something like this, right? Where the
+[4:12] asset or the metric in question sets a high, it then sells off. It then sets a high again. It then sells off, but then it puts in a higher low. And then
+[4:20] eventually when it really breaks through the highs, it gets one final pullback to pro to make everyone think that it is
+[4:29] once a again another fake out, but then it goes back down to the bull market support band, finds support, and then explodes higher. That's how it works.
+[4:38] And what you end up having is a series of higher lows and higher highs. But it
+[4:45] it takes a long time for people to kind of recognize what is actually happening.
+[4:50] And when we made this video a couple of months ago, there were tons of people screaming about the 5-year cycle and the
+[4:58] super cycle and why this was wrong, but it played out anyways, right? I mean, just like Bitcoin topped in the fourth quarter of the post having year does.
+[5:09] And a lot of people wanted to go through mental gymnastics to try to figure out why it wouldn't this time. And then it
+[5:17] did it anyways, right? It it still topped when it always tops regardless of the mental gymnastics that were carried
+[5:25] out. And so when I look at the stable coin dominance chart to me, and I think
+[5:32] most people if they didn't know what they were looking at, they would say this is objectively bullish, right? If they didn't know what they were looking at, if if you just showed them this
+[5:41] chart and did not say what it was, maybe you told them it was their altcoin. If they looked at this chart, they would say that objectively it looks bullish.
+[5:51] But because I'm saying that it's actually stable coin dominance, therefore, no one really wants to believe it. But here's the thing. This
+[6:00] is where the pattern comes from. So, the pattern arguably we first noticed or at least I shouldn't say we, maybe you
+[6:08] realized it earlier than me, but I first noticed this pattern with Bitcoin dominance back in 2022, 2023. And what
+[6:17] you guys might remember back then is how it's a very similar pattern where you have these highs that are set, but until
+[6:25] you get a more sustained high where it's not just a single wick, then it breaks through, right? you get your pullback
+[6:32] and then it breaks through. The problem for the stable coin dominance chart, for those that think that the bull market
+[6:40] for stable coin dominance is over, that's not really what we've seen in other assets that have gone through this pattern. After you have a massive base
+[6:50] like this one, after you have a massive base and you finally break out, absolutely you're going to get a
+[6:56] pullback, but it just lead to higher lows for a long time after that. It
+[7:05] would have been as if with stable coin dominance, imagine you're looking at the stable coin dominance chart and saying
+[7:12] that, oh, this top here is similar to the top that Bitcoin dominance had after it broke out.
+[7:20] And while people were calling for alt season, it didn't happen. Bitcoin
+[7:26] dominance put in a higher low at the bull market support band and it continued to go higher.
+[7:36] Now, in the pullback that we had in the summer of 2023, a lot of people got upset with me about
+[7:44] Bitcoin dominance because they thought that it had already topped at 52% and that I was sort of leading them away
+[7:51] from the alt season that they felt they were missing out on. But the problem is it just kept on trending higher.
+[7:59] And the hard part about being an analyst in the market is that it's just waiting for the things to play out, right? It's
+[8:07] just it's kind of seeing it and then having to spend years before it actually becomes more obvious, right? But it was
+[8:16] obvious back then when you looked at this major breakout that Bitcoin dominance had and it had higher lows
+[8:23] every step of the way. And only recently it Bitcoin dominance stop um stopped aggressively going higher. But even in
+[8:30] that case if you exclude stable coins from the Bitcoin dominance calculation
+[8:37] if you exclude stable coins Bitcoin dominance is still going up. Right? We had this drop down and then ultimately we continued to go higher. Right?
+[8:46] Bitcoin dominance excluding stables continues to go up despite
+[8:54] the fact that the trend broke out so long ago.
+[9:00] So when I look at stable coin dominance, I don't look at it in a bearish sense. I
+[9:09] look at it and say objectively stable coin dominance is in an uptrend. And the reason that Bitcoin dominance, including
+[9:17] stables, has been struggling is because stable coin dominance has gone so much higher. Not because altcoins have been
+[9:24] outperforming Bitcoin. In fact, if you look at total 2 minus USDT divided by Bitcoin, you can see that it's still
+[9:32] trending down, right? It is still generally trending down. So that was one, right? That was one example. Let me pull it back up. USDT dominance plus USDC dominance.
+[9:45] We've gone through one example of how a chart in a major sort of a major
+[9:52] accumulation zone eventually swept the high back tested one final time and then went
+[9:59] up and then on that first major drop after a big spike up. A lot of people then fall for the idea that it's not a
+[10:08] it's not just a sort of a stepping stone for it to go higher. They think that that's it. So, could it be it? Well, it
+[10:15] could be, but it's not my base case. And I want to show you a few more reasons why. We've also seen the pattern not just with Bitcoin dominance. We've also
+[10:23] seen it with many things we've talked about on this channel before. If you look at palladium, we identified this a long time ago. And I made a video on palladium.
+[10:33] The very first video on my channel that I've ever made for palladium, I made it right there when palladium was around
+[10:40] $1,000. And the reason I made it was because I had remembered the Bitcoin dominance chart and how there were these
+[10:48] range highs that were set, but then this one seemed like a little bit more. It lasted a little bit longer than the other two. And so when it came back down
+[10:56] to the bull market support band a little below a $1,100, I made a video and you can see what Palladium did after that,
+[11:03] right? It shot up. It then put in this initial high. It came back down.
+[11:09] Everyone got bearish on it and then ultimately it went higher again. So in this case, if you're looking at stable
+[11:17] coin dominance and saying that this is the high for stable coin dominance, if this if you think this is the high that
+[11:26] with this pattern, it would be as if you were looking at palladium and said that that was the high back in October of
+[11:33] 2025. What's interesting is after that palladium dropped, right? it it did end up dropping
+[11:42] and after that it didn't even go to the bull market support band. It shot higher again and it went even higher than where
+[11:51] it first broke out from. So to say that stable coin dominance topped here
+[12:00] in February would be as if to say the same pattern on palladium would have topped in October 2025 or as if the same
+[12:10] pattern on Bitcoin dominance would have topped right there in June of 2023. And none of those were actually the tops.
+[12:18] They were just pullbacks before the trend continued. and stable coin dominance went even higher. We also saw
+[12:26] this pattern with the HSI. If you look at the HSI, you'll see a very similar pattern where you had this range and
+[12:34] then eventually we swept the high, got the pullback, the bullmark support band, and it went higher, formed higher lows, and it even just put in a new all-time
+[12:43] high just a couple of months ago. But that initial breakout that occurred, that was back in March of 2025 and it put in a new high 10 months after that.
+[12:55] So for me, it's really hard. I mean, I know there's so much pressure by by the super cycle guys and the fiveyear cycle
+[13:03] guys and the allseason bros. Like I know there's so much pressure to look at this and and think differently and say that
+[13:10] this is the start of a new trend. But when I look at stable coin dominance,
+[13:17] I would have to say objectively, it's hard to say that this won't just be a higher low. Now, if it takes out the
+[13:25] low, then I'm wrong. But for now, to me, this just simply looks like what we've
+[13:32] previously seen in other markets that exhibit exhibited a very similar pattern. We saw it with Bitcoin dominance. We even saw it in metals. and we saw it over in the Chinese markets.
+[13:43] We we've seen it in different markets.
+[13:46] And so I'm just saying look with stable coin dominance we are seeing the exact same pattern. Now this would be
+[13:53] different perhaps if the trend by Bitcoin came out of nowhere and
+[14:01] seemingly came out of nowhere where it it didn't really seem to make sense. But then when you go back and you look at
+[14:08] every prior midterm year for Bitcoin, it always gets a rally in March. And even in 2022,
+[14:17] Bitcoin set a low just like it did in 2026. It then set a higher low.
+[14:23] And on that higher low, it occurred to a it it coincided with a major geopolitical conflict. Back in 2022, it
+[14:32] was Russia Ukraine. And in 2026, it's the US and Iran.
+[14:38] And what you'll notice is that after Bitcoin set that higher low on the
+[14:45] geopolitical conflict, what it did was it then swept
+[14:52] these prior highs. It swept the prior highs, but it ultimately put in a lower high.
+[15:04] It ultimately put in a lower high and then it went down into the summer.
+[15:10] So for years we talked about that Bitcoin would likely top in the fourth quarter
+[15:18] of the post having year. And one of the reasons we talked about it was because
+[15:25] that's what it always does, you know, and it's it's compelling to want to be a
+[15:32] contrarian and say that it's going to be different. But when you look at the ROI of Bitcoin in the last market cycle and
+[15:41] we extend it out to the next low, this is where we currently are. This purple line, you can see that Bitcoin topped within a week of where it always tops.
+[15:51] So going back, sorry, I didn't mean to do that. Going back to to this chart, if you zoom in this cycle, Bitcoin topped on day 1.
+[16:03] The cycle before it topped on day 1,059.
+[16:06] The cycle before that it topped on day 168. So, Bitcoin topped to within plus or minus one week of the last two market cycle tops.
+[16:17] And then it entered into a bare market in the fourth quarter of the post-tapping year, which is when it always goes into bare markets. But every
+[16:26] step of the way, every week that went by in Q4 of last year, every every rally we had, there was all sorts of quote
+[16:34] unquote contrarians saying that this time would be different and that it would be a 5-year cycle based on the money supply or based on something else.
+[16:44] And yet, Bitcoin topped anyways.
+[16:49] And then we had our bare market drop and Bitcoin found a low in February,
+[16:58] which is when it always finds a low in bare markets. If you look at
+[17:05] 2014, Bitcoin found a low in February. If you look at 2018, Bitcoin found a low in
+[17:12] February. If you look at 2022, Bitcoin found a low here in February.
+[17:17] And again, in 2026, Bitcoin found a low in February.
+[17:23] So, I know it's compelling and it and it's desirable desirable to to to want to be a contrarian and say that, well,
+[17:31] this time is different, but what if it's not, right? Like, what if it's not? And what if it just simply is the same thing
+[17:39] that's playing out for the fourth cycle in a row? Now, the hard part is there's a lot of people saying that this time is
+[17:47] different. But what I don't see many of I don't see many people that are saying that this is the low, but we're also
+[17:56] aware that we were in a bare market for the months preceding it. In most cases, the people that are bullish now and
+[18:04] saying that this is the bare market low were the ones saying it was going to go to 300K late last year.
+[18:11] So when I look at this chart, I see that Bitcoin normally sets lows in
+[18:18] February and I also see that it then typically gets rejected off the bull market support ban in March.
+[18:29] So, it's difficult for me to then be to to then say that
+[18:37] this is different because it looks like the exact same thing. And it's one of
+[18:44] those things where in February when I made these videos calling for a counter turn rally into March, people were agreeable to it, right?
+[18:55] Like, yeah, that makes sense. But then once it actually happens, then a lot of people flip-flop on their view and then all of a sudden, you know, it it makes
+[19:04] no sense to to to call for this and it has to be the start of something different. So, I'm going to be over here. You know, this is my analysis. I
+[19:12] could be wrong. Maybe the maybe the super cycle guys are right, but this is what I think. I I think that stable coin
+[19:21] dominance broke out just like all the other metrics we looked at.
+[19:28] And if you go watch this video we did back a couple of months ago when Bitcoin was trading above 90K,
+[19:36] it didn't seem obvious to a lot of people back then and it played out anyways.
+[19:42] And so I I wonder if if this is another one of those times where it's easy to,
+[19:50] you know, bang on the the the bull drums and say that the bull market is or that the bare market is over because that's
+[19:59] what everyone else is doing. But what are the odds we look back at this in several months later this year and see
+[20:07] that it was not different and that Bitcoin found a low in February and then it rallied into March and then it found
+[20:14] a lower high anyways even though it seemed like it was going to do something else because the emotions are
+[20:22] what's hard for people to trade. Like that's the hard part is dealing with the emotions of changes in price. Bitcoin is
+[20:30] the same price today as it was in February, early February of 2026,
+[20:37] but now all of a sudden 74K is, you know, is is is much more bullish than it was back over there just a few weeks
+[20:45] ago. Um, also note that when Bitcoin for the people that actually think that we're closer to this comparison rather
+[20:53] than the one in March, which I could get on board with on that rally to a lower high, then it also swept the lows from
+[21:02] where Bitcoin bottomed in the post having year just like you can see we're doing that now, right? The current rally by Bitcoin is going up into the lows
+[21:11] from where it bottomed in the post having year. It's really all very familiar if you're willing to be objective about it.
+[21:20] I'm not saying you can't find indicators that are more like that more likely suggest the low is end. I just think that there's so many other indicators
+[21:28] that do not yet suggest that. And therefore, I think it makes the most amount of sense to to say that Bitcoin
+[21:35] will likely get rejected. And normally the line in the sand in the bare market years is the bull market support ban.
+[21:43] And sometimes we even get a fake out above it like we did in 2022. But that is the line in the sand. And so you
+[21:51] could argue that as long as Bitcoin is trading below $83,000, nothing's really changed, right? I mean,
+[21:58] like this is still just technically a lower high structure, just like stable coin dominance is technically a higher low structure.
+[22:09] So, those are my views and you know, I don't know if they're going to play out, but what I normally find is that if it does
+[22:18] play out, it's not cool for me to say it in a few months because then it would be seen as as insensitive if price is going
+[22:24] down. But this is what I think is going to happen in the market is that we will form a lower high and then Bitcoin will
+[22:33] just sell off into a a lower low. Now, I want to draw your attention to a couple of other similarities
+[22:42] and one of those is 2018, right? So, not 2022, but looking at 2018 because in 2018,
+[22:49] Bitcoin found a low at around $6,000, just like Bitcoin found a low this cycle at $60,000.
+[22:59] And when Bitcoin found that low back then, it rallied on up to the bull market support band in March and put in
+[23:07] a lower high, which is arguably what's happening now. Now, I can't assure you that we're going to go to the bull market support band. I don't know. Uh if
+[23:16] you look at what happened in 2022, there is an example where we didn't go there, right? And and I learned a very valuable lesson there that yeah, just because it
+[23:25] looks like you might go to the bull market pen does not always mean that you do. And by the time we went to it, it was many, many months later, right? So
+[23:32] after Bitcoin had this fake out above it, you can see that it didn't really go back up to the bullmark support band for 30 weeks. And by the time it got back up
+[23:40] to it, it was at a much lower price than when I would have thought it would have back tested in May or June of 2022. So I
+[23:48] don't want to get overly confident that it has to test it because I know in prior bare markets, it doesn't always test it. And that's one of the reasons
+[23:55] why I said going into the bare market in uh in late 2025 back in November,
+[24:02] October, November time frame, that I was not going to try to time these counter trend rallies by Bitcoin.
+[24:09] Because if you do, there's a good chance that by the end of the midterm year, your portfolio just gets completely washed out because you keep trying to
+[24:17] time counter trend rallies and then the the the people, they sell on major lows and then they they buy on on lower highs and and then before they know it, they
+[24:25] realize they would have just been better off looking at other things in the market. And and that's one of the ways that I deal with the the FOMO, right,
+[24:33] the fear of missing out, is that just because I don't think Bitcoin is a great investment, especially at the end of post having years and at the beginning
+[24:41] of midterm years, it usually is a good investment at the end of midterm years.
+[24:45] But the way that I deal with it is I invest in other things, right? And one
+[24:52] of the things to note is that in this year in this year the other things that
+[24:59] I have been bullish on are all outperforming Bitcoin. Okay? So those include things like gold. If you look at
+[25:08] yearly candles, Bitcoin is down 27 26 27% against gold this year. If you look at energy stocks, I've been pretty
+[25:16] bullish on those vocally. Bitcoin is down 35% against energy stocks this year. And if you look at just the S&P
+[25:23] 500, Bitcoin is down 13% against the S&P 500 this year.
+[25:29] So you can look and even silver that had a massive top that'll likely act as a top for a while. Even silver, Bitcoin is
+[25:37] down 23% against silver this year alone.
+[25:42] So, going back though to the Bitcoin gold chart, I want to I want to talk about that for a minute. What I think is
+[25:51] the most likely outcome for this is that Bitcoin's gold valuation swept the highs. I'm going to guess it's going to come back down to the lows.
+[26:03] This is a chart we've seen a lot in the crypto markets in the cryptoverse where we'll look at like all Bitcoin pairs and we'll see how things just kind of
+[26:11] oscillate between the highs and the lows. One of those examples is the ETH Bitcoin market cap ratio. So if you look
+[26:18] at the ETH Bitcoin market cap ratio, if you guys remember back in 2022, I said that ETH was topping out against Bitcoin
+[26:25] and then in April I said that it was likely in of 2025 I said that this was likely the low for the ETH Bitcoin valuation. And the reason was because I
+[26:33] was effectively treating this as an oscillator. I was saying, "What happens if this is just an oscillator and it's coming back down to the lows and then
+[26:41] this just ends up being the bottom for a while for that cycle." And it was, right? We didn't go below that level for the rest of the cycle. I think we're now in the bare market phase. Then we'll be
+[26:48] starting a new cycle later on this year um early next year. But you can see how ETH oscillated against Bitcoin. Now, if
+[26:56] you look at Bitcoin against gold, look at this chart and be like, "What if we've just become an oscillator here for
+[27:04] a little while, doesn't mean it always will be, but if that's the case, then Bitcoin will likely drop another 30% against gold at some point this year.
+[27:16] And just because you have a counter trend rally does not change that trend.
+[27:22] It just simply doesn't. So, I'm looking at stable coin dominance. I see a pretty healthy uptrend. It is an unfortunate
+[27:32] pattern for Bitcoin, but I see a pretty healthy uptrend. Perhaps Bitcoin goes to the bull market sport band. If it does, it would probably correspond to stable
+[27:40] coin dominance putting in a higher low at its own bull market support band. And who knows if it even does that, you know, maybe it doesn't tag it. I I don't
+[27:48] know. But what I'm what my thoughts are that this pattern when you see this pattern emerge and we saw it emerge in
+[27:56] many other charts over the last few years. The very first pullback after the larger breakout from a massive
+[28:06] accumulation zone, that first major pullback after a huge breakout. Now, and I'm not talking about sort of the fake breakout that it kind of goes and then
+[28:13] comes back a little bit. We had that with everything, too. I'm talking about the first real breakout where when this went up to 12 and a half% which is where
+[28:21] we said it was likely going to go that breakout when you get the drop it is usually not the top for that metric. We
+[28:29] tend to go later. We tend to go higher a couple of months later. A few months later we then tend to go higher and this ends up being a higher low. So my guess
+[28:38] is that later this year we'll see that this was in fact a higher low just like we had a higher low in January. uh just
+[28:45] like we had a higher low here in October at 125. So you can see that stable coin dominance has been trending up. I think
+[28:52] we're going to get another move up where maybe stable coin dominance runs back up to 14 15% and kind of connects with the highs that it went to in 2022.
+[29:04] If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out Into the Cryptoverse Premium at into the cryptoverse.com. We talk about a lot of
+[29:12] different markets uh and a lot of different a lot of different things that do look more bullish than crypto has for a while. Um because even in bare
+[29:21] markets, there's always a bull market somewhere. Reminder again, check out the bracket, the ITC bracket challenge. And then also, if you want to read the most
+[29:28] recent macro report that we put out, you can find that at bjaminc.com.
+[29:34] And I think that report does a good job of explaining why this cycle has felt so different than other cycles for a lot of
+[29:41] people. And it's because of where we are in the business cycle. In an early business cycle environment, risk rolls up the curve. But in a late business
+[29:48] cycle environment, risk normally rolls down the curve. So you tend to see higher risk things bleed to lower risk things rather than the other way around in an early business cycle environment.
+[29:58] So make sure you guys check that out. Links in the description below. Subscribe. Give the video a thumbs up.
+[30:02] Hopefully I can get to a million subscribers soon. And as I've said, once we're at a million subscribers, perhaps the bare market will in fact finally be over. Thank you guys for tuning in and I'll see you next time.

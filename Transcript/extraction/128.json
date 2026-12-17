@@ -1,0 +1,87 @@
+{
+ "id": 128,
+ "file": "128_2026-03-12_CJCyxfuo73o_Bitcoin_The_Four_Year_Cycle_Did_Not_Die.txt",
+ "title": "Bitcoin: The Four Year Cycle Did Not Die",
+ "date": "2026-03-12",
+ "duration": "16:20",
+ "url": "https://www.youtube.com/watch?v=CJCyxfuo73o",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen argues the 4-year cycle is intact: BTC topped in Q4 2025 on about day 1,062 from the cycle low, within a week of the prior two cycles, and the bear market is tracking past drawdowns and the midterm-year YTD average; the cycle only 'failed' people's overly high expectations and altcoin hopes. Bottom signals (price below balanced price ~$40K, supply in profit/loss crossover, MVRV Z-Score below zero) are still missing, so he expects a March lower high and further downside into April-May and summer.",
+ "key_takeaways": [
+  "Cycle tops landed on ~day 1,068, 1,059 and 1,062 after each cycle low: the 4-year cycle did not die.",
+  "Balanced price (~$40K) has historically marked bottoms; BTC has not gone below it yet.",
+  "Calling the bottom in February of a midterm year is premature; a lower high in March then lower into April-May is the usual path."
+ ],
+ "items": [
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year cycle: a top in Q4 of the post-halving (post-election) year followed by a bear market.",
+   "how_used_here": "Tops came in Q4 2013, 2017, 2021 and 2025, and the bear market began on schedule. Claims the cycle died stem from weak euphoria, disappointing price targets and altcoins not rallying, not from the data.",
+   "evidence": "[2:22] what actually happened is Bitcoin topped when it always tops."
+  },
+  {
+   "name": "ROI After Cycle Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return measured from each cycle's low to its peak, overlaid across cycles to compare top timing.",
+   "how_used_here": "This cycle topped on about day 1,062 (October 2025); the prior cycle on day 1,059 (3 days apart) and the one before on day 1,068 (6 days apart), so BTC topped within a week of the last two cycles.",
+   "evidence": "[3:19] topped within a week of the last two cycles as measured from the low"
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage decline from its cycle peak, compared across bear markets.",
+   "how_used_here": "The drawdown is less severe than some prior bear markets but generally tracks the average of the last three, mostly near the one-standard-deviation band. After a ~50% drop he is less bearish than above $100K, but still cautious.",
+   "evidence": "[4:35] as measured from the peak, there hasn't been as drastic of a draw down"
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, compared with the average of prior midterm years and its standard deviation.",
+   "how_used_here": "2026 dropped into February and rallied into March, exactly like the midterm average, which usually stalls and then turns down in late March and early April; it is within one standard deviation.",
+   "evidence": "[5:21] compared that to the average of prior midterm years, Bitcoin dropped into February"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template that US midterm years are bearish for Bitcoin, with a February low, March lower high and weakness into summer.",
+   "how_used_here": "2014, 2018, 2022 and now 2026 found February lows and rallied into March. A lower high usually forms in March, then lower into April-May and summer; bottom calls in February are premature (October at $60K would differ).",
+   "evidence": "[15:51] far too early in this year to call for an end to the bare market"
+  },
+  {
+   "name": "Balanced Price",
+   "type": "indicator",
+   "what_it_is": "On-chain valuation model that has historically approximated where Bitcoin bottoms.",
+   "how_used_here": "BTC bottomed below balanced price in 2011, 2015, 2018, 2020 and 2022; it is currently around $40K, well below price, so downside to it is still possible.",
+   "evidence": "[8:21] Historically, Bitcoin bottoms below the balance price each cycle."
+  },
+  {
+   "name": "Supply in Profit / Loss",
+   "type": "indicator",
+   "what_it_is": "The share of bitcoin supply held at a profit versus at a loss, based on the price each coin last moved.",
+   "how_used_here": "All prior bear-market lows came after supply in profit and supply in loss crossed; they have not crossed yet.",
+   "evidence": "[9:04] the supply of Bitcoin in profit or loss and see that all prior"
+  },
+  {
+   "name": "MVRV Z-Score",
+   "type": "indicator",
+   "what_it_is": "On-chain valuation measure comparing market value to realized value, standardized; below zero marks deep undervaluation.",
+   "how_used_here": "It normally bottoms below zero and is still above zero, so a cycle bottom is not confirmed.",
+   "evidence": "[9:21] MVRV Zcore and see that that normally bottoms below zero"
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Bear markets trend up slowly and break down fast; bull markets trend down slowly and break up fast.",
+   "how_used_here": "Bear-market rallies give bulls a false sense of security before a quick drop to the next low. In the bull market, after the March 2024 top he expected a 6-9 month downturn, and the breakout came about then.",
+   "evidence": "[11:38] Bitcoin price generally trends up, which is counterintuitive. It trends up and then breaks down."
+  },
+  {
+   "name": "Narrative Follows Price",
+   "type": "framework",
+   "what_it_is": "The view that market narratives are invented to explain price after the fact and should not drive analysis.",
+   "how_used_here": "The 'institutions' narrative was used in October-November and during the Nov-Jan rally, yet BTC fell anyway. Those calling the bottom at $80K and now $60K mostly never called the bear market.",
+   "evidence": "[10:51] So, narratives are fun. They're they're easy to come up with."
+  }
+ ]
+}

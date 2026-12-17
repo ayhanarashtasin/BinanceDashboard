@@ -1,0 +1,108 @@
+# #134 | Bitcoin: The Beauty of Mathematics (Part 68)
+Date: 2026-03-01
+Duration: 12:15
+URL: https://www.youtube.com/watch?v=hAFvtCnrJAw
+Transcript Source: show_transcript
+Segments: 95 | Words: 2456
+Crypto/TA/On-Chain Indicators (2): Bull Market Support / Bear Market Resistance Bands; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (3): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, the beauty of mathematics part 68. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and also check out into the cryptoverse premium at into the cryptoverse.com.
+[0:19] Link is in the description below. You can also check out my other website benjenkowan.com as well. Let's go ahead and jump in. So the cryptocurrency
+[0:28] market cap is coming in at around 2.29 trillion. This is still about 50 to 55%
+[0:34] I think 50 53.55% below that quote unquote fair value logarithmic aggression trend line. One of the things you'll notice this cycle
+[0:43] is there wasn't really a period where the asset class went durably overvalued.
+[0:47] And we talked about that through the cycle. And the reason it never went durably overvalued this past cycle was because altcoins never really joined in
+[0:55] on the bull market. Very similar to what happened in the 2019 bull market where we never had more of a we never really had a durable overvaluation because
+[1:03] altcoins never really joined in on on the fund. It was primarily Bitcoin. And then when Bitcoin topped out, there was then no rotation into altcoins. The the
+[1:12] asset class slowly bled out. We eventually got a recession and then liquidity. all the conditions reset and then we had another, you know, bull market that led to led into euphoria.
+[1:22] Right now, I think we're in this down period that we had in like late 2019.
+[1:27] It's just happened to overlay with the normal midterm year bare market that we're now getting in 2026.
+[1:33] And so, really, if you think about it, it all happens to align perfectly. The four-year cycle plays out. We just had a non-uporic top. Now, the hard part now
+[1:43] is if we didn't go to durably overvalued, can we go the entire year without really starting to creep down to
+[1:52] this lower regression trend line? Right now, the total asset class is around 2.3 trillion. The lower part of the regression band right now is maybe a
+[2:00] little over 1.5 trillion. So, there's still some room for the asset class to move down in the midterm year if it
+[2:07] wants to. If you look at at Bitcoin, if we look at Bitcoin's total market cap, the market cap of Bitcoin is around 1.33
+[2:15] trillion. Not too long ago, it was double that, right? We were about 2 and a half trillion. But you also have to keep in mind where the total three and
+[2:24] let's say total two, there's 940 billion in the altcoin market, right? So you have 940 billion in the altcoin market.
+[2:33] The entire asset class is is right around 2.2 2 to 2.3 trillion. So with Bitcoin making up the difference,
+[2:40] there's still more in Bitcoin than the altcoin market, but if Bitcoin continues to go down, which it likely will as the year goes on, it will drag the altcoin
+[2:49] market with it almost assuredly. Now remember, bare markets are not they don't go in one direction, right? We would expect them to have counterturn
+[2:58] rallies at some point. I'm not an expert on predicting when those counterturn rallies will occur. Historically, we usually get one in March, but there's no
+[3:06] guarantee that we do, right? Like, I'm not I'm not trading those ideas. I'm just speculating, hey, this is what normally happens. But I think the bare
+[3:13] market still has some time to play out even if you do get a a counter trend rally, you know, potentially back up to
+[3:20] the bull market support band or now bare market resistance band at some point.
+[3:24] But for now, I mean, we still remain below the fair value logarithmic aggression trend line. And my guess is that we do not go back above it this year. I think it's going to take a while
+[3:32] for us to get back above it. Normally, when you get in the midterm years, the asset class just falls back down to the fair value. The issue now is if we're in
+[3:40] a bare market, which I think we are, and I think we have been since October, you know, it seems like there's a good chance we'll eventually make our way
+[3:48] down to the lower logarithmic aggression trend line, which we do hit occasionally. When you look at the chart, it might not look like we hit it, but we actually did hit the lower
+[3:56] logarithmic aggression trend line back in 2020. When you look at the chart, you'll see that the lower band here was about a 100 billion, but the asset
+[4:04] class, it looks like, only went to about 140 billion. But you have to remember, we're only using daily closes. And so, if you go look at the total market cap
+[4:12] of crypto in the pandemic, it actually wicked down right here to around 100
+[4:19] billion. Um, and it it's just something to keep in mind. So, if we include intraday wicks, then you could argue
+[4:28] that we did tag that lower regression band back in 2020. Now, you might argue, well, hold on a second, Ben, that was a
+[4:35] a pandemic induced recession. I'm not calling for that. But what if what if we are like what if we do go into uh a
+[4:42] slowdown a contraction in the economy and it's just playing out over a longer period of time rather than getting just a V-shaped bottom and then move out of
+[4:49] it. What if it's just a slow bleed down to it? So just keep that in mind later regression band if the total market cap
+[4:57] ends up meeting that regression band later that later this year and we and it looks like the business cycle starting to potentially turn and that could be a
+[5:05] signal that hey we're starting a new market cycle for now I mean you know there's still a little bit of ways to go in terms of the extension from the fair
+[5:12] value we are pretty low but again as we showed earlier we have gone lower before and we went lower in 2020 when you include intraday wicks we also were
+[5:20] lower when it first launched in 2010 so this has been a pretty brutal bare market so far. The reason it's brutal is is not because the price action is bad.
+[5:30] It's more [clears throat] so because we're dropping from a top that was not really that much higher than the prior cycle top. Not even a 2x move higher.
+[5:37] So, Bitcoin and the entire asset class, the entire industry is finding itself at valuations that it was at many, many
+[5:45] years ago, right? I mean, the total market cap of crypto was at the same valuation in in 2021. So, you're talking
+[5:52] about 5 years now where the asset class hasn't really gone anywhere. One of the things that, you know, people talk about
+[5:59] frequently are are lost decades in the S&P 500 where like you don't go anywhere for 10 years and we look at it and we're
+[6:07] like, "Oh, that must really suck." But the reality is a lot of times when you're in these lost decades, you don't really know you're in it until the end of it. You know, like when you're up
+[6:16] here in 97, you're not necessarily convinced that you're going to be at the same valuation in 2002 and the same
+[6:23] valuation in 2009, especially considering, you know, considering that the markets continue to go up, but eventually they fell. They went back up again, and then eventually they fell again, and then you had a loss decade.
+[6:33] And in the in the 70s, you can see there was a loss decade where the markets only made marginally higher highs and marginally lower lows until eventually
+[6:40] it broke it broke back out. So when you look at something like the total market cap of crypto and and people talk about
+[6:47] like lost decades and how comical it is that other asset classes have had to go through it in the past, one of the brutal realities is guys, crypto's at
+[6:56] the same valuation it was at 5 years ago. And if the bare market continues into later this year, which it seems like it might, let's say it it can
+[7:04] partially recover next year. Normally the preh having year is is a recovery year. And then let's say it gets back up to these levels uh by say late 2027 or
+[7:11] maybe 2028, then you're at the point where you're looking back and you're like, "Oh, the valuations are the same as they were even longer ago." Um, and
+[7:19] if the and if the asset class continues to drop, then I mean, at some point, you have to wonder, you know, you you're comparing to where we were in 2020. I
+[7:27] mean, is there a chance that in 2027 2028, we'll be at similar valuations that we were at 5 to 10 years before?
+[7:35] It's possible, right? And that that's the brutal part of lost decades where the asset class just doesn't really go anywhere. It doesn't mean the asset
+[7:42] class is broken. I've heard a lot of people express concern that you know that that people with deep pockets will never view Bitcoin as a as a serious
+[7:50] investment. But I mean I don't think that's true. I I think that for for a long time the S&P has done similar things and and it still continued to
+[7:58] eventually do well. um it's just a you know I think a lot of people think that crypto is different in in the sense that
+[8:04] it will only ever go up and to the right but in reality eventually a lot of markets tend to behave in very similar
+[8:12] patterns right you will see similar patterns across different markets and it's just important to remember that it doesn't mean the asset class is dead it's just going through a maturing
+[8:20] process or it's it's existing within the confines of a macro you know a macro regime that it hasn't experienced before
+[8:27] when you had high interest rates and high inflation in the 70s and 80s, the stock market didn't go anywhere. And for the last few years, we've had issues
+[8:36] with rising unemployment rate and inflation in 2022. And of course, Bitcoin hasn't really gone anywhere. And
+[8:45] that's just the reality. I mean, I do think that the asset class will succeed, but I also believe that we are in fact in a bare market now. I think that if
+[8:54] there is a lower high or if there is a rally, I think it will likely result in a lower high. There's there's a lot of things coming this week. You know, you
+[9:02] have the ISM, which everyone seems to care about now that they never used to care about it. If that comes in hot and and if and if Bitcoin can bounce with
+[9:10] the, you know, with these recent geopolitical conflicts, it might lead to a counter trend move. There was also a counter trend move in February starting
+[9:17] in February early March of 2022 when we had the Russia Ukraine conflict beginning which is still even going on but it still resulted in a lower high
+[9:26] and it's still and and and ultimately Bitcoin then bled out into the into the summer months. So bare markets are
+[9:33] brutal. Bare markets make fools of both bulls and bears. So far it's been a little while since the the bears have
+[9:41] been made fools of. I mean they were kind of made fools of over here for a little bit.
+[9:44] But this is a typical counter trend rally that Bitcoin usually gets, you know, in the midterm year where there where it's then rejected. And you could
+[9:52] argue in terms of market structure, if if this rejection there is the same as that one, then you have to wonder, are we right here? Is that where we are?
+[10:01] Where Bitcoin keeps trying to pop up, but ultimately it's just likely going to bleed out again, go lower, and then eventually goes sideways until the bull
+[10:10] market support band or bare market resistance band in this case, uh, you know, continues to drop. So, could it do something like that where maybe it pops
+[10:17] a little bit, comes down, goes sideways, drops again, and then we try to build off of that?
+[10:24] Certainly a likely scenario, right? It certainly is. So when you go back to the beauty of mathematics chart, there is
+[10:32] still room for the asset class to go down and and respect this trend line. At the end of the day, all models are wrong. Some are useful. This one for me developed back in 2019.
+[10:44] It's been pretty useful as to showing, you know, when we're in euphoria, when we're not in euphoria, when we're in undervaluation phases, when we're in
+[10:51] overvaluation phases. And the reality is the reason why this cycle feels so different is because Bitcoin essentially
+[10:59] was the only thing that actually had a bull market. There were a few other things, but most of the other things that had bull markets were a lot shorter
+[11:06] lived. For instance, Salana's was mostly 2023 and 2024. XRPs was mostly 2024.
+[11:12] Ethereum's was mostly 2025. You had some privacy coins in late 2025, early 2026.
+[11:17] But it was Bitcoin that went up from 2023, 2024, and through 2025, right? it was Bitcoin that participated in the bull market. Most everything else did not. And then when everything else
+[11:26] rolled over because we were in a late business cycle environment like 2019, you don't get that final rotation into
+[11:33] higher risk assets because Bitcoin did not have its own euphoric rally and therefore the market rolls over and then you get these crummy market conditions where everyone's upset.
+[11:43] It's the same as last time. It's just taking place over a longer period of time. Right? macro is taking place over a longer period of time, but the four-year cycle continues to line up.
+[11:52] So, with that said, I'd be looking for a low for the asset class sometime later this year. Let's see if this lower regression band comes into play.
+[12:00] Eventually, I think the asset class will go to 10 trillion. It could still take a couple of market cycles to get there, but I do think it'll make it to 10
+[12:07] trillion, plus or minus a few trillion, and as we go to sleep at night, we cannot help but wonder what's a few trillion dollars among friends.

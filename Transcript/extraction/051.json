@@ -1,0 +1,42 @@
+{
+ "id": 51,
+ "file": "051_2026-09-08_YHsAbpRoB-A_Bitcoin_Golden_Cross.txt",
+ "title": "Bitcoin Golden Cross",
+ "date": "2026-09-08",
+ "duration": "9:36",
+ "url": "https://www.youtube.com/watch?v=YHsAbpRoB-A",
+ "speaker": "Benjamin Cowen",
+ "summary": "Bitcoin just printed a golden cross (50-day above 200-day MA) and is down ~5-6%; Cowen says golden crosses usually bring a 10-15% dump (which would put BTC around $70-72K), so the drop itself is not bearish. What matters is the next rally: a higher high through the 50-week MA (like 2019, 2023) would substantially weaken the bear case, while a lower high or 50W rejection (like 2014, 2015) would point to a drop into Q4.",
+ "key_takeaways": [
+  "Post-golden-cross dumps are normal: 2023 -12%, 2019 -14-15%, 2015 -13%, 2014 -8-9%; a similar drop now targets roughly $70-72K.",
+  "A higher high after the dump that breaks the 50-week MA would make a strong case that the bear-market low is in.",
+  "A lower high or another 50W rejection (2015-style) would favor a drop into Q4, as in October 2014."
+ ],
+ "items": [
+  {"name": "Golden Cross / Death Cross (50D vs 200D)",
+   "type": "indicator",
+   "what_it_is": "A golden cross is when the 50-day moving average crosses above the 200-day; a death cross is the reverse.",
+   "how_used_here": "Golden crosses typically bring an initial dump from the local high: 2023 -12%, 2019 -14-15%, 2015 -13%, 2014 -8-9%. BTC is down ~5-6%; a 12-15% drop implies ~$70-72K. The follow-up rally's higher vs lower high decides.",
+   "evidence": "[1:03] is that Bitcoin will sell off typically from the local high on a golden cross."},
+  {"name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "Reading trend from swing points: higher highs and higher lows signal an uptrend; lower highs and lower lows signal a downtrend.",
+   "how_used_here": "After the golden-cross dump, the next rally decides: a higher high (2019, 2023) would substantially weaken the bear case; a lower high (2014, 2015) points to a drop into Q4. A dump alone doesn't endanger the bull thesis.",
+   "evidence": "[9:09] The the bull thesis fades when the rally after the golden cross dump is over."},
+  {"name": "50-Week SMA",
+   "type": "indicator",
+   "what_it_is": "Average of Bitcoin's weekly closing prices over the last 50 weeks, a medium-term trend line that often acts as support or resistance.",
+   "how_used_here": "The post-dump rally will coincide with the 50W: breaking through it to a higher high makes a strong case the bear-market low is in; a 2015-style rejection there would support a drop into Q4.",
+   "evidence": "[8:10] And coincidentally, that will just simply correspond to the 50we moving average."},
+  {"name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's roughly four-year boom-bust rhythm tied to the halving: a cycle peak, a bear-market low about a year later, then recovery.",
+   "how_used_here": "Golden crosses were constructive in pre-halving years 2019 and 2023 but not 2015; the only one followed by a lower low came in a midterm year (2014). None occurred in 2018 or 2022, so examples are scarce.",
+   "evidence": "[4:04] the golden crosses have been much more instructive or constructive"},
+  {"name": "Q4 Seasonal Weakness",
+   "type": "framework",
+   "what_it_is": "The tendency for Bitcoin's final midterm-year bear-market low to arrive in the fourth quarter.",
+   "how_used_here": "If the rally after the golden-cross dump makes a lower high within a week or two, a drop into Q4 becomes much more likely, as after the 2015 rejection and the dump into October 2014.",
+   "evidence": "[6:42] looking at a at a drop into Q4."}
+ ]
+}

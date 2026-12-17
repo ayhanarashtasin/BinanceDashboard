@@ -1,0 +1,129 @@
+{
+ "id": 144,
+ "file": "144_2026-02-04_z1VM4vHc__4_Bitcoin_Crash_Continues.txt",
+ "title": "Bitcoin Crash Continues",
+ "date": "2026-02-04",
+ "duration": "23:48",
+ "url": "https://www.youtube.com/watch?v=z1VM4vHc__4",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen says Bitcoin (down 44% from its Q4-2025 cycle top) is in a bear market confirmed by the first weekly close below the 50-week MA in November, and he expects it to reach the 200-week MA, with this cascade running well ahead of the historical schedule (week 12 versus 22-29 weeks). He rejects cherry-picked macro bullishness (ISM) given rising unemployment, weak job openings and five years of falling social interest, and thinks the bear market is in 'phase two'.",
+ "key_takeaways": [
+  "Expects BTC to reach the 200-week MA, perhaps between February and May, possibly after a counter-trend rally that forms a macro lower high.",
+  "The bear was confirmed by the first weekly close below the 50W MA (week of Nov 10); prior cycles took 22-29 weeks from there to the 200W, so this decline is unusually fast.",
+  "No alt season without rising social interest; many alts are back at 2022 lows and the broader macro (unemployment, job openings) is not bullish."
+ ],
+ "items": [
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year rhythm, topping in Q4 of the post-halving year and then entering a bear market.",
+   "how_used_here": "The October 2025 top came 'when it always occurs', in Q4 of the post-halving year; cycle timing, not macro-guru analysis, was the basis for calling it. 'You got to respect the cycle.'",
+   "evidence": "[1:00] the top occurred when it always occurs, the fourth quarter of"
+  },
+  {
+   "name": "Bear Market MA Cascade (50W to 100W to 200W)",
+   "type": "framework",
+   "what_it_is": "Cowen's observation that once Bitcoin loses its 50-week moving average, it typically falls to the 100-week and then the 200-week.",
+   "how_used_here": "The sequence played out in 2014, 2018 and 2022 (2022 went slightly below the 200W). This cycle BTC has lost the 50W and 100W, and he believes it will reach the 200-week moving average.",
+   "evidence": "[1:12] And that really after Bitcoin breaks below the 50week moving average, it then"
+  },
+  {
+   "name": "50-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average of Bitcoin's last 50 weekly closes; a weekly close below it has marked bear-market confirmation.",
+   "how_used_here": "First weekly close below it (week of November 10) was final bear-market confirmation. Historically BTC took 22, 29 and 26 weeks (2014, 2018, 2022) to reach the 200W after that; it's only week 12, well ahead of schedule.",
+   "evidence": "[4:28] So, we closed below the 50. First week was the week of November 10th."
+  },
+  {
+   "name": "100-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average of Bitcoin's last 100 weekly closes; an intermediate support level between the 50-week and 200-week averages.",
+   "how_used_here": "From the first weekly close below the 100W, BTC reached the 200W in 4 weeks (2018), 15 weeks (2014) and 6 weeks (2022). This cycle it's only week two, another sign of a faster-than-normal meltdown.",
+   "evidence": "[8:13] closing below the 100 in 2018 it took four"
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average of Bitcoin's last 200 weekly closes; historically the main bear-market support near cycle bottoms.",
+   "how_used_here": "He believes BTC will reach it; it's already not far away in February. BTC first hit it in January 2015, December 2018 and June 2022, earlier each cycle, so perhaps February-May this year. Last cycle price fell below it.",
+   "evidence": "[2:46] I do believe Bitcoin will find itself at that 200E moving average,"
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "How far Bitcoin's price has fallen from its cycle peak, expressed as a percentage.",
+   "how_used_here": "BTC is down 44% since October, and its ROI from the peak tracks prior cycles and 2019. Last cycle, after breaking its prior low BTC fell 11% below it, made a lousy lower high, then dropped another 46%.",
+   "evidence": "[7:11] is down 44%."
+  },
+  {
+   "name": "ROI After Cycle Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return measured from each cycle's bear-market low, overlaid across cycles to compare timing.",
+   "how_used_here": "His October top call rested mainly on cycle timing: measured by ROI from the low, every cycle's top occurred within a couple of weeks of the others, though critics dismiss this in favor of macro analysis.",
+   "evidence": "[4:46] mostly due down to just cycle timing, right? Like the ROI from the low"
+  },
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's year-to-date path in 2026 compared with the average of prior US midterm years and with individual years like 2014.",
+   "how_used_here": "2026 YTD ROI is 'doing the same thing it always does' versus the midterm-year average. It resembles 2014: an early pop, a drastic sell-off, then a counter-trend rally; this low could be the 200W MA before going lower.",
+   "evidence": "[9:27] actually look at the year-to- date ROI of Bitcoin in 2026"
+  },
+  {
+   "name": "ISM Manufacturing PMI",
+   "type": "macro",
+   "what_it_is": "A monthly survey-based index of US manufacturing activity; readings above 50 signal expansion.",
+   "how_used_here": "He rejects cherry-picking the ISM to call for alt season: in 2014 the ISM rose while BTC fell, and in 2019 the ISM fell while BTC rose. If you like the ISM, buy manufacturing stocks instead.",
+   "evidence": "[11:33] cherrypick a single indicator like the ISM,"
+  },
+  {
+   "name": "Unemployment Rate",
+   "type": "macro",
+   "what_it_is": "The share of the US labor force without a job; a rising rate signals a weakening economy.",
+   "how_used_here": "Cited against bulls who cherry-pick the ISM: the unemployment rate has been trending higher, which is not a part of the macro that looks good.",
+   "evidence": "[11:06] what about uh the unemployment rate? I mean, like that's been trending higher."
+  },
+  {
+   "name": "Job Openings & Hires (JOLTS)",
+   "type": "macro",
+   "what_it_is": "US Labor Department data on job vacancies and new hires, a gauge of labor-market demand.",
+   "how_used_here": "Job openings and hires are both really low, so the broader labor-market macro 'looks pretty bad', undermining the bullish macro case for crypto.",
+   "evidence": "[11:12] What about job openings? That macro looks pretty bad,"
+  },
+  {
+   "name": "Social Interest (YouTube Views / Google Trends / App Rank)",
+   "type": "indicator",
+   "what_it_is": "Measures of retail attention to crypto, such as YouTube views, search trends and app rankings.",
+   "how_used_here": "Every alt season (2017, 2021) came after social interest trended up for a year; it has trended down for five years. With no one here to buy alts, liquidity and M2 don't matter if the bid disappears.",
+   "evidence": "[19:04] they're not tracking the social interest at all."
+  },
+  {
+   "name": "Altcoin/BTC Pairs",
+   "type": "indicator",
+   "what_it_is": "Altcoins priced against Bitcoin (and in dollars), showing whether altcoins are gaining or losing ground.",
+   "how_used_here": "Alts keep falling against BTC every year, and many (Chainlink, Litecoin, Avalanche, Uniswap, Cardano) are back at 2022 USD lows; XRP holds up better, Solana and Doge are heading down. The macro has been unfavorable for alts for years.",
+   "evidence": "[20:28] Alts against Bitcoin, they just keep on going down."
+  },
+  {
+   "name": "Bear Market Stages",
+   "type": "framework",
+   "what_it_is": "Cowen's view that a bear market unfolds in phases defined by how many people accept it, ending when nearly everyone does.",
+   "how_used_here": "He thinks we're in phase two, where about half the people agree it's a bear market. Ongoing pushback suggests further downside; once everyone is excited about lower prices, they usually stop.",
+   "evidence": "[23:04] I think we're in phase two of the bare market,"
+  },
+  {
+   "name": "Act Early on Bear-Market Confirmation",
+   "type": "strategy",
+   "what_it_is": "Accepting a bear market at its early confirmation signals, rather than waiting for deeper breakdowns, then focusing on when to redeploy.",
+   "how_used_here": "Waiting for more breakdowns means selling nearer the bottom and joining the next bull late. Those who saw the writing on the wall in Q4 2025 only need to decide when to start deploying.",
+   "evidence": "[2:31] if you saw the writing on the wall in Q4 of 2025,"
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Sharp counter-trend rallies inside a bear market that fail to make higher highs.",
+   "how_used_here": "Rallies can come at any time, and bear markets produce the fastest 'rip your face off' rallies. One path: a rally lasting a couple of months that revives super-cycle calls but forms a macro lower high before the 200W.",
+   "evidence": "[3:02] a lot of times in bare markets, you have the biggest rallies"
+  }
+ ]
+}

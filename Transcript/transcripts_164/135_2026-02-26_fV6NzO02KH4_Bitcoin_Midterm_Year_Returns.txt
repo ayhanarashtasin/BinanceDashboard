@@ -1,0 +1,112 @@
+# #135 | Bitcoin: Midterm Year Returns
+Date: 2026-02-26
+Duration: 12:56
+URL: https://www.youtube.com/watch?v=fV6NzO02KH4
+Transcript Source: show_transcript
+Segments: 99 | Words: 2267
+Crypto/TA/On-Chain Indicators (1): Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (1): Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and we're going to be discussing once again midterm year returns. If you guys
+[0:13] like the content, make sure you subscribe to the channel. Give the video a thumbs up and check out ITC Premium at into the cryptoverse.com.
+[0:21] Link is in the description below. You can use code ITC50 to get 50% off your first month. that will end at the end of the month. So, just in a couple of days.
+[0:30] Let's go ahead and jump in. So, we put out a video a couple of days ago called Dubious Speculation where we
+[0:38] talked about the idea of Bitcoin finding a local low in late February before
+[0:47] rallying into early March. And one of the reasons we talked about that is, it's funny. I mean, I know there's a
+[0:55] narrative going around right now all over crypto Twitter as to what's behind the rally, but the reality is is we've
+[1:04] seen this so many times before. Right now, let's go all the way back to 2014 and you will see a very similar move.
+[1:13] Back then, Bitcoin put in slightly lower lows, right? You had a low in on February 10th and then a slightly lower
+[1:20] low on February 25th. So, early February, late February, and then you go
+[1:27] look at it today and you'll see something very, very similar, right? You had your first low, what was like the 6
+[1:33] or something. Um, yeah, February 6th, and then the next one February 24th. So,
+[1:40] you have one low in early February, one low in late February. If you go look at
+[1:47] 2022, you will see we had a low by Bitcoin in
+[1:53] late February as well on February 24th and then Bitcoin rallied into early
+[2:01] March and then it had a correction and then it had one more rally and then eventually everything came crashing down. But you'll notice that February
+[2:09] uh 24th was that low in 2018.
+[2:14] If you go or sorry in 2022, if you look at 2018, you will also see that Bitcoin
+[2:22] found a low in February, that was February 6, and then it topped out here in early March, and then came back down.
+[2:31] So, what you'll notice is that early March tends to be a pivot point after a February low. You have a low in February
+[2:40] and then a high in early March. So, if you look at it in 2018, the the high was on March 5th. If you see it, if you look
+[2:47] at it in 2014, the high ended up being on March 3rd.
+[2:55] And then if you look at it in 2022, the high was a little bit I mean eventually it it went a little higher a
+[3:03] little bit later in March, but we did have that initial top on March 2nd. So you've had local highs on March 2nd,
+[3:11] 3rd, and 5th uh in prior midterm years after a low that was formed in February.
+[3:18] And you can actually better visualize this if you look at Bitcoin's current year-to- date ROI and you look at the
+[3:25] average of prior midterm years. On average, you can identify that low that occurs on the 56th day of the month.
+[3:34] Again, on average. And then we rally typically into the 62nd day of or sorry not the 52nd day of the month 52nd day
+[3:41] of um or sorry the 55th day of the year and then it rallies up uh 56th day of the year and then it rallies on up into
+[3:50] the 62nd day of the year. Again these are all averages. If you look at every single one, they're all slightly different from each other, but they all
+[3:59] follow a very similar pattern where they see all of them saw a little bit of renewed strength into early March. Now,
+[4:08] in 2022, we got a correction and then it went up a little bit more in late March, but in all cases, Bitcoin then came back
+[4:16] down um as the year went on. And so when you look at 2026
+[4:23] and compare it to the average of prior midterm years and you put on one standard deviation from that average,
+[4:31] you can see that Bitcoin has spent a lot of the year just trading within one standard deviation of the year-to- date
+[4:38] ROI in prior midterm years. In fact, you can see how closely it's been tracking it on the way down, then starting to go
+[4:46] back up. And that'll draw people back in. They're going to run with the narrative, the narrative of the day that everyone's there's no point even me
+[4:53] saying it because then no one's even going to care about the narrative in a month because that's how the way that's how the market works. People will try to
+[5:00] explain what's going on in the market based on the news cycle, but the news cycle just simply doesn't matter, you
+[5:07] know. And I mean I I see what you know I see some of the what people say and you know the reality is a lot of guys a lot of people spent all of 2025 being
+[5:16] essentially permables and were unable to pivot were unable to piv pivot into the bare market late last year and now
+[5:26] they're desperate for any rally to then justify like okay this has got to be the start of the new bull market. But I
+[5:33] think if you were able to pivot late last year, you have a little bit more flexibility on this because you're like, "All right, I'm not, you know, I'm not
+[5:42] as married to the idea that this has to be the start of a new bull market because I'm not down 50% on my on my
+[5:49] investments." Okay? If you are down 50% on your investments, then you're much more likely to want to find every single
+[5:58] rally, every single narrative to support the price will immediately come back. I know because I've been in that position before, right? And I know a lot of guys
+[6:05] are in it right now. And you know, I mean, it's unfortunate, but that's the way the market works. They bet on the super cycle and and they were wrong. And
+[6:14] now they're basically trying to go through the midterm year explaining why every single rally is a rally to new all-time high when that's not the most
+[6:23] likely outcome. I think that, you know, when you look at the chart, it's undeniable that Bitcoin tends to
+[6:31] find a low in February and then tends to rally up into March and then as we get, you know, especially into that first week of March, that's that first window
+[6:40] of weakness. Not really sure what the narrative people will use will be. Maybe it has something to do with the labor market data. I don't really know what
+[6:47] people will say. But a lot of times you'll see Bitcoin, I mean even even the average midterm year rallies at the
+[6:57] beginning of the year just like it did this midterm year, right? We we go up a little bit, it draws people back in and then we drop into late January, early
+[7:06] February. The weakness persists until late February. on average, we get that rally into early March and then the markets cool off again as you go later
+[7:15] into the year. So, this is a really common pattern. Like, we've seen this happen so many times before and I just
+[7:22] want to caution people into, you know, believing that just because you have a rally because of some narrative that's
+[7:30] being spun as the reason doesn't mean that's the case. you know, and and the reality is that Bitcoin
+[7:38] has always found lows in late February or early February, but oftentimes late February before rallying into early
+[7:46] March. And what's really interesting is if you look at weekly candles, right? If you look at weekly candles for Bitcoin,
+[7:54] what you'll see is that you can identify that early March candle, right? You'll have a lot of red in February and then
+[8:01] you can see that that candle where it tops out in early March, right? You can see it right there in 2014. If you
+[8:08] scroll ahead, you can pretty clearly see where it happened in uh 2018. You can see the low in February and then the the
+[8:17] local high here in early March before it came back down. And then if you look at 2022, you'll see the same thing, right?
+[8:23] You had the low right here and then that wick up into early March. Now, again, it did eventually go a little bit higher,
+[8:31] but it it ultimately bled out as we got into April. And that would align with
+[8:38] the year-to- date ROI chart where it goes up a little bit into March and then on average, it kind of bleeds out again as you get into the April and May time
+[8:47] frame. So, I just wanted to put that on everyone's radar. I mean, we again, we talked about this just a couple of days ago in that dubious speculation video
+[8:54] saying that look, this is likely around the time where we start to form that low. We should see a short-term rally,
+[9:01] but it is not it's likely not a rally to a durable new all-time high. It doesn't mean you can't see Bitcoin go higher, right? Like, I mean, you could see it go
+[9:09] back above 70K, it could go to 75K. Who knows how high it will go? If you look at the average of prior midterm years by
+[9:18] early March, Bitcoin's down about only 15% from the yearly open. So, you know,
+[9:24] the yearly open um I don't remember exactly where it was. It was in the it was in the 80s, I believe. It looks like it was um 87. So, 15% down from 87K.
+[9:38] Yeah. We put Bitcoin at around 74K. So even in a world where Bitcoin were to go back up to 74K, it still doesn't change
+[9:47] anything, right? And you could look at the chart and just kind of look at the structure of the chart and see that that
+[9:54] 74K level might provide resistance because that was the support level back in 2025 in April of 2025. So, I wonder
+[10:04] if that's ultimately how this will play out, like if it'll eventually just get rejected by that level that it found support at back in April 2025. And on
+[10:13] average, the year-to- date ROI does start to top out around that point in early March. So, if Bitcoin is trading,
+[10:22] you know, in the ear in the low to mid70s by early March, it's important to remain level-headed and and recognize
+[10:30] that usually we find local tops around that time and then it bleeds out into into the months of of April and May. So,
+[10:39] I would just say take it one day at a time. You know, it's not even March isn't even that far away if you think about it. you know, we're currently on
+[10:47] day 57 and on average, Bitcoin finds that local top on day 62. I mean, you're
+[10:53] talking about 5 days from now um potentially before it then finds weakness once again. So, I think this is
+[11:02] a really useful chart for navigating Bitcoin bare markets because it helps me to, you know, remain realistic about
+[11:11] expectations rather than just race to Twitter to scream, you know, the super cycle or alt season or or anything like that.
+[11:22] Just look at the chart and see that this is exactly how people get sucked in and then end up losing a lot of their money in the midterm year because they try to
+[11:29] chase a lot of these rallies that ultimately likely just end up resulting in lower highs that then lead us into
+[11:37] lower lows as the year goes on. Yes, there's going to be critics, but they were also critical at at 120K and 110K and 100K and 90K and 80K. There's always
+[11:45] going to be critics, but remember, everyone has a motive uh for saying that stuff. And again, it's easy it's easy to
+[11:53] be a permable in in a midterm year if you were unable to pivot to being a bear in the late
+[12:00] posth having year, right? Because what else are you going to do? Just wait and hope the markets eventually go up.
+[12:05] Normally, Bitcoin does eventually bail them out and there's a good chance that'll eventually happen again. It just doesn't usually happen in midterm years.
+[12:13] Doesn't usually happen in midterm years.
+[12:15] And I do think, you know, time is an important aspect of investing. you know, if you're going to buy and then it takes a couple of years to, you know, if if
+[12:23] you bought at 110K, 120K, um, it can take a while to get back up to those to those levels. And not that it it won't.
+[12:31] I mean, I think it eventually will. It's just not something that you would expect to see happen in a midterm year, if that
+[12:39] makes sense. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out Into the Cryptoverse Premium
+[12:46] at into the cryptoverse.com. Again, you can use the coupon code ITC50 to get 50% off your first month. Thank you guys for
+[12:53] tuning in. Subscribe, and I'll see you next time. Bye.

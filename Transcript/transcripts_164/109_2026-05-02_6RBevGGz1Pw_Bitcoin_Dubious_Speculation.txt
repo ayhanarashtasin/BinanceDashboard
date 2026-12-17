@@ -1,0 +1,212 @@
+# #109 | Bitcoin: Dubious Speculation
+Date: 2026-05-02
+Duration: 25:42
+URL: https://www.youtube.com/watch?v=6RBevGGz1Pw
+Transcript Source: show_transcript
+Segments: 199 | Words: 4024
+Crypto/TA/On-Chain Indicators (5): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; RSI / MACD / Fibonacci / Heikin-Ashi / Pi Cycle / Volume; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature; Cycle ROI / YTD ROI / Presidential & Seasonal Return Curves
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin dubious speculation. If you guys like the content, make sure you subscribe to
+[0:11] the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:21] Let's go ahead and jump in. So, Bitcoin is currently trading around $78,000.
+[0:27] And I just want to get back to some of the discussions that we've previously had on comparing Bitcoin to prior midterm years, comparing it to 2019 and
+[0:36] and what that would entail, and also just talk about, you know, some of the things that we've mentioned. One of the things that I I think is relevant to
+[0:44] remind everyone is Q4 of 2025, in my opinion, was the time to sell if you
+[0:53] were going to. And I was clear about that back then that Q4 2025 that was when the top would be. And then I said
+[1:01] in November I said that I wasn't going to try to time all these counter trend rallies. I I might talk about them, talk about seasonality, talk about where you
+[1:09] might have windows of weakness, but it's a fool's errand to try to trade them.
+[1:15] And you can really see that if you look back because there were a lot of people that thought Bitcoin was going to bounce
+[1:22] at 75K and a lot of people thought that there would be a good reason to to buy there
+[1:29] as thinking it would be the low and then we ended up going all the way down to 60K. And so I it's really easy for
+[1:37] people to say get upset with me for not being able to simply say exactly where the low or the highs or where the
+[1:47] counter trend rallies will will start and and end. But to a large degree, this one is still close to what we've
+[1:56] previously seen. And what I mean by that is going into the midterm year, we said
+[2:03] that you should expect weakness in early February and then again in early April.
+[2:11] And the reason we said early February and early April is because we found weakness in 2018 in early February and
+[2:20] early April. Now, a lot of people got upset because the April low was not a lower
+[2:28] low, but we said like this could very well play out exactly like how how it did in 2018 where the April low is
+[2:36] actually a higher low compared to the February low. Not every single low
+[2:44] will be a lower low. Some might be slightly higher lows. Some might be slightly lower lows. But the point is to recognize when the lows likely occur.
+[2:54] Early February, early April.
+[2:58] The next major window of weakness would be June. And if not June, the next one's
+[3:04] October. So June, October. Those would be my guess for when the next lows would
+[3:11] occur. The reason I say June is because June of 2022 2022 marked a low and June
+[3:22] of 2018 marked a low. One of the other reasons that we've made this comparison
+[3:28] to 2018 is because the low that was found in 2018 was around $6,000.
+[3:36] In 2026, it was around $60,000. In April, we set a higher low just like we
+[3:44] did in 2026. We bounced into May into early May to the bull market support band
+[3:53] and then eventually it went back down into late June. You got another bounce into into July.
+[4:01] We came back down and then the rest is history. My guess is that the next windows are most likely to be June and
+[4:09] October. But here's what gets me into trouble is there's no guarantee that seasonality has to always play out. Like
+[4:17] sometimes it doesn't.
+[4:21] and and 2014 is a good example where you know 2014 you also had a low in February
+[4:29] and a lower low in April but then June was a high and then October was still the low and then you
+[4:37] even had another low in January the following year. So it's hard to always know exactly when you'll have those sort
+[4:46] of pivot points. But one of the reasons why I think June could be a low rather
+[4:53] than a high, and I'll give the case for the high, and I'll say why it's not my base case, but but it's there. Um,
+[5:00] June being a high could happen if it wants to copy 2014, but in 2014, the April low was a lower low and the
+[5:09] counter trend rally didn't really get started until May. This counter trend rally to me looks a lot more like the
+[5:17] one we had in 2018 where you essentially had five green weeks in a row that got you back up to the bare market
+[5:24] resistance band. And the five green weeks started from a higher low in April. In early April.
+[5:33] Now look at it here. Five green weeks.
+[5:37] They started from a higher low in early April. And I, you know, I I know a lot of people are upset that the April low
+[5:46] was a higher low and not a lower low, but we covered that case pretty clearly.
+[5:51] The reality is, and you know, this might be a tough pill to swallow. The reality is is I don't know exactly if it's going
+[5:59] to be a lower low or a higher low. It's all about trying to identify where those windows of weakness occur. And
+[6:07] February was a big one. April was another. In this case, it was a higher low like 2018.
+[6:16] It doesn't mean it's different, you know? And I mean, I've had a lot of people reach out or or I've seen a lot of people say that the four-year cycle
+[6:23] is broken, and I'm like, why? Like, why do you think that? Is it possible that
+[6:28] it's broken? Yeah. But when you look at at just say, you know, the
+[6:37] ROI from the low for Bitcoin, Bitcoin topped when it always does,
+[6:44] right? Like it topped on day 1,062 and the cycle before that topped on day 1 and the cycle before that topped on day
+[6:53] 1068. And yet people are running around saying the fourear cycle's broken. How?
+[6:59] Why? It topped when it always tops. And then the lows are occurring when they always occur.
+[7:07] And this chart would still suggest that later this year is a more likely
+[7:14] low than the February low. Now, we're going to get extra dubious now.
+[7:21] Okay, extra dubious. Again, I'm not trading this stuff. What I wanted to offload, I offloaded in Q4. You might sound you might think, well, that's just
+[7:29] coping. No, I mean, I've been really bullish on energy stocks, on some of the manufacturing stocks, um, plenty of
+[7:37] other things going into this year that it did really, really well, right? Like, I don't care so much if I miss a counter trend rally for Bitcoin. But here's the
+[7:45] thing. When you zoom in to 2018 on the daily, it is still basically following
+[7:52] how it played out in 2018. And what I mean by that is Bitcoin rallied and then
+[7:58] it found a local top in like April 24th, April 25th, sold off and then rallied
+[8:08] again. Now back then FOMC was May 1st to May 2nd. The actual
+[8:16] the actual the first day of the FOMC was May 1st. And on May 1st, Bitcoin found
+[8:24] this local low. It was a red candle and then it rallied for a few days.
+[8:32] It rallied for four to five days and then we finally began the drop into June
+[8:41] after a counter trend rally that had lasted 5 weeks from a higher April low compared to the February low which by
+[8:49] the way also corresponded to around 6,000. And what's really fascinating is how the first low was around 6K. The second low was around 6400.
+[9:00] Okay, 6K 6,400. Go look at 2026. First low 60K. Second higher low 6500.
+[9:12] Very, very similar. And you could even go over here and say it was like 62. But the April low, right, the one that we formed in, I guess late March, early
+[9:20] April, 65,000. Not 6500, 65,000. So, really similar setup, fiveweek rally
+[9:29] back then. Bitcoin topped on April 25th at a short-term drop going into FOMC and then rallied again. Look at where this
+[9:36] short-term top is. You had one right here on April 22nd and then another one on April 27th. Basically the same level.
+[9:43] You sell off into FOMC. This the first day of the FOMC meeting was on April 29th. The second one was on April 30th.
+[9:51] Guess what? Bitcoin found a low on the first day of the FOMC and then the next day was green.
+[9:58] And back then, remember, Bitcoin rallied for four to five days.
+[10:03] If it does the same thing, it means that starting next week, Bitcoin will will start to head back down. What's next week? The labor market reports. Okay.
+[10:14] Now my base case is that Bitcoin finds a
+[10:21] lower high soon and then goes down into June. That is my base case.
+[10:29] If that doesn't happen, then I will pivot to the 2019 view, which is a view
+[10:36] I expressed a long time ago, and I do want to pivot to it eventually. I just think it's too premature to pivot to it.
+[10:45] And I'll tell you why.
+[10:48] From a first glance, if you compare this bare market to the one in 2019, it looks pretty close to the same thing. And if
+[10:56] we exclude the pandemic, you might assume that this just keeps on breaking out. But the reason I do not yet think
+[11:03] we are at the breakout moment is because I don't think February is far enough into the midterm year for it to
+[11:11] be a durable low. And the other reason is because I would expect the digestion
+[11:17] phase after this bull market to be longer than just a few months. The one
+[11:24] in 2019 lasted about this long, but it it basically matched the length of the bull market in terms of time close to it, whereas this one has not.
+[11:35] And so, as I've said previously, I think that the 2019 downturn right here just
+[11:44] is going to match the late 2025 to late 2026 downturn. and then you'll eventually get a more durable rally out of it.
+[11:55] I could be wrong, right? Like it could be that it's already time for that rally, but I I don't think so. I I don't
+[12:04] think so. And if it is, then it would start to look a lot more like 2014 where
+[12:11] Bitcoin then rallies into June. The hard part is that if it were to rally into June, it would still be kind of hard to
+[12:20] turn bullish on it because in 2014, we rallied into June and then the next low ended up being October, which is exactly
+[12:29] when Bitcoin should theoretically bottom based on the idea of the of the bare market lasting one year because the top was in October. The bottom should
+[12:37] theoretically be in October. Last cycle, Bitcoin topped in November and then bottomed in November. the cycle for that. It topped in December and then
+[12:45] bottomed in December. So, why can't it just be October to October?
+[12:49] June will likely either be a low or a high. It'll And I know that sounds ridiculous, but
+[12:57] it will likely not represent the middle of a trend. It'll likely represent the end of a trend, whether it's the end of the uptrend or the end of the downtrend.
+[13:07] In order for it to represent the end of a downtrend, Bitcoin needs to turn back around soon
+[13:14] within the next few days. And the narrative could very well just simply be
+[13:21] the labor market, right? The labor market. Now, what you'll notice in 2018 is that we had a similar rally, right?
+[13:32] and Bitcoin was putting in, you know, higher lows and then eventually it broke.
+[13:39] If you look over here in 2026, Bitcoin on this shorter time frame,
+[13:47] maybe we need to actually flip over to 4hour candles, dare I say, just to kind of visualize that that uptrend, right?
+[13:54] You can see it was in an uptrend and then it it sort of broke that support. Okay.
+[14:02] Could it go up and and and sort of completely wreck this view? Absolutely.
+[14:07] But the short term was broken. And what you'll notice is how Bitcoin what it would do is it would it would basically
+[14:13] sell off into into the weekends or a lot of the weekends, Bitcoin would would remain relatively weak and then in
+[14:22] the early part of the week, Bitcoin would get a nice rally, right? That that would happen actually many times. you get sort of nice rallies to begin the
+[14:29] week, but this time Bitcoin sold off at the beginning of the week. So, you could argue that the trend
+[14:37] has already subtly changed if you look closely. And so if Bitcoin just kind of
+[14:44] comes back up here and is unable to durably get through and it starts to head back down, I think the buyers are just going to give up and and we're just
+[14:52] going to go back down and and retest 60K. Remember in 2019 we did test 6K not
+[15:01] once but twice, right? We tested it and then we swept the low and then technically we swept the low again by a
+[15:10] lot. Maybe more than just a sweep of the low. So, there's a lot of noise, right? And I
+[15:17] know there's people that that want me to tell them exactly what's going to happen on the day and and say what price and if it's going to be a higher low or a lower
+[15:25] low. But the reality, guys, is is no one knows. And and frankly, I don't I don't care to to, you know, to try to say like
+[15:33] this is the day that it has to happen. I could be wrong. Maybe it does follow the more bullish view of 2014, but even in
+[15:40] that scenario, it would still lead to a lower low by October.
+[15:46] So, it's decision time for Bitcoin. We'll see if it's going to follow 2018.
+[15:55] We'll likely form that lower high relatively soon, maybe even this weekend before the labor market report comes out.
+[16:03] So, we'll see if this if it plays out like that. That's the dubious speculation. And that's all I really have for you guys other than to just kind of provide an update on the
+[16:11] year-to- date ROI of Bitcoin in midterm years and to say, look, I know it feels like this time is different, but when you look at the average of prior midterm
+[16:19] years and overlay one standard deviation under that average, we're basically at the upper part of that range. We're still around one standard deviation away
+[16:27] from the average year-to- date ROI of Bitcoin in midterm years.
+[16:33] So, if we were to get a selloff that starts in early May and then goes into say mid to late June, it would it would
+[16:42] look like starting to fall back in here and then being somewhere around this level by June. And then it and then you all look back on it, it's like, okay, it
+[16:50] was obvious, but at the time we didn't know it. The other thing to remember is that we always get counter trend rallies
+[16:58] in bare markets and and sometimes they last a long time, right? I know this I know some people say this was lasted a while, but I mean look what so did the
+[17:06] one in 2018. I mean technically Bitcoin found a low in February in in the week of February 5th of 2018 and it didn't
+[17:15] start a downtrend that led to a lower low. Didn't start that
+[17:21] for for 12 bars. So it was really 13 weeks but but let's just say 12 bars.
+[17:27] Now, if you look here, we're currently it's it's currently it's currently 12 bars. The only difference
+[17:34] between 2018 and 2626 is that the March high was higher in
+[17:44] 2018 than the than the than the May high, whereas this time the May high is higher. So you could argue there is a
+[17:52] difference because instead of instead of a lower high, you have a higher high.
+[18:01] But we've also seen that as well in 2022, right? Like almost the exact same pattern where you you kind of like you
+[18:10] you find a low, you go up, you sell off, and then you go up, and you sweep that, and then you come down, right? It's the same it's basically the same the same pattern.
+[18:21] So, and and actually one of the reasons why I think that in in 2018 why the the rally in the March was a larger rally
+[18:30] was because we had a euphoric top. And the reason why it was a larger rally was because the drop before it was a larger drop.
+[18:40] You had a 70% drop rather than a 50% drop. And when you get those 70% drops
+[18:47] after euphoria, you tend to get a larger rally on the other side of it. Right? If you look at like a fib retracement on
+[18:54] this, you can see that Bitcoin rallied up to the 382. If you go look at it here,
+[19:01] it barely moved, right? Like it barely moved off the lows. You could argue that it just got up to the 236. Um, so a
+[19:10] major a major difference. Now, if we were to go to the 382, that would correspond to around mid80s, right? And
+[19:19] on the daily time frame, that would roughly correspond to that 200 day moving average. And what's really tricky
+[19:27] here is how in 2018, while Bitcoin found resistance at the 20week SMA in early May, it also found resistance at the 200
+[19:35] day moving average. They they were the same back then, but in this cycle, they're not the same, right? The 200 day is not where the bull market support
+[19:43] band is, the bare market resistance band. It's much higher. And so it is a little different, right? Like it is a little different. So if Bitcoin
+[19:52] continues to rally for the rest of May, then I would sort of I would more so defer to the 2014 viewpoint.
+[20:03] It would be very difficult to ignore it.
+[20:08] But I will say that, you know, my base case would still be that we end up retesting these lows at the very least
+[20:16] sometime later this year. You know, probably October. I mean, if Bitcoin rallies into June, then you would I
+[20:24] would expect to then retest those lows in October because that would be the next major window of weakness. So, usually the windows of weakness are
+[20:31] early February, early April, June, October. That's what it was in 2018,
+[20:37] right? February, April, June. Well, in 20 back then it was then it was December, but the top was December. Last
+[20:46] cycle it was, you know, early in the year, January, February, May, June, November.
+[20:55] November was the low, November was the high.
+[20:59] 2014 it was February, April, October, and then we had another one into into
+[21:06] January of the following year. But you can see the lows are very spread out and and there's plenty of counter trend rallies that separate them.
+[21:16] And it's easy to, you know, to get really bullish on this stuff and and say that, you know, like it's different and whatnot, but a lot of times it wasn't.
+[21:26] you know, it it just wasn't.
+[21:29] And you can actually see how in in this rally that we had into June, it almost made it to that that prior high from from March, but not quite.
+[21:40] Not quite. And that would basically be like the the 2019 comparison, right?
+[21:44] Like where it it it almost made it in before the pandemic, it almost made it to that high, right? But not quite. It
+[21:51] almost made it there, though. So if if the argument is that all right well what if Bitcoin goes o to almost
+[21:59] that high it would be going way above the 200 day moving average at this point. If it had happened earlier it would have been a little bit more believable but it's a lot harder to
+[22:07] believe it now. You might want to know like what would what would make me stop being what would make me take the bear
+[22:13] goggles off and and and stop being so deterministic about this? Well, it's not a good trade signal because once it
+[22:22] comes and goes, it's kind of it's, you know, you've already missed the bottom.
+[22:25] But just to give you a simple signal, every time Bitcoin crossed below the 50WE moving average, it was always
+[22:32] confirmation that the bull market was over. And every time Bitcoin crossed above
+[22:40] the 50we moving average, it was always confirmation that the bare market was over. So, if Bitcoin were to go back
+[22:49] above the 50week moving average, then I I might have to reconsider, but you'd have to have multiple weekly
+[22:57] closes up there, and it would essentially correspond to almost sweeping the high from January, which
+[23:05] this late in the midterm year, we've never been able to stay that bullish this late in the midterm year. So, if
+[23:13] you compare 2026 to 2022, you know, what you'll see is that
+[23:20] as you get this late, we we wouldn't tend to stay that bullish this late into into the midterm year. Like by this point, you start to see that weakness.
+[23:30] You saw the weakness kind of come back around this time in 2026 or sorry, 2022.
+[23:35] In 2018, it was right around here. So if we hide 2022, it was right, you can see the the February low matches, the April
+[23:43] higher low matches, and then the higher the high occurred right around now. And then we then bled into into June.
+[23:54] 2014 is the exception where we rallied into June, but the extent of the rally is basically where
+[24:01] we already are now, which is why I don't I think it's unlikely that we would come all the way back up to the yearly open.
+[24:11] It's possible to go to the yearly open in midterm years early on, right? Where we'll or go sorry to go above it early on in the midterm year. You can see in
+[24:18] 2014 we popped above it. In 2026, we popped above it. um in 2018 we popped above the yearly open just those first few days. In fact, 2022 might have been
+[24:26] the only one we didn't really pop above it right away. So I look at all this and I think the most likely outcome is that
+[24:36] be that that the Bitcoin does experience weakness again and there is another window of weakness coming up as early as
+[24:43] June for a low. That doesn't mean that like and here's the the breakdown in communication when I say the window of weakness. That means when I think the
+[24:51] low, a low will be. That doesn't mean wait until June or wait until October to sell your Bitcoin, right? That's not
+[24:58] what it means. So, I've seen all sorts of comments from people saying that like, oh well, they sold they sold at
+[25:05] 60K because when guys, I was clear Q4 was the time.
+[25:12] You don't panic sell after a 50% drop.
+[25:14] You don't. I mean, that's dumb. That's just dumb. You sell into strength. you buy into weakness. You don't panic sell
+[25:22] into weakness and panic FOMO buy into strength. Um, it's not how it works. So,
+[25:29] those are my views. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up.
+[25:34] Also, check out the sale on Into the Cryptoverse Premium at into the cryptoverse.com. I'll see you guys next time. Bye.

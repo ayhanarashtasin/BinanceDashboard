@@ -1,0 +1,115 @@
+{
+ "id": 70,
+ "file": "070_2026-07-16_XQN1M-sIuGs_Bitcoin_Market_Cycles.txt",
+ "title": "Bitcoin Market Cycles",
+ "date": "2026-07-16",
+ "duration": "7:32",
+ "url": "https://www.youtube.com/watch?v=XQN1M-sIuGs",
+ "speaker": "Benjamin Cowen",
+ "summary": "With Bitcoin around $64K, Cowen reviews his main cycle charts - ROI from the low (day 1,333 vs prior bottoms on days 1,432/1,436), days since the cycle peak (283) and presidential-term returns (Trump's second term tracking Biden's) - which all point to a bottom in Q4 2026 after the usual July relief rally. Time-based capitulation remains his base case, social risk (~0.25) resembles July 2018, and a stronger dollar could be a headwind.",
+ "key_takeaways": [
+  "The cycle bottom is about 100 days out on ROI-from-the-low timing; BTC is on day 283 from the peak versus 364- and 377-day prior bear markets.",
+  "No price-based capitulation came in June (as in 2019-2020), so time-based capitulation is the base case; DCA rather than trying to time the bottom.",
+  "Social risk ~0.25 (like July 2018, vs ~0.5 in July 2022); crypto YouTube views ~350K/day vs ~1M in July 2022; the DXY may rise later this year as in Trump's first term."
+ ],
+ "items": [
+  {
+   "name": "ROI After Cycle Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return measured from each cycle's low, plotted by day count so the timing of tops and bottoms can be compared.",
+   "how_used_here": "The last two cycles and this one topped at about the same time, so they may bottom at the same time too: BTC is on day 1,333 versus prior bottoms on days 1,436 and 1,432, about 100 days out.",
+   "evidence": "[1:34] Last cycle bottomed on 1436. Cycle before that bottomed 1432."
+  },
+  {
+   "name": "Time from Cycle Top / Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's ROI measured from each cycle peak, counting days from the top to the bear-market low.",
+   "how_used_here": "BTC is on day 283 after the cycle peak; prior bear markets that began at the end of the post-halving year lasted 364 and 377 days (a third figure is garbled in the captions).",
+   "evidence": "[1:50] measure that out to the low, we're currently on day 283."
+  },
+  {
+   "name": "Presidential-Cycle Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return path measured across US presidential terms, compared term against term.",
+   "how_used_here": "BTC under Trump's second term closely follows Biden's term: a fall into summer, a small rally, gains given back in August-September, and a bottom in Q4.",
+   "evidence": "[2:42] under Trump's second term, it is actually pretty closely following Biden's term."
+  },
+  {
+   "name": "DXY (US Dollar Index)",
+   "type": "macro",
+   "what_it_is": "Index of the US dollar against a basket of major currencies; a rising dollar tends to weigh on risk assets.",
+   "how_used_here": "The DXY has performed the same under Trump's second term as his first; if the dollar goes higher later this year, as it did then, it could remain a headwind for Bitcoin.",
+   "evidence": "[3:17] the Dixie has basically performed the same under Trump's second term as his first term"
+  },
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's performance in US midterm-election years, compared year by year and as an average path with a one-standard-deviation band.",
+   "how_used_here": "2026 sits in the middle of the 2014, 2018 and 2022 midterm bear markets; the average midterm path shows Bitcoin often finding relief in July before giving gains back in August-September.",
+   "evidence": "[3:51] when you average out prior midterm years and then overlay one"
+  },
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "The sequence of swing highs and lows that defines a market's trend.",
+   "how_used_here": "2026 repeats prior cycles: February low, higher low in late March/early April, lower high in May, then a lower low sweeping the February low in June/early July, as in 2018.",
+   "evidence": "[4:14] The low in February, the higher low in late"
+  },
+  {
+   "name": "Time-Based Capitulation",
+   "type": "framework",
+   "what_it_is": "A bear-market bottom reached through a long, grinding period rather than a single crash.",
+   "how_used_here": "Time-based capitulation has been and remains his base case for how this bear market ends.",
+   "evidence": "[5:09] The base case has been timebased capitulation."
+  },
+  {
+   "name": "Price-Based Capitulation",
+   "type": "framework",
+   "what_it_is": "A bear-market bottom reached quickly through a sharp price crash.",
+   "how_used_here": "On the 2019-2020 analog, the window for price-based capitulation would have been June, and it did not happen. If one occurred, he would pivot the timing of the expected low.",
+   "evidence": "[5:00] the window at which Bitcoin faced pricebased capitulation in terms of time back then"
+  },
+  {
+   "name": "Dollar-Cost Averaging (DCA)",
+   "type": "strategy",
+   "what_it_is": "Buying a fixed amount at regular intervals instead of trying to time a single entry.",
+   "how_used_here": "At the end of the day, DCAing is probably the best bet rather than trying to time the bottom.",
+   "evidence": "[5:26] DCAing is probably going to be your best bet rather than trying to"
+  },
+  {
+   "name": "Social Risk",
+   "type": "indicator",
+   "what_it_is": "ITC metric (0-1 scale) based on social interest in Bitcoin; low values mean little public attention.",
+   "how_used_here": "Social risk is about 0.25, where it was in July 2018; in July 2022 it was about 0.5 (double the interest), so this bear looks more like 2018 than 2022.",
+   "evidence": "[6:04] if you look at like social interest right now, social risk is about about 0.25."
+  },
+  {
+   "name": "Social Interest (YouTube Views / Google Trends / App Rank)",
+   "type": "indicator",
+   "what_it_is": "Measures of public attention to crypto, here daily views on Bitcoin and crypto YouTube channels.",
+   "how_used_here": "Crypto YouTube channels average about 350,000 views a day versus around 1 million a day in July 2022.",
+   "evidence": "[6:39] right now they're averaging around 350,000 views a day whereas in July of 2022"
+  },
+  {
+   "name": "Apathetic Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Distinguishes cycle tops driven by retail euphoria (with altcoin rotation) from quieter tops with little retail participation.",
+   "how_used_here": "The main reason this cycle feels different is the lack of altcoin rotation, but 2019 had none either.",
+   "evidence": "[5:45] there just wasn't a rotation in altcoins, but al also there wasn't in 2019 either"
+  },
+  {
+   "name": "Fed Balance Sheet / QT / QE",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's asset holdings; quantitative tightening (QT) shrinks them and drains liquidity.",
+   "how_used_here": "Unlike 2019, this cycle's top near the end of QT was also the four-year-cycle top; in 2019 there was still plenty of time left in the four-year cycle to go higher.",
+   "evidence": "[5:53] this cycle the the top near the end of QT occurred."
+  },
+  {
+   "name": "Business Cycle Framework",
+   "type": "framework",
+   "what_it_is": "Reading markets through the economic and liquidity cycle to compare the current environment with past periods.",
+   "how_used_here": "Social interest and market structure resemble 2018, while liquidity and the position in the business cycle resemble 2019.",
+   "evidence": "[6:56] more similar to 2019 in terms of like liquidity and and where we are"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+# #17 | A Bitcoin Thanksgiving
+Date: 2026-11-26
+Duration: 12:12
+URL: https://www.youtube.com/watch?v=q0KSyXCVBr8
+Transcript Source: show_transcript
+Segments: 94 | Words: 1858
+Crypto/TA/On-Chain Indicators (1): Cycle ROI / YTD ROI / Presidential & Seasonal Return Curves
+Macro/Liquidity Indicators (1): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): Time-Based vs. Price-Based Capitulation & Bottom Timing
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about a Bitcoin Thanksgiving and we're going to be analyzing Bitcoin price action
+[0:13] preceding Thanksgiving and after Thanksgiving, especially in midterm years. If you guys like the content,
+[0:21] make sure you subscribe to the channel, give the video a thumbs up, and check out the Black Friday sale on Into the Cryptoverse Premium at into the cryptoverse.com.
+[0:31] If you use coupon code Black Friday at checkout, you will get 50% off your first invoice.
+[0:39] Let's go ahead and jump in. So, going into Thanksgiving, obviously, people go home often. They see their friends, they
+[0:48] see their family, people talk about the markets, right? And in in midterm years, especially
+[0:55] if you know you're into the cryptoverse, it can be a difficult time, right? I mean, Thanksgiving of 2014, Thanksgiving
+[1:04] in 2018, Thanksgiving of 2022, and now Thanksgiving of 2026.
+[1:13] And so what I wanted to do is look at what Bitcoin normally does going into Thanksgiving
+[1:22] in midterm years and what it does after Thanksgiving. Right? So let's do that.
+[1:27] What we're going to start with is we're just going to look at what Bitcoin did in 2014, 2018, 2022, and now 2026.
+[1:39] This is 60 60 days before Thanksgiving.
+[1:44] We're normalizing it to the Thanksgiving day and then showing what happened after Thanksgiving. So if you go through each
+[1:53] one, look at the current. This is 2026 normalized to the day of Thanksgiving.
+[2:01] Now compare that to 2014.
+[2:05] Looks a little different, right? It looks a little different.
+[2:08] But you can see that, you know, there was a sharp sell-off after Thanksgiving in 2014. If you look at 2018, you can
+[2:16] see that the sell-off continued after 2018. In 2022, the sell-off did not continue. Right now, it might be
+[2:25] difficult to view this through the lens of normalizing it on Thanksgiving. So, we'll change that in a minute. But what I'd like to do first is look at the
+[2:33] average of all prior midterm years starting in 2014 normalized on the day of Thanksgiving
+[2:40] compared to 2026. What you'll notice is that the green line is the average of prior midterm years 60 days before
+[2:49] Thanksgiving normalized to Thanksgiving Day. And then you can see what ended up happening
+[2:58] over the next uh over the next 90 days after that. Right? So on average
+[3:05] on average Bitcoin bottomed
+[3:10] 48 days or so after Thanksgiving. It's not the best
+[3:17] comparison because it's just going to say the the average draw down of course will likely just be when it's going to be weighted a lot by what happened in in 2014, right?
+[3:28] And and and going into 2015 where there was a massive capitulation. So there's also a low that t that has on average
+[3:35] can form around 22 days after Thanksgiving. That was around the 2018 drop, right? That was around the 2018
+[3:42] drop. So what you'll see though is that often times Bitcoin does sell off before
+[3:50] Thanksgiving in midterm years, right? I mean look at again the orange line is 2026. The green is the average. This is 60 days before Thanksgiving.
+[4:02] And then on average, Bitcoin does go a little bit lower after Thanksgiving with the exception of course of 2022, right?
+[4:12] There are exceptions and that's why you just need to have a plan, right? I mean, trying to time the exact bottom is is difficult, but this just goes to show
+[4:21] you that what's happening right now is actually really similar to what's happened going into Thanksgiving of other midterm years. And I said this the other day.
+[4:30] There's a lot of models out there that, you know, people are freaking out about because they've broken. You know, things that would have said the floor is now
+[4:38] like 70k or 80k or whatever it is. But again, all models are wrong, right? I mean, there's some are useful for some time, but all models are wrong.
+[4:51] So, if those models had been right, then this model would have been potentially wrong. So, we have to say what's
+[4:59] happening right now going into Thanksgiving of a midterm year.
+[5:04] Bitcoin's doing what it always does going into Thanksgiving of a midterm year. Right
+[5:12] now, let's normalize it to 60 days before.
+[5:17] It's a little bit more interesting. This is 2026. Normalize to 60 days before. Compare that to 2014.
+[5:25] Bitcoin is a lot lower now when normalized to 60 days before. Now if you go 90 days before or something, let's
+[5:36] say 90 and apply that, you know, 2026 or sorry, and then let's um
+[5:47] yeah, in this case it it it looks a little bit different because we need to we need to actually change this to 90 days before. So if you if you look at it through this lens, you can see that 2026
+[5:56] has not drawn down as much as 2015. So I mean it kind of depends on like where you take it from. Uh if you look at
+[6:03] 2018, you know, and you compare that to the current year normalized 90 days before, what you'll notice is that it's
+[6:12] basically doing the same thing. you know, like Bitcoin just didn't really do anything throughout a lot of the late summer, early fall, and then come November, the capitulation really got
+[6:22] underway. Now, if you change that to 60 days and normalize 60 days before, you can, you know, you can see the same thing.
+[6:32] Bitcoin's doing essentially the same thing that it did in 2018.
+[6:36] So, look again here at the average 60 days before
+[6:44] going into 90 days after and Bitcoin's draw down has almost hit the average max
+[6:51] draw down when normalized to 60 days before Thanksgiving. It just tends to occur later. And when you add in all the
+[7:00] individual years 2014, 2018, and 2022, and hide the average, and then look at
+[7:07] 2026, you can see that in when normalized to 60 days before
+[7:14] Thanksgiving, the max draw down that we have right now is about 28.4%.
+[7:23] In 2018, the bottom ended up being about 52.6%.
+[7:30] In 2014, 2015, the bottom ended up being about 53%.
+[7:36] 2022, the low was already in, right? And and that's what makes it difficult is there's obviously going to be exceptions to the rule, right? Like it doesn't
+[7:44] always have to play out in a very specific way. But what you do notice is that on average, Bitcoin does tend to
+[7:51] drop a little bit more after Thanksgiving and then oftentimes it'll kind of like
+[7:58] find a low kind of later in the year in 2014. It ended up finding a low early the next year. We also have the next
+[8:05] FOMC coming up as well. Potentially a hawkish Fed. So when I asked myself, you know, what's going on this Thanksgiving?
+[8:13] Is is Bitcoin doing something that makes me overly concerned? I say no. Right? I
+[8:19] mean, this is what Bitcoin always does going into Thanksgiving of midterm years. In fact, you know, when you zoom
+[8:28] out on the chart, I've talked about this forever, right?
+[8:32] All these markets have a February low, a summer low, and a Q4 low, right? It's the same thing, more or less. Sometimes
+[8:42] sometimes the low ends up being um you know maybe a little bit later like in 2014 2015 the low ended up being in
+[8:50] early 2015 but here you can see this year again February low July low and now
+[8:56] we're in the process of trying to form the Q4 low.
+[9:02] We have talked about this nonstop this year so much that people have gotten annoyed that we've talked about it, but
+[9:11] hopefully you can look back over the last year and understand why we spent so much time talking about it. It's not like I wanted the market to do this.
+[9:19] It's not like I, you know, when looking at the be or the end of 2025 thinking, okay, we're going to have a February low, a summer low, and a Q4 low. Like, I knew it would be painful. I knew it
+[9:28] would there would be this like timebased capitulation component and I knew that every single counter trend rally people would freak out and here we are, right?
+[9:38] Doesn't matter that we talked about it.
+[9:40] It doesn't matter that we knew this was going to happen in the sense of a February low, a summer low and a Q4 low.
+[9:45] It still feels hard when you're going through it, right?
+[9:51] And it leads to all sorts of, you know, thought process on like what's actually happening to Bitcoin. But when you look
+[9:59] at this chart, which you can get access to, just sign up for ITC Premium. Use the coupon code Black Friday at checkout to get 50% off your first invoice. You
+[10:08] can go to the uh ROI around Thanksgiving chart. You can play around with it all you want. And you can also look at it compared to other assets as I mean,
+[10:15] we're just looking at it compared to Bitcoin, but if you were to say look at the NASDAQ, right, and you were to compare the
+[10:24] NASDAQ in 2026, say compared to 2018, I mean, look, it it's actually really similar.
+[10:32] So, I I think it's important to remember that markets don't always repeat themselves exactly, but they can often
+[10:41] rhyme. If you look at the NASDAQ, you can see it's already dropped more than it dropped back then at this point in time. And then it it rallied up into,
+[10:50] you know, kind of like early December, right? And then it sort of sold off into mid December kind of around the the FOMC
+[10:58] meeting. So there's a lot to do with this chart and you can normalize it to whenever you want, right? And you can
+[11:05] normalize it to Thanksgiving if you if you prefer to. I mean, if you do that in 2026, we don't have anything yet because nothing has happened yet, right after
+[11:13] Thanksgiving. Um, but there's a lot of ways to sort of view this market and a lot of ways that
+[11:20] I think kind of help people prepare for these various outcomes. So, this is a Bitcoin Thanksgiving. Bitcoin's doing
+[11:28] what it always does typically going into Thanksgiving of a midterm year. And then you can see what we've talked about what
+[11:37] Bitcoin normally does after Thanksgiving of a midterm year. It can bounce, right?
+[11:42] It can bounce, but until we get out into 2027, you know, I I don't I wouldn't expect necessarily a more durable bounce would
+[11:51] be the argument, right? You could have bounces, but I'm not sure to expect a more durable bounce until some time out in 2027. If you guys like the content,
+[11:58] make sure you subscribe to the channel, give the video a thumbs up, and again, check out the Black Friday sale on Into the Cryptoverse premium at intothecryptoverse.com.
+[12:05] Use the coupon code black Friday to get 50% off your first invoice. I'll see you guys next time. Bye. Bye.

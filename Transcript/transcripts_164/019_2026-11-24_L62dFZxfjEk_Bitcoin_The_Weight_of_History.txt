@@ -1,0 +1,239 @@
+# #19 | Bitcoin: The Weight of History
+Date: 2026-11-24
+Duration: 30:09
+URL: https://www.youtube.com/watch?v=L62dFZxfjEk
+Transcript Source: show_transcript
+Segments: 226 | Words: 4829
+Crypto/TA/On-Chain Indicators (5): Realized Price / Cost Basis; Terminal Price / Balanced Price; Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; ITC Risk Metric / Risk Levels (0–1 Scale); Social Risk / Social Interest
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (2): DCA / Accumulation Strategy; Risk Management / Profit-Taking / Hedging / Portfolio Allocation
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (1): ITC Whale Watching Dashboard
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, the weight of history. If you guys like the content, make sure you subscribe to
+[0:12] the channel, give the video a thumbs up, and also check out the sale on Into the Cryptoverse Premium at into the cryptoverse.com.
+[0:22] Today I'd like to talk about the weight of history.
+[0:27] And the reason why this is important is because just about every 5 minutes someone is asking me, has Bitcoin
+[0:36] bottomed? So I want to talk about what the weight of history suggests, and I
+[0:44] want it to allow you to be open-minded over the next, let's call it, 4 to 8 weeks. Before we start, we I just got
+[0:53] back from the first investing through the cycles conference. I think it was a major success. Of course, I mean, I'm
+[1:00] the one who threw it, so I might be a little bit biased, but, you know, we had a lot of great speakers. I got to meet a lot of you guys that were able to
+[1:07] attend, and I I think it was a really great time. And so, because of its success, my plan will be to host a
+[1:17] second conference um as well. And I will be talking about that in the coming days once I figure out the time frame and the location that I would like to have it.
+[1:29] So know that we will be doing it again.
+[1:31] I think this one was far too much of a success not to follow it up with another conference. Okay.
+[1:40] So where are we? Bitcoin has set a lower low, right? set a lower low.
+[1:51] Set a lower low in Q4 of a midterm year.
+[1:57] What's happened this year is normal. I think back throughout the
+[2:04] entire bare market and think about how many times, you know, people sort of dunked on these views or or kept saying that, you know,
+[2:14] the four-year cycle is wrong or whatever it is, right? Whatever it is. And it just goes to show you that even though a
+[2:22] lot of those people were very loud and boisterous about their views, it did not make them correct. Right? You can dunk
+[2:31] on the views all you want, but the weight of history prevailed.
+[2:38] Now, there's a lot of models out there and many of them are breaking, right? Many of them are breaking.
+[2:46] certain models that have sort of projected Bitcoin to be at a certain level by a certain time and a lot of them are breaking and and a lot of the people that have these models, you know,
+[2:55] are are sort of under the impression that that Bitcoin is somehow a failure because because these models are no
+[3:03] longer holding out. But I will say this and I said this many many times, all models are wrong,
+[3:09] including mine. Some are useful. If you have a model that works for a while, that doesn't mean it's bad, right? It
+[3:16] did its thing for a while, but markets change. And when the markets change, we need to be open-minded to what the future looks like, right?
+[3:28] But in a lot of ways, what's been happening this year from a just a charting perspective
+[3:36] is actually exactly what Bitcoin always does. It's just that what Bitcoin always does
+[3:44] was in conflict with the model that they made.
+[3:50] Typically too optimistic of a model, right? If you take price action and overfit it to a
+[3:57] model and then you say that Bitcoin's broken because your model fails, there's other models, too, that that
+[4:05] haven't failed. And perhaps those models were just a little bit too optimistic, right?
+[4:15] So let's talk about the weight of history.
+[4:20] So to start with, what do we know? The weight of history has always suggested
+[4:27] that capitulations occur late in midterm years. Sometimes they go early into the preh havinging year like in 2015. Right?
+[4:37] So this is the weight of history. This is what was always suggested as the most likely outcome
+[4:46] because this is what always happens. So to say that a lower low by Bitcoin in Q4
+[4:53] of a midterm year has somehow broken Bitcoin would be to fall for the same
+[5:00] mental gymnastics that people would have fallen for in every other midterm year, right? It it's no
+[5:09] different. The only thing that's different is that it broke their model of what was going to happen.
+[5:18] But oftentimes models are overfitted and they look compelling.
+[5:24] So when you look at it this way, it's like, well, I mean, you know, doesn't really look that different. Now, let's dig in a little bit more.
+[5:36] A lot of people want to know if the low's in, right? And I I'll tell you my hesitation, right? Not to say that it
+[5:46] can't be. Certainly the odds have increased considerably considering that we now have a low and it's a lower low
+[5:55] and it's Q4 of a midterm year, right? So it it might not make as much sense to be as deterministically bearish. With that
+[6:03] said, you know, in the last video I posted, I I said, "Look, guys, this is likely going to cause at least a bounce
+[6:13] for Bitcoin." And why? Well, we already saw markets do that. You know, if I I've said many times, metals should bottom first.
+[6:25] Metals keep going down. So, it's kind of hard to get on the bandwagon, right?
+[6:29] Like, and I'm not saying that the DCA strategy is not the right approach. I think it is. But, and I will also argue that a lot of people that are sort of
+[6:37] putting the pressure on and that are the first to out there tweeting that the low is in for the fifth time this year and kind of putting pressure on other people
+[6:44] to do so, just remember, they did the same thing all year, right? Like they've been doing the same thing all year and it they were never right. So, they can
+[6:53] say whatever they want. They can act as confident as they want to. That still doesn't mean that the low has to be in.
+[7:01] And I I think we have to still remain open-minded. If you look at at say gold this year, what you'll notice is that
+[7:09] gold had a low in this in Q1, a low in the summer, and then it bounced when it got
+[7:16] to a lower low and then it entered capitulation mode.
+[7:23] Look at silver. It's the same thing, right?
+[7:27] You had a low in Q1, right?
+[7:32] You even had a low in early February, right? You had a low in early February.
+[7:36] You had a low in July.
+[7:41] In early November, silver bounced off the lower low. Everyone was like, "The low's in
+[7:49] and then it entered into final capitulation." So I hope that when you look at this you
+[7:57] can understand the hesitation for just unilaterally saying you know a strong
+[8:04] statement such as like the low is in right like that is not I it's it's difficult to say that when we saw what
+[8:13] metals did going into the pretty much the same pattern right
+[8:21] also So, if you look at stable coin dominant or sorry, stablecoin market cap, you can see that, you know, I
+[8:28] talked about this a lot. I was like, if stable coin market cap can put in a new low and the NASDAQ can put in a lower
+[8:36] low below the July low, why can't Bitcoin? And now you can see that Bitcoin has. So, let's talk about
+[8:45] other historical weights. One of those is one that I've talked about a lot and some people will disagree with this and
+[8:52] and that's okay, but it's the realized price of Bitcoin.
+[8:56] So, the realized price is currently trading at around $53,000.
+[9:06] We already got pretty close uh when we went to 55, but the realized price is
+[9:14] something that historically Bitcoin has gone below. It went below it
+[9:21] in the summer of 2022 and again it went it stayed below it even through until we got into 2023.
+[9:30] If you look at 2018, you'll see that Bitcoin fell below the realized price around November 20th and it so it was
+[9:38] pretty late in the year and it did not recover above it until April 19 or April of 2019. So until the preh havinging
+[9:46] year, if you look at 2014 2015, you can see Bitcoin briefly fell below the realized price in October, fell below it
+[9:53] again in in sort of like late October, early November, and then more durably fell below it in in December going into January,
+[10:02] and then it took until October of 2015 to really durably get back above it. So
+[10:08] when I look at something like a chart like this and I say, you know what, Bitcoin
+[10:17] historically goes below the realized price in bare markets. That's what it does. So you
+[10:25] know all the guys that are saying that like the cycles or the Bitcoin's broken because all these models like all their models have failed. The interesting
+[10:33] thing is that if Bitcoin were to bottom before going below the realized price,
+[10:40] right, then you could argue that this model would have failed. So in some way, a lot of models have to fail because
+[10:49] they can't all be true. If one model is saying that the low has to be 60K and
+[10:56] then now that's taken out, well, that model failed. But if that had been right then other models would have failed.
+[11:06] So that's the reason why we have to be cautious about the weight of history
+[11:14] because the weight of history suggests that the realized price could absolutely
+[11:20] come into play. Right now, some people might say the realized price no longer
+[11:27] carries importance. And I can respect that view. The fact that a lot of coins
+[11:34] aren't moving around anymore. Be that as it may, you could have made the same argument in 2022. You could have made
+[11:42] the same argument in 2018. You could have made the same argument in 2014. Not to the same extent as now, but every
+[11:49] cycle we could have made that argument. But yet every cycle we still went below the realized price. So I understand it.
+[12:00] Maybe that view is correct. I don't want to dismiss it because there is some validity to the statement. But I also
+[12:08] know that people were saying the same thing in 2022, right? They're like, "Well, why should we go below the realized price? a lot of people can't even sell their Bitcoin anymore and yet we still went below it.
+[12:19] So today I would say the same thing, you know, yes, it's still possible we go below it, right? And so like that's the reason why
+[12:28] it's difficult to, you know, to just jump on the the bull only bandwagon when
+[12:35] I know this is a possibility. And again, that doesn't mean there's no chance that the low is in, right? That doesn't mean there's like zero chance. I've often
+[12:43] said the right strategy in my opinion is DCA in the second half of the midterm year. I do it and then I buy the risk levels and it's worked out really really
+[12:50] well for me to do that. A lot of people are obsessed with timing the low. I'm telling you that no one's going to be the time be able to time the low. What
+[12:59] I'm trying to communicate to you that if someone is very confidently telling you
+[13:06] that the low is in, then there's likely one thing that is true about them.
+[13:14] They probably also spent all year telling you the low is in. Right? I find the people that are more open-minded and
+[13:22] cautious were the ones that were probably not telling you the low is in this year. So, is it easy? You know,
+[13:30] would it would it be easy to just jump on that bandwagon and say, "Yeah, okay, fine. Yes, it'd be easy. It would have been really easy in July to do it and to
+[13:39] sort of soak in the karma that that I could have gotten by saying that, but it would have been wrong, right?" Like, that's the point is that these guys can
+[13:48] say what they want all summer long and back in February, but it would have been wrong.
+[13:56] And if you look at at what Bitcoin did in 2018, we've we've made the comparisons many times to 2018 and 2026.
+[14:08] In 2018, Bitcoin found lows in February and the summer and then broke down in
+[14:15] November. It's doing the same thing again, right? In February, in the summer, and now it looks like it's breaking down in November.
+[14:25] So, is it easy for people to confidently go out for the third time or fourth time this year and say that they think the
+[14:34] low is in? Yes, it is. But to do so, while could be while they could be
+[14:41] correct, right, they could be correct would be going against the weight of history, right? Right. And
+[14:49] the weight of history suggests that, you know, we have to be open-minded to the realized price.
+[14:56] We'll talk about the balance price if we ever get below the realized price. But that is what the weight of history suggests.
+[15:06] Another thing is that if you look at what Bitcoin normally does after the first rate hike
+[15:14] in a rate hiking cycle on average compared to 2026 on average after the first rate hike in
+[15:21] a rate hiking cycle, Bitcoin does almost exactly what it's been doing. It pops up a little bit and then drops, maybe
+[15:29] bounces for a little bit and then drops again. And then that on average out of the two examples we have, that was the
+[15:36] low. Now, one of those examples was in a bull market, one of those was in a bare market. But what if Bitcoin just kind of
+[15:43] averages the two where maybe it doesn't drop as much as it did in March of 2022
+[15:51] because the rate hiking cycle doesn't maybe go on for as long. But you can see if you compare this to March 2022 when we got the first rate hike in a rate hiking cycle, it's almost the same
+[16:00] thing, right? it pops up a little bit and then sort of sells off, stalls out for a little bit and then maybe sells off one more time. If you look at what
+[16:08] Bitcoin does after the first rate hike of of or after the after not the first rate hike, if you look at what Bitcoin normally does after a rate hike in
+[16:15] September of a midterm year and you look at the average, Bitcoin's doing the same thing that it normally does on average,
+[16:24] right? And if you compare it to 2022, you can see it's it's a bit worse. And if you look at 2018, it's not as bad. So
+[16:32] let's say what if we split the difference, take it on average, right? I mean, you know, it could still be a
+[16:39] while before Bitcoin shows any durable strength.
+[16:44] So the point is is that it's easy
+[16:51] to be the person in a bare market, right? It's easy to be the person in a bare market that just kind of screams the low is in the entire year.
+[17:03] That doesn't make you right. Right. That doesn't make them right. They don't know what's going to happen. I don't know what's going to happen.
+[17:10] But I will say that there is a certain weight of history
+[17:19] that is weighing on Bitcoin. and that is that it does normally go to the realized price,
+[17:26] that it normally continues to dump after the first rate hike in a rate hiking cycle beyond this point, and that it normally continues to dump after a rate hike in September of a midterm year.
+[17:37] The other weight of history is that Bitcoin tends to bottom after metals. If
+[17:43] you look at gold for instance in 2022, gold bottomed in September. Bitcoin
+[17:51] didn't bottom until November. If you look at 2018, gold bottomed in
+[17:59] um let's see. In 2018, gold bottomed in August. Bitcoin bottomed in December. So
+[18:09] if Bitcoin were to bottom before metals, that would also go be going against the weight of history.
+[18:19] So for me, and this is not just like a midterm year thing, if you look at 2007,
+[18:25] 2008, 2009, gold bottomed in October of 2008. The S&P did not bottom until
+[18:36] March of 2009. So again, if the low is in,
+[18:44] it would be going against the weight of history because the weight of history suggests that Bitcoin bottoms after
+[18:51] commodities, right? It bottoms after gold. It bottoms after these precious metals, not before.
+[18:59] Could they be wrong? Could it be different this time? Yeah, right. It could be.
+[19:05] But as I said before, it would in fact be going against the weight of history.
+[19:08] So, this is a hard time in the markets.
+[19:12] People want answers. They want to know, you know, how much further this thing has to go down and and I get asked about every five minutes if the low is in. Put
+[19:21] yourself in my shoes, right? Like, I don't know exactly where the low is going to be. I don't know, you know, at any point. And I mean, it's always possible the low could have been in July
+[19:29] or February, right? But the the reason why we kept talking about weakness into Q4 is because the weight of history
+[19:37] suggested that Bitcoin would be weak in Q4 of a midterm year. That's the reason why we kept talking about it over and
+[19:44] over and over again. We have, you know, a lot of people can jump through mental gymnastics all they want to claim why
+[19:52] it's not going to dump in this Q4, but that's just people who are being impatient, right? Like it still ended up happening regardless.
+[20:02] So I think in this case being open-minded makes sense. does not
+[20:10] make sense to just sit here and say that these things can't happen because of some other model says something else.
+[20:18] Right?
+[20:20] This year should have taught everyone that. Remember bare markets make fools of both bulls and bears.
+[20:31] I was made a fool when Bitcoin rallied above the May high. I didn't think it was going above rally above the May high. I came out and put out a video
+[20:39] saying I was wrong about that. I still said I thought we would still see weakness in the Q4, but it doesn't change the fact that I was wrong about the extent of this rally.
+[20:51] Bare markets make fools of both bulls and bears. You don't go through a bare market as a bear feeling like you're
+[20:59] right. You go through it feeling like you're wrong constantly. The bulls go through bare markets thinking they're right. The entire bare market.
+[21:10] By the time they finally get the memo that it's a bare market, the bare market's usually over. That's how bare markets work. Bare markets work in the
+[21:19] way where they like to trend up for a long time and then they very quickly break down to new lows. Right? That's
+[21:27] what bare markets do. They trend up and they break down. Whereas the bull market
+[21:35] would trend down and then break up. You see the difference? You see the difference between trending up and then
+[21:43] breaking down. Trending up and then breaking down. That's the characteristic of a bare market. A bull market, as we
+[21:50] saw, is more so a trend down and then break up. Trend down and then break up.
+[21:57] trend down, break up.
+[22:00] But then on October 10th, 2025, everything changed, right? The pattern changed. The structure of the market changed at that point.
+[22:13] So, those are my views, right? And and I I hope that these videos this year have been useful. It's been a hard year, I think, on everyone, right? Like, I mean,
+[22:21] if you were bullish, it's been hard. If you were bearish, it's been hard. It's just been hard, you know? And I don't I don't want these market conditions to go
+[22:28] on forever. Like I hope I hope that Bitcoin can, you know, can recover and do well, but you know, hope is not an investment strategy, right? Like it's
+[22:37] not. And it doesn't really matter what I hope happens. What matters is what actually happens. That's all that
+[22:44] matters. And the market does not care about what I think. Does not care about what you think. It doesn't care about what anyone thinks. The market's going to do what the market's going to do. So
+[22:54] hopefully this video helps communicate what the weight of history means and why I think the window of weakness can remain open for a while longer.
+[23:07] Okay. Now, if we get out into 2027 and Bitcoin has not yet set a new low, then
+[23:14] you know, you'll probably start to see some bears become bulls and things might start to start start to turn around. And at that point, it might make sense to to
+[23:23] sort of be open-minded to, you know, to the low being at, right, even more than we are now. But it's hard to just
+[23:31] declare something like that when it's basically just been down only for a number of weeks. And this actually the same pattern has happened before, right?
+[23:41] Okay, you can actually see the same pattern happened in March 2022 where we swept a prior low and then we just continued to sort of go down for a
+[23:49] little bit and then we continued to go into capitulation. Now, it has also happened in other years like 2015 where we just sort of swept the low and we're
+[23:57] back on our way. It also happened in 2022 where we went well below it and we were back on our way.
+[24:05] So be open-minded, but until we get through the year and into early 2027, there's always a chance
+[24:12] that uh you know the markets continue to to struggle as we sell off to some of these critical onchain levels. And then
+[24:19] the other thing too is that if you look at uh the onchain risk, the onchain risk right now is.165
+[24:27] and normally it bottoms out, you know, a little bit lower than where we are. The other thing is if you look at the whale watching dashboard and the whale
+[24:35] activity score historically at major lows like in 2014 the whale activity score spikes up to like 7.8. That's where all the whales are accumulating.
+[24:46] You can see that happen in 2014 2015. If you look at 2018 the whale activity score spiked up to about 7.8. The whales
+[24:53] were accumulating at the lows. If you look at 2022 you can see there was a massive spike up to point8 to 0.9. the whales were accumulating at the lows and
+[25:02] then if you look at 2026 oh wait the whale activity score the highest it got uh a you know during the
+[25:11] February low was point4 to.5 the highest it got during the summer low was 22 or so and the highest it is at now is
+[25:19] around 0.1 so this is not showing us that whales are accumulating in the same
+[25:26] way they accumulated at 2014 2018 and 2022 bare market lows.
+[25:32] It's there on the chart, right? It's not it's not the same thing. And I don't know I don't know when people are going to come back.
+[25:40] If you look at social interest, it's really low, right? If you color code Bitcoin by social risk, this selloff is
+[25:48] more similar to the 2018 sell-off and the 2020 selloff than the 2022 selloff
+[25:55] because right now, no one's really tuning in, right? Well, I mean, okay, my last video had 400,000 views. Some
+[26:03] people are tuning in. But when you combine all the social media networks, right, you a lot of different people, social interest is really, really low.
+[26:13] And you can even confirm that by looking at like YouTube views of the top crypto YouTube channels, or maybe not
+[26:21] necessarily all the top ones, but some of them. And you can see that social interest is still relatively low.
+[26:29] That's the thing, you know, a lot of people assume that apathetic tops then lead always to shallower bare markets, but sometimes they they just lead to
+[26:38] more brutal bare markets where you have fake outs in either direction and they're they're so convincing when they
+[26:44] happen, you know. Um, but that is more of a characteristic of a bare market following an apathetic top because you
+[26:53] don't have the same retail makeup that are panic selling because they didn't panic buy at the top. So, they're not pan panic selling at the top at the
+[27:00] bottom. And that's why, you know, there's there's all these fake outs in one direction and the other is because like we're not really resetting everything. That is often what happens
+[27:08] before the bull market hack comes back, but then people are stuck thinking, well, maybe this time is different, but then it just keeps on not being different. Bitcoin keeps doing what it
+[27:16] always does and people are just struggling to have the patience to wait for it. So, those are my views. Thank you guys for tuning in. Subscribe, give
+[27:23] the video a thumbs up. You can check out the the sale on ITC Premium at into the cryptoverse.com. And again, a special thank you to each and every one of you
+[27:31] that came to the conference uh that spoke at the conference, whether you viewed it online. If you want to view it online and you have not yet, you can become a member of the YouTube channel
+[27:40] and you can see it now. Otherwise, we will try to release it to ITC Premium members as soon as we can. So, we're
+[27:48] trying to get those videos up. It requires editing. Yours truly does not edit videos, right? Like I I don't even
+[27:55] know what to do. Um it's, you know, I I'm really good at some things. I'm really bad at other things, right? So,
+[28:04] you know, we have someone, you know, we have some of the team editing the videos, try to get those up. We'll publish those for ITC members first. Uh
+[28:12] and then if if you don't want to pay, which is completely fine. Like I get that. Uh we'll publish them for free uh
+[28:19] in a couple of weeks or so. Okay? So just know that they will be there for your consumption if you want them and if
+[28:26] you just want them earlier. Um, and just remember like, you know, throwing a conference is a big endeavor and and it it's it's a it's it's a pretty large
+[28:35] undertaking, you know, to like rent out all this space in a hotel room and and and and get everyone together, but it's also completely worth it. And because of
+[28:43] that, I want to do it again. I think the success from this conference requires us to do it again. And I hope that the
+[28:51] people that came also agree. The other thing too is we as we asked people at the conference to raise their hand if they were from outside of the United
+[28:59] States and about half the people that came were not even from the United States. They were from all over the world. We had I think seven or eight people from Australia.
+[29:09] We had one person from New Zealand. I was just in New Zealand in September speaking at the at the tech summit there.
+[29:18] There are people from all over Europe, Canada, Mexico, um from everywhere, right? I met someone there from from the Philippines, right?
+[29:27] I mean, there were tons of people there from like all over the world and it felt really cool to bring everyone back together. A lot of people also came from
+[29:35] uh you know, Dubai and and that surrounding area as well. So again, thank you to everyone who came and made
+[29:42] it what it was. Thank you, you know, to the speakers, to to the people that were just there in the audience asking questions and and just enjoying the
+[29:50] conference. I really appreciate it. It could not have gone better in my opinion. And hopefully we can make it even better uh the next time we we host
+[29:59] it. So, if you if you want to come next time, just stay tuned for details and we'll try to get to get those to you as as soon as we can. Thank you guys and I'll see you next time. Bye.

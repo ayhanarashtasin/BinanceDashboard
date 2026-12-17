@@ -1,0 +1,80 @@
+{
+ "id": 62,
+ "file": "062_2026-08-10_zsnxQO7tC9M_Bitcoin_It_s_Almost_Crunch_Time.txt",
+ "title": "Bitcoin: It's Almost Crunch Time",
+ "date": "2026-08-10",
+ "duration": "8:04",
+ "url": "https://www.youtube.com/watch?v=zsnxQO7tC9M",
+ "speaker": "Benjamin Cowen",
+ "summary": "With Bitcoin around $64-65K and both volatility and social interest drying up after the summer low, Cowen says it is almost 'crunch time': historically some event late in the midterm year triggers a final drop that marks the cycle low. He leans toward a breakdown from the 200-week MA / Bear Market Resistance Band range, with October the most likely month and the low in or near by late November.",
+ "key_takeaways": [
+  "Social risk is 0.2, the same as August 2018 and less than half of August 2022 (~0.4-0.5).",
+  "MVRV Z-Score has not gone below zero yet, so on-chain indicators have not given the all-clear.",
+  "Leans toward a breakdown; October is the most likely month for the low (late September or December possible)."
+ ],
+ "items": [
+  {
+   "name": "Social Risk",
+   "type": "indicator",
+   "what_it_is": "ITC metric (0-1 scale) based on social interest in crypto; low values mean little public attention.",
+   "how_used_here": "Social interest is 0.2 now versus ~0.4-0.5 exactly four years ago (pre-FTX), i.e. less than half; in August 2018 it was also 0.2, so this resembles 2018.",
+   "evidence": "[1:46] look at where the social interest is, we're at 0.2"
+  },
+  {
+   "name": "MVRV Z-Score",
+   "type": "indicator",
+   "what_it_is": "An on-chain valuation metric comparing market value to realized value, normalized by volatility; below zero marks deep undervaluation.",
+   "how_used_here": "Bitcoin normally bottoms when the MVRV Z-Score goes below zero, which has not happened yet; one of several indicators that have not given the all-clear.",
+   "evidence": "[3:23] Bitcoin normally bottoms out when the MVRVZ score goes below zero."
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 200 weeks; a long-term cycle support level.",
+   "how_used_here": "For months BTC has traded between the 200-week MA and the Bear Market Resistance Band; as the year goes on this range will force a decision.",
+   "evidence": "[4:19] Bitcoin would spend time basically between the 200E moving average and the"
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA / 21-week EMA band acting as overhead resistance in a bear market.",
+   "how_used_here": "He leans toward a breakdown from the 200W-to-band range rather than a breakout, because that is what normally happens near the end of midterm years.",
+   "evidence": "[4:43] towards breakdown because that's what it normally does near the end of midterm years,"
+  },
+  {
+   "name": "Volatility",
+   "type": "indicator",
+   "what_it_is": "How much Bitcoin's price swings; very low readings tend to precede large moves.",
+   "how_used_here": "After the summer low volatility completely dries up through July-September (as in 2018 and 2022) before an event wakes the market back up.",
+   "evidence": "[3:53] summer, volatility dries up into July, August, September, and then something happens"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model of midterm years as Bitcoin bear years: a sell-off from the post-halving year, a summer low, then a final late-year drop.",
+   "how_used_here": "The summer low is 'a low', not necessarily 'the low'; some late-year event usually causes a final drop. Crunch time is late August-October; low expected in or very near by late November.",
+   "evidence": "[2:43] some event at the end of the year causes this final drop."
+  },
+  {
+   "name": "Cycle Low Timing Drift (Lows ~1 Month Earlier Each Cycle)",
+   "type": "framework",
+   "what_it_is": "Observation that Bitcoin's cycle lows have arrived about one calendar month earlier each cycle.",
+   "how_used_here": "Lows came in January (2015), then December, then November; extrapolating (dubiously) makes October the most likely month, though late September or December are possible.",
+   "evidence": "[7:09] 2015 it was January. The next one was December. The next one was November."
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Bear-market bounces that feel like recoveries but fade back to lower prices.",
+   "how_used_here": "2026 had a February low, a bounce, a late-June/early-July low and another bounce; summer bounces lasted into late July in 2018 and mid-August in 2022, so BTC has not overstayed its welcome yet.",
+   "evidence": "[6:41] in 2018, that balance only lasted into late July."
+  },
+  {
+   "name": "Bear Market Stages",
+   "type": "framework",
+   "what_it_is": "Cowen's sequence of how a Bitcoin bear market unfolds and gets recognized, from the post-halving-year sell-off to the late-midterm-year final drop.",
+   "how_used_here": "Historically BTC sells off at the very end of the post-halving year; no one believes it is a bear market, some believe by February, more by summer, and a late-year event brings the final drop.",
+   "evidence": "[0:40] Bitcoin sells off at the very end of the post having year."
+  }
+ ]
+}

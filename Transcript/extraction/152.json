@@ -1,0 +1,94 @@
+{
+ "id": 152,
+ "file": "152_2026-01-11_U9MFiXzhWT8_Bitcoin_Bull_Market_Support_Band.txt",
+ "title": "Bitcoin: Bull Market Support Band",
+ "date": "2026-01-11",
+ "duration": "10:57",
+ "url": "https://www.youtube.com/watch?v=U9MFiXzhWT8",
+ "speaker": "Benjamin Cowen",
+ "summary": "Bitcoin is still below its Bull Market Support Band, which Cowen treats as resistance in the midterm year; he expects BTC probably to reach the band in the coming weeks, get rejected and then make a lower low. Because the cycle topped on apathy, he expects the decline to resemble 2019 (~30% from the 20-week MA) rather than 2022 (~60%).",
+ "key_takeaways": [
+  "Expects an eventual rejection at the Bull Market Support Band and a sweep of the April 2025 lows, though breaking the band durably on the first attempt is rare.",
+  "Qualitatively like 2022, quantitatively like 2019: lower highs met by slightly lower lows, with no much larger drop unless a recession hits.",
+  "Social interest is very low (crypto YouTube ~600K views/day vs ~3M in 2021), and he does not expect a rotation into altcoins."
+ ],
+ "items": [
+  {
+   "name": "Bull Market Support Band (20W SMA + 21W EMA)",
+   "type": "indicator",
+   "what_it_is": "The band between the 20-week SMA and 21-week EMA; in midterm years Cowen treats it as resistance that price must break to end the bear.",
+   "how_used_here": "BTC is below it and probably reaches it in coming weeks, likely rejected, as in 2022 (stair-stepped up, briefly above, then collapsed). Drop from the 20W MA to the next low: ~30% in 2019, ~60% in 2022.",
+   "evidence": "[6:50] It leads to an eventual rejection off the bull market support band"
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Prior price lows and highs where buying or selling has previously concentrated.",
+   "how_used_here": "Even if BTC stair-steps up to the band, he thinks it is more likely to at least come down and sweep the April 2025 lows afterwards.",
+   "evidence": "[2:22] at least come down and sweep the lows from April of 2025."
+  },
+  {
+   "name": "Apathy Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Cowen's distinction between cycle tops driven by retail euphoria and tops formed amid public indifference, with 2019 as the apathy-top template.",
+   "how_used_here": "BTC topped in early-mid October on apathy, so few retail holders are left to panic sell: lower highs should meet slightly lower lows. Expects it to play out qualitatively like 2022 but quantitatively like 2019.",
+   "evidence": "[7:30] but quantitatively I think it'll be more similar to 2019."
+  },
+  {
+   "name": "Late-Cycle Blue-Chip Leadership (No Alt Rotation)",
+   "type": "framework",
+   "what_it_is": "In late-cycle environments only the blue chips (BTC) rally while the rest lag, and then everything else collapses once the leaders lose steam.",
+   "how_used_here": "As in the Bitcoin-only 2019 rally, there was no rotation into altcoins after the top this cycle because there was no one left to buy them; it will not change until money printers return.",
+   "evidence": "[3:25] environment where only the blue chips lead for a while"
+  },
+  {
+   "name": "Social Interest (YouTube Views / Google Trends / App Rank)",
+   "type": "indicator",
+   "what_it_is": "Measures of public attention to crypto; here daily views of crypto YouTube channels smoothed with a 30-day SMA.",
+   "how_used_here": "Crypto channels average ~600K views/day vs ~3M/day in 2021, five times fewer, even though BTC is higher. Viewership dropped in 2019 too and came roaring back later; he does not think that point has arrived.",
+   "evidence": "[5:00] all of these crypto channels, including my own, we're averaging around 600,000 viewers."
+  },
+  {
+   "name": "Bitcoin Dominance",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's share of the total crypto market capitalization.",
+   "how_used_here": "In 2019 dominance rose throughout the rally and there was no rotation into alts after the top; the same happened this cycle.",
+   "evidence": "[4:05] We saw Bitcoin dominance go up throughout that rally."
+  },
+  {
+   "name": "Altcoin/BTC Pairs",
+   "type": "indicator",
+   "what_it_is": "Altcoin prices measured in Bitcoin (or other assets) rather than dollars.",
+   "how_used_here": "Many altcoins are much lower than in 2021 when valued against Bitcoin, against metals and, depending on the coin, against stocks.",
+   "evidence": "[5:27] If you value them against Bitcoin, they're lower."
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return from its cycle high (ROI from the highs), measuring the depth of a bear market.",
+   "how_used_here": "BTC's decline from the highs is already shallower than prior bear markets; it is also outperforming 2019 but looks most similar to it.",
+   "evidence": "[9:01] already not as low as the prior bare markets."
+  },
+  {
+   "name": "Recession Risk",
+   "type": "macro",
+   "what_it_is": "The probability of an economic recession, judged here via the labor market and unemployment rate.",
+   "how_used_here": "Without retail panic selling, a much larger drop would need a recession or shock (as the 2020 pandemic accelerated). AI-driven layoffs could lift unemployment, but it will not jump to 15% overnight.",
+   "evidence": "[8:00] you don't get a much larger drop unless you get a recession or something crazy,"
+  },
+  {
+   "name": "Fed Balance Sheet / QT / QE",
+   "type": "macro",
+   "what_it_is": "Central bank money creation (QE, 'money printers') and rate cuts that inject liquidity into markets.",
+   "how_used_here": "In 2019 things only changed once the money printers came back on and rates went much lower, which needed a reason; that reason had not arrived as of January 2026.",
+   "evidence": "[10:12] it wasn't until the money printers came back on."
+  },
+  {
+   "name": "Short-Term Price as Random Walk",
+   "type": "framework",
+   "what_it_is": "The view that short-term price moves are essentially random (like geometric Brownian motion) and cannot be reliably predicted.",
+   "how_used_here": "He cannot say whether BTC tags the band directly or, as in 2019, gets close, sweeps a low and then rallies; only the larger cycle analog is useful.",
+   "evidence": "[9:36] short-term price action is more akin to geometric brownie in motion"
+  }
+ ]
+}

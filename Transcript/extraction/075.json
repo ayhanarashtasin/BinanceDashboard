@@ -1,0 +1,94 @@
+{
+ "id": 75,
+ "file": "075_2026-07-05_sy6AxBbgico_Bitcoin_The_Four_Year_Cycle_Strikes_Again.txt",
+ "title": "Bitcoin: The Four Year Cycle Strikes Again",
+ "date": "2026-07-05",
+ "duration": "14:22",
+ "url": "https://www.youtube.com/watch?v=sy6AxBbgico",
+ "speaker": "Benjamin Cowen",
+ "summary": "With Bitcoin around $63-64K, Cowen argues the four-year cycle 'strikes again': 2026 has been a less volatile, 10x replay of 2018, down to a June sweep of the February low at $57K versus $5,700 in 2018. He expects a brief July window of strength followed by August-September weakness, with the cycle low likely forming before December and October a candidate month.",
+ "key_takeaways": [
+  "2026 tracks 2018 at 10x: February low, higher low in late March/early April, lower high in May at the 200-day MA, June sweep to $57K (vs $5,700).",
+  "BTC could rally back to the 200-day MA in late July/early August without breaking the 2018 pattern, then give it back in August-September.",
+  "Bear markets last about a year from the top, so with an October 2025 top the low should come before December, possibly October; DCA in the second half of the midterm year."
+ ],
+ "items": [
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year cadence of tops and bottoms, with lows typically in the second half of US midterm years.",
+   "how_used_here": "Defends the cycle against critics: stocks also bottom on a ~4-year cadence yet are good investments; the cycle is a cadence of lows, not 'down only'. He defers to it until it breaks, then would change strategy.",
+   "evidence": "[12:27] the four-year cycle doesn't mean down only"
+  },
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "The sequence of swing highs and lows that defines a market's trend.",
+   "how_used_here": "2026 repeats 2018 at 10x: low in February, higher low late March/early April, lower high in May, then a June sweep of the February low to $57,000 versus $5,700 in 2018.",
+   "evidence": "[5:36] Bitcoin then swept the February low in June, which is what it just did again."
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, overlaid across years to compare cycle paths.",
+   "how_used_here": "2026 vs 2018 YTD ROI lows align, even to the same day (last day of June). In 2018 the rally saw a brief pullback in mid-July then a larger move up into late July before giving it back in August.",
+   "evidence": "[7:19] If you look at the year-to- date ROI of Bitcoin in 2026"
+  },
+  {
+   "name": "200-Day SMA",
+   "type": "indicator",
+   "what_it_is": "The average daily closing price over the last 200 days; a widely watched medium-term trend line.",
+   "how_used_here": "In both May 2018 and May 2026 the lower high came at the 200-day MA (or Bear Market Resistance Band). BTC could rally back to it in late July/early August without breaking the 2018 pattern.",
+   "evidence": "[8:09] Bitcoin could go all the way back up to the 200 day moving average"
+  },
+  {
+   "name": "Dollar-Cost Averaging (DCA)",
+   "type": "strategy",
+   "what_it_is": "Buying a fixed amount at regular intervals instead of trying to time a single entry.",
+   "how_used_here": "Ignore BTC in the first half of the midterm year and DCA in the second half; the new low on July 1 supported that. Buying some avoids wondering whether you missed the low, while lower prices let you add more.",
+   "evidence": "[8:19] the best strategy is to just DCA Bitcoin in the second half of midterm years"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model of midterm years as alternating 'windows of strength and weakness', with the Bitcoin cycle low usually in the second half of the year.",
+   "how_used_here": "Mid-May to end of June is a window of weakness and July a brief window of strength within a larger weak period; gains are usually given back in August-September, perhaps with a final low in October.",
+   "evidence": "[11:45] windows of strength and windows of weakness. And usually July provides a"
+  },
+  {
+   "name": "Time from Cycle Top / Bottom",
+   "type": "indicator",
+   "what_it_is": "Counting time since the cycle top to estimate when the bear market should end, based on prior bear-market lengths.",
+   "how_used_here": "Bear markets normally last about one year (2014 was a bit longer); with the top in October, the low should come before December - unlike 2018's December low - and October is a candidate month.",
+   "evidence": "[10:18] normally the Bitcoin bare markets are about one year."
+  },
+  {
+   "name": "Apathetic Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Distinguishes cycle tops driven by retail euphoria (with altcoin rotation) from quieter tops with little retail participation.",
+   "how_used_here": "2017 topped on euphoria; this cycle topped on apathy at ~$126K with no final rally (e.g. to $200K) or altcoin rotation, so lows near $60K feel worse even though the pattern matches 2018.",
+   "evidence": "[11:36] you topped on apathy rather than euphoria where there's no rotation."
+  },
+  {
+   "name": "CPI Inflation",
+   "type": "macro",
+   "what_it_is": "The Consumer Price Index measure of US inflation, released monthly.",
+   "how_used_here": "Expects a brief pullback around the mid-July inflation report. The inflation spike was caused by oil and a geopolitical crisis; if that catalyst fades, BTC could rally on it later in the year.",
+   "evidence": "[7:51] probably around the release of the inflation report."
+  },
+  {
+   "name": "ISM Manufacturing PMI",
+   "type": "macro",
+   "what_it_is": "Monthly survey of US manufacturing activity; above 50 signals expansion, below 50 contraction.",
+   "how_used_here": "Dismissed as a Bitcoin driver this year: in 2014 BTC fell while the ISM rose, and in 2015 the ISM fell while BTC rose, so soft macro data cannot reliably support a bull or bear thesis.",
+   "evidence": "[9:30] In 2014, Bitcoin went down, the ISM went up."
+  },
+  {
+   "name": "M2 Money Supply / Global Liquidity",
+   "type": "macro",
+   "what_it_is": "The amount of money and credit in the economy, often correlated with risk-asset prices.",
+   "how_used_here": "Critics who failed to call the 2026 drop were busy relating the ISM to the money supply, which he says did not really matter for Bitcoin this year.",
+   "evidence": "[9:15] too busy finding relationships between like the ISM and and the money supply."
+  }
+ ]
+}

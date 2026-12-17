@@ -1,0 +1,104 @@
+# #113 | Bitcoin Rallies to the Bear Market Resistance Band
+Date: 2026-04-19
+Duration: 11:41
+URL: https://www.youtube.com/watch?v=tZ05ZUlaO8w
+Transcript Source: show_transcript
+Segments: 91 | Words: 2181
+Crypto/TA/On-Chain Indicators (3): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and we're going to provide an update to the bare market resistance band. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:22] I wanted to remind you if you missed it, I did put out a report recently at bjamanc.com.
+[0:27] If you want to go read that, it helps communicate my overall views on the market. I know it's easy to sort of
+[0:35] change views for a lot of people every every other Tuesday, but by putting out one report, you know, a month and really
+[0:43] this is one report a quarter specifically focused on crypto, it it it sort of puts out my reasoning for the market and then I just kind of wait and
+[0:50] see. I I try not to get consumed by every um counter trend rally, right? So
+[0:57] I guess in this case, Bitcoin did go up to the bare market resistance band. In fact, if you zoom in, um, this wick was
+[1:06] essentially right to the 21week EMA, right? You can see that 21week EMA right
+[1:12] there was 78,415 and Bitcoin went to 78,361.
+[1:21] So, I mean, came within about $50 to $60 of the 21week EMA. Now, where things get
+[1:29] tricky is, you know, just because this was just a wick up and and that and now that we're below it, it doesn't mean
+[1:36] that this is an outright rejection just yet. There are cases in the past where you'll like wick up to it like like look
+[1:44] over here in 2024, you like wick up to it, get rejected, and then you'll go up above it the following week and then you got rejected again. and we and we
+[1:51] eventually went above it. Um so there are times right where you'll like and even uh 2023 is a good example where we wicked up to it came back down and then
+[1:59] eventually rallied back above it. So I don't want to imply that you know just because we're a couple thousand or a few thousand off of that local high that the
+[2:09] rejection is already in. Um especially considering that in midterm years after you have sort of a low in
+[2:18] February and then another low in April, usually the market can stay somewhat
+[2:25] strong for at least a few weeks after the April low. So, if you look at, you know, 2014,
+[2:33] um, uh, we had a low in in February, we had sort of a lower low over here in April, and then the market actually
+[2:40] stayed strong until June. Now, I'm not expecting it to stay strong that long. I mean, it could. I'm not trying to say it
+[2:48] can't, but the reason I don't think it'll stay strong that long is because when it had that longer rally,
+[2:54] the low in April was a lower low instead of a higher low.
+[2:59] In 2018 when we had a low in February and then a low in April, the low in
+[3:07] April was a higher low kind of like what we just had. And then when we had the higher low, the strength by Bitcoin only
+[3:15] lasted until the end of April. And you can see that back then Bitcoin went into the bull market ban kind of came back
+[3:22] down but but it ultimately did get rejected. But it wasn't obvious that it was rejected until May arrived. Now remember the next Fed meeting by the
+[3:30] Federal Reserve um isn't until April 29th and that is also I think around the time maybe in the same day as the Bank of Japan. I'm not 100% sure but I think
+[3:38] it's like that same day. Um there's a chance that the Bank of Japan may raise rates. Uh but we'll see. So that could
+[3:46] be the narrative that occurs is that perhaps we rally into or stay strong into that event. But even if we do like
+[3:55] it doesn't mean that we get durably beyond the bull market. If we do get above it, the main area that I think
+[4:05] would would you would sort of turn your attention towards is the 200 day, right?
+[4:10] Because historically, if you just simply look at like the 200 day moving average in bare markets for
+[4:17] Bitcoin, um you'll see that in in in bare markets, we tend to find resistance at it. So in April of 2022 and in May of
+[4:27] 2018 and in 2014, right in June of 2014. So the
+[4:36] danger with extrapolating is you have extrapolated this June, May, April. The next one may would have made sense to say March, but then of course it did not happen in March. So the 200 day moving
+[4:45] average would be the sort of the the major line in the sand if Bitcoin is able to get above the bare market
+[4:53] resistance band. Even if it does, I don't think it would be a sustained rally at this point in the midterm year.
+[5:01] That would be my guess. And I I mean I don't know exactly how high this thing could go if if the top is not in. Um,
+[5:09] you know, you could argue that that if Bitcoin is able to stay bullish till the end of April and just kind of like comes
+[5:16] back down, maybe goes back up like that could correspond to perhaps the 200 day moving average reaching that level and then and then it could could sell up
+[5:24] from there. But, you know, I'm I'm not against either the idea of of, you know, getting rejected up in this region,
+[5:32] coming back down, and then eventually sort of retesting these lows. Um,
+[5:40] the main the main bull case is that if this truly is just sort of like the 2019
+[5:49] thing that I pointed out a long time ago, uh, then you and you just overlay this bare market with the one in 2019, you could argue, all right, well, maybe the the rally lasts a little bit longer.
+[5:59] Um, but even in this case, it would still only imply maybe another month or so rally kind of maybe going into early June, right? So, if this chart is right,
+[6:08] then you wouldn't expect the next lower high or the next top to be in in until June, early June. But the reason why I
+[6:16] don't necessarily buy that narrative is because I I think there's a good chance that the digestion phase of 2019, the
+[6:24] length of it kind of matched the actual bull market. And I just don't think this is a long enough digestion phase to
+[6:31] match the length of this bull market. I just don't. And especially with it lining up with the midterm year, if you look at the year-to- date ROI of Bitcoin
+[6:40] in 2026 and compare it to the average of prior midterm years and then overlay one standard deviation on that average, we're kind of at that higher end, right?
+[6:49] So, I'm not saying Bitcoin can't stay elevated. I mean, you can see on on average that one standard deviation shows you that we kind of hovered at
+[6:56] these levels. This was mainly back in um in 2022, right? In 2022, Bitcoin got to these levels and kind of held it for a week or two. And then as May rolled
+[7:04] around, we then had sort of another drop. And so I just want people to be aware of this chart. I'm not saying that it has to play out like this, but I
+[7:12] think there's a good chance that that this will continue to provide somewhat of a road map, at least in the short
+[7:20] term. Okay? I'm not I'm not asking you to follow it through the end of the year, but I think it could provide somewhat of a road map in the short term
+[7:28] as to how mainly where the windows of weakness occur. And usually in midterm years, the main area of weakness is
+[7:35] February and April and then June. There is a case where June was not weak and that was back in 2014 where we ended up
+[7:44] finding a top in June. But that was also after a lower low in April, not a higher low. In this case, we had a higher low
+[7:52] kind of like in 2018. And back then when we had the higher low, the top occurred in like sort of late April and then we
+[7:58] swept it in early May. So, that's where I am on this. I mean, I think we're going to we're going to continue to see
+[8:06] the bulls and bears fight this out at the bare market resistance band.
+[8:11] I would guess that if we get above it, it won't it will likely not be a sustain a durable rally to all-time highs. Um
+[8:20] and and sort of a rejection would likely just simply mean we're going to get continue to get squeezed between the
+[8:27] bare market resistance band and that 200E moving average until later this year. Bitcoin is sort of forced to decide, you know, which way it's
+[8:34] actually going to break. Um and this is a long process, right? This doesn't, you know, I wish we could sort of speed this along, but it it just takes a while uh
+[8:43] for this stuff to play out. And um we'll see what happens, right? I mean, so far, you know, so far we we have a a pattern.
+[8:53] I mean, I guess I guess two two data points don't really make a pattern.
+[8:56] Maybe a third one would, but by that point, the pattern probably dies anyways. Usually usually after everyone starts to notice it, it's over. Um, but
+[9:03] you got a low at 80K and then a rally up to about 98 and then you have a low at 60K and then we just rallied up to 78,
+[9:13] you know. So, I mean, yeah, there's a little bit of similarity there. And and on the rally to 78 matches where the bull market support band was or bare
+[9:22] market resistance band, just like it matched at 98K back in January.
+[9:27] So, look guys, I I I still feel like it's a bare market. I I would lean towards Bitcoin going lower as the year
+[9:34] goes on, even if even if the strength persists for another another week or two. That's my guess. Uh you're fine.
+[9:41] here. Obviously, many people disagree with me and and that's of course fine where this is what makes it a market, right? Like people don't generally agree
+[9:49] on where the market goes and and this is what makes it a market to to begin with.
+[9:53] But if you do guys if you guys like the content, make sure you subscribe, give the video a thumbs up. We also do have the sale going on on ITC Premium. Over there, we actually talk about a lot
+[10:00] more, right? I mean, here I focus on a few different things, but over there, I mean, we've been talking about tons of different trade ideas. Um, and and I
+[10:09] mean a lot of the things we've talked about sort of in the energy sector and the manufacturing sector and the metals, they've all been drastically outperforming Bitcoin this year. So like
+[10:16] it's hard like I know some people kind of get really overwhelmed when you get these rallies in in crypto. But if you
+[10:24] went into the year kind of realizing that Bitcoin bleeds to the stock market, gold, it it bleeds to energy and
+[10:32] manufacturing and metals. It bleeds to all that stuff in midterm years. Had you just held that, you're up a lot against
+[10:39] Bitcoin and these rallies off the lows don't really bother you because you were holding something else that is up a lot
+[10:47] more, right? Some of the stuff's up 2x basically just in the last few months.
+[10:51] So, I I know that that that people get really frustrated when you get these counterturn rallies if they're not if
+[10:58] they don't have a position. But remember, even if it is a bare market in crypto, which is what I think it is, that
+[11:05] doesn't mean you can't make money in other markets. As I always say, there's always a bull market somewhere. And I don't think there's enough evidence yet
+[11:13] to suggest that this is a bull market for crypto, right? I don't I don't think that that evidence exists at this point where I feel like it has existed for
+[11:22] other markets and continues to exist for for other markets. So, that's how I'm playing this. Um, absolutely. I could be wrong, but that those are my thoughts.
+[11:32] If you guys like the content, make sure you subscribe, give the video a thumbs up, and check out the sale at ITC Premium at intothecryptoverse.com. I'll see you guys next time. Bye.

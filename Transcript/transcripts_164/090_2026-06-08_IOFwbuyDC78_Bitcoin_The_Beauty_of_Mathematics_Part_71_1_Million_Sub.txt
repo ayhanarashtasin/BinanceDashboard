@@ -1,0 +1,67 @@
+# #90 | Bitcoin: The Beauty of Mathematics (Part 71) - 1 Million Subscriber Milestone!
+Date: 2026-06-08
+Duration: 7:09
+URL: https://www.youtube.com/watch?v=IOFwbuyDC78
+Transcript Source: show_transcript
+Segments: 54 | Words: 1304
+Crypto/TA/On-Chain Indicators (1): Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:01] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:05] Today we're going to talk about Bitcoin, the beauty of mathematics part 71. If you guys like the content, make sure you
+[0:13] subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:22] Before we jump in, I just wanted to say I appreciate everyone subscribing to the channel over the last seven years. I
+[0:29] actually started this channel in June of 2019 and now uh seven years later, thanks to
+[0:38] all of you guys, I have reached 1 million subscribers. So, you know, I remember back in in 2019 when I hit my
+[0:48] first 100 subscribers, uh sort of bragging to my wife about it and being like, "Look, there's like a 100 people that care what I have to
+[0:55] say." and and kind of being shocked that that even people cared what I have to say. And I was just starting the channel
+[1:02] to try to help some people uh avoid some of the mistakes that I had made. And I had no idea it was going to turn into this. In fact, I actually started this
+[1:11] channel. Um I I was doing my postto and I I went to Portland, Oregon in 2019 to
+[1:19] present my research at this high energy density physics conference. And after I presented it, like I was really nervous
+[1:28] uh for the presentation because I was like presenting in front of the all these like physicists and stuff and I was really nervous and then I got through it and then it felt like this
+[1:36] like weight was lifted off of me. Uh this was like one year after my postto began. And that night I just like went
+[1:43] up to the hotel room. Uh instead of going out and partying like maybe uh most people maybe would have, I just
+[1:51] went upstairs and started a YouTube channel and and the rest is history, right? I mean, the rest is history. And um uh yeah, I mean it's it's been a
+[2:00] crazy journey. And you know, I've made a lot of mistakes along the way. Like I mean obviously I want someone just unsubscribed. Um I I've made a lot of
+[2:07] mistakes along the way and you know I hope I can I can learn from those those mistakes. Hopefully you guys have learned from those mistakes as well and
+[2:15] I will I will just simply try and do uh the best that I can. So to kind of go back some of the first videos on my
+[2:23] channel was this one um back when Ethereum was like bottoming out against Bitcoin back in 2019. And I mean that
+[2:31] was just so long ago. It just feels so long ago now. Uh let me just play the beginning. I don't even think I started the intro the same way back then.
+[2:40] All right, welcome everyone back to the cryptoverse. Today we're going to be talking about Yeah. So, kind of different, but anyways, again, I I do appreciate
+[2:48] everyone subscribing over the last seven years. It means a lot. Um and just just a reminder, I couldn't have done this
+[2:55] without without you guys. So, uh, the beauty of mathematics, you know, this this chart here, I've I've had it for, I
+[3:04] want to say like five or six years now, and I wonder if it's due for an update.
+[3:09] You know, I've been thinking about that recently because for some of the Bitcoin stuff, we've, you know, I've updated it in a working paper and I'm going to
+[3:17] update it one final time after this year is over. I think by including the midterm year data in its completeness, it'll help predict the next cycle top.
+[3:27] If you only fit it through May, which is what I've done so far for the Bitcoin data, for the Bitcoin models, it's not going to be quite as as accurate, I
+[3:34] think, for predicting future tops. So, I'll probably refit that at the end of the year, just to have the most up-to-date model that I can uh going
+[3:42] into sort of 2027, 2028. And then it got me thinking maybe I should do the same for this. So, I haven't done that yet, but I I will soon. maybe on the next video uh that that covers this stuff.
+[3:52] But I mean, you can see that sort of the assessment that this whole cycle was kind of like that 2019 move and then we just kind of went above it and then we sort of faded back down.
+[4:03] That's basically what we've done, right?
+[4:05] And my guess is that Bitcoin will probably spend the rest of the year below sort of the quote unquote fair
+[4:12] value price. That would just be my speculation simply because you know midterm years aren't necessarily the best for crypto and you know obviously
+[4:21] no one exactly knows where the bottom is. Um June is certainly a candidate month for at least a local low. Uh and
+[4:31] and we'll have to just take it one step at a time. But I do think that we'll likely still spend the rest of this year
+[4:38] below that sort of that fair value logarithmic aggression trend line which as always is a monotonically increasing
+[4:44] function. And then hopefully next year um maybe the year after hopefully we're back in in business. But you know we've
+[4:52] we've actually been mostly below that sort of fair value line for a number of years now. And I think a lot of it has to do with how the macro evolved.
+[5:01] monetary policy got a lot tighter. You know, inflation was a concern in 2021 and and it it does sort of temper
+[5:09] expectations. And so, in the next video that I do on this, I would probably expect an update to the model probably within the next one or two videos on
+[5:18] this. But right now, the total market cap, the asset class is about 2.179
+[5:26] trillion. So, we still have come a long way, you know, since I first started making videos on on on Bitcoin, the
+[5:34] beauty of mathematics. Um, I believe this is the first one. And and while this is the first one, it's not really
+[5:42] the first one because the first one that I did that showed this chart wasn't even called Bitcoin, the beauty of mathematics. I think I did like three or
+[5:50] four videos on the chart and it just was called something else. But this was probably part one uh of the entire
+[5:56] series. And back then you can see that the total market cap of the asset class was actually only 261 billion. And today
+[6:06] we are at 2.179 trillion. So you know you're talking nearly an order of magnitude increase.
+[6:14] And what's interesting is that when this video was recorded was back sort of in
+[6:20] that 2019 2020 era, which arguably is where we are now, right? In terms of
+[6:27] like business cycle comparisons, we're in that like 2019 2020 era. So, who knows? Maybe when we
+[6:35] look back on this in say another seven years or 10 years, we'll look back and see that a$ two trillion dollar market cap was was quite small for the
+[6:44] industry. Uh but at the time, you know, right now obviously it it feels pretty bad. Ultimately, I I do think and I I've
+[6:51] said this for, you know, basically since back then, since, you know, 2019, 2020, I think the industry is heading to a a
+[6:59] 10 trillion market capitalization, plus or minus a few trillion. And as we go to sleep at night, we cannot help but wonder what's a few trillion dollars among friends.

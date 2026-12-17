@@ -1,0 +1,6 @@
+Transcript/
+.cache/
+.next-verify/
+.next-dev/
+.playwright-mcp/
+*.log

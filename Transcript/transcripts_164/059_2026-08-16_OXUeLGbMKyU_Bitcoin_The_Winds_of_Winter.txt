@@ -1,0 +1,136 @@
+# #59 | Bitcoin: The Winds of Winter
+Date: 2026-08-16
+Duration: 16:15
+URL: https://www.youtube.com/watch?v=OXUeLGbMKyU
+Transcript Source: show_transcript
+Segments: 123 | Words: 2537
+Crypto/TA/On-Chain Indicators (6): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; ITC Risk Metric / Risk Levels (0–1 Scale); Social Risk / Social Interest; BTC Valuation Ratios (BTC/Gold, ETH/BTC, Volatility)
+Macro/Liquidity Indicators (1): Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (1): DCA / Accumulation Strategy
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (1): ITC Website / Platform Interactive Charts & Metrics
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for dropping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, the winds of winter. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up,
+[0:12] and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:19] Link is in the description below. So, you'll get access to a lot of charts that we use to navigate these crypto market cycles, as well as charts for stocks, uh, commodities, and and macro.
+[0:31] So, make sure to check that out. Links in the description below. As a reminder, ticket prices for the first ITC conference will be going up on September
+[0:38] 1st. So, make sure you guys get your ticket if you would like to attend. Now, we did these videos four years ago where
+[0:45] we said Bitcoin, the winds of winter. It was kind of like throughout 2022 we made these videos. Well, here we are. We find
+[0:53] oursself in 2026 and you know, Bitcoin's trading around 62 to $63,000
+[1:01] and it just feels kind of dead, right?
+[1:07] Social interest is trending down. If you look at our social risk metric that you can follow along on the website with
+[1:16] that's been trending down, Bitcoin is getting squeezed essentially between the 200E moving average and the
+[1:24] bare market resistance band. My guess is that it it eventually breaks down kind of in line with how prior cycles played
+[1:32] out which would sort of necessitate perhaps like an eventual correction in stocks. So I don't really think that
+[1:39] correction in stocks is going to happen until September and probably not even until mid to late September.
+[1:45] But normally Bitcoin shows weakness before stocks do. So the reason why it it it's so hard right
+[1:53] now is because you have Bitcoin just going absolutely nowhere and the stock
+[2:00] market printing new highs. But again, this is why index funds I in my opinion, not financial advice, have always been a
+[2:08] great part of my portfolio because they do generally trend higher. Not always, right? Sometimes they'll go down, but it
+[2:17] it allows you to breathe a little bit, especially when Bitcoin's going through these bare markets. Now, the reason why
+[2:24] it's so hard is because after the June low, you guys probably remember me talking about this um you know, leading into the summer, is that you'll likely
+[2:33] form a low in the summer in June or July that then acts as the low for a while
+[2:40] and then after the low forms, volatility compresses, right? Volatility compresses
+[2:46] after the summer low as you can see in the last several market cycles. And on our website, we actually have a
+[2:56] volatility chart, right? So, if you look at volatility for Bitcoin um over the last say 60 days, it's
+[3:03] relatively low right now. Like, it's really low. And usually when it starts to get low like this, volatility will
+[3:12] then often pick back up, whether it's to the upside or the downside. Okay? So, I can't promise you that the next move is
+[3:20] to the downside, but I do think that there is a a decent likelihood that that is the way it breaks and then it scares
+[3:29] a lot of people. It ushers in the market cycle bottom and then from there, ideally, Bitcoin then begins a new bull market.
+[3:40] But you'll see that volatility is getting incredibly low. 60-day volatility is at 1.47%
+[3:49] and to just kind of hover the line at that level, we don't tend to go much lower than that. So, volatility is
+[3:55] likely about to pick back up a lot. If you look at it on a 30-day time frame, it's at 1.16%.
+[4:03] Right? Like, it's getting pretty low.
+[4:05] And there's not that many times in history where the volatility of Bitcoin was getting to be this low. You could
+[4:12] also look at it over say 180 days and see that recently volatility has just fallen off a cliff.
+[4:20] So the winds of winter continue to blow and it feels cold even though it's
+[4:28] summer, right? But in the cryptoverse it's winter. Social risk is trending down. social metrics across the
+[4:37] cryptoverse like views to crypto YouTube channels in general again trending down
+[4:45] but we've seen this before the last time the social risk was 02 in August of a midterm year was not 2022 it was in fact
+[4:54] in 2018 and we're still tracking the 2018 market structure almost
+[5:01] perfectly As you can see, the low in February, the lower low in the summer, it's it's all
+[5:09] the same. The lower high in May, it's very very similar. And so the winds
+[5:16] of winter press on. Bitcoin volatility is is compressing. And as we get out of
+[5:26] the summer and go into the fall, volatility is likely going to pick up a
+[5:32] lot a lot. So do not be lulled into a
+[5:39] false sense of complacency here. All right? Because this is how it always feels
+[5:47] kind of in the back half of the summer of midterm years. And then something happens.
+[5:54] Who knows what? Doesn't matter.
+[5:57] Something happens and and the market wakes back up and people will then blame
+[6:05] that event, right? They'll be like, "Well, it was because of this." But I don't we don't need a narrative,
+[6:14] right? Whether it's yields going up because the Fed refuses to raise rates, whether it's just the stock market getting a correction later this year,
+[6:22] whether it's some, you know, some disagreements within Bitcoin itself, which there have been some, um, or
+[6:32] whether it has to do with AI and and some of the the hacks that we've seen in the cryptoverse, vulnerabilities that people didn't fully realize were there.
+[6:42] Maybe that continues. I don't know what the narrative is, but you can be rest assured that there will be one. So,
+[6:51] Bitcoin again right now trading around 62 to $63,000.
+[6:57] As we've said previously, the 20we or the bare market resistance band and the 200week moving average are coming together and as they get closer, it's
+[7:05] going to force a decision. It's going to force Bitcoin to decide which way it's going to break out. And in order for the
+[7:13] onchain indicators to fully reset, a break to the downside would allow that,
+[7:21] right? It would allow it. And you can see the onchain ind onchain risk has been slowly going down. If you get one more drop down,
+[7:29] that might be it, right? I mean, like that would probably reset all the onchain indicators.
+[7:36] Like if we get one more drop like we did back in in May to June or from, you know, January going into February or or
+[7:45] October going into to December, you get one more of those, you're likely going to see a lot of these onchain indicators
+[7:53] completely reset at that point. And then the justification for lower prices would
+[8:00] be a lot more it would be a lot more difficult to justify. And of course, you could try and justify lower prices
+[8:09] beyond that point based on the macro or based on the prevailing narratives.
+[8:17] But the 4-year cycle headwind within just a couple of months or so will likely become a tailwind.
+[8:29] But we're not quite there yet, right? Like we're in month 10.
+[8:35] of likely a 12 month bare market. Now, sometimes the bare markets go on for 13 or 14 months. Sometimes they're maybe a little bit less like 9 months like 2019.
+[8:47] But that's how this plays out. More than likely, more than likely, that's how I
+[8:54] think it plays out. And if if those if those narratives don't work, then maybe it's the Fed just finally deciding to raise rates and and it spooks people.
+[9:02] People blame that for Bitcoin breaking below 60K. But remember, in both 2019
+[9:10] and 2018, we were holding 6K for a while. Once we broke it, it immediately led to the market cycle bottom.
+[9:18] Immediately within the next few weeks, market cycle bottom was in. And what's interesting is when you look at the
+[9:27] Bitcoin ROI from the bottom, we're now on day let's actually extend this out.
+[9:38] We're now on day 1362 and the last two only lasted,
+[9:45] you know, 60 to 70 more days, 60 to 80 days from now. They didn't last that much longer. So, I know it feels bleak
+[9:52] and and it feels like things are crumbling and and it and with the hardware wallet ward wallet uh hacks, it
+[10:00] it it feels really bad, right? It it does. And I'm not going to I mean, it it it it's kind of led to an identity
+[10:08] problem to some degree, but remember the hardware wallet hack um is not a Bitcoin failure.
+[10:18] That's a third party failure.
+[10:20] The problem is good luck convincing people of that that don't really care, right? Good luck. And that's the the problem that we have is that it's hard
+[10:27] to go out and be like, well, yeah, like that sucks and it and it sucks that that this company did that, but people are just going to assume it's all the same
+[10:35] thing, right? They're not going to differentiate necessarily between Bitcoin and the ways that people choose to hold their Bitcoin. They're just going to say, you know what, I'd rather
+[10:44] just go buy an AI stock or something. So again, the winds of winter blow on, but they always blow on during this part of the midterm year.
+[10:56] Complacency is here.
+[10:58] Volatility is not here, but within the next few weeks, volatility is likely going to pick up a
+[11:07] lot. And when that happens, when that happens, if and when that happens,
+[11:13] be prepared because when that phase occurs, the market cycle
+[11:20] bottom follows almost immediately. It's one of those things where if you blink, you miss it.
+[11:28] And that's one of the reasons why like DCAing often is just better because like
+[11:34] in 2022 I bought Bitcoin starting in in the summer kind of like this time like I started in the summer once we went below 60K. Um I did the same thing in in 2022.
+[11:45] Um and then eventually we went lower. But the problem is that, you know, imagine if you bought Bitcoin. Imagine if you
+[11:54] didn't buy Bitcoin in the summer of 2022 and then FTX happened.
+[12:00] Maybe you would have been too scared to buy. And then by by 2023, didn't really matter if you bought in the summer or if you bought at the end of the year,
+[12:09] right? I mean, a few percent, what's a few percent among friends? Yeah. In 2018, the drop was a bit more dramatic,
+[12:16] right? item. It was a 50% drop, but I mean, you know, a year and a half later, didn't really matter, right? Didn't really matter a whole lot. And when that
+[12:25] drop occurred, it was scary, right? I mean, we have the benefit now of like looking at what the
+[12:33] chart did. But if you're only looking at the chart like this, like imagine you're looking at it on like a regular scale and you're looking at Bitcoin and that's
+[12:41] what it's doing. It's not like you knew for a fact that it was going to recover at at 3100. It's not like we knew for a fact it would. We hoped it would, but we
+[12:50] also would have hoped it would at 6 at 6,000 as well, and it didn't. So, one day at a time, we're getting we're
+[12:57] getting through the bare market. The winds of winter continue to blow, but they're not going to blow forever. And
+[13:04] and once it's over, hopefully we can go into the next bull market. And hopefully in the next bull market, the the industry can focus on what matters more.
+[13:12] And and that will not just be figuring out avenues for more money to come into the space, but to figure out how do we make the space fundamentally better? How
+[13:21] do we rebuke the memecoin garbage that the space became associated with? How do we rebuke that stuff? Let's rebuke the people that promote it, too.
+[13:32] as we grow, as the industry can do that, then the industry should have no problem keeping up with other with other
+[13:40] industries. But we've had a crisis problem. Liquidity has been tight and Bitcoin and crypto
+[13:47] are further up the risk curve than most other things in the market and that's why they're able to go down. And you know, if you're if you're frustrated
+[13:54] that the S&P is going to new highs while Bitcoin is is still stuck in traffic on Struggle Street, I will remind you the same thing happened in 2014 and in 2018.
+[14:04] Right? In 2014 and 2018, Bitcoin was going down. The S&P was actually still putting in new all-time highs in 2018.
+[14:10] Even by September, in 2014, Bitcoin was going down. S&P trending up.
+[14:20] It might feel different because 2022 the S&P went down while Bitcoin went down, but two of the three times Bitcoin went
+[14:29] down while the S&P went up. And now three out of the four times that has been the case. So you don't have to have
+[14:37] a stock market bare market for Bitcoin to be in a bare market.
+[14:42] Bitcoin is in a bare market because it's following its own cycle, right? The human psychology that associates with
+[14:52] with this asset dictates that the top occurs approximately every four years and then the bottom occurs oftentimes near the end of the midterm year. We're
+[15:00] getting near the end of the midterm year. Like it's already we're already halfway through August. You know, we're going to blink and it's going to be October and then and you know, it'll be
+[15:09] December before, you know, before we know it. And then it'll be time to really start talking about all right, how do we how do we break back through, right? How do we break back through the
+[15:17] the bare market resistance band? Because normally it doesn't happen in any durable fashion until the preh havinging year. We didn't get durably through the
+[15:25] bare market resistance band three cycles ago until 2015. And then two cycles ago, we didn't get durably through it. I
+[15:33] mean, we still fell below it eventually, but we didn't get really back back through it and held it for many, many months until April of 2019.
+[15:42] And then last cycle we got through it in January.
+[15:46] I think we'll get through it. We just need a few more months. And then once a few more months pass, I think we should have no problem getting back through the
+[15:56] bare market resistance band and ideally turning it into the bull market support band. If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up. Again, check out
+[16:04] the conference coming up in Miami November 20th through the 22nd. Ticket prices are going up in just over two weeks. So, make sure you guys get your ticket now before that occurs. I will see you guys next time.

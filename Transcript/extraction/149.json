@@ -1,0 +1,38 @@
+{
+ "id": 149,
+ "file": "149_2026-01-19_joW6YbFRDI0_Bitcoin_Timing_Cycle_Bottoms.txt",
+ "title": "Bitcoin: Timing Cycle Bottoms",
+ "date": "2026-01-19",
+ "duration": "8:00",
+ "url": "https://www.youtube.com/watch?v=joW6YbFRDI0",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen highlights Bitcoin's percentage of supply in profit versus loss as a clean cycle-bottom indicator: the two lines converged at every major low (2011, 2015, 2018, March 2020, 2022), with supply in profit bottoming around 35-45%. It now reads 74.3% in profit (after dipping to ~62%), and going into the 2026 midterm year he expects a lower high followed by a lower low, watching for convergence near year-end.",
+ "key_takeaways": [
+  "Supply in profit is 74.3% (25.7% in loss) after recently dipping to ~62%; past cycle bottoms came at ~35-45% in profit.",
+  "Convergence of supply in profit and loss marked cycle lows in 2011, 2015, 2018, March 2020 and 2022; watch for it in late 2026.",
+  "Going into the midterm year he expects a lower high, then a lower low."
+ ],
+ "items": [
+  {
+   "name": "Supply in Profit / Loss",
+   "type": "indicator",
+   "what_it_is": "The percentage of Bitcoin's supply held at a profit versus at a loss, based on the price at which each coin last moved.",
+   "how_used_here": "Now 74.3% in profit / 25.7% in loss (recently dipped to ~62%); bottoms historically came at ~35-45% in profit, when the lines converge (2011, 2015, 2018, March 2020, 2022). He'll watch for convergence again late 2026.",
+   "evidence": "[4:02] Right now, the percentage of Bitcoin supply in profit is about 74.3%."
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model that Bitcoin resets in US midterm years, with major cycle lows near the end of those years, roughly every four years.",
+   "how_used_here": "Major lows came near the end of midterm years or, in 2014-2015, at the start of the pre-halving year. With 2026 a midterm year, he expects a reset and will watch for a late-2026 bottom signal.",
+   "evidence": "[2:26] it does tend to reset in the midterm year."
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Counter-trend rallies after the cycle high that form lower highs before the market continues lower.",
+   "how_used_here": "After highs are in, supply in profit drops sharply, rallies counter-trend, then keeps falling; at today's levels the cycle is usually over (2021's fleeting new high was the exception), so he expects a lower high, then a lower low.",
+   "evidence": "[5:56] in my opinion, that this will yield a lower high that"
+  }
+ ]
+}

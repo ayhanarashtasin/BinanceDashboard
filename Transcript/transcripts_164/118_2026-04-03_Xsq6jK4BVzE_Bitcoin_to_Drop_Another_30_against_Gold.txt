@@ -1,0 +1,62 @@
+# #118 | Bitcoin to Drop Another 30% against Gold?
+Date: 2026-04-03
+Duration: 6:28
+URL: https://www.youtube.com/watch?v=Xsq6jK4BVzE
+Transcript Source: show_transcript
+Segments: 49 | Words: 1219
+Crypto/TA/On-Chain Indicators (1): BTC Valuation Ratios (BTC/Gold, ETH/BTC, Volatility)
+Macro/Liquidity Indicators (3): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (1): ITC Business Cycle Chart (Platform / Website)
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, but we're going to be looking at its valuation against gold. If you guys like the content, make sure you subscribe to
+[0:11] the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at intothecryptoverse.com.
+[0:20] I think Bitcoin will likely drop about another 30% against gold. 30 to 40%
+[0:28] against gold as the year goes on. And I want to sort of talk about how this is likely going to play out and why I think
+[0:36] that. Do you guys know how with like altcoins we talk about how this is sort
+[0:43] of like the initial capitalization phase and then just because it went up over here doesn't mean it has to go up forever. And then you can see how al
+[0:51] against Bitcoin then do this thing where they just kind of bounce around. You see that? And honestly, I think they'll probably even go lower before bouncing back up and they could even take out
+[1:00] these lows eventually. Monetary policy does remain restrictive. Now, if you take the same idea, but look at Bitcoin against gold, you
+[1:09] could argue that this was the initial capitalization phase. And then locally, we've entered into a period where
+[1:16] Bitcoin, frankly, has been having a harder time putting in new highs against gold, at least durable highs. You can
+[1:23] see that there is a chance here that what if Bitcoin has entered into this sort of oscillator area where it goes
+[1:32] from one extreme to the other. And so the argument here is that Bitcoin will
+[1:39] likely come back down to the lows when valued on its gold valuation. Just like it it sort of swept the prior highs, it
+[1:47] can sweep the prior lows. One of the things you can also look at is if you look at ETH's market cap valuation against Bitcoin, we talked about the
+[1:55] same idea, right? Where it essentially just is going sort of from one extreme to the other. You see that? So, what I
+[2:02] think is likely to happen here is I think that Bitcoin will likely bleed back down to the range lows. Now, I put this video or these ideas out. A lot of
+[2:10] people don't like them. They primarily don't like them because we just were in a counter trend rally. But I will point out that every March of every midterm
+[2:19] year, Bitcoin has that same rally against gold. You can see it happened in March 2022. It also happened in March of
+[2:26] 2018. You can also see kind of a small one right here in March of 2014. And none of them represented the bottom or Bitcoin's valuation against gold.
+[2:38] Sometimes people look at how long it took for Bitcoin to bottom against gold in prior cycles and you can see that in say 2021 it took around a little over
+[2:47] you know a year or so. In 2018 it took a little over it took about a year. Um in 2013 2014 it took a little over a year.
+[2:56] The thing now is that this cycle it bottomed earlier than it normally does and it's already taken over a year,
+[3:03] right? It's already been 62 weeks. The problem is that just because like just bec like if you would assumed that it
+[3:11] would have bottomed after only say like 52 55 weeks you would have thought the low would have been in back over here back in December. And a lot of people
+[3:20] did. They're like oh look Bitcoin already had its bare market against gold. Therefore it won't go lower. And then it did eventually go lower. So my guess is that Bitcoin will continue to
+[3:29] drop against gold. And if you look at this, it would suggest, you know, dropping about 30 35% would get you to
+[3:39] sort of the range lows on the Bitcoin gold valuation. Now, this is the price valuation. We could also look at it um
+[3:47] on Bitcoin's market cap valuation, but of course, you won't really see any difference. It's the same general idea essentially about another 30% 30 to 40%
+[3:56] drop in order for Bitcoin to get back down to those lows when valued against gold. Doesn't mean you can't have counter trend rallies. Uh we've had plenty of counter trend rallies on the
+[4:04] Bitcoin gold valuation in in prior bare markets, right? Like they happen quite frequently and that doesn't necessarily mean the trend is over. So just keep an
+[4:12] eye on this. We're going to keep this one to be a shorter video. Uh, but I do want to put this out there because historically when you're near the end of
+[4:19] a business cycle, it's the lower risk assets that tend to do better. And in this case, that is in fact gold. It just is what it is. And you can see how the
+[4:28] stock market already broke down against gold. And Bitcoin started also showing weakness against gold uh a couple of years ago. It It's just the way the
+[4:37] market cycle works, right? Or at least it's the way the business cycle works.
+[4:40] Altcoins bleed to Bitcoin. Bitcoin bleeds to stocks. Stocks bleed to gold.
+[4:44] But because Bitcoin's bleeding to stocks and stocks bleed to gold, then Bitcoin by the transitive property is also in fact bleeding to gold. And a counter
+[4:53] trend rally in March of midterm years doesn't really change that, right? Like it just doesn't. And and this chart kind
+[5:00] of shows you the idea of it being a late business cycle environment. The ITC business cycle chart created by taking the S&P 500 divided by the unemployment
+[5:08] rate squared multiplied by US interest rates multiplied by the US inflation rate year-over-year normalized by M2. It shows you why we're seeing risk roll down the curve rather than up the curve.
+[5:17] And it's very different than what a lot of people have uh previously experienced. And I mean it's just it is
+[5:23] and you have to sort of adapt um to this stuff. And and maybe we could even look at the valuation of Bitcoin against gold in terms of yeartoate ROI.
+[5:35] Look at 2026. Look at 2022.
+[5:40] look at 2018 and look at 2014. So if you take all these midterms years off and look at the average of prior midterm
+[5:48] years for the Bitcoin gold valuation, it's doing what it always does. In fact, on average by this point in the midterm
+[5:54] year, Bitcoin is down about 29% against gold. Um, and right now it's down about,
+[6:02] you know, 27 and a half%. So all in all, Bitcoin is doing what it normally does against gold. I I would sort of look at the data. Don't fall for the narratives.
+[6:10] Don't fall for the people sort of doing these mental gymnastics to try to figure out why it's going to be different this time. The status quo remains unchanged until we prove otherwise. If you guys
+[6:18] like the content, make sure you subscribe to the channel, give the video a thumbs up, and again, check out the sale on Into the Cryptoverse Premium at into the cryptoverse.com. I'll see you guys next time. Bye.

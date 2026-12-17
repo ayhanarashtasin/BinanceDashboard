@@ -1,0 +1,148 @@
+# #12 | Bitcoin: Guess Who Just Woke Up
+Date: 2026-12-04
+Duration: 17:40
+URL: https://www.youtube.com/watch?v=RXdyoj1V_mA
+Transcript Source: show_transcript
+Segments: 135 | Words: 2738
+Crypto/TA/On-Chain Indicators (2): Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; ITC Risk Metric / Risk Levels (0–1 Scale)
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (1): DCA / Accumulation Strategy
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (2): ITC Whale Watching Dashboard; ITC Website / Platform Interactive Charts & Metrics
+
+--- TRANSCRIPT ---
+[0:01] Hey everyone and thanks for jumping back into the cryptoverse. Today we're going to talk about Bitcoin.
+[0:09] Guess who's finally starting to wake up.
+[0:13] If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out Into the Cryptoverse Premium at into the cryptoverse.com.
+[0:24] I mentioned this in the video yesterday at the end of the video, but I know not everyone watches towards the end of the
+[0:30] video, but I did release a memo just a few days ago um on November 28th or so,
+[0:40] I think it was actually around that time, uh called the Q4 correction. So, if you want to know my thoughts in written form, we talk about a lot of
+[0:48] stuff. You can go to bjamincan.com, click on research, and you can read these reports for free, right? I'm not
+[0:57] charging anything. You can read those for free. Just know that that is there.
+[1:01] And that way, if you want to send that, you know, if you want to download it, you can do that. If you want to send it to someone, it's easier to do. Not everyone wants to watch YouTube videos.
+[1:09] Um the also the other thing I wanted to mention uh since I have you here is that I do also have a lot of other things uh
+[1:18] as well speaking at conferences feel free to reach out consulting etc. We also have direct access through uh into the
+[1:26] cryptoverse as well. So just a lot of different things I wanted to put every on everyone's radar in case they were not aware. So hopefully
+[1:35] this analysis has been useful to you this year and um I just want to let you know there's there's tools available if
+[1:42] you guys want want more. With that said, guess who's waking up?
+[1:49] The whales are starting to wake up. Now we're going to go through an analysis here
+[1:58] to try to get people to understand what's truly happening. Okay. Now, the whale activity score is something that
+[2:05] we created a while back and it's one of those things that when you view it under
+[2:13] certain circumstance has been instrumental in helping to identify
+[2:21] for your cycle lows, right? Market cycle bottoms. Okay. So, over the last year, you've probably seen a lot of like mixed
+[2:28] messaging. Some people will say, "Oh, the whales are buying. Oh, they're selling." You know, whatever. But what I've done, or I should say like what me
+[2:37] and my team has done because I was not the one that coded this, but what we've done is we've made a page where you can
+[2:47] actually track whale activity. And it's a combination of a lot of different things. So when you're looking at whale
+[2:55] transactions, we're looking at transaction counts above 100K and transaction counts above a million.
+[3:01] We're also looking at uh what the 1 million plus share of 100K plus whale transactions. We're looking at average
+[3:09] whale transaction size above 100K and average will transaction size above a million. There are a few others that we're tracking in terms of whale transactions, but we're not waiting
+[3:18] those into the indicator just because some of them are a lot a little bit more illdefined and it's harder to to come up with a normalized score that makes
+[3:25] sense. That's what we have for the whale transaction score table. For the exchange activity score table, we're looking at a lot of different things.
+[3:33] We're looking at the average exchange inflow size.997. Average exchange outflow size 0.973.
+[3:43] Normalized top 10 net exchange inflow it's.37. Normalized net exchange inflow is.3. And then the top 10 exchange
+[3:51] outflow share is still pretty low right now. We also have exchange inflow composition table. Now I know some of you guys are bored. You're like get to
+[3:59] the point Ben. We're going to get there right. We're going to get there. But I just want people to see like what's going on. We have the exchange will
+[4:06] ratio. Exchange inflow share from a 100 to a,000 bitcoin holders. Exchange inflow share from a,000 plus bitcoin
+[4:13] holders. Exchange inflow uh CDD which is coin days destroyed. This is something we have on the website too. We've got
+[4:21] like 90 days coin days 90 days coin day destroy and and some other metrics. And then we've got exchange inflow share from coins 1 to 5 years old. Exchange
+[4:28] inflow share from coins older than 5 years. Those are elevated. And then will holder positioning table.
+[4:37] Supply held by 100 to a,000 Bitcoin addresses. Supply held by a thousand plus Bitcoin addresses. The address count holding 1 to 1,000 Bitcoin. And
+[4:45] the address count holding a,000 plus Bitcoin. And we've got a couple of other weightless indicators. Now, what we've done is for each of these categories,
+[4:55] we've created a risk metric. We've had this for a while now, right? But I I'm talking about it now. Whale transactions
+[5:05] risk metric is going up right now. It's currently at 0.58. It's been that high this year before.
+[5:14] But given where we are in the cycle, given the capitulation ongoing, what if this is the move that takes us to the higher levels? Now look at this.
+[5:26] That's one of that's one of the scores.
+[5:28] If you take all four of them, and by the way, this is a very complicated score that we've developed.
+[5:35] It is not just the average of these four. Okay? So, I don't want you to think like, oh, the activity score is just the average of these four. It's
+[5:43] not. It's a lot more complicated than that, but it's currently at 602.
+[5:50] 602.
+[5:52] Let's take a look. You can see up here we have all the different categories.
+[5:57] whale transactions, exchange activity, exchange inflow composition, and whale holder positioning. There's a few that are turned off. If you disagree with me
+[6:07] and think, you know what, I think we should include these. You can turn them on, right? You don't have to leave them off. You can turn those indicators on.
+[6:17] Turn everything on and see where we are.
+[6:19] Right? So, I'm not going to say like, yeah, you have to look at it the way I am. What I'm saying is that we've done an analysis on a lot of this stuff and
+[6:28] by from these weights as it stands right now, we have found that it it's it's been a little bit more useful this way.
+[6:36] Okay, but you're welcome to to change it. Now, where are we now? The whale activity
+[6:44] score right now is 6. Okay, it's 6.
+[6:52] The whales are starting to wake up. Now, some people are saying, "Well, it's because the whales are selling." Whatever. Who cares? I don't care what
+[7:01] the whales are doing. I will let you in on a little secret. People that have a lot of money don't necessarily make
+[7:07] better investing decisions, right? I mean, if you're a fool with a lot of money, you can lose a lot of money,
+[7:16] right? You don't just because someone has a lot of money doesn't mean they have some necessarily it doesn't mean some they have some type of knowledge
+[7:23] that you don't possess. Sometimes the people with the largest amount of money are the people that were convinced by
+[7:30] their friends to buy near highs and it's just them cutting their losses. I'm sure there are some whales that are buying as well.
+[7:40] No one cares about that. Like don't worry about that. That that stuff doesn't matter. It's irrelevant.
+[7:45] All that matters is that we're coming up on a capitulation potentially on high volume.
+[7:54] That's all that matters. Doesn't matter who's buying or who's selling. Doesn't matter if your friend down the street is selling or your other friend is buying.
+[8:02] We've we just look at the number right now. Weller activity for Bitcoin has
+[8:09] been dropping lower highs since March of 2024.
+[8:14] Right. since March of 2024. Look at Bitcoin. You see the volume? Volume is starting to go up. Remember, prior
+[8:21] capitulations occur on higher volume. This is just one exchange, right? Like, let me actually
+[8:29] switch over to a a different exchange where it actually shows you the the volume. Um, you can see that prior major lows occur on high volume.
+[8:39] And look what's happening now. It's starting to go up. Why is it going up?
+[8:44] Well, the prevailing narrative is that AI is going to kill the industry. But I can tell you this. I don't know for sure if that's going to happen. I'm going to
+[8:53] choose from an optimistic and say that it won't. But what I will tell you is this. About every four years, there is a
+[9:00] narrative that is always convincing, right? It's always convincing. It always and and it has to
+[9:07] be because if I'm going to sit here and spend all year long talking about why Bitcoin is going to capitulate into Q4 and then people are going to tell me why
+[9:16] it's not and then those are going to be the guys selling Bitcoin at the end. You better have one hell of a good narrative
+[9:24] because how are you going to convince those guys to sell? Usually it's the people that don't believe in the bare market for the entire year. Those are
+[9:33] the people that caused the crash because they're the ones that never believed.
+[9:39] And when they give up, you enter the capitulation spiral, which is exactly where we are right now. That
+[9:47] does not mean the low is here. So, let's look at the whale activity score a little bit closer because right now it's
+[9:55] at 6. It's been at 6. It was it was at.7 in February.
+[10:02] that didn't mark the low.
+[10:05] What would we want to see to give us more confidence about the low being in?
+[10:12] Well, what we can do is we can go look at the other three major four-year cycle lows. Let's start with 2022.
+[10:20] In 2022, Bitcoin first dropped into early November. It went up and then it capitulated to a slightly lower low a
+[10:27] little bit later on. Now, that low is not fully captured here because it was an intraday wick. But what you'll notice is that if you waited for the whale
+[10:36] activity score to reach 0.9, you would have missed the low but only by a couple hundred.
+[10:43] Meaning if or maybe like $1,000 if you bought Bitcoin in 2022
+[10:52] when the whale activity score hit around the 0.9 level, you were buying Bitcoin at around 16 to 17,000.
+[11:02] It's pretty good, right? I mean, forgive yourself if you didn't buy at 15.5, but that's pretty good.
+[11:12] You see now there are times where the whale activity score is elevated at other times in the cycle like at highs
+[11:22] also at some other major lows like in early 2022. But this is why you need confluence. You want to see high volume
+[11:32] as well and you want to see it correspond to a four-year cycle low. Was January 2022 four-ear cycle low? No, it was right
+[11:40] after the bare market had begun. And if you look at Bitcoin in January of 2022,
+[11:49] it didn't really occur on high volume like the one later in the year. So, let's go look at another example, right?
+[11:59] So, that's late 2026. We're looking at late 2026 is 6. late 2022 when it hit
+[12:07] 0.9, it was $1,000 off the low. Maybe a little bit more. About $1,000 off the low. Forgive yourself, right? Forgive
+[12:15] yourself. 2018, what would have happened? The whale activity score was spiking to around 6 where it is now. And
+[12:23] then as Bitcoin entered into final capitulation, the whale activity score spiked to 0.9. And it hit 0.9 at $3,400.
+[12:34] Was $3,400 the low? No, it was within $300 of the low because
+[12:41] Bitcoin bottomed at 3100. So the well activity score at 0.9 in 2018 and 2022
+[12:48] near the four-year cycle low was with within a few days to a couple of weeks from the bottom. Okay. But the timing
+[12:56] didn't that the the time wasn't that important in that case. It was to say that look at 0.9 Bitcoin
+[13:04] whether the low is still ahead or behind us Bitcoin was still near the low and people need to stop obsessing with the
+[13:11] exact low because the reality is is none of you except for that guy over there.
+[13:19] None of you are going to buy the bottom, right? I know I'm not going to. None of you are. I don't I don't expect that to
+[13:26] be a real realistic outcome. Okay? And you should stop expecting it, too. Now, late 2014
+[13:35] going into early 2015, the whale activity score in late 2014 and November
+[13:40] hit 77. But in January of 2015,
+[13:49] the highest it got was 888. Now, it's a little tricky because it hit 0877 on January 10th and Bitcoin was at $275.
+[14:01] Bitcoin went on to capitulate to $176 around that time. But this is why the DCA strategy is the best because you're not going to time the bottom exactly.
+[14:11] But what do you notice in all three prior market cycle bottoms, four-ear cycle lows for Bitcoin,
+[14:19] the whale activity score spiked to approximately 0.9 and around that 0.9
+[14:25] level was within striking distance of the actual bottom.
+[14:33] And every single one of those corresponded to a massive surge in volume in late 2022, in late 2018.
+[14:46] You can't really see it on this chart in in late 2015. Let's check check a different exchange. Um, but it was there, right?
+[14:57] You had this massive surge in volume at the end of 2018. Look at the end of 2015, 2014, 2015. massive surge in volume. It's what you want to look for.
+[15:05] Okay, so the whales are starting to wake up. If it stalls at
+[15:14] 6, maybe it's like February 2026. But if this thing keeps moving up
+[15:22] and Bitcoin keeps breaking down, which seems like a [clears throat] pretty likely outcome. I mean, this is the same
+[15:29] the same chart we've looked at for a long time. We looked at at a lot of other a lot of other uh assets this
+[15:37] exact same thing. Like if you look at silver, same thing,
+[15:43] right? Look at this. February low, summer low, try to hold support, fail, straight down.
+[15:54] Gold did the same thing.
+[15:57] People need to stop. If you if you're a Bitcoiner or you hold silver, I've noticed a lot of these guys don't like
+[16:05] each other. Reality is is Bitcoin and silver rallied the same amount last cycle for the most part. Silver rallied
+[16:11] from $17 to120. Bitcoin rallied from 15.5K to 126. Pretty similar thing. I've told you guys for months, silver's showing you what Bitcoin's going to do.
+[16:22] And now Bitcoin is doing it. So, the whales are finally waking up. I've been saying
+[16:29] all year like they they haven't woken up. Haven't woken up.
+[16:34] We're looking at they're finally starting to wake up. And so, I'm going to keep an eye on this whale activity score on the whale watching dashboard at
+[16:42] end of the cryptoverse.com. Again, if you guys like the content, subscribe, give the video a thumbs up, make sure you check out into the cryptoverse. And if you're interested in other tools or
+[16:51] services that we have, just go to bjamincowan.com uh and you can get the research reports for free, right? Completely free. And I
+[16:59] would encourage you to like read these reports because I spent a lot of time on them and I think I think we did a pretty good job this year. We even have if you
+[17:07] really want a laugh, go read my first report that I wrote all the way back in January 2020 called Bitcoin Letters.
+[17:15] This was this was back when I first started and and then I kind of got off the the writing stuff the writing memo train on here for a while. We we wrote
+[17:23] reports but they were shorter. Um but now we've been you know doing it this year. So we have this completely free um
+[17:31] and then we also do consulting. I speak at conferences etc. Check it out.
+[17:35] Benjamin.com and I will see you guys next time. Bye.

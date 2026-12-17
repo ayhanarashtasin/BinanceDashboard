@@ -1,0 +1,1023 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cowen Indicator Catalog</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Every indicator, strategy, framework and tool Benjamin Cowen used across 164 YouTube videos, with short explanations, video links and data charts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a research ledger. Sticky section bar, one 1120px reading column, figures span the column. */
+:root {
+  --bg: #f3f4f6;
+  --surface: #ffffff;
+  --surface-2: #eceef1;
+  --ink: #15171c;
+  --ink-2: #464c56;
+  --muted: #646b76;
+  --line: #dcdfe5;
+  --accent: #b14d0b;
+  --accent-soft: #fbe9da;
+  --on-strong: #ffffff;
+  --t-indicator: #2a78d6;
+  --t-macro: #1baf7a;
+  --t-strategy: #eb6834;
+  --t-framework: #6250d6;
+  --t-tool: #008300;
+  --c-grid: #e5e6e9;
+  --c-axis: #c3c2b7;
+  --c-muted: #6f6e69;
+  --s0: #2a2d33;
+  --s1: #2a78d6;
+  --s2: #eb6834;
+  --s3: #1baf7a;
+  --s4: #eda100;
+  --s5: #e87ba4;
+  --s6: #008300;
+  --s7: #6250d6;
+  --s8: #e34948;
+  --pos: #2a78d6;
+  --neg: #e34948;
+  --font-display: "Archivo", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1115; --surface: #171a20; --surface-2: #20242b; --ink: #e9ebef; --ink-2: #b8bec8; --muted: #8e96a3;
+    --line: #2b3038; --accent: #f08a3e; --accent-soft: #2c1d11; --on-strong: #ffffff;
+    --t-indicator: #3987e5; --t-macro: #199e70; --t-strategy: #d95926; --t-framework: #9085e9; --t-tool: #0ca30c;
+    --c-grid: #262a31; --c-axis: #3a3f47; --c-muted: #8e96a3;
+    --s0: #d9dce2; --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #0ca30c; --s7: #9085e9; --s8: #e66767;
+    --pos: #3987e5; --neg: #e66767;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1115; --surface: #171a20; --surface-2: #20242b; --ink: #e9ebef; --ink-2: #b8bec8; --muted: #8e96a3;
+  --line: #2b3038; --accent: #f08a3e; --accent-soft: #2c1d11; --on-strong: #ffffff;
+  --t-indicator: #3987e5; --t-macro: #199e70; --t-strategy: #d95926; --t-framework: #9085e9; --t-tool: #0ca30c;
+  --c-grid: #262a31; --c-axis: #3a3f47; --c-muted: #8e96a3;
+  --s0: #d9dce2; --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #0ca30c; --s7: #9085e9; --s8: #e66767;
+  --pos: #3987e5; --neg: #e66767;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 64px); }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3, h4 { font-family: var(--font-display); text-wrap: balance; margin: 0; color: var(--ink); }
+p { margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+/* top bar */
+.topbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line); }
+.topbar .wrap { display: flex; align-items: center; gap: 20px; min-height: 52px; }
+.brand { font-family: var(--font-display); font-weight: 700; font-size: 15px; white-space: nowrap; color: var(--ink); text-decoration: none; }
+.nav { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; min-width: 0; }
+.nav a { color: var(--ink-2); text-decoration: none; font-size: 14px; padding: 6px 10px; border-radius: 6px; white-space: nowrap; }
+.nav a:hover { background: var(--surface-2); color: var(--ink); }
+
+/* hero */
+.hero { padding-block: 40px 28px; display: grid; gap: 18px; }
+.eyebrow { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.hero h1 { font-size: clamp(30px, 4.6vw, 46px); line-height: 1.08; letter-spacing: -0.01em; }
+.lede { font-size: 17px; color: var(--ink-2); max-width: 68ch; }
+.facts { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.fact { background: var(--surface); padding: 12px 14px; display: grid; gap: 2px; }
+.fact .v { font-family: var(--font-display); font-size: 26px; font-weight: 600; line-height: 1.1; }
+.fact .l { font-size: 12.5px; color: var(--muted); }
+@media (max-width: 760px) { .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* sections */
+section.block { padding-block: 34px; border-top: 1px solid var(--line); }
+.sec-head { display: grid; gap: 6px; margin-bottom: 20px; }
+.sec-head h2 { font-size: 26px; letter-spacing: -0.005em; }
+.sec-head p { color: var(--ink-2); max-width: 72ch; }
+
+/* figure / chart */
+figure { margin: 0; }
+.fig { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 16px 12px; display: grid; gap: 10px; min-width: 0; }
+.fig-title { display: grid; gap: 2px; }
+.fig-title h4 { font-size: 15.5px; font-weight: 600; }
+.fig-title .sub { font-size: 13px; color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--ink-2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.key { width: 16px; height: 2px; border-radius: 2px; display: inline-block; }
+.key.band { height: 10px; opacity: 0.35; border-radius: 2px; }
+.key.dot { width: 9px; height: 9px; border-radius: 50%; }
+.key.tri-up, .key.tri-down { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; background: none !important; border-radius: 0; }
+.key.tri-up { border-bottom: 9px solid var(--ink-2); }
+.key.tri-down { border-top: 9px solid var(--ink-2); }
+.plot { position: relative; min-width: 0; touch-action: pan-y; }
+.plot svg { display: block; width: 100%; overflow: visible; }
+.plot:focus-visible { outline-offset: 4px; }
+.axis text, .refl text { font-family: var(--font-body); font-size: 11px; fill: var(--c-muted); font-variant-numeric: tabular-nums; }
+.endlab { font-family: var(--font-body); font-size: 12px; fill: var(--ink-2); }
+.grid line { stroke: var(--c-grid); stroke-width: 1; shape-rendering: crispEdges; }
+.base { stroke: var(--c-axis); stroke-width: 1; shape-rendering: crispEdges; }
+.refl line { stroke: var(--c-muted); stroke-width: 1; stroke-dasharray: 4 4; opacity: 0.8; }
+.ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.ln.thin { stroke-width: 1.5; }
+.xh { stroke: var(--c-muted); stroke-width: 1; shape-rendering: crispEdges; }
+.ser-0 { stroke: var(--s0); } .ser-1 { stroke: var(--s1); } .ser-2 { stroke: var(--s2); } .ser-3 { stroke: var(--s3); } .ser-4 { stroke: var(--s4); }
+.ser-5 { stroke: var(--s5); } .ser-6 { stroke: var(--s6); } .ser-7 { stroke: var(--s7); } .ser-8 { stroke: var(--s8); }
+.fil-0 { fill: var(--s0); } .fil-1 { fill: var(--s1); } .fil-2 { fill: var(--s2); } .fil-3 { fill: var(--s3); } .fil-4 { fill: var(--s4); }
+.fil-5 { fill: var(--s5); } .fil-6 { fill: var(--s6); } .fil-7 { fill: var(--s7); } .fil-8 { fill: var(--s8); }
+.bg-0 { background: var(--s0); } .bg-1 { background: var(--s1); } .bg-2 { background: var(--s2); } .bg-3 { background: var(--s3); } .bg-4 { background: var(--s4); }
+.bg-5 { background: var(--s5); } .bg-6 { background: var(--s6); } .bg-7 { background: var(--s7); } .bg-8 { background: var(--s8); }
+.bandfill { opacity: 0.16; }
+.mk { stroke: var(--surface); stroke-width: 2; }
+.mk-info { fill: var(--c-muted); }
+.mk-up { fill: var(--s3); }
+.mk-down { fill: var(--s8); }
+.mk-video { fill: var(--s2); }
+.hdot { stroke: var(--surface); stroke-width: 2; }
+.tip { position: absolute; top: 0; left: 0; pointer-events: none; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,0.12); padding: 8px 10px; font-size: 12.5px; line-height: 1.35; min-width: 150px; max-width: 280px; z-index: 3; }
+.tip .when { color: var(--muted); font-size: 12px; margin-bottom: 4px; }
+.tip .row { display: grid; grid-template-columns: 14px auto 1fr; gap: 8px; align-items: center; }
+.tip .row b { font-variant-numeric: tabular-nums; font-weight: 600; }
+.tip .row span:last-child { color: var(--muted); }
+.tip .note { margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--line); color: var(--ink-2); }
+.fig-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline; font-size: 12px; color: var(--muted); }
+.fig-read { font-size: 13px; color: var(--ink-2); }
+.linkbtn { font: inherit; font-size: 12px; color: var(--accent); background: none; border: 0; padding: 2px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.tablewrap { overflow: auto; max-height: 340px; border: 1px solid var(--line); border-radius: 8px; }
+table.data { border-collapse: collapse; width: 100%; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+table.data th, table.data td { padding: 5px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+table.data th:first-child, table.data td:first-child { text-align: left; }
+table.data thead th { position: sticky; top: 0; background: var(--surface-2); font-weight: 600; color: var(--ink-2); }
+
+/* heatmap */
+.heat { overflow-x: auto; }
+.heat table { border-collapse: separate; border-spacing: 2px; font-size: 12px; font-variant-numeric: tabular-nums; width: 100%; min-width: 640px; }
+.heat th { font-weight: 600; color: var(--muted); padding: 4px 6px; text-align: center; }
+.heat th[scope="row"] { text-align: left; color: var(--ink-2); }
+.heat td { text-align: center; padding: 6px 2px; border-radius: 4px; color: var(--ink); }
+.heat td.q4 { outline: 1px solid var(--line); }
+.heat td.na { color: var(--muted); }
+.scale { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+.scale .ramp { width: 160px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, var(--neg), var(--surface-2), var(--pos)); }
+
+/* glance */
+.glance { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+@media (max-width: 900px) { .glance { grid-template-columns: minmax(0, 1fr); } }
+.bars { display: grid; gap: 7px; }
+.bar-row { display: grid; grid-template-columns: minmax(130px, 270px) minmax(0, 1fr) 34px; gap: 10px; align-items: center; font-size: 13.5px; line-height: 1.3; }
+.bar-row a { color: var(--ink); text-decoration: none; }
+.bar-row a:hover { color: var(--accent); text-decoration: underline; }
+.track { height: 12px; display: flex; align-items: center; }
+.fillbar { height: 12px; border-radius: 0 4px 4px 0; min-width: 3px; }
+.bar-row .n { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.typekeys { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--ink-2); margin-bottom: 10px; }
+.typekeys span { display: inline-flex; gap: 6px; align-items: center; }
+.sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.approach { display: grid; gap: 12px; }
+.approach li { color: var(--ink-2); }
+.approach li b { color: var(--ink); }
+.approach ul { margin: 0; padding-left: 18px; display: grid; gap: 10px; }
+
+/* badges */
+.badge { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; color: var(--ink-2); background: var(--surface-2); border-radius: 999px; padding: 2px 9px 2px 8px; white-space: nowrap; }
+.dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex: none; }
+.dot.indicator, .sw.indicator, .fillbar.indicator { background: var(--t-indicator); }
+.dot.macro, .sw.macro, .fillbar.macro { background: var(--t-macro); }
+.dot.strategy, .sw.strategy, .fillbar.strategy { background: var(--t-strategy); }
+.dot.framework, .sw.framework, .fillbar.framework { background: var(--t-framework); }
+.dot.tool, .sw.tool, .fillbar.tool { background: var(--t-tool); }
+
+/* controls */
+.controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-bottom: 18px; }
+.search { flex: 1 1 260px; min-width: 0; display: flex; }
+.search input { width: 100%; font: inherit; font-size: 14.5px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; }
+.search input::placeholder { color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips label { position: relative; }
+.chips input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.chips span { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; padding: 6px 11px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); cursor: pointer; }
+.chips input:checked + span { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.chips input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+.count-note { font-size: 13px; color: var(--muted); }
+
+/* catalog */
+.group { display: grid; gap: 14px; margin-bottom: 30px; }
+.group-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.group-head h3 { font-size: 19px; }
+.group-head .gn { font-size: 13px; color: var(--muted); }
+.group-intro { color: var(--ink-2); font-size: 14px; max-width: 75ch; margin-top: -6px; }
+.entry { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; display: grid; gap: 12px; min-width: 0; }
+.entry-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.entry-head h4 { font-size: 17px; font-weight: 600; margin-right: auto; }
+.entry-head .meta { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.entry-body { display: grid; gap: 14px; }
+.entry.has-chart .entry-body { grid-template-columns: minmax(0, 1fr); }
+.kv { display: grid; gap: 8px; max-width: 80ch; }
+.kv p { color: var(--ink-2); }
+.kv p b { color: var(--ink); font-weight: 600; }
+.levels { margin: 0; padding-left: 18px; color: var(--ink-2); display: grid; gap: 4px; }
+.aka { font-size: 12.5px; color: var(--muted); }
+.aka.guest { color: var(--accent); font-weight: 500; }
+details.mentions > summary { cursor: pointer; font-size: 13.5px; color: var(--accent); width: fit-content; }
+details.mentions[open] > summary { margin-bottom: 8px; }
+.mlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.mlist li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 10px; font-size: 13.5px; border-top: 1px solid var(--line); padding-top: 8px; }
+.mlist .d { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12.5px; padding-top: 1px; }
+.mlist .t a { font-weight: 500; }
+.mlist .t p { color: var(--ink-2); margin-top: 2px; }
+.mlist .spk { display: block; font-size: 12px; font-weight: 600; color: var(--accent); margin-top: 2px; }
+.mini { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 12px; align-items: start; }
+.entry, .video, .fig { align-content: start; }
+.mini .entry { padding: 14px 16px; }
+.mini .entry-head h4 { font-size: 15px; }
+
+/* videos */
+.vlist { display: grid; gap: 12px; }
+.video { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; display: grid; gap: 8px; min-width: 0; }
+.vhead { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+.vnum { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+.vdate { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.vtitle { font-family: var(--font-display); font-size: 16.5px; font-weight: 600; color: var(--ink); text-decoration: none; }
+.vtitle:hover { color: var(--accent); text-decoration: underline; }
+.vspeaker { font-size: 12px; color: var(--accent); font-weight: 600; }
+.vsum { color: var(--ink-2); font-size: 14.5px; max-width: 90ch; }
+.vchips { display: flex; flex-wrap: wrap; gap: 6px; }
+.vchips a { text-decoration: none; max-width: 100%; }
+.vchips .badge, .itable .badge { white-space: normal; max-width: 100%; }
+.vspeaker, .vtitle, .vsum { overflow-wrap: anywhere; }
+.vchips .badge { color: var(--ink-2); }
+.vchips a:hover .badge { color: var(--ink); background: var(--accent-soft); }
+details.vdetail > summary { cursor: pointer; font-size: 13.5px; color: var(--accent); width: fit-content; }
+details.vdetail[open] > summary { margin-bottom: 8px; }
+.takeaways { margin: 0 0 10px; padding-left: 18px; color: var(--ink-2); font-size: 14px; display: grid; gap: 4px; }
+.itable { overflow-x: auto; }
+.itable table { border-collapse: collapse; width: 100%; font-size: 13.5px; min-width: 640px; }
+.itable th { text-align: left; font-size: 12px; color: var(--muted); font-weight: 600; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.itable td { vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); color: var(--ink-2); }
+.itable td:first-child { width: 28%; color: var(--ink); font-weight: 500; }
+.quote { font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin-top: 4px; display: block; }
+.quote a { font-family: var(--font-mono); }
+.empty { color: var(--muted); font-size: 14px; padding: 16px; border: 1px dashed var(--line); border-radius: var(--radius); }
+.method ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; color: var(--ink-2); max-width: 85ch; }
+footer { padding-block: 26px 48px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); }
+.loading { color: var(--muted); padding-block: 12px; }
+@media (max-width: 600px) {
+  body { font-size: 14.5px; }
+  .entry, .video, .fig { padding-left: 12px; padding-right: 12px; }
+  .bar-row { grid-template-columns: minmax(0, 1fr) 70px 28px; }
+  .mlist li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#overview">Cowen Indicator Catalog</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#overview">Overview</a>
+      <a href="#most-used">Most used</a>
+      <a href="#catalog">Catalog</a>
+      <a href="#videos">Videos</a>
+      <a href="#method">Method</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero" id="overview" aria-labelledby="h-title">
+      <div class="eyebrow">Research summary · Benjamin Cowen, Into The Cryptoverse (YouTube)</div>
+      <h1 id="h-title">Cowen Indicator Catalog</h1>
+      <p class="lede" id="lede">The indicators, strategies, frameworks and tools Benjamin Cowen used in 164 YouTube videos published between 19 December 2025 and 16 December 2026. Each item has a short explanation, what he concluded with it, and links to the exact moment in each video.</p>
+      <div class="facts" id="facts" aria-label="Key counts"></div>
+      <figure class="fig" id="fig-year" data-chart="year"></figure>
+    </section>
+
+    <section class="block" id="most-used" aria-labelledby="h-most">
+      <div class="sec-head">
+        <h2 id="h-most">What he relies on most</h2>
+        <p>Items ranked by the number of videos in which he used or discussed them. The right column sums up his approach across the year.</p>
+      </div>
+      <div class="glance">
+        <div class="fig">
+          <div class="fig-title"><h4>Top 25 items by number of videos</h4><span class="sub">Out of 164 videos; click a name to open its catalog entry</span></div>
+          <div class="typekeys" id="typekeys"></div>
+          <div class="bars" id="topbars"></div>
+        </div>
+        <div class="fig approach">
+          <div class="fig-title"><h4>His approach in brief</h4><span class="sub">Synthesised from all 164 videos</span></div>
+          <div id="approach"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="catalog" aria-labelledby="h-cat">
+      <div class="sec-head">
+        <h2 id="h-cat">Catalog</h2>
+        <p>Every distinct item, grouped by topic. Charts are rebuilt from public data (CoinMetrics, FRED, Yahoo Finance, Binance, Alternative.me). They show the same formulas he uses, not screenshots of his proprietary charts.</p>
+      </div>
+      <div class="controls">
+        <div class="search"><input id="cat-search" type="search" placeholder="Search the catalog, e.g. realized price, DCA, unemployment" aria-label="Search the catalog"></div>
+        <div class="chips" role="radiogroup" aria-label="Filter by type" id="cat-types"></div>
+      </div>
+      <p class="count-note" id="cat-count" aria-live="polite"></p>
+      <div id="catalog-body"><p class="loading">Loading catalog…</p></div>
+    </section>
+
+    <section class="block" id="videos" aria-labelledby="h-vid">
+      <div class="sec-head">
+        <h2 id="h-vid">Video by video</h2>
+        <p>All 164 videos, newest first. Each lists the items he used; open a video to see what he said about each item, with a quote and a link to that moment.</p>
+      </div>
+      <div class="controls">
+        <div class="search"><input id="vid-search" type="search" placeholder="Search titles, summaries and items" aria-label="Search videos"></div>
+        <button class="linkbtn" id="vid-expand" type="button">Expand all</button>
+      </div>
+      <p class="count-note" id="vid-count" aria-live="polite"></p>
+      <div class="vlist" id="video-list"><p class="loading">Loading videos…</p></div>
+    </section>
+
+    <section class="block method" id="method" aria-labelledby="h-method">
+      <div class="sec-head"><h2 id="h-method">Method and caveats</h2></div>
+      <ul id="method-list">
+        <li>Source: the auto-generated YouTube transcripts of 164 videos from Benjamin Cowen's channel (Into The Cryptoverse), 19 Dec 2025 to 16 Dec 2026. Every transcript was read in full.</li>
+        <li>An item is listed for a video only when he used or discussed it in the analysis. Sponsor reads and the usual intro and outro plugs for his paid platform and conference are left out.</li>
+        <li>Four videos are not solo Cowen videos: #003 is a talk by Grant Cardone, #004 is a conference panel without Cowen, #006 is a panel with Cowen, and #154 is a livestream with guests. Notes from these videos carry a speaker tag. Video counts in the catalog only include videos where Cowen speaks; guest-only videos are shown as "+N guest".</li>
+        <li>Each per-video note carries a timestamp and a short verbatim quote. Quotes come from auto-captions, so spelling errors such as "bare market" for "bear market" are in the original captions. All quotes were checked against the transcript files.</li>
+        <li>His own risk metrics (summary risk, on-chain risk, social risk, whale activity score, terminal and balanced price) sit behind a paid login. They are described here but not charted.</li>
+        <li>The charts recompute public formulas from public data and run to 16 Dec 2026. Values can differ slightly from the charts he shows because data vendors and settings differ.</li>
+        <li>This is an independent summary for internal research. It is not affiliated with or endorsed by Benjamin Cowen or Into The Cryptoverse, and nothing in it is investment advice.</li>
+      </ul>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap" id="footer">Built 17 Dec 2026 from 164 transcripts. Market data: CoinMetrics Community API, FRED, Yahoo Finance, Binance, Alternative.me.</div></footer>
+
+<script>
+(() => {
+"use strict";
+const TYPES = {
+  indicator: { label: "Indicator", plural: "Indicators" },
+  macro: { label: "Macro & markets", plural: "Macro & markets" },
+  strategy: { label: "Strategy", plural: "Strategies" },
+  framework: { label: "Framework", plural: "Frameworks" },
+  tool: { label: "Tool", plural: "Tools" },
+};
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const DOY_STARTS = [1,32,60,91,121,152,182,213,244,274,305,335];
+const $ = (s, r = document) => r.querySelector(s);
+const el = (tag, attrs = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === "class") e.className = v;
+    else if (k === "text") e.textContent = v;
+    else e.setAttribute(k, v === true ? "" : v);
+  }
+  for (const k of kids) if (k != null) e.append(k);
+  return e;
+};
+const NS = "http://www.w3.org/2000/svg";
+const sv = (tag, attrs = {}, parent) => {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) if (v != null) e.setAttribute(k, v);
+  if (parent) parent.appendChild(e);
+  return e;
+};
+const dayToDate = (d) => new Date(d * 86400000);
+const fmtDate = (d) => { const x = dayToDate(d); return `${x.getUTCDate()} ${MONTHS[x.getUTCMonth()]} ${x.getUTCFullYear()}`; };
+const isoToDay = (s) => Math.round(Date.parse(s + "T00:00:00Z") / 86400000);
+const fmtIso = (s) => fmtDate(isoToDay(s));
+const tsToSec = (ts) => ts.split(":").map(Number).reduce((a, b) => a * 60 + b, 0);
+const ytAt = (url, ts) => ts ? `${url}${url.includes("?") ? "&" : "?"}t=${tsToSec(ts)}s` : url;
+
+/* ---------------- number formats ---------------- */
+function compactUsd(v) {
+  const a = Math.abs(v);
+  if (a >= 1e6) return "$" + (v / 1e6).toFixed(a >= 1e7 ? 0 : 1).replace(/\.0$/, "") + "M";
+  if (a >= 1e3) return "$" + (v / 1e3).toFixed(a >= 1e4 ? 0 : 1).replace(/\.0$/, "") + "K";
+  if (a >= 1) return "$" + v.toFixed(a >= 100 ? 0 : a >= 10 ? 1 : 2).replace(/\.0$/, "");
+  return "$" + v.toFixed(2);
+}
+const nf = (d) => new Intl.NumberFormat("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+const FMT = {
+  usd: { axis: compactUsd, tip: (v) => v >= 100 ? "$" + nf(0).format(v) : "$" + nf(2).format(v) },
+  num0: { axis: (v) => nf(0).format(v), tip: (v) => nf(0).format(v) },
+  num1: { axis: (v) => nf(Math.abs(v) < 10 && v % 1 ? 1 : 0).format(v), tip: (v) => nf(2).format(v) },
+  num2: { axis: (v) => (v < 1 ? nf(1).format(v) : nf(0).format(v)), tip: (v) => nf(2).format(v) },
+  pct0: { axis: (v) => nf(0).format(v) + "%", tip: (v) => (v > 0 ? "+" : "") + nf(1).format(v) + "%" },
+  pct1: { axis: (v) => nf(0).format(v) + "%", tip: (v) => nf(2).format(v) + "%" },
+  pp: { axis: (v) => nf(1).format(v), tip: (v) => (v > 0 ? "+" : "") + nf(2).format(v) + " pp" },
+  mult: { axis: (v) => nf(v < 10 ? 0 : 0).format(v) + "×", tip: (v) => nf(v < 10 ? 2 : 1).format(v) + "×" },
+  ratio4: { axis: (v) => nf(3).format(v), tip: (v) => nf(4).format(v) },
+  oz: { axis: (v) => nf(v < 10 ? 1 : 0).format(v), tip: (v) => nf(2).format(v) + " oz" },
+  idx: { axis: (v) => nf(0).format(v), tip: (v) => nf(1).format(v) },
+};
+
+/* ---------------- scales & ticks ---------------- */
+function niceTicks(min, max, count) {
+  const span = max - min || 1;
+  const step0 = span / Math.max(1, count);
+  const mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const err = step0 / mag;
+  const step = (err >= 7.5 ? 10 : err >= 3.5 ? 5 : err >= 1.5 ? 2 : 1) * mag;
+  const out = [];
+  for (let v = Math.ceil(min / step) * step; v <= max + step * 1e-6; v += step) out.push(+v.toPrecision(12));
+  return out;
+}
+function logTicks(min, max, maxCount) {
+  const lo = Math.floor(Math.log10(min)), hi = Math.ceil(Math.log10(max));
+  let ticks = [];
+  for (let k = lo; k <= hi; k++) for (const m of [1, 2, 5]) { const v = m * Math.pow(10, k); if (v >= min && v <= max) ticks.push(v); }
+  if (ticks.length > maxCount) ticks = ticks.filter((v) => Math.abs(Math.log10(v) % 1) < 1e-9);
+  if (ticks.length > maxCount) { const s = Math.ceil(ticks.length / maxCount); ticks = ticks.filter((_, i) => i % s === 0); }
+  if (ticks.length < 2) ticks = niceTicks(min, max, 4).filter((v) => v > 0);
+  return ticks;
+}
+function timeTicks(d0, d1, maxCount) {
+  const a = dayToDate(d0), b = dayToDate(d1);
+  const months = (b.getUTCFullYear() - a.getUTCFullYear()) * 12 + b.getUTCMonth() - a.getUTCMonth();
+  const steps = [1, 2, 3, 6, 12, 24, 36, 48];
+  let step = steps.find((s) => months / s <= maxCount) || 60;
+  const ticks = [];
+  let y = a.getUTCFullYear(), m = a.getUTCMonth();
+  if (step >= 12) { m = 0; y = y + (a.getUTCMonth() > 0 || a.getUTCDate() > 1 ? 1 : 0); y = Math.ceil(y / (step / 12)) * (step / 12); }
+  else { m = Math.ceil((m + (a.getUTCDate() > 1 ? 1 : 0)) / step) * step; }
+  for (let i = 0; i < 400; i++) {
+    const yy = y + Math.floor(m / 12), mm = ((m % 12) + 12) % 12;
+    const d = Math.round(Date.UTC(yy, mm, 1) / 86400000);
+    if (d > d1) break;
+    if (d >= d0) ticks.push({ v: d, label: step >= 12 || mm === 0 ? String(yy) : MONTHS[mm] });
+    m += step;
+  }
+  return ticks;
+}
+
+/* ---------------- line chart ---------------- */
+function bisect(data, x) {
+  let lo = 0, hi = data.length - 1;
+  if (!data.length) return -1;
+  if (x <= data[0][0]) return 0;
+  if (x >= data[hi][0]) return hi;
+  while (hi - lo > 1) { const mid = (lo + hi) >> 1; if (data[mid][0] <= x) lo = mid; else hi = mid; }
+  return x - data[lo][0] <= data[hi][0] - x ? lo : hi;
+}
+function xLabelOf(spec, x) {
+  if (spec.x === "time") return fmtDate(x);
+  if (spec.x === "doy") { const dt = new Date(Date.UTC(2021, 0, x)); return `${dt.getUTCDate()} ${MONTHS[dt.getUTCMonth()]} (day ${x})`; }
+  return `Day ${x}${spec.xLabel ? " " + spec.xLabel.replace(/^days? /, "") : ""}`;
+}
+
+function buildFigure(fig, spec, extraMarks) {
+  fig.replaceChildren();
+  const head = el("div", { class: "fig-title" }, el("h4", { text: spec.title }), el("span", { class: "sub", text: spec.subtitle || "" }));
+  fig.append(head);
+  const marks = (spec.marks || []).concat(extraMarks || []);
+  if (spec.kind === "heatmap") { buildHeatmap(fig, spec); return; }
+  const legend = el("div", { class: "legend" });
+  const multi = spec.series.length > 1;
+  if (multi || spec.band || marks.length) {
+    spec.series.forEach((s, i) => {
+      if (!multi && !spec.band) return;
+      legend.append(el("span", {}, el("i", { class: `key bg-${s.slot}`, "aria-hidden": "true" }), document.createTextNode(s.name)));
+    });
+    if (spec.band) legend.append(el("span", {}, el("i", { class: `key band bg-${spec.series[spec.band[0]].slot}`, "aria-hidden": "true" }), document.createTextNode("Band between them")));
+    const kinds = new Set(marks.map((m) => m.kind));
+    const ml = spec.markLegend || {};
+    if (kinds.has("video")) legend.append(el("span", {}, el("i", { class: "key dot bg-2", "aria-hidden": "true" }), document.createTextNode("Video published")));
+    if (kinds.has("info")) legend.append(el("span", {}, el("i", { class: "key dot", style: "background: var(--c-muted)", "aria-hidden": "true" }), document.createTextNode(ml.info || "Event")));
+    if (kinds.has("up")) legend.append(el("span", {}, el("i", { class: "key dot bg-3", "aria-hidden": "true" }), document.createTextNode(ml.up || "Event")));
+    if (kinds.has("down")) legend.append(el("span", {}, el("i", { class: "key dot bg-8", "aria-hidden": "true" }), document.createTextNode(ml.down || "Event")));
+    if (legend.childNodes.length) fig.append(legend);
+  }
+  const plot = el("div", { class: "plot", tabindex: "0", role: "img", "aria-label": `${spec.title}. ${spec.subtitle || ""}. Use the left and right arrow keys to read values.` });
+  fig.append(plot);
+  const foot = el("div", { class: "fig-foot" });
+  const src = el("span", { text: "Source: " + (spec.source || "") });
+  const tbtn = el("button", { class: "linkbtn", type: "button", "aria-expanded": "false" });
+  tbtn.textContent = "Show data table";
+  foot.append(src, tbtn);
+  if (spec.read) fig.append(el("p", { class: "fig-read", text: spec.read }));
+  fig.append(foot);
+  const tableHost = el("div", { hidden: true });
+  fig.append(tableHost);
+  tbtn.addEventListener("click", () => {
+    const open = tableHost.hidden;
+    if (open && !tableHost.firstChild) tableHost.append(buildTable(spec, marks));
+    tableHost.hidden = !open;
+    tbtn.setAttribute("aria-expanded", String(open));
+    tbtn.textContent = open ? "Hide data table" : "Show data table";
+  });
+  const draw = () => drawLine(plot, spec, marks);
+  draw();
+  let raf = 0, lastW = plot.clientWidth;
+  new ResizeObserver(() => { const w = plot.clientWidth; if (Math.abs(w - lastW) < 2) return; lastW = w; cancelAnimationFrame(raf); raf = requestAnimationFrame(draw); }).observe(plot);
+}
+
+function drawLine(plot, spec, marks) {
+  plot.querySelectorAll("svg, .tip").forEach((n) => n.remove());
+  const W = Math.max(280, plot.clientWidth || 600);
+  const H = W < 520 ? 230 : spec.id === "year" ? 300 : 280;
+  const fmt = FMT[spec.fmt] || FMT.num1;
+  const logY = spec.y === "log";
+  let xmin = Infinity, xmax = -Infinity, ymin = Infinity, ymax = -Infinity;
+  for (const s of spec.series) for (const [x, y] of s.data) {
+    if (y == null || (logY && y <= 0)) continue;
+    if (x < xmin) xmin = x; if (x > xmax) xmax = x; if (y < ymin) ymin = y; if (y > ymax) ymax = y;
+  }
+  for (const r of spec.refs || []) { if (r.y < ymin) ymin = r.y; if (r.y > ymax) ymax = r.y; }
+  if (spec.ymin != null) ymin = spec.ymin;
+  if (spec.ymax != null) ymax = spec.ymax;
+  const tfy = (v) => (logY ? Math.log10(v) : v);
+  let t0 = tfy(ymin), t1 = tfy(ymax);
+  const pad = (t1 - t0) * 0.05 || 1;
+  if (spec.ymin == null) t0 -= pad;
+  if (spec.ymax == null) t1 += pad;
+  const yTicks = logY ? logTicks(Math.pow(10, t0), Math.pow(10, t1), H < 250 ? 5 : 7) : niceTicks(t0, t1, H < 250 ? 4 : 5);
+  const ctx = document.createElement("canvas").getContext("2d");
+  ctx.font = "11px Inter, system-ui, sans-serif";
+  const yLabW = Math.max(...yTicks.map((v) => ctx.measureText(fmt.axis(v)).width));
+  const endLabels = spec.series.length >= 4 && W >= 520;
+  ctx.font = "12px Inter, system-ui, sans-serif";
+  const endW = endLabels ? Math.max(...spec.series.map((s) => ctx.measureText(s.name).width)) + 22 : 0;
+  const M = { l: Math.ceil(yLabW) + 12, r: 14 + endW, t: 10, b: 26 };
+  const iw = W - M.l - M.r, ih = H - M.t - M.b;
+  const X = (x) => M.l + ((x - xmin) / (xmax - xmin || 1)) * iw;
+  const Y = (v) => M.t + (1 - (tfy(v) - t0) / (t1 - t0)) * ih;
+  const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, width: W, height: H, "aria-hidden": "true" });
+  const grid = sv("g", { class: "grid" }, svg);
+  const axis = sv("g", { class: "axis" }, svg);
+  for (const v of yTicks) {
+    const y = Y(v);
+    if (y < M.t - 1 || y > M.t + ih + 1) continue;
+    sv("line", { x1: M.l, x2: M.l + iw, y1: y, y2: y }, grid);
+    const t = sv("text", { x: M.l - 8, y: y + 3.5, "text-anchor": "end" }, axis);
+    t.textContent = fmt.axis(v);
+  }
+  let xTicks;
+  if (spec.x === "time") xTicks = timeTicks(xmin, xmax, Math.max(2, Math.floor(iw / 72)));
+  else if (spec.x === "doy") xTicks = DOY_STARTS.map((v, i) => ({ v, label: MONTHS[i] })).filter((t, i) => iw > 520 || i % 2 === 0);
+  else xTicks = niceTicks(xmin, xmax, Math.max(2, Math.floor(iw / 80))).map((v) => ({ v, label: nf(0).format(v) }));
+  sv("line", { class: "base", x1: M.l, x2: M.l + iw, y1: M.t + ih + 0.5, y2: M.t + ih + 0.5 }, svg);
+  for (const t of xTicks) {
+    const x = X(t.v);
+    if (x < M.l - 1 || x > M.l + iw + 1) continue;
+    sv("line", { class: "base", x1: x, x2: x, y1: M.t + ih, y2: M.t + ih + 4 }, svg);
+    const tx = sv("text", { x, y: M.t + ih + 17, "text-anchor": "middle" }, axis);
+    tx.textContent = t.label;
+  }
+  if (spec.xLabel) { const tx = sv("text", { x: M.l + iw, y: M.t + ih + 17, "text-anchor": "end" }, axis); tx.textContent = ""; }
+  // reference lines
+  const refl = sv("g", { class: "refl" }, svg);
+  for (const r of spec.refs || []) {
+    const y = Y(r.y);
+    if (y < M.t || y > M.t + ih) continue;
+    sv("line", { x1: M.l, x2: M.l + iw, y1: y, y2: y }, refl);
+    if (r.label) { const t = sv("text", { x: M.l + 6, y: y - 5 }, refl); t.textContent = r.label; }
+  }
+  // band
+  if (spec.band) {
+    const a = spec.series[spec.band[0]].data.filter((p) => p[1] != null), b = spec.series[spec.band[1]].data.filter((p) => p[1] != null);
+    const bm = new Map(b.map((p) => [p[0], p[1]]));
+    const pts = a.filter((p) => bm.has(p[0]));
+    if (pts.length > 1) {
+      const top = pts.map((p) => `${X(p[0]).toFixed(1)},${Y(Math.max(p[1], bm.get(p[0]))).toFixed(1)}`);
+      const bot = pts.slice().reverse().map((p) => `${X(p[0]).toFixed(1)},${Y(Math.min(p[1], bm.get(p[0]))).toFixed(1)}`);
+      sv("polygon", { class: `bandfill fil-${spec.series[spec.band[0]].slot}`, points: top.concat(bot).join(" ") }, svg);
+    }
+  }
+  // series (draw price / slot 0 first so averages sit on top)
+  const order = spec.series.map((s, i) => i).sort((i, j) => (spec.series[i].slot === 0 ? -1 : 0) - (spec.series[j].slot === 0 ? -1 : 0));
+  for (const i of order) {
+    const s = spec.series[i];
+    let d = "", pen = false;
+    for (const [x, y] of s.data) {
+      if (y == null || (logY && y <= 0)) { pen = false; continue; }
+      d += (pen ? "L" : "M") + X(x).toFixed(1) + "," + Y(y).toFixed(1);
+      pen = true;
+    }
+    sv("path", { class: `ln ser-${s.slot}${s.slot === 0 && spec.series.length > 1 ? " thin" : ""}`, d }, svg);
+  }
+  // direct end labels (charts with four or more series), with connectors for lines that end early
+  if (endLabels) {
+    const lab = spec.series.map((s) => {
+      const pts = s.data.filter((p) => p[1] != null && (!logY || p[1] > 0));
+      const last = pts[pts.length - 1];
+      return { s, x: X(last[0]), y: Y(last[1]) };
+    }).sort((a, b) => a.y - b.y);
+    for (let i = 1; i < lab.length; i++) {
+      const prev = lab[i - 1].ly ?? lab[i - 1].y;
+      if (lab[i].y - prev < 14) lab[i].ly = prev + 14;
+    }
+    lab.forEach((l) => { l.ly = Math.min(M.t + ih, Math.max(M.t + 4, l.ly ?? l.y)); });
+    const lg = sv("g", {}, svg);
+    const xr = M.l + iw;
+    for (const l of lab) {
+      if (xr - l.x > 3 || Math.abs(l.ly - l.y) > 1) sv("path", { class: `ser-${l.s.slot}`, d: `M${l.x.toFixed(1)},${l.y.toFixed(1)}L${(xr + 4).toFixed(1)},${l.ly.toFixed(1)}`, fill: "none", "stroke-width": 1, opacity: 0.5 }, lg);
+      sv("line", { class: `ser-${l.s.slot}`, x1: xr + 4, x2: xr + 12, y1: l.ly, y2: l.ly, "stroke-width": 2, "stroke-linecap": "round" }, lg);
+      const t = sv("text", { x: xr + 16, y: l.ly + 4, class: "endlab" }, lg);
+      t.textContent = l.s.name;
+    }
+  }
+  // marks
+  const mg = sv("g", {}, svg);
+  for (const m of marks) {
+    if (m.y == null || m.x < xmin || m.x > xmax) continue;
+    sv("circle", { class: `mk mk-${m.kind || "info"}`, cx: X(m.x).toFixed(1), cy: Y(m.y).toFixed(1), r: m.kind === "video" ? 3.6 : 4.5 }, mg);
+  }
+  // hover layer
+  const xh = sv("line", { class: "xh", y1: M.t, y2: M.t + ih, visibility: "hidden" }, svg);
+  const hdots = spec.series.map((s) => sv("circle", { class: `hdot fil-${s.slot}`, r: 4, visibility: "hidden" }, svg));
+  plot.append(svg);
+  const tip = el("div", { class: "tip", hidden: true });
+  plot.append(tip);
+  const primary = spec.series.reduce((a, s) => (s.data.length > a.data.length ? s : a), spec.series[0]);
+  let cur = -1;
+  const show = (i) => {
+    if (i < 0 || i >= primary.data.length) return;
+    cur = i;
+    const x = primary.data[i][0];
+    const px = X(x);
+    xh.setAttribute("x1", px); xh.setAttribute("x2", px); xh.setAttribute("visibility", "visible");
+    tip.replaceChildren(el("div", { class: "when", text: xLabelOf(spec, x) }));
+    spec.series.forEach((s, k) => {
+      const j = bisect(s.data, x);
+      const p = j >= 0 ? s.data[j] : null;
+      const near = p && Math.abs(p[0] - x) <= (spec.x === "time" ? 8 : 4) && p[1] != null;
+      if (near) {
+        hdots[k].setAttribute("cx", X(p[0])); hdots[k].setAttribute("cy", Y(p[1])); hdots[k].setAttribute("visibility", "visible");
+        tip.append(el("div", { class: "row" }, el("i", { class: `key bg-${s.slot}`, "aria-hidden": "true" }), el("b", { text: fmt.tip(p[1]) }), el("span", { text: s.name })));
+      } else hdots[k].setAttribute("visibility", "hidden");
+    });
+    const win = spec.x === "time" ? (spec.id === "year" ? 0.5 : 4) : 2;
+    const near = marks.filter((m) => Math.abs(m.x - x) <= win);
+    if (near.length) {
+      const box = el("div", { class: "note" });
+      near.slice(0, 4).forEach((m) => box.append(el("div", { text: (m.kind === "video" ? "Video: " : "") + m.label })));
+      if (near.length > 4) box.append(el("div", { text: `+${near.length - 4} more` }));
+      tip.append(box);
+    }
+    tip.hidden = false;
+    const tw = tip.offsetWidth, th = tip.offsetHeight;
+    let left = px + 14;
+    if (left + tw > W) left = px - tw - 14;
+    if (left < 0) left = 0;
+    tip.style.transform = `translate(${left}px, ${Math.max(0, M.t + 4)}px)`;
+    void th;
+  };
+  const hide = () => { tip.hidden = true; xh.setAttribute("visibility", "hidden"); hdots.forEach((d) => d.setAttribute("visibility", "hidden")); };
+  plot.onpointermove = (ev) => {
+    const r = plot.getBoundingClientRect();
+    const sx = ((ev.clientX - r.left) / r.width) * W;
+    if (sx < M.l - 6 || sx > M.l + iw + 6) { hide(); return; }
+    const x = xmin + ((sx - M.l) / iw) * (xmax - xmin);
+    show(bisect(primary.data, x));
+  };
+  plot.onpointerleave = hide;
+  plot.onblur = hide;
+  plot.onkeydown = (ev) => {
+    if (ev.key !== "ArrowLeft" && ev.key !== "ArrowRight" && ev.key !== "Escape") return;
+    ev.preventDefault();
+    if (ev.key === "Escape") { hide(); return; }
+    const step = Math.max(1, Math.round(primary.data.length / 120));
+    const base = cur < 0 ? primary.data.length - 1 : cur;
+    show(Math.min(primary.data.length - 1, Math.max(0, base + (ev.key === "ArrowRight" ? step : -step))));
+  };
+}
+
+function buildTable(spec, marks) {
+  const wrap = el("div", { class: "tablewrap" });
+  const t = el("table", { class: "data" });
+  const fmt = FMT[spec.fmt] || FMT.num1;
+  const primary = spec.series.reduce((a, s) => (s.data.length > a.data.length ? s : a), spec.series[0]);
+  const step = Math.max(1, Math.ceil(primary.data.length / 160));
+  const head = el("tr", {}, el("th", { scope: "col", text: spec.x === "time" ? "Date" : spec.x === "doy" ? "Day of year" : "Day" }));
+  spec.series.forEach((s) => head.append(el("th", { scope: "col", text: s.name })));
+  t.append(el("thead", {}, head));
+  const body = el("tbody");
+  const rows = [];
+  for (let i = primary.data.length - 1; i >= 0; i -= step) rows.push(primary.data[i][0]);
+  for (const x of rows) {
+    const tr = el("tr", {}, el("td", { text: spec.x === "time" ? fmtDate(x) : String(x) }));
+    spec.series.forEach((s) => { const j = bisect(s.data, x); const p = s.data[j]; tr.append(el("td", { text: p && Math.abs(p[0] - x) <= 8 && p[1] != null ? fmt.tip(p[1]) : "–" })); });
+    body.append(tr);
+  }
+  t.append(body);
+  wrap.append(t);
+  if (spec.table) {
+    const ct = el("table", { class: "data" });
+    ct.append(el("thead", {}, el("tr", {}, ...["Cycle", "Top", "Top price", "Low", "Low price", "Days top→low", "Drawdown"].map((h) => el("th", { scope: "col", text: h })))));
+    const cb = el("tbody");
+    spec.table.forEach((r) => cb.append(el("tr", {}, el("td", { text: r.cycle }), el("td", { text: fmtIso(r.top) }), el("td", { text: "$" + nf(0).format(r.top_price) }), el("td", { text: fmtIso(r.low) }), el("td", { text: "$" + nf(0).format(r.low_price) }), el("td", { text: String(r.days) }), el("td", { text: r.drawdown + "%" }))));
+    ct.append(cb);
+    const box = el("div", {});
+    box.append(ct, el("div", { style: "height:10px" }), t);
+    wrap.replaceChildren(box);
+  }
+  if (marks && marks.length && spec.id !== "year") {
+    const mt = el("table", { class: "data" });
+    mt.append(el("thead", {}, el("tr", {}, el("th", { scope: "col", text: "Marker date" }), el("th", { scope: "col", text: "Event" }))));
+    const mb = el("tbody");
+    marks.forEach((m) => mb.append(el("tr", {}, el("td", { text: fmtDate(m.x) }), el("td", { text: m.label }))));
+    mt.append(mb);
+    const box = el("div", {});
+    box.append(mt, el("div", { style: "height:10px" }), ...wrap.childNodes);
+    wrap.replaceChildren(box);
+  }
+  return wrap;
+}
+
+function buildHeatmap(fig, spec) {
+  const host = el("div", { class: "heat" });
+  const t = el("table");
+  const hr = el("tr", {}, el("th", { scope: "col", text: "Year" }));
+  MONTHS.forEach((m) => hr.append(el("th", { scope: "col", text: m })));
+  hr.append(el("th", { scope: "col", text: "Q4" }));
+  t.append(el("thead", {}, hr));
+  const tb = el("tbody");
+  const cell = (v, extra) => {
+    if (v == null) return el("td", { class: "na" + (extra ? " " + extra : ""), text: "·" });
+    const share = Math.min(1, Math.abs(v) / 45);
+    const pctMix = Math.round(12 + share * 78);
+    const td = el("td", { class: extra || null, text: (v > 0 ? "+" : "") + Math.round(v) });
+    td.style.background = `color-mix(in oklab, var(${v >= 0 ? "--pos" : "--neg"}) ${pctMix}%, var(--surface))`;
+    if (pctMix >= 60) td.style.color = "var(--on-strong)";
+    td.title = `${v > 0 ? "+" : ""}${v}%`;
+    return td;
+  };
+  spec.rows.slice().reverse().forEach((r) => {
+    const tr = el("tr", {}, el("th", { scope: "row", text: String(r.year) + (r.partial ? "*" : "") }));
+    r.m.forEach((v) => tr.append(cell(v)));
+    tr.append(cell(r.q4, "q4"));
+    tb.append(tr);
+  });
+  t.append(tb);
+  host.append(t);
+  fig.append(el("div", { class: "scale" }, el("span", { text: "−45% or worse" }), el("span", { class: "ramp", "aria-hidden": "true" }), el("span", { text: "+45% or better" })));
+  fig.append(host);
+  if (spec.read) fig.append(el("p", { class: "fig-read", text: spec.read }));
+  fig.append(el("div", { class: "fig-foot" }, el("span", { text: "Source: " + spec.source }), el("span", { text: "* 2026 runs to 16 Dec 2026" })));
+}
+
+/* ---------------- page rendering ---------------- */
+async function getJSON(path) {
+  const r = await fetch(path);
+  if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
+  return r.json();
+}
+
+function slug(k) { return "item-" + k; }
+
+function renderFacts(cat, videos) {
+  const by = (t) => cat.filter((c) => c.type === t && c.count > 0).length;
+  const facts = [
+    [videos.length, "videos read"],
+    [by("indicator"), "indicators"],
+    [by("macro"), "macro & market series"],
+    [by("strategy"), "strategies"],
+    [by("framework"), "frameworks"],
+    [by("tool"), "tools & platforms"],
+  ];
+  const host = $("#facts");
+  host.replaceChildren(...facts.map(([v, l]) => el("div", { class: "fact" }, el("span", { class: "v", text: String(v) }), el("span", { class: "l", text: l }))));
+}
+
+function renderTop(cat) {
+  const keys = $("#typekeys");
+  keys.replaceChildren(...Object.entries(TYPES).map(([k, t]) => el("span", {}, el("i", { class: `sw ${k}`, "aria-hidden": "true" }), document.createTextNode(t.label))));
+  const top = cat.slice().sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)).slice(0, 25);
+  const max = top[0].count;
+  $("#topbars").replaceChildren(...top.map((c) => el("div", { class: "bar-row" },
+    el("a", { href: "#" + slug(c.k), text: c.name, title: c.name }),
+    el("div", { class: "track", "aria-hidden": "true" }, el("i", { class: `fillbar ${c.type}`, style: `width:${(c.count / max) * 100}%` })),
+    el("span", { class: "n", text: String(c.count) }))));
+}
+
+function renderApproach(points) {
+  const ul = el("ul");
+  for (const p of points) ul.append(el("li", {}, el("b", { text: p.lead + " " }), document.createTextNode(p.text)));
+  $("#approach").replaceChildren(ul);
+}
+
+let VIDEOS = [], VBYID = new Map(), CAT = [], CHARTS = new Map();
+
+function mentionsFor(c) {
+  const out = [];
+  for (const v of VIDEOS) {
+    const its = v.items.filter((it) => it.k === c.k);
+    if (its.length) out.push({ v, its });
+  }
+  return out;
+}
+
+function entryNode(c, compact) {
+  const art = el("article", { class: "entry" + (c.chart ? " has-chart" : ""), id: slug(c.k) });
+  const range = c.first === c.last ? fmtIso(c.first) : `${fmtIso(c.first)} – ${fmtIso(c.last)}`;
+  const g = c.guests || 0;
+  const countText = c.count > 0
+    ? `${c.count} video${c.count === 1 ? "" : "s"}${g ? ` (+${g} guest)` : ""}`
+    : `${g} guest video${g === 1 ? "" : "s"}`;
+  art.append(el("header", { class: "entry-head" },
+    el("h4", { text: c.name }),
+    el("span", { class: "badge" }, el("i", { class: `dot ${c.type}`, "aria-hidden": "true" }), document.createTextNode(TYPES[c.type].label)),
+    el("span", { class: "meta", text: `${countText} · ${range}` })));
+  const body = el("div", { class: "entry-body" });
+  const kv = el("div", { class: "kv" });
+  if (c.guest) kv.append(el("p", { class: "aka guest", text: `Raised by a guest speaker (${c.guest}), not by Cowen himself.` }));
+  if (c.aka && c.aka.length) kv.append(el("p", { class: "aka", text: "Also called: " + c.aka.join(", ") }));
+  kv.append(el("p", {}, el("b", { text: "What it is. " }), document.createTextNode(c.what)));
+  if (c.how) kv.append(el("p", {}, el("b", { text: "How he uses it. " }), document.createTextNode(c.how)));
+  if (c.levels && c.levels.length) {
+    kv.append(el("p", {}, el("b", { text: "Levels and rules he cites" })));
+    kv.append(el("ul", { class: "levels" }, ...c.levels.map((l) => el("li", { text: l }))));
+  }
+  if (c.chartref) {
+    const ref = CAT.find((x) => x.k === c.chartref);
+    if (ref && ref.chart && CHARTS.has(ref.chart)) {
+      kv.append(el("p", { class: "aka" }, document.createTextNode("Related chart: "), el("a", { href: "#" + slug(ref.k), text: CHARTS.get(ref.chart).title }), document.createTextNode(` (in the ${ref.name} entry)`)));
+    }
+  }
+  body.append(kv);
+  if (c.chart && CHARTS.has(c.chart)) {
+    const fig = el("figure", { class: "fig", "data-chart": c.chart });
+    body.append(fig);
+    queueChart(fig, CHARTS.get(c.chart));
+  }
+  art.append(body);
+  const ms = mentionsFor(c);
+  const det = el("details", { class: "mentions" });
+  det.append(el("summary", { text: `Notes from each of the ${ms.length} video${ms.length === 1 ? "" : "s"}` }));
+  det.addEventListener("toggle", () => {
+    if (!det.open || det.dataset.filled) return;
+    det.dataset.filled = "1";
+    const ol = el("ol", { class: "mlist" });
+    ms.forEach(({ v, its }) => {
+      const box = el("div", { class: "t" }, el("a", { href: ytAt(v.url, its[0].ts), target: "_blank", rel: "noopener", text: v.title }));
+      if (v.speaker && v.speaker !== "Benjamin Cowen") box.append(el("span", { class: "spk", text: "Speaker: " + v.speaker }));
+      its.forEach((it) => {
+        box.append(el("p", { text: it.note }));
+        if (it.q) box.append(el("span", { class: "quote" }, el("a", { href: ytAt(v.url, it.ts), target: "_blank", rel: "noopener", text: `[${it.ts}]` }), document.createTextNode(` "${it.q}"`)));
+      });
+      ol.append(el("li", {}, el("span", { class: "d", text: fmtIso(v.date) }), box));
+    });
+    det.append(ol);
+  }, { once: false });
+  art.append(det);
+  return art;
+}
+
+const chartQueue = [];
+let chartIO = null;
+function queueChart(fig, spec) {
+  fig._spec = spec;
+  if (!chartIO) {
+    chartIO = new IntersectionObserver((entries) => {
+      for (const e of entries) if (e.isIntersecting && !e.target._built) { e.target._built = true; buildFigure(e.target, e.target._spec); chartIO.unobserve(e.target); }
+    }, { rootMargin: "600px 0px" });
+  }
+  // a titled placeholder keeps the frame complete before the chart draws
+  fig.replaceChildren(el("div", { class: "fig-title" }, el("h4", { text: spec.title }), el("span", { class: "sub", text: spec.subtitle || "" })), el("div", { style: "height:240px" }));
+  chartIO.observe(fig);
+}
+
+const GROUP_ORDER = [];
+function renderCatalog(groups) {
+  const host = $("#catalog-body");
+  const q = $("#cat-search").value.trim().toLowerCase();
+  const type = (document.querySelector('input[name="ctype"]:checked') || {}).value || "all";
+  host.replaceChildren();
+  let shown = 0;
+  for (const g of groups) {
+    const items = CAT.filter((c) => c.group === g.id && (type === "all" || c.type === type) && (!q || c._hay.includes(q)))
+      .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+    if (!items.length) continue;
+    shown += items.length;
+    const sec = el("section", { class: "group", "aria-label": g.title });
+    sec.append(el("div", { class: "group-head" }, el("h3", { text: g.title }), el("span", { class: "gn", text: `${items.length} item${items.length === 1 ? "" : "s"}` })));
+    if (g.intro) sec.append(el("p", { class: "group-intro", text: g.intro }));
+    const major = items.filter((c) => c.how || c.chart || c.count >= 3);
+    const minor = items.filter((c) => !(c.how || c.chart || c.count >= 3));
+    major.forEach((c) => sec.append(entryNode(c)));
+    if (minor.length) {
+      sec.append(el("div", { class: "group-head" }, el("h3", { text: "Mentioned once or twice", style: "font-size:15px" })));
+      const grid = el("div", { class: "mini" });
+      minor.forEach((c) => grid.append(entryNode(c, true)));
+      sec.append(grid);
+    }
+    host.append(sec);
+  }
+  if (!shown) host.append(el("p", { class: "empty", text: "No catalog items match. Try a shorter search or choose All." }));
+  $("#cat-count").textContent = q || type !== "all" ? `${shown} of ${CAT.length} items shown` : `${CAT.length} items`;
+}
+
+function videoNode(v) {
+  const art = el("article", { class: "video", id: "video-" + v.id });
+  const head = el("div", { class: "vhead" },
+    el("span", { class: "vnum", text: "#" + String(v.id).padStart(3, "0") }),
+    el("span", { class: "vdate", text: `${fmtIso(v.date)} · ${v.dur}` }),
+    v.speaker && v.speaker !== "Benjamin Cowen" ? el("span", { class: "vspeaker", text: "Speaker: " + v.speaker }) : null);
+  art.append(head, el("a", { class: "vtitle", href: v.url, target: "_blank", rel: "noopener", text: v.title }));
+  art.append(el("p", { class: "vsum", text: v.summary }));
+  if (v.items.length) {
+    const chips = el("div", { class: "vchips" });
+    const seen = new Set();
+    v.items.forEach((it) => {
+      if (seen.has(it.k)) return; seen.add(it.k);
+      const c = CAT.find((x) => x.k === it.k);
+      if (!c) return;
+      chips.append(el("a", { href: "#" + slug(c.k), title: "Open in catalog" }, el("span", { class: "badge" }, el("i", { class: `dot ${c.type}`, "aria-hidden": "true" }), document.createTextNode(c.name))));
+    });
+    art.append(chips);
+    const det = el("details", { class: "vdetail" });
+    det.append(el("summary", { text: `Details: ${v.items.length} item${v.items.length === 1 ? "" : "s"}${v.takeaways && v.takeaways.length ? " and key takeaways" : ""}` }));
+    det.addEventListener("toggle", () => {
+      if (!det.open || det.dataset.filled) return;
+      det.dataset.filled = "1";
+      if (v.takeaways && v.takeaways.length) det.append(el("ul", { class: "takeaways" }, ...v.takeaways.map((t) => el("li", { text: t }))));
+      const tbl = el("table");
+      tbl.append(el("thead", {}, el("tr", {}, el("th", { scope: "col", text: "Item" }), el("th", { scope: "col", text: "What he said in this video" }))));
+      const tb = el("tbody");
+      v.items.forEach((it) => {
+        const c = CAT.find((x) => x.k === it.k);
+        tb.append(el("tr", {},
+          el("td", {}, el("span", { class: "badge" }, el("i", { class: `dot ${c ? c.type : it.t}`, "aria-hidden": "true" }), document.createTextNode(c ? c.name : it.k))),
+          el("td", {}, document.createTextNode(it.note),
+            it.q ? el("span", { class: "quote" }, el("a", { href: ytAt(v.url, it.ts), target: "_blank", rel: "noopener", text: `[${it.ts}]` }), document.createTextNode(` "${it.q}"`)) : null)));
+      });
+      tbl.append(tb);
+      det.append(el("div", { class: "itable" }, tbl));
+    });
+    art.append(det);
+  }
+  return art;
+}
+
+function renderVideos() {
+  const q = $("#vid-search").value.trim().toLowerCase();
+  const list = VIDEOS.filter((v) => !q || v._hay.includes(q));
+  const host = $("#video-list");
+  host.replaceChildren(...list.map(videoNode));
+  if (!list.length) host.append(el("p", { class: "empty", text: "No videos match this search." }));
+  $("#vid-count").textContent = q ? `${list.length} of ${VIDEOS.length} videos match` : `${VIDEOS.length} videos`;
+}
+
+async function main() {
+  const [videos, catalog, charts] = await Promise.all([getJSON("videos.json"), getJSON("catalog.json"), getJSON("charts.json")]);
+  const meta = catalog.find((c) => c.kind === "meta") || {};
+  CAT = catalog.filter((c) => c.kind !== "meta");
+  VIDEOS = videos.slice().sort((a, b) => b.date.localeCompare(a.date) || b.id - a.id);
+  VIDEOS.forEach((v) => VBYID.set(v.id, v));
+  charts.filter((c) => c.kind !== "meta").forEach((c) => CHARTS.set(c.id, c));
+  const catByK = new Map(CAT.map((c) => [c.k, c]));
+  CAT.forEach((c) => { c._hay = [c.name, c.what, c.how || "", (c.aka || []).join(" "), (c.levels || []).join(" ")].join(" ").toLowerCase(); });
+  VIDEOS.forEach((v) => { v._hay = [v.title, v.summary, (v.takeaways || []).join(" "), v.items.map((it) => (catByK.get(it.k) || {}).name + " " + it.note).join(" ")].join(" ").toLowerCase(); });
+
+  renderFacts(CAT, VIDEOS);
+  renderTop(CAT);
+  renderApproach(meta.approach || []);
+
+  // hero chart: BTC over the year with one dot per video
+  const yearSpec = CHARTS.get("year");
+  if (yearSpec) {
+    const priceByDay = new Map(yearSpec.series[0].data.map((p) => [p[0], p[1]]));
+    const vm = VIDEOS.map((v) => { const d = isoToDay(v.date); return { x: d, y: priceByDay.get(d) ?? priceByDay.get(d - 1), label: v.title, kind: "video" }; }).filter((m) => m.y != null);
+    buildFigure($("#fig-year"), yearSpec, vm);
+  }
+
+  // catalog filters
+  const chipsHost = $("#cat-types");
+  const opts = [["all", "All"]].concat(Object.entries(TYPES).map(([k, t]) => [k, t.plural]));
+  chipsHost.replaceChildren(...opts.map(([v, l], i) => el("label", {}, el("input", { type: "radio", name: "ctype", value: v, id: "ctype-" + v, checked: i === 0 }), el("span", {}, v !== "all" ? el("i", { class: `dot ${v}`, "aria-hidden": "true" }) : null, document.createTextNode(l)))));
+  const groups = meta.groups || [];
+  renderCatalog(groups);
+  let t1 = 0;
+  $("#cat-search").addEventListener("input", () => { clearTimeout(t1); t1 = setTimeout(() => renderCatalog(groups), 160); });
+  chipsHost.addEventListener("change", () => renderCatalog(groups));
+
+  renderVideos();
+  let t2 = 0;
+  $("#vid-search").addEventListener("input", () => { clearTimeout(t2); t2 = setTimeout(renderVideos, 160); });
+  const xb = $("#vid-expand");
+  xb.addEventListener("click", () => {
+    const open = xb.textContent === "Expand all";
+    document.querySelectorAll("#video-list details.vdetail").forEach((d) => { d.open = open; });
+    xb.textContent = open ? "Collapse all" : "Expand all";
+  });
+  if (meta.footer) $("#footer").textContent = meta.footer;
+  if (location.hash && location.hash.length > 1) {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target) target.scrollIntoView();
+  }
+}
+main().catch((err) => {
+  const msg = "The report data could not be loaded (" + err.message + "). Reload the page to try again.";
+  ["#catalog-body", "#video-list"].forEach((s) => $(s).replaceChildren(el("p", { class: "empty", text: msg })));
+});
+})();
+</script>

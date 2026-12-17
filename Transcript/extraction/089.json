@@ -1,0 +1,37 @@
+{
+ "id": 89,
+ "file": "089_2026-06-09_vxnpP3EOl-8_Bitcoin_A_Beautiful_Chart.txt",
+ "title": "Bitcoin: A Beautiful Chart",
+ "date": "2026-06-09",
+ "duration": "8:04",
+ "url": "https://www.youtube.com/watch?v=vxnpP3EOl-8",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen highlights the chart of Bitcoin supply in profit versus supply in loss: the two lines have now crossed, and every prior market cycle bottom came only after such a cross, usually 1-4 months later. That puts a likely cycle low somewhere between now and about October 2026, and he favors DCAing after the June low.",
+ "key_takeaways": [
+  "Supply in profit and supply in loss have crossed, so he is now open to a market cycle low forming, likely within 1-4 months (now to about October).",
+  "Supply in loss is about 51%, versus prior-cycle peaks of about 55% (2022), 60%, 64% and 54% (2011), so he says 'don't get too greedy' waiting for deeper levels.",
+  "Strategy: DCA for 3-4 months after the flip / June low, accept possible Q4 pain, then enjoy the following bull years (2027-2028)."
+ ],
+ "items": [
+  {"name": "Supply in Profit / Loss",
+   "type": "indicator",
+   "what_it_is": "The percentage of all bitcoins whose current price is above (in profit) or below (in loss) the price at which they last moved.",
+   "how_used_here": "The lines have now crossed; cycle lows followed crosses by 1-4 months (2014: September to January; 2018: November to December; 2022: June, again September, low November). Supply in loss is about 51% versus 55-64% at past bottoms.",
+   "evidence": "[2:01] So we are at a point now where they have crossed"},
+  {"name": "Momentum (All-Time Highs Lead to All-Time Highs)",
+   "type": "indicator",
+   "what_it_is": "The tendency of a trend to persist: new all-time highs tend to bring more highs, and bear markets tend to last longer than expected.",
+   "how_used_here": "When supply in profit hits 100% in a bull market, it tends to stay there for a while. He values momentum over patterns like head and shoulders, and says bear markets can run longer than people think.",
+   "evidence": "[1:11] that's why momentum is an important indicator."},
+  {"name": "Dollar-Cost Averaging (DCA)",
+   "type": "strategy",
+   "what_it_is": "Buying a fixed amount at regular intervals regardless of price, to average out the entry cost.",
+   "how_used_here": "Ignore BTC in the first half of the year, when rallies get faded. After the supply lines flip or the June low, DCA for 3-4 months, accept that Q4 may 'wreck you' (as in 2018, 2022), then ride the bull.",
+   "evidence": "[4:59] if all you ever did was DCA Bitcoin when these things flipped and"},
+  {"name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year pattern of bull market, peak, bear market and bottom.",
+   "how_used_here": "The supply chart makes the cycle 'so obvious'. He expects a few months with the metrics crossed, then the cycle to continue into 2027-2028, and predicts this year's critics will become its cheerleaders.",
+   "evidence": "[7:06] four-year cycle is just so obvious and clear that it it's baffling to me"}
+ ]
+}

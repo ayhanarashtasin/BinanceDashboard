@@ -1,0 +1,175 @@
+# #160 | Bitcoin: Dubious Speculation
+Date: 2025-12-28
+Duration: 20:44
+URL: https://www.youtube.com/watch?v=Xt6qAcMo_is
+Transcript Source: show_transcript
+Segments: 162 | Words: 3767
+Crypto/TA/On-Chain Indicators (5): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Terminal Price / Balanced Price; Social Risk / Social Interest; RSI / MACD / Fibonacci / Heikin-Ashi / Pi Cycle / Volume
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (1): Risk Management / Profit-Taking / Hedging / Portfolio Allocation
+Cycle/Playbook Frameworks (2): Time-Based vs. Price-Based Capitulation & Bottom Timing; 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin dubious speculation. If you guys like the content, make sure you subscribe to
+[0:12] the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at intothecryptoverse.com.
+[0:19] The link is in the description below.
+[0:21] Again, the sale will end in just a few days, so make sure you guys check it out and lock in the lower rate before 2026.
+[0:29] We also have the new direct access option as well if you're looking for something more. In this video, I just want to talk about Bitcoin. I want to talk about what I think is happening.
+[0:38] What are the things to look for going into 2026. All right. Now, here's the thing. Bitcoin in terms of the the the
+[0:48] current market structure right now, you can say, is it like 2020? Is it like what it looked like going into 2022 or going into 2018 or 2014?
+[0:59] In a sense, yes. Right? I mean, here's the 2022 top high, higher high, bleed
+[1:05] down, rally back up, and then drop. If it's playing out like 2022,
+[1:12] which I don't really think it is, to be honest. If it is, then we basically
+[1:19] still have this rally to the bull market support band ahead of us, and we're kind of in this phase right here.
+[1:27] I don't think we're following that right now. I don't. Um, one of the reasons why I don't is
+[1:34] because in this one we were coming off of a euphoric top. This is the social interest for Bitcoin.
+[1:42] So, it's Bitcoin price color coded by a social interest. We are coming off a euphoric top like 2017, like 2021. This
+[1:50] one is an apathetic top. It's more like 2019. So when we look at the bare
+[1:57] markets of 2014 and um 2018 and 2022, well, first of all, you can see that this cycle lasted the same length as the
+[2:06] last two cycles with diminishing returns. And interestingly enough, every cycle, a lot of people are like, "Oh, this is when diminishing returns will die." I don't think so, right? I think
+[2:14] it's still going to go on. I think eventually it will, but only after some like big macroeconomic event causes Bitcoin to do something in a cycle that
+[2:22] it doesn't normally do where it like goes down when it normally doesn't. And maybe that's this year because technically this year Bitcoin what has
+[2:29] been red. So maybe if we can get a if if if 2025 is red and 2026 is red, which is
+[2:35] kind of my base case, um then perhaps next cycle something different happens because it had a longer period to to
+[2:43] consolidate. But when you look at a chart like this and you're like, "All right, well, if the top is in, then we have to consider the bare market
+[2:51] possibility, right? And if you look at the ROI after the cycle peak, I don't really know that this is tracking the
+[2:59] prior bare markets, right? I mean, like, let's go one by one. There's there's one bare market that it's tracking, but it's not any of these. If you look at the
+[3:08] this this bare market, uh, peak two, right? like we're not we didn't really get that massive drop and then it
+[3:15] bounced back up. Why? Because we topped on apathy. The next cycle we had this massive drop and then it bounced back
+[3:23] up. Why didn't we get that? Because we topped on apathy, not euphoria. Last cycle even, we had this larger drop
+[3:31] around this time. It would have started a few days ago. We didn't get it. Why not? because we topped on apathy rather than euphoria.
+[3:44] So what we have to look at is the only other time in history where Bitcoin topped on apathy
+[3:52] rather than euphoria. And again, the reason for that is because of monetary policy, right? And and you looking at
+[4:00] social interest, seeing that we topped out on apathy, seeing that it's not like 2021, it's not like 2017, it's like
+[4:07] 2019. Remember back then Bitcoin found a top two months before the balance sheet of the Fed
+[4:16] started to go up, right? Same thing is happening now.
+[4:22] You could argue that the balance sheet of the Fed is going to start going up in 2026 just like it started going up over here. And then while it did that, a lot
+[4:31] of people are confused. Well, if the balance sheet is going to start going up, why is Bitcoin bleeding? Well, I don't know. Like why did it bleed in 2019 when the balance sheet was going
+[4:38] up? Probably because the markets are forward-looking. And if you wait until the robins are here, spring is over.
+[4:47] So arguably, we are in this phase right now where we're bleeding
+[4:54] as we topped on apathy. We just there's not enough new participants coming into the market to care. And when that
+[5:01] happens, you top on apathy. But when you top on apathy rather than euphoria, you get a bare market that doesn't look like
+[5:09] a panic riddle bare market where people are capitulating and Bitcoin drops like 50% within the first few weeks.
+[5:19] You get a bare market that looks like the 2019 bare market where it's just a slow bleed and people
+[5:27] get frustrated and they're like, "What is going on? Why are people selling?" You know, it's like how can you sell
+[5:34] when there wasn't a euphoria phase? It's like if if you look at the pi cycle top indicator that didn't trigger. If you look at the terminal price, like that
+[5:41] didn't trigger. Like none of the stuff triggered. So why people are upset that people are selling, but what you're
+[5:49] experiencing, what a lot of people are experiencing is timebased capitulation, right? They're they're just tired of sitting around watching Bitcoin bleed.
+[6:01] And you can't blame them. I mean, look at the valuation of Bitcoin against silver.
+[6:08] It's just falling off a cliff. So, what happens is people see this, they then trade in their Bitcoin for something else because the other things that are
+[6:16] moving are doing much better. That's what's happening, right? So what you're what people what you're experiencing
+[6:23] right now in the market in my opinion is timebased capitulation which is kind of how it played out in the 2019 bare market where it was a slow grind down.
+[6:36] Now the hard part right now is obviously predicting short-term price action and I can't do that right? I'm not great at
+[6:43] predicting short-term price action. I equate short-term price action as a random walk akin to geometric brownie in
+[6:51] motion for any of the people studying physics. So, it's not really a predictable thing. When you look at 2022
+[6:59] on that first drop, the bounce was a pretty nice bounce, right? We rallied over those three weeks about 40%.
+[7:09] This bounce here, 15%. Huh? Is that just because of diminishing returns and diminishing
+[7:17] losses? I don't think so. What happened in 2019 after that initial drop? How far did it rally before dropping back down?
+[7:24] About 14%. And then what happened is Bitcoin then swept the low
+[7:32] from before that final rally began. And then after sweeping that low, it then rallied to the bull market support band.
+[7:40] So, there's part of me that wonders if that's how it's going to play out, where Bitcoin simply sweeps the low from April
+[7:50] of 2025, where perhaps the path is something like this and then back up and then something
+[7:59] like that. I could see it playing out like that. But I've already made all the trades I'm going to make, right? I told you guys, you know, back in October, the
+[8:08] the peak for Bitcoin was likely um in Q4. And I I've always said that I've been pretty steadfast about that. Q4 of
+[8:17] the post happening year is when the top is in. So, what I what I could see happening is I I think there will be a counter trend rally back up, but I don't
+[8:25] think it's going to happen this year, right? Obviously, I mean, I've been saying I know it sounds silly to say that now it's already December 28th, but I've been saying that for weeks, right?
+[8:31] Like I don't think it's going to happen this year. I think it's going to happen next year and I wonder if if people are waiting for 2026 to see if something changes and if it doesn't change maybe
+[8:40] you get that quick wick down and then a rally back up and then kind of consolidate back down. That's essentially what happened in 2019. Um
+[8:48] something like that is where it kind of went down back up and then back down.
+[8:53] You can see it. And on that drop down it was just a wick and then straight back up.
+[8:59] So I don't I mean again I don't know if it's going to play out like that. At this point, I've already made my portfolio how I want it to be for what I think is the Bitcoin bare market, right?
+[9:08] Like, I'm not going to go panic sell now or panic buy or anything like that. If Bitcoin does come down here, like maybe
+[9:15] that'll offer some attractive opportunities. I just know that historically, if you do believe this is more like the 2022 bare market or the
+[9:23] 2018 bare market, what you'll notice is that even when the bare market is confirmed, you still typically get that rally to the 50week moving average at
+[9:30] some point. And that's currently at around 102,000, a little bit less than 102K.
+[9:36] Note, there's no such thing as a sure thing. We did not get the rally, the 50we in 2014, right? It did not happen.
+[9:43] But the counterpoint is we didn't even fall below the 50w week back then until August, right? And that was already the bare market was already halfway over by
+[9:50] that point. Um, so I kind of think that we will have a rally to the bull market
+[9:59] support band. Uh, but I don't think it's going to happen until 2026. And I think there's at least there's decent odds
+[10:06] that it doesn't happen until after we go maybe we like wick back down one more time and then rally.
+[10:14] Even in 2022, you can see there was this like there was the first wick down and then there was another wick down later on that was a slightly higher low. So,
+[10:21] we've had that initial wick. You either need sort of like a higher low or then like a slightly lower low. I think to
+[10:29] me, if it's like 2019, you would almost expect a slightly lower low, then back up, then back down to the 200E moving average.
+[10:40] That's what makes the most sense to me.
+[10:42] Okay. Now, I know there's a lot of people out there that are like, "All right, well, you're wrong." And and you know, the cycle is going to continue and and um and you know, you can't call the
+[10:51] top on apathy. You have to you have to assume that it will go to euphoria. The thing is is I do think Bitcoin will go to euphoria.
+[11:00] I just don't think it's going to be until next cycle, right?
+[11:05] Unfortunately, it to me it feels like the 2019 drop is just the 2026 drop. So,
+[11:13] the four-year cycle remains intact, but for a different reason, right? Instead of topping on euphoria, we topped on
+[11:20] apathy. Now, the counterpoint is that while this downturn, if you exclude the pandemic, only lasted about 25 weeks.
+[11:27] And from the current highs, we're already at 12 weeks. So even if it goes 25 weeks, that only puts you in March of 2026. That's true, but the counterpoint
+[11:36] to that is that the rally lasted about 25 weeks as well. So, you know, the downturn lasted about the same length as
+[11:44] the upturn. I hope that's not what we're dealing with here, because if it is, it's going to be a much longer drawn out
+[11:51] uh bare market than any of us want. What I think makes the most amount of sense is for Bitcoin to drop
+[11:58] into the in sort of like early 2026, rally back up to the bull market support band and then back down to the 200E moving average and then consolidate
+[12:06] there. Maybe you go a little bit lower in October uh because a lot of the bare markets do last about a year and then hopefully we can get back on track.
+[12:13] That's what I think makes the most amount of sense right now. You can see that even back then Bitcoin did have a breakout after about 6 months. Yes, we
+[12:22] had the pandemic induced recession, but I mean we we came right out of it as well. So
+[12:30] that's where I am with the markets. When I look at this market cycle, when I look at the current market conditions, do I say it's a bare market like 2022, 2018,
+[12:38] 2014? Technically, if the foyer cycle remains intact, we can't ignore it. But because we topped on apathy rather than
+[12:46] euphoria, I have to defer to the 2019 bare because this is the only current bare market that we're actually below,
+[12:54] right? I mean, if you look at all the others, we're still well above them. And there was no major panic, right? No major panic. It's just more of a slow
+[13:01] bleed that more so resembles the 2019 bleed where people are like, "How could people be selling?" Right? Like
+[13:10] Bitcoin's at 87K. like what are they thinking? If you have everyone believing that Bitcoin is going to go to 300K or something, then there's a lot of people
+[13:18] that are confused as to why Bitcoin will be going down. But it's going down arguably because we're just apathetic.
+[13:25] And the reason why we're apathetic arguably is because of monetary policy higher for longer. People being more concerned about inflation and on the
+[13:34] unemployment rate than other things. And and by the way, we always want a narrative. Everyone wants a narrative.
+[13:41] But the reality is that every time the unemployment rate has started increasing this cycle, like Bitcoin has started to go down. Okay, so let's take a look.
+[13:50] Look at 2023. You see here how Bitcoin started to struggle. That was right around this breakout in the unemployment rate above these prior highs. See that?
+[13:58] I'm not doing TA on the unemployment rate. Like, give me a break. I'm just saying that was when the unemployment rate broke out.
+[14:05] And that's right when Bitcoin had some uncertainty and and and wasn't sure about where it was going, right? And
+[14:12] then when it started to drop in 2024, it was while the unemployment rate was also going up again. And then you can see it
+[14:20] broke out again in 2025 as the unemployment rate was steady. But then as the unemployment rate has started going up again, guess what? Bitcoin's
+[14:27] been showing that uncertainty. So, you could argue the reason why Bitcoin continues to show this uncertainty and
+[14:35] this people are are kind of timid around it. The unemployment rate's going up and it's been every cycle, every year of this cycle, 2023, 2024, and now 2025,
+[14:44] anytime the unemployment rate goes up, it just seems like Bitcoin goes down.
+[14:49] The problem right now is that it's possible that we're starting to get into the nonlinear phase of the unemployment rate going up where it goes up but it
+[14:58] doesn't stop going up for a little while. Okay? Like you can see that it's really starting to move higher and all these prior times where the unemployment
+[15:06] rate started to move up at some point it becomes nonlinear and it just goes up quickly and that's where all that uncertainty comes in, right? That's where all that uncertainty comes in.
+[15:16] where all the the bearish price action comes from in in risk assets. And so this is the major concern is that like
+[15:24] if this doesn't stop going up in 2026, then the bull market is certainly over.
+[15:30] The counterpoint to everything that I've said, which I do not is not my base case. I want to be clear, this is not my
+[15:37] base case. And if it happens, I will say I was wrong because I do not think like my base case right now is that Bitcoin
+[15:45] that that it's in a bare market and that we're going to go to say the 200E moving average by the summer or October 2026 at
+[15:51] the latest. But if you said, Ben, you know what? If there is still this euphoria phase to come, find it. Like
+[15:59] find what we're missing, right? I would say, okay, technically speaking, Nvidia had the same pattern where it had a
+[16:07] slightly higher high and then a slightly lower low and then it rallied to new all-time highs, right? Google had something similar, right? Like a
+[16:15] slightly higher high and then it swept a low and then it went into this thing. So, is that a possibility?
+[16:22] Absolutely. Right? You have a slightly higher high. Could it come down here and sweep the low? This is the thing though.
+[16:27] Even in those cases where you had those massive rallies, it still swept the low like 2019, right? Like it still swept that low.
+[16:37] So what I could see happening, it's to be a speculation, right? I mean, obviously any type of counter trend rally could occur at any time. But I do
+[16:46] wonder like if there will be a sweep of the low and then a counter trend rally back up. If this happens, if it sweeps
+[16:53] this low and then it starts rallying, everyone and their mom is going to be comparing Bitcoin to Nvidia and Google.
+[16:59] Like because I mean I I mean it's just going to be obvious to want to compare that. I'm just saying now that could be a good entry on Bitcoin if
+[17:08] it sweeps the low. If you're like a shorter term trader, I'm really not a short-term trader.
+[17:12] That could be a good entry regardless of whether it puts in a new all-time high.
+[17:16] Like maybe it puts in a lower high, maybe it puts in a higher high. I don't know. But I guarantee you if it sweeps this low and we start to rally as
+[17:24] aggressively as we did in 2019, everyone's going to be like, "See, we told you alt season is coming." Okay, but what happens if it just ends up
+[17:32] being a lower low or sorry, a lower high?
+[17:36] So I think there is like some element of like if you want the cycle top to still be ahead of us.
+[17:46] You almost want to root for this a sweep of the low because that's when Bitcoin that's when Nvidia started to rally.
+[17:52] That's when Google started to rally new alltime highs was after the sweep of the low not before. It was after the sweep of the prior low.
+[18:00] So it's almost like in order to really go up you have to go down first. If you start to go up first, well then it just kind of mim mimics more so 2022. What I
+[18:09] think could happen is this down up
+[18:16] 200 week moving average and then try to hold there. Maybe it like back tests this thing or something.
+[18:25] I don't know.
+[18:28] And then maybe we can build off that and then go to new highs. It's going to be tricky. We'll be here. I'll be here. I mean, I look, if I'm wrong about things,
+[18:35] I'll admit it. I have no problem with that. Let's set the ego aside. If Bitcoin goes to new all-time high, I mean, will I be happy some marginally? I
+[18:44] mean, like, I don't have as much Bitcoin as I did a few months ago. Um, but there's there's hedging. You know, hedging is is worthwhile, right? Like if
+[18:51] if the markets go up, it's okay to have some position so that you're not just sitting there scowlling at at it and saying that it's not you that's wrong,
+[18:59] it's the market. For now, I think that it mimics 2019.
+[19:05] The the bare market mimics the 2019 bare market. If Bitcoin wants to follow Nvidia and Google, it still needs to sweep the low first. If it wants to
+[19:14] follow 2019, it it needs to sweep the low first. If it's not following any of that stuff, then I guess you could argue that 2022 is in the cards. But that is
+[19:23] not my base case. I think my base case is something like that, right? That's what makes the most sense to me.
+[19:31] If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and again, check out the sale on into the cryptoverse premium at into the cryptoverse.com. Link is in
+[19:39] the description below. Again, the sale will end at the end of the year. That's only a few days from now. So, make sure you guys check it out. Lock and lower
+[19:47] rate for 2026. I know crypto is boring, but there's plenty of money to be made, right? I mean, and metals are doing incredibly well, right? Okay. I mean,
+[19:56] they're doing incredibly well and they've been doing incredibly well. I know those videos that I put out on the metals don't really get nearly as many views, but I would encourage you to
+[20:02] branch out to diversify. It's okay to not be all in on one asset class, right?
+[20:08] Like, it's okay to say, "Look, I can make money on other asset classes and it doesn't always just have to be altcoins
+[20:15] because the reality is that altcoins will not always be there to always make you money." Like, this has been true for the last several years. It's okay to be
+[20:23] diversified. I would say the people that are arguing that you should not be diversified have just not lived through
+[20:30] enough business cycles to recognize why diversification is important. If you guys like the content, again, subscribe, give the video a thumbs up, and again, check out the sale on Into the
+[20:39] Cryptoverse Premium at into the cryptoverse.com. I'll see you guys next time. Bye.

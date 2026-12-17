@@ -1,0 +1,175 @@
+# #45 | Bitcoin: A Critical Moment
+Date: 2026-09-25
+Duration: 21:07
+URL: https://www.youtube.com/watch?v=gvvMvW7AGE4
+Transcript Source: show_transcript
+Segments: 162 | Words: 3334
+Crypto/TA/On-Chain Indicators (3): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Golden Cross / Death Cross; Realized Price / Cost Basis
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and the importance of the weekly close coming up. If you guys like the content,
+[0:13] make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on Into the Cryptoverse Premium at into the cryptoverse.com.
+[0:22] Also, make sure to get your tickets to the first ITC conference at benjaminc.com.
+[0:28] link is in the description below. Um, we have a lot of great speakers coming. I hope to see you guys there. The conference is taking place in late
+[0:36] November. Main conference day will be November 21st. We'll have some stuff the Friday night before as well. So, I've already been talking about this a lot,
+[0:45] but to me, this is like the most important thing to talk about, right?
+[0:49] So, I think it's going to be a long weekend because the weekly close is coming up and I I think it's going to be
+[0:55] very instrumental for understanding the likely outcome for the fourth quarter of the year. And what I mean by that is a
+[1:05] weekly close below the May high in my opinion
+[1:12] would be seen as incredibly bearish because then you're looking at what would look like
+[1:20] just a massive fake out wick above the range high to get everyone, you know, of the of the opinion that there will not be a drop in Q4.
+[1:32] A weekly close above the range high would show further acceptance of the
+[1:39] bull market. Okay, now this is coming from someone who did not think we would
+[1:46] take out the Mayhe. So you should take that into consideration. I am not coming
+[1:53] to you from the perspective as someone who predicted this. I'm coming to you as
+[2:00] someone who did not predict the rally above the Mayhe high and I have said many times that I was wrong about that.
+[2:10] So any type of view that I express from here on out if it's bearish will be seen
+[2:16] as of course a coping mechanism and there's maybe some truth to that. So I
+[2:22] want people to in this case rather than predict
+[2:29] what's going to happen here. I would say react. Don't predict. React.
+[2:37] A weekly close below the May low. Sorry, the May high. A
+[2:43] weekly close below the May high would look like this is a massive fake out before you go into typical Q4
+[2:51] weakness. Now, here's the thing. Because we have a higher high, I have to be less deterministic about a new low, right? We
+[3:01] could go back down, but it doesn't necessarily have to be a new low. It could be, but I'm not going to sit here and and bang the drum as loud as I would have had we not put in a higher high.
+[3:13] So, that's what I would be doing to kind of combat my my, you know, the fact that
+[3:20] I was wrong about this current move in the first place would be to say, all right, well, because I was wrong, maybe I should use that to then reassess what
+[3:29] might actually happen in Q4 if we do see weakness. Like should I be as deterministically bearish and call for a
+[3:36] new low? Could still happen. But with a higher high, I would be more so forced to consider the less bearish option.
+[3:47] But again, we don't have to predict this. I think it makes more sense to react to it because acceptance above
+[3:58] would show that not only do you have a close above the 50we but now you've extended it right now you've extended beyond it and and then more people are
+[4:07] going to become bullish but if you accept right back down then it looks like a fake out and I've shown
+[4:15] this chart many many times but this gives you an example it's the silver chart I want you to imagine for a
+[4:22] moment. It's 2012 and you're trading silver, okay? And you just had a nice
+[4:29] bull run. Silver rallied a lot. It then came down here and set a low.
+[4:36] And then after setting those lows, it came up to the top and set a high.
+[4:43] And it came right up to those levels but closed just below it and then had a
+[4:50] massive move to the upside where silver rallied from the prior high rallied
+[4:58] about 6% above the prior high.
+[5:04] Okay. So if you look at Bitcoin from the prior high from the prior weekly close high it's about a 6% move. Right? So, it's really similar to what silver did.
+[5:14] It's very similar to what silver did back over here. So, if Bitcoin closes
+[5:23] below the prior range high, right, which is around 83K, it's like 82.8, but it's
+[5:31] going to vary depending on what exchange you're looking at. It's around 83K. If it closes below that,
+[5:38] then my base case would be weakness into Q4. It would not
+[5:47] change the fact that I'm wrong about the current move. That is cemented in history that I am wrong about the
+[5:56] current rally. Okay, that's never going to change. We went to a new high and I'll be hearing about it for the next four years. I can guarantee you that.
+[6:04] Okay.
+[6:06] But I'm just saying watch it because I I I I get the sense that that, you know, any bearish outlook is is obviously like
+[6:14] dunked on and and for the right, you know, for right reasons, I think. I mean, you know, if if I'm going to sit here and and say that we can't take out
+[6:22] the May high or we we're unlikely to and then we do, you know, there's there's some justification for
+[6:31] ignoring the persistent bearish view because the bearish view I already communicated had did not pan out, right?
+[6:40] Like it it didn't pan out. So, I I I I get the the reason for ignoring it, but I just want people to know that we have
+[6:49] to we're all students of the market, right? And, you know, I didn't think we were going to take out these highs and we did. And, you know, it it seems to go
+[6:58] against a lot of the a lot of the macro right now, like a lot of the macro views, which have panned out. And if you
+[7:04] look at at the yields, I mean, the long end's continuing to scream higher, like practically every single day. The 30-year yield is now at 5.5%.
+[7:15] It's probably heading to 6%.
+[7:18] This thing keeps going up. So, if you had to imagine a scenario where what would cause a fake out, it would be because the long the bond vigilances are
+[7:26] revoling. It wouldn't be the first time you had a fake out. So then you have to ask yourself what happened in silver in
+[7:34] 2012 that caused such a massive fake out back then investors were betting on a
+[7:41] return of quantitative easing in some form and then you know one of the uh I don't think it was maybe one of the
+[7:49] members of the Fed or someone they came out and said uh they were way more hawkish than the market thought right and so what happened is that the
+[7:56] debasement trade unwound it completely unwound. So, everyone was sort of playing this debasement trade that, you know, they're just going to
+[8:04] print more money and and therefore you need to own hard assets. But what happened was the opposite, right? They they didn't print like the markets
+[8:12] thought and the debasement trade unwound. A few weeks ago, I put out a video about the dollar, right? And I
+[8:19] said in the video, I said that the market is wrong about the dollar. And I published it. I published that video like right here before the final drop.
+[8:30] Okay, so I said the market is wrong about the dollar and I got a lot of hate for it. Right? If you go look at the
+[8:37] post I put on Twitter, the video, practically every comment under that tweet is saying how wrong I am and that
+[8:46] the market is the market's telling truth and the dollar is going to go down because they're going to print money.
+[8:50] But what happened is that in the short term in like for the for one one or two days I was wrong and the dollar dropped.
+[9:00] But now look at it right now it's all the way back up and it looks like I mean looks can be deceiving but it looks like it wants to set another higher high.
+[9:11] So if the dollar is going up because yields are going up, the the yields are going up, therefore
+[9:19] it's causing, you know, a higher likelihood of more rate hikes than the market's expecting, which is causing the dollar to go up. If if that if that does
+[9:29] not cause Bitcoin to close below the range low or sorry, but below the range high, then that
+[9:37] would be very that would look a lot more bullish, right? If Bitcoin can shrug that off and say, you know what, I don't care about yields and the dollar and all
+[9:46] that stuff, you know, like leave that for the macro bros. If if Bitcoin can shrug it off,
+[9:52] then I think that would further weaken the bare case, right? Further weaken it.
+[10:01] But if it can't and it and it drops back down, then I have to ask myself, right, is
+[10:10] this wick here enough just to get people thinking you won't have a drop in Q4?
+[10:17] Because if imagine spending all year talking about weaknessing Q4 of the midterm year
+[10:25] and now we are less than a week away from Q4 and now it seems like everyone's convinced there's not going to be any
+[10:33] weakness. Sometimes the way for the weakness to happen is to first convince everyone else that it won't happen.
+[10:40] So in this case I would say watch the weekly close. Don't predict it. react to it. If it closes below,
+[10:49] if it closes back below here, below the May high, then you're likely looking at it heading back down to the range lows, just like
+[10:57] silver did once upon a time. You see the you can see the part, you can see the chart, right? I mean, it's the same thing. It just does it close back below it or not?
+[11:09] If you zoom in to silver back then, you know, it it basically was consolidating
+[11:18] and had a massive move up and then it gave it back the next day. Bitcoin's not doing that, right? Like it didn't give
+[11:24] it back the next day, but it is slowly coming back down. As it stands right
+[11:30] now, all it's done is retest the spot that it broke out from. That's all it's done. So, Bitcoin has not yet given back
+[11:39] those gains. You can see the wick we had was just to retest where we broke through. But if Bitcoin gives up 82.8K,
+[11:49] you're probably what would probably happen is it would likely drop back down into like the high 70s before then
+[11:55] bouncing back up and trying to reclaim it before the weekly close.
+[12:01] So, that's what happened with silver, right? So again, this is a really tough time for, you know, for for the market
+[12:09] cycle, right? Because it's a week before Q4.
+[12:16] Bitcoin has had the golden cross.
+[12:22] It had the dump after the golden cross and then it had the rally. And it I mean, honestly, it looks a lot like the 2019 and 2023 bull markets after the low was in. It does. I'm not going to lie.
+[12:32] Like I'm not going to sit here and blow smoke. It does from a technical perspective, it absolutely does look like 2019 and 2023.
+[12:44] But if we close below, I think it's important to react. And I do not want
+[12:51] people that are making a fortune in the altcoin market to ignore it.
+[13:00] You could argue that the fact that altcoins are doing well um is a sign
+[13:08] that you know I mean people are people are already betting on the bull market right so if Bitcoin were to close back below the things that would get hit the most were would actually be altcoins
+[13:17] because they would have the most to give back because they're betting on a future that hasn't necessarily been confirmed
+[13:24] yet. We don't know if we're going to still accept above the May high or not.
+[13:29] So, they're betting on a future that has not been confirmed. And I've always said it takes two weekly closes. I've always
+[13:36] said that. I mean, I've always said you want to see the weekly close above and then you want to see follow through the
+[13:44] following week on the weekly. Right? We had the close above.
+[13:49] It sure does look like we have followthrough. It sure looks like it.
+[13:54] But the week's not over, right? It's not over yet. So, we'll see what happens here. One way silver was different than
+[14:02] Bitcoin is I believe it was still below the 50WE. I'm pretty sure. Let me check.
+[14:10] So, there was never a weekly close above the 50WE, but it was a wick above the 50. So, it's not the same thing, right?
+[14:17] Like, it's not Bitcoin had a weekly close above the 50. So, it's not the same. I want to be clear. It's not the exact same. Well, all I'm saying is
+[14:26] watch the weekly close. If we accept below the May high, then this is likely a fake out and you
+[14:35] don't have to then wait until Q4 until like November or December to get the memo. You'll have the memo in late September, early October. You'll you'll have the blueprint.
+[14:46] I think this is an important one, right?
+[14:47] I mean, I'm not going to say it can't happen ever. if it doesn't happen this week and won't never happen. But I would say that this week would be one of the more consequential closes. And the
+[14:57] reason is because if you close above the May high and you accept above it, I
+[15:04] think that would that would look more bullish because at that point you're saying Bitcoin's going up despite all this bad stuff.
+[15:15] But if it closes below, I don't see how we don't just go into the typical Q4 weakness anyways after everyone thinks it's not going to happen.
+[15:25] So again, it doesn't change the fact that I'm wrong about the May high.
+[15:29] Whatever happens from here and if we accept above, I I'm not going to just bang the drum for all Q4 that we have to have a drop.
+[15:38] But if we close below, I think objectively I think objectively it would be bearish on a close below
+[15:47] because how do you how would you look at the silver chart back then and say that that's bullish, right? If you have a massive wick up and then it comes back
+[15:54] down to close and then you just spend the next couple of months going right back down to the lows, which you already went down to twice.
+[16:04] So watch the weekly close. I think it's important. And it's going to be a long weekend for sure. Uh let's see what happens. I'm shocked, right? Like I I'm
+[16:13] still trying to get a handle on the market and I'm trying to be honest with you guys. I mean, I know there's some people dunking on me right now and that's okay. I mean, if if Bitcoin I if
+[16:22] you know, they've been right for the last uh for the last several weeks. You know, their views have been right. They have every right to don't. I don't care.
+[16:28] I mean, I can take it. Um, but I just want them to recognize too that if this happens,
+[16:36] it would be prudent to pivot back to the initial idea of weakness into Q4,
+[16:45] but to perhaps adjust what that weakness would have to look like. It does not necessarily have to be
+[16:52] to a new low. Okay. Um and if you look at what Bitcoin does after rate hikes
+[17:03] initially, right? Like if you look at um Bitcoin's ROI after the first rate hike
+[17:11] in a rate hiking cycle, you can see that a lot of times the weakness doesn't really show up for a few weeks, right? Or a couple of weeks.
+[17:20] And if you look at the ROI after a rate hike in a midterm year in September, you can see that a lot of times Bitcoin
+[17:29] doesn't really start showing weakness right away after that after that rate hike in September of a midterm year. But
+[17:36] that the the window of weakness for it would be, you know, days 50 out to say
+[17:45] day 90 after the rate hike. That's kind and and you can see in 2018 the low occurred
+[17:53] about 81 days after the midterm after the September rate hike. And in 2022 the low occurred uh 49 days after the
+[18:03] September rate hike. And if you average the the if you average the results, the low occurred on 81 days after the
+[18:12] rate hike and it would have been 29% down from where the rate hike occurred. So
+[18:20] what's interesting about that, right, what's interesting about that is that 29% down
+[18:29] from where the rate hike occurred, right? All right. So, the rate hike occurred um
+[18:36] where was it? It was like somewhere over here, right?
+[18:41] 29% down basically puts you near the lows, right? And then that's the average, right? Like I mean it could
+[18:50] it would actually put you below the realized price. Um which would be a slightly lower low, right? Like you'd be kind of connecting the dots there. But if it's a little bit less, it could
+[18:58] simply be just retesting the lows again.
+[19:04] Honestly, these videos are really hard to make because I'm already wrong, right? Like I'm already wrong about the Mayhe. Um, and
+[19:13] whenever I am wrong, it's hard to like get my bearing, you know, because then it feels like any
+[19:20] view I express in the short term is automatically discounted.
+[19:26] because I was wrong. Right? So, I'm not oblivious to that and I I I I get where people are coming from. And so, all I'm
+[19:34] all I'm going to say is I'm going to go try to enjoy my weekend, you know. Um, but let's see where let's see where
+[19:42] Bitcoin ends up and and if it and if it can hold the May high or not. And if it can hold it,
+[19:48] I will I will have to not be nearly as deterministic at all going into Q4. I
+[19:56] will have I will be forced to to to pivot my views.
+[20:03] Even more so the market does not have to conform to my expectations. My
+[20:10] expectations could absolutely be wrong and they have been wrong.
+[20:15] Right? they have been wrong. So I'm perplexed, right? I mean, every day the long end goes up basically,
+[20:23] you know, 10 year, 30-year continue to climb. Energy prices continue to climb, the dollar continues to climb, and
+[20:30] Bitcoin keeps shrugging it off. So which I mean, which way is it going to go? I mean, I
+[20:36] to me it doesn't make sense, but markets don't have to make sense. And that's the beauty of markets, right? They don't
+[20:43] have to make sense. and and I I can like I can happily accept
+[20:51] follow through. You want the first close above and then you won't follow through.
+[20:56] And right now it looks like we have the follow through, but things can change quickly. So, we'll see what happens.
+[21:03] Thank you guys for tuning in. Subscribe, give the video a thumbs up, and I'll see you guys next time. Bye.

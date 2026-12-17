@@ -1,0 +1,73 @@
+{
+ "id": 129,
+ "file": "129_2026-03-10_xH1eaS-Gkfg_Bitcoin_The_Structure_of_a_Bear_Market.txt",
+ "title": "Bitcoin: The Structure of a Bear Market",
+ "date": "2026-03-10",
+ "duration": "12:59",
+ "url": "https://www.youtube.com/watch?v=xH1eaS-Gkfg",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen explains that in bear markets BTC spends more time grinding up on higher lows than falling (54 days up from the Nov 21 ~$80K low vs 23 days down to ~$60K), the reverse of the bull-market structure, and the current rally from $60K looks like the same pattern, likely to break down in the late-March/April midterm window. He stays bearish, fades narratives, and stresses controlling drawdowns in midterm years; the next low could be $50K or $40K.",
+ "key_takeaways": [
+  "Bear-market structure: bottom at $80K then trend up; bottom at $60K then trend up; he expects a breakdown within the next couple of months.",
+  "$74-75K has flipped to resistance; the next bounce area might be $50K or $40K.",
+  "The goal in midterm years is to control portfolio drawdown so you have capital for the next bull market."
+ ],
+ "items": [
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "Reading trend from the sequence of highs and lows over time.",
+   "how_used_here": "Bear markets print months of higher lows, then a quick capitulation to a new low (bottom at $80K, trend up, break; bottom at $60K, trending up now). Bull markets did the opposite: trend down, then break higher.",
+   "evidence": "[7:03] the bare market structure, higher lows and then you quickly capitulate to a new"
+  },
+  {
+   "name": "Bear-Market Range Duration (Daily)",
+   "type": "indicator",
+   "what_it_is": "Comparing how many days a bear-market rally lasts versus the following drop.",
+   "how_used_here": "From the November 21 low BTC trended up ~54 days to a January 14 local high, then fell for only 23 days to a new low, so it went up more than twice as long as it went down.",
+   "evidence": "[2:16] before setting the new low. It only dropped for 23 days."
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template that US midterm years are bearish for Bitcoin, with recurring windows of weakness.",
+   "how_used_here": "The next window of weakness in midterm years is late March to April. February lows in 2014, 2018 and 2022 were lows but not the macro low, so February is far too early to call the bottom.",
+   "evidence": "[6:53] window of weakness for Bitcoin in midterm years is around that April, late March"
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where Bitcoin bounced or was rejected, often where many holders bought.",
+   "how_used_here": "Bear-market lows so far: $80K and $60K. $74-75K looked like support but broke and now acts as resistance as dip buyers sell to break even. The next low might be $50K or $40K.",
+   "evidence": "[12:17] perhaps the reason why Bitcoin struggles to get through 75 is because"
+  },
+  {
+   "name": "BTC/Gold Ratio",
+   "type": "indicator",
+   "what_it_is": "Bitcoin priced in gold.",
+   "how_used_here": "BTC is at the same valuation against gold as in 2017, nearly a decade of no progress, which argues against assuming assets always rise in USD terms and against never selling.",
+   "evidence": "[5:36] Bitcoin is at the same price today against gold that it was in 2017."
+  },
+  {
+   "name": "Cycle-Timed Profit Taking (Sell at End of Post-Halving Year)",
+   "type": "strategy",
+   "what_it_is": "Selling some Bitcoin near the end of the post-halving (cycle-top) year rather than holding through the bear market.",
+   "how_used_here": "Selling at the end of post-halving years beat holding, given BTC/gold is flat since 2017. He does not suggest panic selling now after a ~53% drop.",
+   "evidence": "[5:16] Bitcoin at the end of post having years that was better than just holding it"
+  },
+  {
+   "name": "Control Portfolio Drawdown in Midterm Years",
+   "type": "strategy",
+   "what_it_is": "Risk-management approach: limit losses during the midterm-year bear market and avoid emotional trading so capital survives for the next bull.",
+   "how_used_here": "Do not flip-flop weekly on short-term price action or try to time counter-trend rallies (his own past mistake); separate risk management from price cheerleading.",
+   "evidence": "[11:37] the name of the game in midterm years is to control the draw"
+  },
+  {
+   "name": "Narrative Follows Price",
+   "type": "framework",
+   "what_it_is": "The view that market narratives are invented to explain price and should not drive positioning.",
+   "how_used_here": "Narratives such as ETF flows, institutions, Jane Street, ISM, oil and the labor market were just as relevant five months ago, and BTC still dropped 50%.",
+   "evidence": "[10:43] those narratives was just as relevant 5 months ago as it is today."
+  }
+ ]
+}

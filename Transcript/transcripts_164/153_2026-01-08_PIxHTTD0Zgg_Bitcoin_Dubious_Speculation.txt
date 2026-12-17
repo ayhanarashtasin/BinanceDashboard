@@ -1,0 +1,100 @@
+# #153 | Bitcoin: Dubious Speculation
+Date: 2026-01-08
+Duration: 11:28
+URL: https://www.youtube.com/watch?v=PIxHTTD0Zgg
+Transcript Source: show_transcript
+Segments: 87 | Words: 2264
+Crypto/TA/On-Chain Indicators (5): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Bitcoin / Stablecoin / USDT Dominance; Social Risk / Social Interest; Cycle ROI / YTD ROI / Presidential & Seasonal Return Curves
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:01] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin dubious speculation. If you guys like the content, make sure you subscribe to
+[0:12] the channel, give the video a thumbs up, and also check out into the cryptoverse premium at into the cryptoverse.com.
+[0:20] As I mentioned recently, we've also launched Benjamin Cowan.com if you would like to reach out uh for
+[0:29] whatever reason. Let's go ahead and jump in. So, Bitcoin has kind of been all over the place recently and I, you know,
+[0:36] I put out a video yesterday talking about the fact that there's sort of this like unfortunate pattern that's emerged
+[0:44] on stable coin dominance. If you didn't watch that video, I can condense it for you in about 30 seconds. Uh where
+[0:52] essentially we've seen this pattern many many times where you have a chart that looks like it wants to break out and then when it finally does break through these highs and then gets one final
+[1:01] pullback before running. Now, I don't know how far down it's going to go before it starts to run. If it goes all the way down to the bull market support
+[1:08] band before bouncing, then it could mean that Bitcoin itself goes up to its own bull market support band. The timing of that is actually very difficult and I
+[1:17] want to show you guys why it is so hard to predict these short-term moves also under the context as well as to what will be happening on Friday.
+[1:28] So on Friday we have a lot of stuff coming out. One of the things we have is the labor market data, right? We're
+[1:36] going to be getting the unemployment rate tomorrow. And you know, depending on where that comes in, obviously it could have an effect on Bitcoin. If it
+[1:44] comes in really high, that would probably be a negative thing for Bitcoin. If it comes in low, probably a positive thing for Bitcoin. If you don't
+[1:51] believe me, if you just simply look at the price of Bitcoin and you overlay the unemployment rate, what you'll genuinely or generally notice is that whenever
+[2:00] Bitcoin was stalling out, it tended to correspond to the unemployment rate going higher. this purple line, right?
+[2:06] So when whenever it stalled out, typically the unemployment rate was going higher. You can see in 2023 and 2024 and also more recently going into
+[2:16] 2025, 2026. And what you'll also notice is whenever it stalled out and started going sideways, that is when these breakouts by Bitcoin actually occurred.
+[2:26] So the unemployment rate of course could have some effect on on Bitcoin depending on where it comes in at. Now I have
+[2:34] obviously made the comparison quite frequently to 2019 and one of the reasons for that is if you look at the
+[2:43] 2019 bare market that Bitcoin had, it actually occurred on a apathy peak, right? We topped on apathy rather than
+[2:51] euphoria. You can actually see that pretty clearly if you go look at the social interest in crypto. You color code the price of Bitcoin by social
+[2:59] interest and you'll see we topped on apathy back then just like we did over here. Quantitative tightening also ended back then just like it ended in December
+[3:06] of 2026, right? Just back then it was August, Bitcoin topped in June two months earlier. This time it was
+[3:13] December, Bitcoin topped October two months earlier. Same thing, same playbook. We've read this story before.
+[3:20] It's just there's some people that pretend like they haven't read the story before, but we have read this story before. And so when you look when you
+[3:27] compare sort of this downturn over here in 2019 with the current one, one of the things you'll notice is that it was a
+[3:35] slower bleed, right? And and we've talked about that before. If you look at the bare markets for Bitcoin, generally ROI from the peak and you just simply
+[3:43] look at all these prior bare markets, one of the things you'll notice is that the current bare market is actually holding up a bit better than the others.
+[3:50] Right now, Bitcoin ROI from the peak this cycle is 73. But the prior three cycles was 65.46 and 0.53 respectively.
+[4:01] So this cycle so far is having a lesser draw down. Now that could be due to diminishing losses just like we have diminishing returns. But the other
+[4:10] reason could be hey because we topped on eu on apathy rather than euphoria instead of comparing this bare market to three bare markets previously. What if
+[4:18] we compare it to the bare market in 2019 which it actually matches a lot closer.
+[4:22] So that continues to be what I focus on right now is this comparison to that 2019 bare market where Bitcoin slowly
+[4:30] went down and a lot of people had questions back then too. Didn't make sense. Lot of bullish news. Why was it dropping? It was dropping just because
+[4:38] attention left crypto. Attention was gone and it took a big change for attention to ultimately come back. And
+[4:45] so when you look at the 2019 bare market and you compare it here, what you'll notice is there's a lot of similarities in terms of where that ROI has historically been in comparison to the
+[4:54] ROI back then. Now when you look at short-term moves, it's really really difficult, right? One of the things we know is if you look at say like the bull
+[5:02] mark band or the 50we moving average, you'll frequently see that oftentimes in bare markets, Bitcoin likes to back test those levels and print macro lower
+[5:10] highs. Sometimes just the bull market support band. And so arguably at some point early this year, Bitcoin will back
+[5:17] test its bull market support band just like it did in 2022, just like it did in 2018, and also just like it did in 2019.
+[5:23] The hard part is knowing exactly when it's going to happen. And tomorrow is a big deal because not only do we have the unemployment rate, but we also have the
+[5:30] Supreme Court potentially providing an opinion on the tariffs. So, there's a lot of stuff that's coming out and who knows exactly what Bitcoin's going to
+[5:39] do. A lot of people pretend to know what it's going to do in the short term, but as I've said before, short-term price action is more akin to a random walk or geometric bounty in motion for those
+[5:46] that study physics. And so, it cannot really be predictable. I want to show you guys just how difficult it is
+[5:53] through the lens of the 2019 move, right? So, if you actually zoom in to 2019, one of the things you'll notice is
+[6:01] is what Bitcoin did. So, it set a high pretty early on. You see that high? And it also set a low. And what it did was it set the high, right? Set the high.
+[6:15] The low when it came back down, it set a higher low and then it took out that high and then it took out the low and then it rallied to the bull market
+[6:24] support band. Right? So imagine, right? Like I was, you can go back and look at my channel. Try to explain that
+[6:32] to someone, right? You're like, "All right, you know, when the price of Bitcoin was say $8,000, imagine saying, okay, it's going to go to $8,500, then
+[6:40] back down. It's going to print a higher low at 77, then it's going to go up.
+[6:43] It's going to get close to the bull market spin, and then it's going to go put on a lower low, and then it's going to rally to the bull market spin." Like, it's impossible to articulate a path
+[6:51] like that without having people say, "Well, but you said it was going to do this, right? And if you say it's going to tag the bull market pin, it got close, didn't do it, then printed a new
+[6:59] local low, then rallied up, and then went to a slightly lower low. Now, if you look at the comparison to today, it's really difficult, right? Yeah.
+[7:08] Like, will Bitcoin hit the bull market support pin? At some point, it probably will, but you can also see it has set
+[7:15] some highs, it has set some lows, and at this point right now, it hit a it had a a low. It printed a
+[7:23] high, it printed a higher low. It's now printing a higher high. So, it's going through the same pattern that it did in 2019. I can't tell you for sure if it's
+[7:33] going to go straight up and tag it and then come back down or if it's going to sweep the prior low and then go back up.
+[7:38] But what I do know is that historically that is where the macro lower high typically happens when you are in fact in a bare market. If you don't think we're in a bare market, that is fine.
+[7:48] You don't have to believe that it's a bare market. Maybe the super cycle guys are right. But I'm saying with the evidence that I have and the fact that
+[7:56] it seems like we've topped on apathy 2 months before quantitative tightening ended just like 2019 and it looks like social interest is still trending down.
+[8:04] Historically we have bare markets that start in the fourth quarter of the post having year and it's just hard to sit here and be like oh well this time is
+[8:12] different. I think whether you want to compare it to 2018 uh 2018 and 2022 or you want to compare it to 2019 in the
+[8:19] short term it still would likely lend itself to a macro lower high. Now where it gets murkier would be this summer and
+[8:27] and and by October especially that's where it starts to get murkier on which path does it actually follow. But in the short term, that is what I'm running
+[8:36] with. And that's why I call it, you know, we call it dubious speculation because I I think that that's how ultimately this will play out, right?
+[8:45] You you'll set a macro lower high near the bull market support band. It might correspond to the 50we moving average.
+[8:51] It might correspond to the 200 day moving average. Of course, could correspond to a lot of things. Those are moving targets, but ultimately that's what is the most likely outcome at some
+[9:00] point within the first few months of 2026. I told you guys not to expect the counter trend rally to the bull market
+[9:07] pen until 2026. Now that we're in 2026, it's open for possibility in 2025. We
+[9:14] said no, it needs we probably need to wait until 2026. Now that it's here, it is a possibility that we should at least
+[9:21] consider. So, that is where I am right now on on Bitcoin and sort of thinking in terms of like what's currently going
+[9:28] on in in the market cycle. And the reason why I'm more open-minded now to that counter trend rally, even if we do sweep the lows, is a lot of times after
+[9:37] you get three red months in a row, like we saw uh in earlier 2021 and then in kind of like late 2021, early 2022, and
+[9:46] also in 2019. after you get those three red months in a row, um on average, you know, it looks like you get a green month somewhere in there on that fourth
+[9:54] month. Now, are there times where Bitcoin drops three months in a row and you don't get a fourth month that's green? Absolutely. But there's also an example right here, right? If you get
+[10:02] three months in a row, often times you'll get some type of relief. But again, there are examples where you go four in a row. What I would say is to
+[10:10] expect a macro lower high by Bitcoin um sometime in the first quarter of this
+[10:18] year that will then lend itself to a slightly lower low by the summer of 2026. That is my guess. I know it's
+[10:26] dubious speculation. Maybe the market will rip higher and I'll be eating these words. But that's the dubious speculation I have for you guys,
+[10:34] especially through the lens of that stable coin dominance chart that we started the video off on. Could stable coin dominance drop and go to the bull
+[10:41] market and allow Bitcoin to go up to its bull market? Absolutely. I know some people said, "Well, if they just kept printing more stable coins, stable coin
+[10:49] dominance could go up regardless." Well, that's true. Historically, if stable coin dominance is going up a lot, like it has been, that does generally
+[10:56] correspond to lower asset prices in the cryptoverse. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out into the cryptoverse premium
+[11:04] at into the cryptoverse.com. We did launch the direct access tier. Only a few more spots there if you want to check it out. You can check that out on
+[11:11] the website. And then, as I said before, we have benjamanc.com if you want to reach out for any type of collaborations, media, u or anything
+[11:21] like that. So, make sure you guys check it out. Links in the description below and or the pinned comment. And I will see you guys next time.

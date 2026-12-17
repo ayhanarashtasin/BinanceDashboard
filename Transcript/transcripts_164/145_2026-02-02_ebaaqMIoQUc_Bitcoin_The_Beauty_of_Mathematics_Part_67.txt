@@ -1,0 +1,58 @@
+# #145 | Bitcoin: The Beauty of Mathematics (Part 67)
+Date: 2026-02-02
+Duration: 6:11
+URL: https://www.youtube.com/watch?v=ebaaqMIoQUc
+Transcript Source: show_transcript
+Segments: 45 | Words: 1014
+Crypto/TA/On-Chain Indicators (2): Bitcoin / Stablecoin / USDT Dominance; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, the beauty of mathematics part 67.
+[0:12] If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out into the cryptoverse premium at into the cryptoverse.com.
+[0:23] As I mentioned in the live stream yesterday, if you want 50% off your first month of ITC Premium, you can use
+[0:30] the coupon code ITC50 at checkout. Links in the description below. Now, after all these years, we do
+[0:39] this video on the first of every month, and we have made it 2/3 of the way to part 100. So, we'll be there in a few
+[0:48] years. But now we find ourselves on part 67. I think my first grader would like that.
+[0:57] Um, now as of the beginning of February 2026, the total cryptocurrency market
+[1:04] capitalization is coming in at a modest 2.638 trillion, whereas the fair fair value
+[1:10] fit to all prior data says 4.788 trillion. You could argue the reason we didn't have more of a durable
+[1:18] overvaluation this cycle is because altcoins did not really participate in the same way that
+[1:26] they have in prior cycles. In fact, you could argue that altcoins haven't really
+[1:33] participated as much since 2017. Now, that might seem a little weird, but when
+[1:42] you consider that everyone's favorite metric, Bitcoin dominance, bottomed in early 2018, late 2017, early 2018 at 35% or so. It's never gone below that again.
+[1:54] So, there's an argument that the reason the asset class didn't go more overvalued the last couple of cycles
+[2:03] could simply be due to the fact that people got tired of buying altcoins. And that is reflected in the fact that Bitcoin dominance has actually been putting in higher lows for a long time.
+[2:15] If you look at dominance, uh, not including stable coins, you can see what I'm talking about, right? dominance
+[2:22] bottomed here in early 2018 and it's only been going higher, right? These are all high. This is a higher low here. And
+[2:30] so when you go back and look at this chart, Bitcoin has been responsible for most of the more durable gains in the
+[2:39] cryptoverse that we've seen over the last few years. And and every cycle, we spent a lot of time undervalued and we've also spent time overvalued. But
+[2:48] this cycle, we barely spent time overvalued, which was essentially our thesis that you would not see altcoins
+[2:55] join in because of tighter and tighter monetary policy and that you would need much looser monetary policy to ever see
+[3:02] that happen. And now we are, I think, in this phase, the 2019 phase after this top where it just kind of slowly bleeds
+[3:10] back down for a while. So you can see that's that's currently where we are.
+[3:14] We're at the sort of that top and then it's just slowly bleeding back down for a while. Now the lower bound on this chart is around 1 one and a half
+[3:23] trillion is essentially the lower bound of this chart which I guess would
+[3:29] correspond to roughly the lows in late 2024. So the late 2024 lows would be I
+[3:39] guess considered the lower bound on this by let's call it the summer of 2026.
+[3:47] So this whole past cycle is a great example of how you know not every cycle everything will rally right like some cycles it's just mainly going to be
+[3:56] Bitcoin other cycles it might be other things but it is a good reflection of that. Now, if you take the percent difference between the total cryptocurrency market cap and the fair
+[4:04] value logger in the regression trend line, you get a chart that looks like this. And you can see we are now back down to being about 50% or so below that
+[4:14] quote unquote fair value. Not even quite uh down to the lows that we saw back in say like 2015. Um, but we are lower than
+[4:23] where it was in in 2013. And one of the reasons why is just simply because Bitcoin hasn't really performed as well
+[4:31] as a lot of people thought it was going to this past cycle. The lowest it's been was all the way back over here early on when it was, you know, just created. And
+[4:40] you can kind of see that how it was like below the regression band right there early on. So, I mean, it's not like a perfect fit, but I think it does a
+[4:48] relatively good job of capturing the overall trends. The only thing if I had to change something would maybe be
+[4:56] making this one a little bit less steep as it goes on uh to kind of capture what we've seen happen the last couple of
+[5:04] cycles. But again, over a long enough period of time, you can see that the asset class has generally just been following this red line. We go
+[5:12] overvalued, we go undervalued, and we just kind of continue that pattern. And we've been
+[5:19] continuing that for a very very long time now. Eventually, I do expect the asset class to reach 10 trillion.
+[5:29] Might take a while, right? I think we will get there. Uh hopefully within the next couple of cycles or so. Who knows exactly how long, especially when this
+[5:37] past cycle we didn't really go that much higher than the last one. But ultimately, I think that is the target that we're looking for here. Um, in
+[5:44] fact, you could argue that 10 trillion would be basically the fair value of the asset class uh later on this decade,
+[5:52] right? Like by 2028 or something. Um, but we got a long way to go to get there and and although I do think we will eventually get there. So I do think we
+[6:00] will eventually hit plus 10 trillion plus minus a few trillion. Um, and as we go to sleep at night, we cannot help but wonder what's a few trillion dollars among friends.

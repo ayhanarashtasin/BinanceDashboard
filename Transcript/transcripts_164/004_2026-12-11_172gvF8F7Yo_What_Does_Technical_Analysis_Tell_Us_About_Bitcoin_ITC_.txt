@@ -1,0 +1,259 @@
+# #4 | What Does Technical Analysis Tell Us About Bitcoin? - ITC Conference 2026
+Date: 2026-12-11
+Duration: 30:52
+URL: https://www.youtube.com/watch?v=172gvF8F7Yo
+Transcript Source: show_transcript
+Segments: 246 | Words: 6092
+Crypto/TA/On-Chain Indicators (5): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Realized Price / Cost Basis; Terminal Price / Balanced Price; RSI / MACD / Fibonacci / Heikin-Ashi / Pi Cycle / Volume; BTC Valuation Ratios (BTC/Gold, ETH/BTC, Volatility)
+Macro/Liquidity Indicators (3): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (1): Risk Management / Profit-Taking / Hedging / Portfolio Allocation
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] So our next next up we have what are the charts telling us right now? Please welcome my friends FA was that crypto
+[0:09] for kids or cryptoman Evan Tom and moderator Mauricio he although he's probably the one that we need to keep in line. Okay. Hi guys.
+[0:22] Welcome everyone. Give a round of applause.
+[0:26] [applause] They've traveled from all over the world to be here.
+[0:43] This should be on. Perfect. Thank you so much for coming out. I had everything planned out. I have three amazing analysts and then Bitcoin decides to do
+[0:51] what Bitcoin does, obviously. So, FA, do you have a mic? If not, you can borrow mine. That's fine.
+[0:57] Thanks, man. Thank you. What the heck is going on? Do you think we are going to take out even though we have briefly the 57 low we did in July?
+[1:05] Well, first of all, I think Ben deserves a huge round of applause because I think he's been the most accurate analyst
+[1:11] [applause]
+[1:11] in in crypto.
+[1:16] Yeah, people that people that have a conviction and have the ability to stick to it, I think are the ones to be followed. So, that's definitely been and thank you to everybody for for coming to
+[1:24] the conference to see us. Yeah, Bitcoin did break the low while we were having a lunch. We were we were having lunch and we were just breaking the low and it was
+[1:32] extremely stressful when 90% of your entire net worth is in the thing. Um, but who's counting anyways? Like I I
+[1:41] don't think I can afford to be here. Um, but it is what it is. Um, well, we chatted with with Ben uh this morning
+[1:49] about different indicators that Bitcoin tends to come down to in order to have a reset. Those include the terminal price, the realized price, which is the average
+[1:57] entry of all Bitcoiners that bought the thing. Um, and market makers love to take the price beneath it so that everybody collectively is in a loss and
+[2:05] experience pain and then shoot it back towards the upside. So those territories are currently trading at the 52 ranges and um, you know, monetary policy is not
+[2:14] the best, right? We're having a 25, we had a 25 basis point rate hike. We should be having another one in December and probably another one again in
+[2:22] January. the stock market. I I was praying to God that the stock market would close. Finally, it did. And um
+[2:28] [laughter]
+[2:29] you know, that's not the prettiest looking thing either. For some reason, Bitcoin follows Jensen Huang's um affairs more than anything else. But no,
+[2:39] I think the good news is we aren't dropping because of something wrong about Bitcoin. We're dropping due to external factors, which should make us
+[2:47] all bullish. I mean, we looked at the fear and greed index. It was a 10. You know, everybody is questioning life and contemplating their decisions. I
+[2:55] probably should have kept on with university and never touch trading in my life, but it is what it is. You know, you feel this way in in certain
+[3:02] downturns and we feel like we're the geniuses and incredible when we're in the all-time highs. So, it's all a part of the game. And uh to conclude on that
+[3:10] question, I think that the long term is going to be great um because of the way that the financial system has been created. You know, uh no country is
+[3:19] going to say, "Hey, you know what? We're actually going to treat this as a business, make some money, and then invest into infrastructure. No, they've got a magic money printer. Who would
+[3:28] work hard when you could literally print money out of thin air? Particularly when you operate in a democracy and not under a long-term rule. You know, you're
+[3:36] always focused on your current campaign or your future campaign. So, you're going to spend. And with the debt spiraling, um, I think Bitcoin is the
+[3:44] perfect asset to hedge against it. So, I'm not concerned. I'm just buying the dip.
+[3:48] Thank you, Evan. What do you see in the charts? Yeah, I see a lot of things right now.
+[3:52] It's very coincidental that, you know, you see the NASDAQ's now down 20% as we're talking. Bitcoin's down to the I think we took out the June lows
+[4:00] slightly. So, that's a big reset. And the thing I'm seeing first I want to talk about is just historically, if you think unless you think the US is headed
+[4:08] into recession, these areas for the NASDAQ down a full 20% are generally very, very, very good dip buying opportunities. You have a few other ingredients here such as fear and greed.
+[4:19] extreme fear. We are almost down to where we were in February, which was about five for fear and greed. I think um FA mentioned 10. I think that's where we are right now. Markets have closed.
+[4:28] So, a lot of things are, you know, kind of coincidentally um happening right with the conference. So, perfect timing. Everything kind of happens all at once.
+[4:36] Um you know, I think historically a lot of pe if you're scared, you join the club. That's everybody right now. Um, so I think if you believe in Bitcoin, if
+[4:44] you believe it in it as an long-term asset, and I'm sure the views are mixed now, people kind of everybody who believed in it as 120K, now they're kind of questioning themselves. You believe
+[4:52] in it as a long-term asset, and you don't think the US is headed into a recession so quickly or, you know, next year. Most likely the bottom happens
+[5:00] very, very soon, either today or, you know, by the end of the year. if it does, you know, proceed into quarter 1, we have a red quarter 1, you're going to
+[5:08] be talking about major, you know, recessionary fears if the NASDAQ keeps going down. Um, I do think I know Ben mentioned, you know, what you want to
+[5:16] look at SpaceX when that IPOed, that was a very good buying opportunity for Bitcoin. And the reason why is a lot of people who are way ahead on that, you
+[5:24] know, 10x, 100x even, they're moving that, looking to put those profits into other things. And very rarely are they going to put that into cash or bonds.
+[5:33] They're going to put that into S&P 500. They're going to put that into NASDAQ.
+[5:36] And third most, they're going to put that into Bitcoin. And I think that that's what you're going to see right now, which would potentially mark this Bitcoin bottom between sometime between
+[5:44] now and the end of the year. So, I think historically you're in a very, very good buying opportunity, assuming the US doesn't enter a recession. And I don't
+[5:53] think we're there yet. I definitely don't think we're there yet. So charts, you know, obviously momentum is not shifting yet. For though, you know,
+[6:02] swing momentum macro allocators like myself, this is the time to kind of wait and see a few days. Um, a lot of times when Bitcoin holds a low for a couple
+[6:10] days, a week, and then you see some momentum shifts, you see some green candles, things of that nature, that means it's time to get in. that means
+[6:17] it's really time to momentum swing trade it which is what I kind generally specialize in momentum swing trading that I've done you know very well with
+[6:25] especially this year so you know I would say buy the dip I would say buy the fear if you believe in this asset you're making that bet if you're buying an
+[6:33] asset at extreme fear you're making that bet that the asset will continue to trend up with time so that's what I got to answer that
+[6:41] thank you Tom what do you Technical difficulties. Intermission.
+[6:51] [applause and cheering]
+[6:56] At least it's see-through. Like, at least we can see through it. [laughter] There's some some great answers. Um, I
+[7:06] had a whole thing planned. and I was like ready to go and then the price, you know, just dropped out this morning and I I have no idea what we're going to talk about now. So, this is it. Uh we
+[7:14] were actually at Hell's Kitchen earlier, which is the perfect timing, perfect location.
+[7:18] We met the the market there. Um what's going on? It it it feels really rough today because
+[7:26] we had a a little glimmer of hope in August and September. We had kind of out of nowhere, you know, that blast. We moved above the 200 day moving average.
+[7:35] things felt like maybe the the the pain was behind us and it was over. And I think that's what kind of drives this
+[7:41] home today. It's not really that there's a lot more danger than there was anymore than the last year or the last, I don't
+[7:49] know, few months. It's that we kind of put it behind us and now we're revisiting it. Uh if you just look at
+[7:56] Bitcoin and its history, bare markets have been much more intense than this one. This one's been really slow. Uh the
+[8:05] draw down has been very minimal from all-time high to 58. It's like 55%. Uh
+[8:12] 22 we were down 75% was 75 85. We've had 95. Like it was almost too good to be
+[8:20] true. Um [snorts] it's I think we're really just like right on schedule. We're right where we should have been without the little blip
+[8:27] without August and September. I don't think that there's really anything unusual. It's right around the time that this always happens. Feel like that's a
+[8:35] really unsatisfying answer, but it just always happens. It's just the same thing. And you guys, I'm sure have been in like I've been in gone up and down
+[8:43] this rodeo and it's just this is pretty much where we always end up where it feels the worst. And it's like there's every reason that it's going to keep getting worse. Stocks are going down.
+[8:52] We're talking about a tightening cycle.
+[8:55] Uh things feel bad and that's always pretty much when it's over. You know, if you remember back to 22, the whole FTX, three arrows, just everything collapsing
+[9:04] at once and price hit 16K and it basically didn't trade any lower. That was like on the day that all that stuff
+[9:12] happened. And it felt like, oh, we're 10 sub 10K, we're going to these crazy numbers, but it was already over. Like,
+[9:20] it was at the peak of it feeling bad that we were done. And hopefully that's where we are. I think we need to be prepared for that not to be true that we
+[9:29] could see lower. I mean, even if we were to see 48,000, that's still not a really intense bare market. Still like a really
+[9:36] minimal bare market. Uh, I think we have to treat these low prices as opportunities because at some point they won't come back. Every low is eventually
+[9:45] never revisited and in hindsight it looks like a great opportunity. So, I think that's where we are. I think we're right where we're supposed to be and right where we've been the
+[9:53] [clears throat] whole time. We just had like that little vacation from from the pain. So, we're back. Thanks, Tom.
+[10:00] Fa in this sea of volatility. How do you navigate? Do you have one indicator when it comes to TA that you anchor yourself into to kind of figure it out what the heck is happening?
+[10:10] Well, mentally, my navigation is a bit um it's a bit of an interesting story. I mean, I woke up with a couple more gray hairs today. But for for the markets,
+[10:19] it's just the understanding of how money works. We spend our entire lives working for something which is money. But only a
+[10:27] few percentage of us, I know a lot of us in this room do. But outside nobody questions what am I spending my whole
+[10:34] life trying to attain? How was it created? How was it used in different civilizations? When did it collapse? Are
+[10:42] we on a similar pathway today? So knowing the history of money and knowing how we are not going in a beautiful
+[10:50] direction and how monetary debasement is forever and therefore bitcoin's price action to the upside is forever that
+[10:57] makes me get minimum well maximumish depends five hours of sleep at night there are some you know at the middle of the night where I just see red candles
+[11:04] but no I remind myself that look money is broken bitcoin is the fix and only a few people are aware of that so I'm
+[11:13] going to keep going. Now, granted, yes, I'm 19 and I have a long path ahead hopefully of trying to accumulate more and wait patiently for those returns,
+[11:22] but you know, depending on whatever age you are, I think leaving something for the rest of your bloodline is very important. And I think Bitcoin is that
+[11:30] opportunity. If it's not for you, it's for your kids. If it's not for your kids, it's for their kids. Uh teaching them about financial habits of
+[11:38] compounding and don't take it from a kid. Take it from Albert Einstein. He says the power of compound interest thing is the most unique and best force
+[11:46] in the universe. You know, it won't be one day we wake up and it's super cycle and it's banana season. No, it's going to take time. It will be through years
+[11:55] of progression until one day, yes, the financial system will be broken and people will pivot not out of desire but
+[12:02] out of necessity and and that could take time. So, as long as you can have that conviction and have that discipline and
+[12:10] teach it to your kids so that they know from an early age how to retire younger and how to do what they want earlier, I think that's what counts and that's what makes me remain a Bitcoin holder.
+[12:21] Thank you, Evan. How do you navigate volatility? Do you stay grounded to TA?
+[12:25] Do you have anything in particular you're looking into it or you just Yeah, I mean so the main thing that I like to look at is and I think this can
+[12:34] give you a decent advantage. I stopped looking at Bitcoin versus the US dollar a lot of times. I start looking at it against the S&P 500. I start looking at
+[12:42] it against the NASDAQ. I start looking at it against gold. And I think that may tell you, that's the biggest thing to tell you the macro allocation. You know, where is the bull market right now? What
+[12:50] is the thing that's the best value right now? Now, if Bitcoin's down a lot against the S&P 500, if it's down a lot against the NASDAQ, that's if you
+[13:00] believe in it, that's going to be the good deal. That's going to be the thing to macro allocate against. I remember I saw around June around when the SpaceX IPO came out. Bitcoin was down 94%
+[13:09] against Nvidia, which I kind of view Nvidia as the index of AI, down about 94% against Nvidia since uh I believe it
+[13:16] was the highs in 2017 for uh Bitcoin. So at that point it was a major major you
+[13:23] know it's not going to keep bleeding against Nvidia forever unless it goes to zero. So that was a major macro allocation change and even with this drop that we just seen today bitcoin is
+[13:32] still above the uh June lows against the S&P 500 still above the June lows against the NASDAQ. So if you bought at those June lows you know probably a lot
+[13:41] of people think they're dumb for buying at those June lows but if you bought at those June lows you still outperform the S&P 500 and the NA NASDAQ significantly. I was looking at the charts earlier.
+[13:49] Bitcoin still sign I don't know the percentage but still significantly above the lows of its June lows against the NASDAQ still significantly um above the
+[13:56] gold lows. So these are different vehicles. There's only so many things that trend up with time. It's the S&P 500 obviously it's real estate. It's
+[14:04] gold and you know our speculation and my speculation was that is that Bitcoin will be one of those things that trends up with time over the next you know 80
+[14:12] to 100 years or whatever. Um so I think that when you see these good deals if you're willing to wait that's going to be the thing. The other thing that's
+[14:20] very important to realize with volatile times such as these is that the average bare market for the S&P 500, for the NASDAQ, for the stock market, for Bitcoin only lasts about 8 to 12 months.
+[14:30] So, how long have we been in a bare market? Around 12 months. If you're somebody who's, you know, selling a year, you know, this is the literally
+[14:36] worst time to capitulate. Now, if, god forbid, you know, quarter 1 gets red and we're in April and things are still red,
+[14:44] then that's time to re-evaluate. There may be something else that's in a bull market that may be a better thing to macro allocate towards. But as of right
+[14:51] now, nothing is different. Like Tom and like a lot of you guys said earlier, nothing is different. There's no logical place unless and the thing I ask people
+[14:59] every single day pretty much is if you're going to sell your Bitcoin, what are you going to buy instead of it? Are you just going to put it into the dollar that's just going to go down, you know,
+[15:07] for inflation? You need a plan. You need something better that you think will outperform it. And right now I'm not really seeing many things that are more attractive than Bitcoin. So yeah.
+[15:17] Thanks. How do you see Tom? What's your what's your anchor to navigate this volatility? Do you have anything in TA specifically or more philosophically like FSN?
+[15:26] Yeah, I wish there's there's no like perfect answer. I wish there was something I could just say, you know, like look at RSI, you know, look at something and feel good. Uh it just
+[15:35] doesn't exist. In fact, maybe it's the opposite. Uh, the step one is to just remove your portfolio app from your phone. Just get rid of it. I haven't
+[15:43] looked at mine since October of last year. Like, just get rid of it. It's not helping you. Um, there really isn't a tool, I don't think, other than belief, which we touched on.
+[15:52] Tequila.
+[15:53] Tequila. [snorts] Alcohol is a tool when used correctly. Maybe uh belief in in what you're doing and and what you're
+[16:01] investing in. And maybe also the knowledge that every year you should be acquiring assets whether it's in a
+[16:08] bullish market or bearish market. Like you need to be getting out of your dollars no matter what. Like you're guaranteeing that you're going to lose value over time if you're just sitting
+[16:17] in dollars. And that helps me a little bit to know that they're kind of like a hot potato or they're on fire. Like you know you just don't want to continue
+[16:23] holding them. Um I think it also just over time it gets easier. uh you see lows come and go and
+[16:31] you kind of get excited. I I really haven't not been excited about 70 80,000 like it's a price we've seen all year.
+[16:39] It doesn't interest me. And even here at 58 is is not that tempting. You know, I feel like I would almost feel more
+[16:47] excited if we went lower. Even though I'm very stressed right now. I'm very tense about today. Uh it it feels like cozier when things are a little crazier.
+[16:56] uh streaming through like the co crash of 2020, you know, it's these maximum fear moments are typically the maximum
+[17:03] opportunity. So volatility, it's I guess it's just like learn to love it. And if you can't, which is very reasonable,
+[17:10] don't look at it like just don't look don't don't look your portfolio.
+[17:14] Seriously, I just got a ping and that's why I checked.
+[17:17] I my I forgot to mute my phone and I'm worried.
+[17:21] That's okay. So what do you see effort coming in in 2027 2028 is the light at the end of the tunnel coming through?
+[17:29] Well I mean you look at the recovery years which again Uncle Ben talks a lot about where you see the midterm year it's always poor in performance and
+[17:36] actually uh it's never 12 months specifically to the day of of a bare market. It can extend like 2014 and 2015. We made a video together this
+[17:45] morning uh where we shared that in 2014 2015 you extend towards January Feb then you put in your low recoveries followed
+[17:54] post that uh which is why I'd like to believe that whatever happens in Q4 of
+[18:01] this year and Q1 of next year the remainder of 27 leading in towards 2029 is going to be bullish and um that's
+[18:09] that's who I'm personally positioned in towards. Aside from that, if you look at the fundamental factors, you know, I'm from a country called Turkey, from
+[18:16] Istanbul, but I grew up in Dubai and I visit every year to see my family and every time I go visit, I see that the Turkish lera has devalued by a
+[18:25] significant portion. You know, the same piece of bread that I would buy from the store would have become double in lera.
+[18:31] And I know that my grandparents's pensions have not doubled in the same manner. So, it's hard looking at some for me. I mean, I live in a I'm grateful to live in a first world country.
+[18:40] America is also a first world country.
+[18:43] So being in such blessed environments, you it's hard to see the struggles that billions of people across the world are
+[18:50] facing. A billion four is unbanked. They don't even have access to the financial system. They can't receive money or send money via traditional finance. It
+[18:58] doesn't exist. In Turkey, hyperinflation is the path. You see Argentina. You see Venezuela. In Paraguay, 65% of
+[19:08] Paraguayan adults lost access to all of their capital like this. And this was three weeks ago when Ueno Bank
+[19:15] collapsed. Who's going to answer to that? No one. Unfortunately, we are responsible to hedge and save our own capital. That is our responsibility.
+[19:25] It's very sad that nobody teaches us uh this as a subject in high school or primary school or our parents don't tell us about it. we have to go and and find
+[19:34] the answer of protecting our capital or self and it's never been a more important time to focus and fixate and
+[19:41] act on that and and I know from a fundamental place that this is repeating and it's going to be a domino effect in
+[19:49] multiple countries and it will eventually hit the first world and when it does as Henry Ford said over a hundred years ago when people wake up to
+[19:58] realize how corrupt the financial system is there will be a revolution might morning that revolution happened in Paraguay. That revolution happened in
+[20:07] Venezuela. It's not happened yet in Turkey, but it's probably going to happen very soon. And then the first world countries will be impacted. But,
+[20:16] you know, will it be cheap Bitcoin at that point? I don't think so. I think Bitcoin will be worth hundreds of thousands and millions of dollars at
+[20:24] that day because it's the way to flight your capital into safety. So I I see this as a as a great time like my
+[20:32] co-panelist said as well. I mean we've got extreme amounts of fear. We know what's going on. The biggest problem that exists today amongst many is the
+[20:40] broken money and uh we have an opportunity.
+[20:44] Thank you. What do you see happen coming in next two years?
+[20:46] So one of the things I like to look at is there's Phil Anderson cycle. There's a few different cycles, but one of the patterns I see is that generally after
+[20:55] they start raising interest rates, you have five to seven pretty good years. So when did they start raising interest rates? They raised interest rates in
+[21:02] 2022. What's 5 to seven years after 2022? It would make for a macro cycle peak before a potential recession and 40
+[21:10] to 50% correction. Very typical for S&P 500. Somewhere starting and peaking somewhere between 2027 to 2029. Now,
+[21:19] your guess is as good as mine when that does happen, but I think it's going to be more of the latter, more of 2029. And I think we can kind of follow one more
+[21:27] four-year cycle for Bitcoin. So, I would agree with FA that we have two good years, two or two to three good years very likely ahead of us. And I think
+[21:36] that, you know, Bitcoin is very close to a bottom if it has not bottomed yet. And I think that, you know, you probably can get a two or 3x with Bitcoin, a very
+[21:43] realistic price, you know, a new all-time high somewhere between 130 to maybe 180 if we want to be really optimistic by the end of this decade.
+[21:52] After that, you know, wow, okay, that's what I think. And you know after that I think that 2030s is kind of your typical lost decade you know like the
+[22:00] 1970s like 2000 2010 where your S&P 500 corrects 40 to 50% and you see you know a little bit more conflicts and maybe
+[22:08] Bitcoin you know that's where you break the four year cycle and I think a lot of people may expecting Bitcoin you know after a correction in the early 2030s or
+[22:16] you know late 2020s depending the making alltime high and that's where you officially break the four year cycle where you kind of have that lost decade.
+[22:22] It's very rare an asset has three really, really good decades in a row.
+[22:26] Obviously, 20110's for Bitcoin. You know, if you bought in 2013, you would be doing, you know, fantastic. You know, a lot of people have retired who bought,
+[22:34] you know, I've met a lot of people that retired up on 13.
+[22:38] And then, um, the 2020 is obviously really good for Bitcoin. Diminished returns, which is obvious. 2030s, I would say, more of a flat decade um,
+[22:46] there. And then, you know, if you want that million-dollar prediction that everybody talks about, that's probably going to be in the 2040s. And that's like, you know, that that's the scenario
+[22:54] that irritates most people because it's way too bearish for the bulls and way too bullish for the bears who want it to go to 10K or go to zero. It just
+[23:02] irritates both sides. And I think that's most likely the scenario that happens.
+[23:07] But I think we got two or three good years ahead of us for NASDAQ, for S&P 500 as well. The last thing I'll say here is that when you look historically
+[23:15] where S&P 500 peaks out, a lot of times it's around psychological areas, what's the area the S&P is approaching right now, 8 to 10K. I would guess more on the
+[23:24] latter would be where you would end up before a 50% correction. This is not by accident. Human psychology drives these markets. History does not repeat itself.
+[23:33] Human behavior repeats itself.
+[23:35] Thank you, Tom. What do you see 2028, 2027?
+[23:39] Uh well, tomorrow, November 21st, is exactly four years from the the last bare market bottom. 22 November 1st. So,
+[23:48] Ben, you really did pick it I don't know. Perfectly. Perfect. [applause]
+[23:57] So, same time, same place four years from now. Well, we'll be back. Do one in Europe at some point.
+[24:02] Okay. Well, not not this. Not anytime soon.
+[24:06] Yeah, man. We can't we can't if you're going to fly us out then yeah we can't afford we couldn't afford lunch. Poor Gordon Ramsay. Uh
+[24:13] I think that's what I'm latching on to is like tomorrow will be four years and whether or not we have more lows to go this year. I think it's going to wrap up
+[24:22] and be done. And I think we're going to face a really standard year climb and just like a repeat of 23 probably be
+[24:29] like at least six months of sideways. If we make a new high, it'll just be like immediately back down and sideways for six months and we'll get bored and
+[24:38] people will forget about it and bears will be back to calling low numbers and probably around having we'll see it alltime high come in. I really hate that
+[24:45] you said 130. It just it really I hate it.
+[24:48] Can you imagine if Bitcoin goes to 130 in like 20 29 and and that's it? I would be so disappointed. Um so I guess doubling your money though.
+[24:57] I guess maybe like I'll be really annoyed with Bitcoin is in the future.
+[25:00] Um, I think higher hopefully it's [clears throat] more fun if it goes higher.
+[25:05] [laughter]
+[25:06] I think it in 2030 I'm going to be really bullish on 2030. I'm no lost decade. 2021 was a lost decade. It was a terrible decade. We had we had like one
+[25:15] good year at the beginning and then it's just been nothing the whole year.
+[25:20] No, I mean it has been incredible. We're at 126k. I mean Yeah. I mean bought at the all-time highs then. Yeah.
+[25:28] H Yeah, I I I'm not looking too much far like farther forward than that. I really want to put this behind us, this like
+[25:36] period of of boring and and pain and uh and get back to the good times. Last time I was in Miami was in 22 and I I I
+[25:45] tweeted earlier. I was like back in Miami and Bitcoin's dumping. I could not feel more at home.
+[25:50] Here we are. It's it's full circle. I think we're back. You know, I think that's actually the sign. We're we're so back. So back. Bottoms in. Let's go.
+[25:59] What do you think it needs to happen for retail to be interested in Bitcoin? Do you think it's correlated to the money printer or most are going to be excited
+[26:08] by maybe some price action and we will see coming in 2027?
+[26:12] I've I mean I've been making a video a day since I was 12 and I'm just really scared that by the time retail kicks in, it's just going to be me with a Krypton
+[26:20] kids. Bitcoin has finally gone to 1 million, you know, just, you know, I I don't want that to happen. I really want
+[26:28] people to be interested again. But fundamentally, I think without liquidity, without excess cash, it's just it's a very difficult um it's a
+[26:36] very difficult desire to fulfill. If you look into the year of 21 when the government printed double the money in existence, you know, you saw not just
+[26:45] cryptocurrencies go up, but you saw uh watches, you saw supercars, you saw artwork, all of them inclined adjacent
+[26:52] to cryptocurrencies. And that's because we saw a huge excess of cash. They doubled the money in supply and only not
+[27:00] only did they do that because they're still printing money, but they brought interest rates to zero. And that's basically saying, hey, look, if you don't borrow money now, you're what are
+[27:09] you doing with your life? So, everybody borrowed the money. They put it into these assets and experienced returns like no other and they paid it off to
+[27:17] the bank. Um, just pennies on the dollar. So, we need to see that printer come in. and when is that printer going to come in? Unfortunately, for the next
+[27:26] few months going into 27, it looks quite unlikely that there will be a huge rate cutting cycle. So, we just need to hang in there for that. But keep in mind, if
+[27:35] you bought in 2021, should you be buying today, I I personally am buying today adjusted to inflation in 2021, you didn't have Black
+[27:44] Rockck, you didn't have individuals accepting that this is an asset here to stay. Even Peter Schiff thinks that we're not going to go to zero anymore.
+[27:51] So, there is this acceptance, you know, and inflation adjusted. You're down like 25% from your prior all-time high. Come
+[27:59] on, man. If you're not buying today, when are you going to buy? Evan, what do you think? Yeah, I mean, a lot of good stuff there.
+[28:06] Yeah, I mean, the thing with um, you know, I remember the previous speech they were say, you know, it was the view that we could have negative five PPI,
+[28:15] you know, next year. And I'm somebody with one of those really high interest rates on a mortgage, like, you know, 7.3% or whatever. I'm just thinking, yeah, that's too good to be true. I
+[28:22] wish. I hope. But it's going to take, I think, where we are, you know, if you look at cycles, where they're going to print money, where interest rates are going to be really low is going to be
+[28:30] somewhere between the pocket between 2028 to 2032. And that's where the next kind of recession, next crash is going to kind of happen. I would think around
+[28:38] 2030 would be the next bare market year based on kind of the four-year cycle. So, my guess is it would be around 2030.
+[28:45] So, I mean, in terms of all that money printing, you know, craziness that we saw in 2020 and 2021, which drove so many people into crypto, um, that's
+[28:54] probably a once in a-lifetime type thing. I don't think you're going to see that much, but you're definitely going to see a lot of money printing probably later this decade, if not later this
+[29:03] decade, very early um, next decade. And you could kind of see different cycles, you know, where the US is right now. You know, during the Great Depression, the
+[29:11] US stock market went down what, 90%, the UK stock market only went down 45 or 50%. Why? Because they went off the gold standard. When you're the world power,
+[29:20] you tend to print more and more money and do things to kind of keep your might. You know, you saw, you know, they we went into Venezuela, Cuba could be
+[29:27] next. You know, we're going to see more and more things like that. Iran is mainly about China, mainly those type of things. So, we're going to see a lot of
+[29:34] that, you know, going forward. So, that's my view based on history. Thank you, Tom.
+[29:42] I think with this crash today, we're we're getting closer to printing money.
+[29:45] I think we're moving farther away from printing money with like all-time highs, you know, just trickling all year, uh, and interest rates getting creep creeped up, unemployment, GDP, were fine.
+[29:56] Inflation was high, but I think we're getting farther away. And now I think we're getting closer. And that probably is when people will be interested. Like
+[30:03] I really I was blown away that 100k wasn't just an insane moment. Like I thought for sure for years I was telling
+[30:11] like oh just wait once it's 100,000 we add a zero people can't ignore it. It just came and went. There was very little there was some but there was very
+[30:18] little excitement. So I don't think it's like a price anymore. I think it is when people feel rich again and I don't think people feel rich even though things have
+[30:27] been good on paper. Yeah. Well I mean not today.
+[30:30] So not today. [laughter] Yeah. Yeah, we're out of we're like out of time.
+[30:36] 143. Do you want to count it down?
+[30:39] Thank you. I mean, I want to thank you all my panelists and you guys for coming out. Honestly, this is this is the place to be. Pat yourself on the shoulder.
+[30:46] [applause] See you next year.

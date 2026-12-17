@@ -1,0 +1,191 @@
+# #111 | Bitcoin: Heikin-Ashi Candles
+Date: 2026-04-25
+Duration: 23:17
+URL: https://www.youtube.com/watch?v=hMStACy4ou4
+Transcript Source: show_transcript
+Segments: 178 | Words: 3634
+Crypto/TA/On-Chain Indicators (4): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Bitcoin / Stablecoin / USDT Dominance; RSI / MACD / Fibonacci / Heikin-Ashi / Pi Cycle / Volume
+Macro/Liquidity Indicators (1): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet)
+Actionable Strategies (1): Risk Management / Profit-Taking / Hedging / Portfolio Allocation
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (1): TradingView (Charts / Regression Rainbow / Indicators)
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and we're going to be discussing monthly hyenashi candles. If you guys like the
+[0:13] content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:24] Let's go ahead and jump in. Now, it's probably been about 4 years since we talked about these monthly candlestick
+[0:33] patterns. And one of the reasons why I like to use them in midterm years
+[0:41] specifically is because I I think that it helps people to stay more or less on
+[0:48] the right side of the trend. Now, there's been a lot of discussion recently as to how the recent rally by
+[0:58] Bitcoin, I've the most hated rally ever. I've seen all sorts of stuff about how this is so different than what we've
+[1:06] previously seen. But I want to draw your attention to a different way of looking
+[1:13] at the chart so that it can help reduce noise and and and hopefully have you look at what the actual larger trend is
+[1:21] is telling us. So before we get to high kanashi candles, I just want you to look at the chart here and and just generally
+[1:30] note that what we are seeing is not that different from prior bare markets,
+[1:37] right? Like like mid in midterm years, there are counter trend rallies. That doesn't mean the bare market is over. It
+[1:46] also doesn't mean that the market can't go higher.
+[1:50] But it's important to recognize that this is something that happens in mid-term years. And so, how can we
+[1:59] distinguish the difference between just a counter trend rally and the start of a
+[2:06] new bull market? Well, if you're relying on candles like highashi candles, there is going to be a bit of a lag, right?
+[2:13] So, if you wait for that confirmation, the low will already be in. But I just want to draw your attention to this way of looking at the market. All right. So,
+[2:22] and you can do this too on Trading View if you're not familiar with it. You can just go up to uh let me move my video
+[2:31] here so you can see what I'm talking about. If you go here, right here, these cand this candlestick right here, and you just click on that, and then you
+[2:40] just go click on hyenashi, it'll change what you're looking at.
+[2:47] to be this. Right? So, we're we've we've transitioned away from the old candles uh where you know price is calculated in
+[2:56] a fairly typical fashion and we're now looking at it like this. So, on the normal candlestick patterns, the
+[3:05] high for the month is just the high for the month. The low for the month is the low for the month. And and the open is just where we open the price and the
+[3:13] close is where we close the price. Now, that might seem obvious, but with hyenasha candles, it's different. And
+[3:20] so, I just want to put down the formulas for it. And I know this is a little bit tedious and and a lot of people might
+[3:28] not really care, but I do think there's some people that that will care. And this is for those people that that care
+[3:35] because I care. um in in this case rather than just looking at a candlestick and being like okay let's let's let's actually understand what
+[3:43] it's showing us. All right. So in this case the close is not just where the price closes at the end of the month.
+[3:52] The close is actually 14th. So 25 you take 0.25
+[3:59] and you multiply 0.25 25 by the open
+[4:06] plus the close plus the high
+[4:12] plus the low. So the close for the month is dependent on the open, the close, the high, and the low. The average of those.
+[4:25] That's why the candlesticks are able to stay red for most of the bare markets
+[4:33] despite the fact that you have counter trend rallies. Okay, so that's the
+[4:39] close. Now the open is 1/4
+[4:46] or sorry 1/2 times the previous previous
+[4:54] tyken ashi open
+[5:01] plus the previous I canashi close.
+[5:08] See that?
+[5:14] So now you're just taking the average of the prior open and the prior close. That is how the open is
+[5:23] defined. So when you define it like this, it I mean it makes the current
+[5:30] candlesticks dependent on the prior ones, but it also gives you a smoother trend.
+[5:37] that help can maybe can help tune out the noise some of the time. Now, the high is not just the high. It's actually
+[5:46] equal to the max of the high. So, it could be the high,
+[5:53] but it could also be the hikenashi open or the hikenashi close.
+[6:03] Now the reason why the high could be different than the actual high is because the highash actually open and
+[6:12] the highashi close are dependent on other things, right? They're dependent on other things. And then the last thing
+[6:20] is the low is you probably get it at this point is just equal to the minimum.
+[6:25] Could be the low, right? It could be the low, but it could also be the hyenashi
+[6:31] open or the hiken ashi close. There you have it. All right. So, that is the way
+[6:39] that these are defined. And what I would encourage you to do is to actually think through each of
+[6:47] these formulas. think through each of them because if you do, it'll give you a little bit more intuition in further
+[6:56] understanding the chart that we're going to talk about. All right? So, we'll leave that there uh for now. Now, I want you to look back at at least the last two midterm year bare markets. Okay?
+[7:08] Just look back at them.
+[7:10] In both of them, right? So in the one in 2018 and in the one in 2022, the
+[7:16] hikenashi candles actually stayed red for the entire bare market even though
+[7:23] we had counter trend rallies. So let's suppose and we talked about this in the
+[7:29] last bare market, right? In in 2022, we we made many many videos on these candlesticks, these these this pattern.
+[7:37] Imagine back then if you just bought Bitcoin in January of 2023. Would you have missed the bottom?
+[7:46] Yeah, by a few thousand, right? But you know what you also would have missed?
+[7:53] You would have missed FOMOing in on that countertrend rally right there. Doesn't really look like a counter trend rally
+[8:02] when you view it through the lens of hyenashi candles. But if you switch it back,
+[8:08] you can see that counter trend rally just like you can see the counter trend rally right now. Could I be wrong? Maybe
+[8:18] it's not a counter trend rally. Maybe it's something different. But the point is is so far it's not. If you switch
+[8:26] this over to hyenashi candles again, that countertrend rally disappears. So,
+[8:33] I would push back on the idea that this is the most hated rally ever. I mean, if this is the most hated rally ever, then
+[8:40] we have the most hated rally ever bare market when we have a counter trend rally. And what you'll notice is how in the bare market,
+[8:49] the wicks down, you see the wicks down, they kind of trend up a little for that
+[8:56] counter trend rally, but they didn't actually turn green.
+[9:01] Maybe they flipped green briefly, but none of them actually closed green. Same thing happened in 2018.
+[9:09] Do you see any counter trend rallies?
+[9:11] You can see that the the candlesticks, the lows generally were trending up, but the
+[9:19] candles were the hyanashi candles showed you that the bare market was still very
+[9:26] much in full swing. Very much in full swing. Now, when you switch it back, you can see the counter trend rallies,
+[9:35] right? Like you can see that in April of 2018, Bitcoin rallied 33%. Almost 34%.
+[9:42] This year, this April, it's rallied 13.5%. Guess what?
+[9:48] Still eventually went down. The other thing that I've pointed out is that when you look at seasonality
+[9:57] and you compare say 2026 to 2018, there are still similarities. You have an early February low in both cases. You
+[10:06] have higher lows print in a in early April, late March, early April. You then rally on up into late April, early May,
+[10:16] and then the market turns around. Now, if the rally fails within the next couple of weeks and starts to go back
+[10:24] down, then what will happen is the monthly hyenashi candles will keep staying red. The way that they would
+[10:33] turn green is if the rally persists, say into June. It's not completely
+[10:40] unprecedented. In 2014, the rally persisted into June. Right? Right? If we flip back to the normal candles, you can
+[10:47] see that the counter trend rally actually lasted into into June. But they're also April was red, right? April
+[10:55] was red, whereas this April has been green. And you can see the rally, the counter turn, you know, two to three months, but ultimately it yielded a
+[11:03] lower high that went lower. So you have a situation where in 2022
+[11:10] the hyenashi candles stayed red for the entire bare market. In 2018 they stayed red for the entire bare market and they
+[11:18] flipped green in April of 2029. Would you have missed the bottom? Yeah.
+[11:25] But in the grand scheme of things, buying Bitcoin at 4K or even if you waited till the end of the month and you bought at 5K,
+[11:33] it still would have been better than FOMOing in in all these counter trend rallies, right?
+[11:40] So there's benefits of highashi candles, but there's also drawbacks as well. Like it's not they're not perfect as an investment strategy.
+[11:50] I mean, nothing really is. Now I want to draw your attention to two other scenarios. You have the 2014 and also the 2019.
+[12:04] Now I think that there are a lot of similarities between this bare market and the 2019 bare market.
+[12:15] But I would push back on the idea that we're at that point right now. We
+[12:23] might get to that point. I'm just not sure if we're ready for it just yet.
+[12:27] Now, to put that own assumption under some scrutiny.
+[12:33] What I should do just for completeness so that I'm not pretending like there's no similarities. If you look at the 2019
+[12:42] bare market and compare it to the current one, we had the same type of draw down and then you can see how the rally lasted for a little bit longer and then of course we had the pandemic.
+[12:53] I don't think that this analog will hold.
+[12:59] It's always possible that it does, right? But I don't think it's going to hold.
+[13:04] I would say that if we do durably break out of the downtrend and we get and not
+[13:14] not maybe not durably but just for a few months and we get something like looks like this, I think it would likely be just sort of a fake out like what we had
+[13:22] in 2014 and like we had in 2020 where it would not lead to all-time
+[13:30] highs. There are a lot of people that think Bitcoin will experience all-time highs in 2026. And one of the reasons
+[13:37] they say is because the stock market is going to all-time highs. And what they remember is how Bitcoin went down in 2022, but so did the stock market. So if
+[13:46] the stock market goes up, why can't Bitcoin? Well, the reality is that the stock market,
+[13:54] as you might know, actually did put in all-time highs in 2018. And in 2014,
+[14:03] you can see it pretty clearly in at the end of 2018, stock market was still pushing into new all-time highs. 2014, stock market was pushing to all-time
+[14:11] highs. It did not stop Bitcoin from continuing a bare market.
+[14:15] So, one of the things to remind yourself of with hyanashi candles is if you have
+[14:22] candle bodies where you don't have wicks to the upside, but you have like long wicks to the
+[14:29] downside, then it's a pretty strong downward. It's it's a pretty strong uh bare market, right? Like that the signal the momentum is still pretty strong.
+[14:39] What you look for is when that starts to change and you can see that the momentum
+[14:46] had been pretty strong recently. There's some hesitation. Often times there is hesitation at some point in the bare
+[14:54] market. You can see we had that hesitation right there in about the same time period March to April of 2022. We also had similar hesitations in the same area April May of 2018.
+[15:08] same idea back in 2014.
+[15:11] The problem is that in all cases you started off with a convincing bare market.
+[15:19] In every case you start off with a convincing bare market. You then get
+[15:26] that counter trend rally and then eventually goes down. Now again, it doesn't look like a counter trend rally in 2022 and 2018 with the
+[15:35] hikenashi candles, but when you flip back, you can see where those counter trend rallies happened. So, I just want
+[15:43] to say that it's easy to sit around and pretend like it's the most hated rally ever and and and think about all that
+[15:52] stuff and and you know, do these mental gymnastics as to why this time is different. But I I I don't think it is.
+[15:59] you know, I really don't. And when you look at some of the other metrics that we've talked about, like stable coin
+[16:08] dominance, UST dominance plus USDC dominance, you know, I mean, it it it doesn't look that different from how we
+[16:16] drew it out three or four months ago, right? basically just same pattern that we had with Bitcoin dominance where it
+[16:24] eventually breaks out back test the bull market support band and then gets another move higher and then tests it again. There are patterns where it goes slightly below it before going back up.
+[16:35] But I do think this will likely hold in the event of sort of like a a longer term view. I think we're going to look
+[16:42] back at this and see that you know what these were higher lows even if it does go a little bit lower. And with Bitcoin,
+[16:50] you know, the way it played out in 2018, and I'm just going to say it just in case it happens. I just want people to to to be aware of this is how it
+[16:57] happened in 2018. So, in 2018, Bitcoin rallied um and then right before FOMC,
+[17:04] it dropped a little and then right after FOMC, it rallied back up again and then it found a top in early May and then
+[17:12] spent the rest of May going down. So, we have the FOMC meeting later this week.
+[17:18] So, you can see it's actually on April 29th. So, it's not too too many days from now. So, we'll see if it plays out
+[17:25] in a similar manner. back then we actually made it to the 200 day moving average back in 2018. So if you look at
+[17:33] at 2018 back in um April, you can see we made it to the 200 day. So we first
+[17:40] found a top in late April, April 24th or so. We got a correction before FOMC.
+[17:46] FOMC back then was I think on May 1st to May 2nd. Right after FOMC, we rallied back up, swept the high, and then we spent the rest of May going down, and
+[17:55] then we found a low sometime in June, which could make sense considering that the Bank Japan is potentially poised to
+[18:02] raise rates uh in June at the next FOMC meeting, and that would be, you know, sometime about mid June. And
+[18:09] historically, we've seen Bitcoin um not after everyone, but there is some precedent for Bitcoin finding some type
+[18:17] of a low shortly after the Bank of Japan raises rates. Sometimes the the trend continues after initially putting in a low.
+[18:25] Sometimes that is the low for a little while, but often times like shortly after the Bank of Japan raises rates, you do get some type of drop in the crypto market and maybe that would
+[18:32] actually correspond to a a future low in the month of June. So, we'll see if Bitcoin has enough energy juice to get
+[18:40] back up to the 200 day moving average, but I don't know. I mean, I I think the time frame for it to do so would be over the next like week or two if it's going
+[18:46] to happen. Obviously, if this plays out like 2014, you could always see it extend until June, but I would say for
+[18:54] now, I I would argue that the more base case scenario would be a sort of a local top in in within the next week or so,
+[19:01] followed by um a drop back down as we go into June. Seasonality isn't everything.
+[19:07] And you know, I'll talk about seasonality a lot. I'd say it works out about 70% of the time, right? So 70% of the time I talk about it, things play out like that and no one really cares.
+[19:17] And then 30% of the time it doesn't play out. People like lose their minds. Uh but seasonality historically has dictated
+[19:25] that Bitcoin tends to find a bottom in the month of June. Um the only exception I believe in in prior midterm years was
+[19:34] 2014 where the next low after the April low didn't occur until October. So those
+[19:42] are my thoughts on the market. Hopefully these hyenashi candles gives you a new way to to think about how the market is is playing out. Um, and and and
+[19:51] remember, I mean, I no one knows what's going to happen, but I would look at the monthly hyanashi candles and think about
+[20:00] this, right? Think about this. And I I remind myself of this on a on a somewhat daily basis. You you essentially have
+[20:07] the the people that were extremely bullish back at 120K. They're dunking on the bears right now. And I'm looking at
+[20:16] the chart and I'm like, "Yeah, that's that's what they're excited about." You know, look, I want Bitcoin to be successful long term, but midterm years
+[20:24] tend to be bearish. And I cannot look at the like if if I had been bullish going into, you know, if if I had been bullish
+[20:32] back in December, going into the new year, there were a lot of guys that were, I would not be out there dunking on the Bears, right? I'd be like, "No,
+[20:40] the Bears were right." and and now the bulls are are basically wrestling for any scrap the market will give them. But
+[20:49] this still looks like a pretty healthy drop in the market. If we do not see weakness come back in either May or
+[20:57] June, then I will have to reassess on the market. But for now, my thoughts stay the same. I think the idea that
+[21:05] this is the most hated rally ever is somewhat absurd because no one looks back at 2022 and says that the March to
+[21:13] April rally back then was the most hated rally ever. No one looks back to 2018 and says those were the most hated rallies ever. You don't look back at any of that stuff, right?
+[21:23] I would argue if you want to say what is the most hated rally ever um in this last cycle, you could argue that it was the last one because
+[21:32] it only marginally went above the prior high and altcoins basically just bled out anyways, right? Like they they
+[21:39] didn't really do anything because Bitcoin bull market ended in October before alts could even catch any type of a bid. So that would have been the most
+[21:48] hated rally ever for a lot of people because a lot of people were actually in altcoins and not Bitcoin. And while
+[21:55] Bitcoin went up, it didn't actually drag the rest of the market with it in in a lot of ways. Some things went to new alltime highs like Ethereum, which we
+[22:03] thought it would, but a lot of things did not. And a lot of things just basically completely sold off the minute the bull market ended. So I I don't think this is the most hated rally ever.
+[22:12] I I think it's doing what it always does. And I I just think emotions are running really high right now. Um because, you know, you've had this this
+[22:20] rally off the lows. The interesting thing is the rally off the lows hasn't even been that much. But the reason why
+[22:27] emotions are starting to run wild is because there's no like the pullbacks are all shallow. So if you look at like the weekly candles, this is now four
+[22:36] green weeks in a row basically since April started. But again, in 2018, we had the same thing, right? in 2018. Look
+[22:44] at this. The minute April started, we we put in that higher low right there at the end of March, early April. We
+[22:52] trended up throughout all of April, and then the market rolled over as we got into May. And I remember that rally, but it wasn't the most hated rally ever.
+[23:05] Just just like this one's not. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and again, check out the sale on Into the Cryptoverse Premium at into the cryptoverse.com.
+[23:15] I'll see you guys next time. Bye.

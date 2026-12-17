@@ -1,0 +1,302 @@
+# #112 | Bitcoin Dominance
+Date: 2026-04-24
+Duration: 37:14
+URL: https://www.youtube.com/watch?v=VdCMIWRHkTs
+Transcript Source: show_transcript
+Segments: 289 | Words: 6619
+Crypto/TA/On-Chain Indicators (5): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Bitcoin / Stablecoin / USDT Dominance; Social Risk / Social Interest; BTC Valuation Ratios (BTC/Gold, ETH/BTC, Volatility)
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (2): ITC Website / Platform Interactive Charts & Metrics; TradingView (Charts / Regression Rainbow / Indicators)
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin dominance and how is now back above 60%.
+[0:10] If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:21] Let's go ahead and jump in. So, Bitcoin dominance has recently made it back above 60%.
+[0:28] Now, this has been a somewhat interesting year for Bitcoin dominance because basically for the entire year so
+[0:35] far, it's just traded between like 58 and 61%.
+[0:40] It hasn't really moved a whole lot. And what I think is going on is there's this fight between, you know, the the fact
+[0:50] that there wasn't really a rotation into altcoins and historically when you have a major rotation into
+[0:59] altcoins at the end of a cycle. After that, Bitcoin dominance then generally trends up throughout the bare market.
+[1:07] Okay? If you look at 2018, you can see that Bitcoin dominance went up. Um, Bitcoin dominance also generally went up
+[1:16] in 2022, although not as much. It was sort of like I guess it was more so building a base. Um, but if you look at
+[1:24] it on the yearly time frame, technically it did go up a little bit, just not a lot. It had a had a big big move from
+[1:31] the open from like 38% 39 all the way up to 48, but then it ended up coming back down right around the the merge for for Ethereum. But all in all, I mean,
+[1:40] Bitcoin dominance has been going up really since since 2022. U and you could argue if you exclude stable coins since 2021.
+[1:48] But what I want to talk about here is what what are the current forces that are fighting this. So on one hand you
+[1:56] have Bitcoin when it enters into a bare market like in 2018 and in 2022 Bitcoin
+[2:03] dominance normally goes up. But in this case, because Bitcoin topped on apathy
+[2:11] rather than euphoria and there was no rotation from Bitcoin into altcoins, no durable rotation,
+[2:18] you don't quite have the same pressure on alts against Bitcoin that you've had
+[2:26] previously, but you still have a market where Bitcoin in my opinion is the best
+[2:33] asset within crypto. And so naturally over a long period of time essentially everything within crypto eventually
+[2:41] bleeds to Bitcoin. So for me, you know, from a more fundamental perspective, not a technical perspective, it makes sense
+[2:49] for everything to basically just bleed back to the king. And it also makes sense that we haven't really seen any
+[2:56] type of rotation into higher risk assets because monetary policy has remained restrictive. Now that in and of itself
+[3:06] though is it has changed a little bit recently which is why I think it's gone sideways right so in one on one hand you
+[3:12] have the bare market vibes where Bitcoin dominance normally goes up trying to take dominance higher but then on the
+[3:19] other hand if you look at the the Fed funds rate it's currently at 3.75%
+[3:26] while the 2-year yield is currently at at 3.77%.
+[3:32] So, they're essentially the same. And historically, I've approximated the neutral rate around where the 2-year
+[3:40] yield is. And so, the Fed funds rate is currently around the neutral rate. So, because we're not really below the
+[3:48] neutral rate, it makes sense that that Bitcoin dominance isn't really going up.
+[3:54] It hasn't really been going up as aggressively. Uh, but it also I think you could argue that the reason why we
+[4:02] haven't seen as of aggressive of a move by Bitcoin dominance in 2026 is because there wasn't that major rotation into altcoins. It's still going up, but it
+[4:10] isn't it isn't as obvious. Now, if we were to leave it at that, it would actually not tell the full story because
+[4:18] the issue, and I've communicated this many times, but I just want to be clear.
+[4:24] There's a major issue with the way that this Bitcoin dominance metric is is on
+[4:32] on Trading View. I mean, it's fine. It just includes stable coins. And I think it's fine to include Bitcoin dominance or include stable coins and Bitcoin
+[4:40] dominance, but does it is it really telling us what we want to understand?
+[4:46] And what we want to understand is are the higher risk assets bleeding to the lower risk assets or are the higher risk
+[4:55] assets outperforming the lower risk assets. And so when you remove stable coins, you get a chart that looks like
+[5:04] this. And when you look at it like this, you can see that Bitcoin dominance has actually been continuing to go up, right? It it found a low in September.
+[5:13] Or you guys remember when I said in September last year we'll start to see dominance go back up. It has right like dominance excluding stables bottomed at
+[5:21] around 60%. And now it's all the way back up to almost 68%.
+[5:27] So we have to remember what is this Bitcoin dominance metric even telling us? Is it telling us that that altcoins
+[5:35] have gone sideways against Bitcoin this year? They haven't though. That's the that's the problem is they haven't. If
+[5:42] you go look at a lot of the majors, you look at like the ETH Bitcoin valuation, it's it's down a lot this year, right?
+[5:50] If you just look at at yearly candles, ETH is down about 11% against Bitcoin, almost 12% against Bitcoin. So then how
+[5:58] can it be that Bitcoin dominance has barely budged? Well, again, it it's not because other alts are outperforming. I mean, look at um look at Salana, right?
+[6:06] Salana just keeps on bleeding this year as well against Bitcoin, down 22%. If you look at something like BNB, that's
+[6:13] down 17% against Bitcoin this year. You could go through the list and look at the majors and see that they're still
+[6:19] bleeding to Bitcoin. So why isn't Bitcoin dominance higher? It's because, as I said earlier, it's because of
+[6:26] stable coin dominance. So if you look at stable coin dominance, USDT plus USDC,
+[6:33] we're just going to approximate it, you'll see that that has gone higher, right? you'll see it's gone significantly higher. So, think about
+[6:42] this. Back in back when Bitcoin dominance hit 66%
+[6:49] uh in 2025 specifically in June of 2025, stable coin dominance, in this case,
+[6:57] just the approximation of Tether and USDC, stable coin dominance in June of 2025 was only at like 6%. But now it's
+[7:06] at over 10%. So imagine if stable coin dominance if stable coin market cap were the same or the dominance were the same
+[7:14] as it was back then. Then you would essentially have Bitcoin dominance trading back up near the highs. And you can see that when you again when you
+[7:22] look at Bitcoin dominance excluding stable coins. We have it on the website as well uh on the ITC website. This is Bitcoin dominance including stables. And
+[7:29] then here it's excluding stables. And when you exclude stables, it's it's not that far away from putting in a new high
+[7:37] for the cycle. Now, why is this important? It's because opportunity cost is everything for the entire cycle. I
+[7:45] listen to people tell me why they thought altcoins were better investments than Bitcoin. And and basically the argument was, well, you know, Bitcoin
+[7:54] will never give you great returns and the altcoins will. But the problem is is Bitcoin gave us a pretty good returns last cycle at an 8x move. the altcoins more or less just fell by the wayside
+[8:02] and and didn't really give those those returns. And it's true that some did, but I always said there's always a few
+[8:10] altcoins that outperform Bitcoin in a Bitcoin dominance uptrend, but it's just not a game that I think is worth willing to sort of play. And I think the reality
+[8:18] is when you look at at all Bitcoin pairs, this is a chart we talked about all the time, total three minus by
+[8:25] Bitcoin, this has been in a downtrend for years now. Listen, there are people that will try and and sort of convince
+[8:33] you that we experienced alt seasons in like 2024 and 2023 and and and maybe
+[8:39] even 2025, but those are not alt seasons, right? This is just volatility that's convincing people that they're
+[8:48] right, but the gains are gone almost as soon as they they arrived. And what we've seen is the weakness in the
+[8:56] altcoin market was always there. It's just that people didn't realize it until Bitcoin entered into a bare market. So,
+[9:04] a lot of the altcoins were only going up because Bitcoin was lifting them up. But the minute Bitcoin started a 50% drop,
+[9:12] that was October 10th um of 2025, that's where you saw all that weakness in the altcoin market really get exposed. It
+[9:20] was already there. there was already, you know, thin books, low liquidity.
+[9:25] It's just that because Bitcoin was still structurally in a bull market, the altcoins were were kind of like they had
+[9:33] a market cap, but it wasn't really a real market cap. There just wasn't really enough liquidity to test, you know, if those prices were actually were
+[9:40] actually meant anything. Like what happens if someone with a lot of money or a lot of that altcoin comes and they want to sell? There's going to be a lot of slippage. there's going to be a lot
+[9:47] of um they might not get what they think they're going to get when they just look at the price. So the weakness in the
+[9:54] altcoin market has been there literally since 2021. You can see that total 3 minus UST divided by Bitcoin topped in
+[10:01] September 2021 and more so it actually topped in 2018.
+[10:07] Now, this is an uncomfortable conversation because the reality is that we are experiencing
+[10:14] lower highs in the altcoin market against Bitcoin from one cycle to another. I don't control it. You don't control it, right? Don't get mad at me
+[10:23] because I'm just telling you what the chart says. If this were a higher high, I would talk about that, but it's not.
+[10:29] And that's not my fault. To me, altcoins are oscillators at bats, but most of them just simply bleed. So, there's the
+[10:38] argument as to, you know, are they just bouncing around this range
+[10:44] or could you dare make the argument, I've talked to this before, that this is
+[10:51] lower highs and lower lows. And I know this is a very bearish way to to look at
+[10:58] the altcoin market against Bitcoin, but it's hard not to it's hard not to like realize that this is what's happened,
+[11:06] right? Where you you essentially have, you know, lower highs and and lower lows. And so it to me it's
+[11:14] not that surprising that altcoins are falling off right now against Bitcoin.
+[11:18] again, even though quantitative tightening is over, is because interest rates are still relatively high. In 2019,
+[11:26] when all Bitcoin pairs found this bottom shortly after the apathetic top, interest rates had had come down a lot
+[11:34] and they were they were a lot closer to zero than they are today. Right? If you look at interest rates back then, you can see that when well, this was this
+[11:43] was uh December 2020 right here. But yeah, so September 2019 interest rates were like 2% like 2%.
+[11:50] But even in that case, Bitcoin or alts eventually bled again against Bitcoin until interest rates were back at zero,
+[11:58] you know. So it's hard for me to like look at this chart and not still be bearish on all Bitcoin pairs. And and
+[12:07] the reality is is not only are altcoins bleeding against Bitcoin, but they're they're basically bleeding against everything for the most part. like all
+[12:15] the major asset classes like so if you look at total three let's look at it against the NASDAQ right total three against the NASDAQ couldn't even be
+[12:23] bothered to go back to where it was in April of 2021 right like this I mean if you've been buying altcoins for the last
+[12:30] 5 years you would have been way better just buying a major IND index like the NASDAQ if you look at total three minus
+[12:38] the sorry divided by the S&P 500 look at that right like I mean it's it's currently trading at where it was in
+[12:45] June of 2022. You could have bought the S&P in June of 2022, taking on a lot
+[12:51] less risk and and instead of buying all the altcoins, you would essentially be at the same valuation as you were back
+[12:59] then. Even though we had that that rally by the altcoin market, it was lifted up by Bitcoin. Every dollar in it all is
+[13:06] not a dollar in Bitcoin. So again, the arguments is if you're going to be in crypto, Bitcoin is is more or less the place to be. And I will say this, I will reiterate. Altcoins bleed to Bitcoin.
+[13:16] Miners bleed to Bitcoin. Crypto companies bleed to Bitcoin. And I think eventually you'll see the treasury companies bleed to Bitcoin, too. And the
+[13:23] reason is because Bitcoin represents the best of the cryptoverse. It does. And everything else in crypto is essentially
+[13:33] just leeching off of that, right? Like it's it's taking advantage of Bitcoin's movements. It's taking advantage of that. It's providing leverage to that.
+[13:41] It's it's it all eventually bleeds back to the king. Eventually. Sometimes it'll take a cycle or two for it to be obvious
+[13:49] for the thing that you're maybe tracking, but if you've been here, you know, for the last 15, 16 years, you've seen it all. You've seen everything
+[13:57] eventually bleed back to Bitcoin. And that's why I just maintain generally a a fairly pessimistic view about the
+[14:05] altcoin market. Now, we're going to get we're going to it's going to look a little bit worse. Now, now we're going to look at total three against gold. So,
+[14:12] I want you to think about this. All right? And and and think really hard and and figure out if this is you.
+[14:19] If you have been very bullish on altcoins for the last many many years and you've dunk you've dunked on Bitcoin
+[14:27] dominance, you've dunked on me, you've dunked on anyone who has been bullish on gold, you should know right now that
+[14:35] alts just traded at a lower valuation in 2026 against gold than they were trading
+[14:42] at in 2023. So all the years that you know the Dens were screaming about how bad an investment gold was for the last
+[14:51] few years, also trading at a lower valuation, they've been trading at a lower valuation for a while now compared to they were for the entire bull market
+[15:01] and even lower than where they found a low at the last bare market. So this
+[15:08] it's like once you see this stuff, it's hard to unsee it. And the reality is that is that things like gold, they're
+[15:16] way more they're so they're they're so much safer than altcoins as a long-term investment. They are. You don't have to like it, but I'm not I don't really I
+[15:25] don't concern myself whether with whether you like it or not. This is the reality, right? This is the reality that that you are faced with is that altcoins
+[15:35] have actually been an inferior investment than gold for the last 5 years. Now, we can live
+[15:44] in the past and see like, well, what about what happened in 2017 and 2013? We can do that if you want, but what good does that do you? Why? Why does it
+[15:52] matter what they did way over here if the reality for the last five or six years is just down,
+[16:01] right? It doesn't make sense. Now, a lot of people, you know, have dunked on silver a lot. And I I will say, you know, it's likely that silver's high as
+[16:09] in for the year. I'm not sure if it is in for gold, but I do think silver will go higher into the end of the decade.
+[16:15] And I want you to look at odds against silver. Okay? Now, think about this.
+[16:19] Think about everyone who's given me a hard time about about silver and whatnot. Look at altcoins against silver. They're at lower valuations
+[16:27] right now than they ever were from 2022 all the way through 2025.
+[16:35] It's a sobering reality. You could argue the bounce that altcoins just had against silver is essentially just back testing where they broke down from.
+[16:47] Right? I mean, yes, there's always the guys out there that are just going to scream that alt season's around the corner and and that I'm crazy for still
+[16:54] talking about Bitcoin dominance, but these trends don't always change overnight. And a lot of times people will sort of they'll be bullish on a on
+[17:01] an asset. The market will tell them for years that they're wrong and they will not listen. I was talking, you know,
+[17:09] with someone recently and, you know, and I I I can't fully understand because I I look at say total two minus USDT divided
+[17:17] by Bitcoin and a lot of times people just say the same thing, right? Like they they regurgitate the same thing that there's going to be a rotation into altcoins. People just aren't patient.
+[17:28] But here's the thing, right? You're now looking at five years in a row where alts have bled against Bitcoin. And so
+[17:36] at some point, people have to accept like what the reality actually is. I mean, of course, you're welcome to sort of hope for another major green candle
+[17:45] like you had in 2021 and 2017, but I would say two things. If we get that again, it's very unlikely to be this
+[17:52] year. And if we get it again, it's very unlikely to include a majority of the altcoins that exist today. the big rally
+[18:00] that we had in 2017, a lot of the altcoins that rallied in 2021 weren't even created yet in 2017. And a lot of
+[18:08] the ones that were created back in 2017 went to zero while the new coins had this this move right here. So I would
+[18:17] caution people against this line of thinking because it it's fairly pervasive I think in the crypto space that idea that if you just go buy
+[18:26] something riskier the market will will reward you but that hasn't been the case and it actually hasn't been the case for
+[18:32] 5 years now and so rather than kicking the can down the road which is what people keep doing right first it was oh
+[18:41] alt seasons in 2023 then no 2024 then 2025 and if Remember, there's a few big influencers going into 2026 that told
+[18:49] you at the beginning of 2026 we would have an alt season and instead Bitcoin dropped 50%. And then the minute they start moving again, the narratives just
+[18:57] come right back. The difficult reality, right, the difficult reality that people should accept with altcoins is that they're no different than penny stocks.
+[19:07] They're they're this generation's version of penny stocks. Like, if you're a millennial, that's what it is. Now, think about
+[19:15] this. If someone said to you that, you know, I think a lot of people would agree that it makes more sense to
+[19:24] regularly invest in the S&P 500 or the blue chips, um, like the Magnificent 7 or or whatever it might be. They would
+[19:33] say, "Look, it makes more sense to invest in that than penny stocks." But everyone here theoretically, you're
+[19:40] an adult. We could all argue that all right yeah 99.9999% of penny stocks go to zero occasionally
+[19:48] someone gets rich usually probably the person that pe people that usually get rich aren't the people that just find out about the penny stock randomly on
+[19:56] Reddit or or Twitter or anything like that it's a little bit more um complicated but I would say this we can
+[20:04] all agree that penny stock investing is more like a casino right It's not, you
+[20:12] don't go buy penny stocks thinking they're going to outperform the S&P. You if you buy them, you know, you're very likely going to lose all your money and
+[20:21] that they're very unlikely to outperform the S&P, you have like a tiny tiny chance that maybe you'll pick the one company that that does well.
+[20:29] But for some reason, while that is generally accepted in traditional finance, it is not yet accepted in crypto. I think it's more accepted today
+[20:38] than it has been for the last several years, but it's not as accepted as you think it would be because there still are a lot of people, a lot of people
+[20:47] that make YouTube videos with hundreds of thousands of followers that spend all of their time talking about, you know, having a diversified portfolio of
+[20:54] altcoins and how that's better than buying Bitcoin and all this other stuff.
+[20:58] My guys, altcoins have led to Bitcoin, to the S&P, to the NASDAQ, to gold, to silver, to practically everything for 5
+[21:07] years now, but yet people still go around acting like they're a great investment opportunity. I don't I don't get it. I
+[21:15] really don't. And at some point, I just have to stop caring about it, right?
+[21:20] Like I How much if if you don't believe me yet, nothing will make you believe, right? I I think that's kind of the argument is if you don't believe me by
+[21:28] this point, I don't know what would possibly make you believe that the altcoin market is not a great long-term investment. I'm not saying you can't
+[21:36] make money in alts. I've made money in altcoins and I'm not opposed to ever buying them. What I'm saying is that for
+[21:43] the last 5 years, the macro has been incredibly unfavorable to altcoins and to higher risk investments and to things that are just more dubious speculation and exist to make the founders rich.
+[21:55] we've moved away from that and the the the market participants have rebuked
+[22:02] this stuff and said, you know what, like we don't want another scam, right?
+[22:07] They'll just go buy Bitcoin and and and hope that works out or go buy the S&P or go buy gold or something and see if that
+[22:13] works out. And for everyone who did it, they were happy they did. And for everyone who did it, because basically today alts are trading at lower
+[22:22] valuations against all these things in 2026. They traded at lower valuations in 2026 than for basically any other year
+[22:30] for the past several years for a lot of those comparisons. So this is not I mean this is not just an
+[22:37] altcoin thing. It's more of like a hey good investing principles thing is you don't build it's not financial advice but I I don't
+[22:44] think it makes sense to build an investment portfolio around altcoins
+[22:51] because they basically just bleed to Bitcoin and they bleed to essentially everything else over a long enough
+[22:58] period of time. It's time to stop pretending, right? And I've had I've gone I've had to listen to a lot of uh people say why these views are wrong.
+[23:08] But I mean five years in a row, right?
+[23:10] How how much longer do we wait, right? I mean at some point I will admit, hey, you might have a green year, but this is five years in a row now. Obviously, this
+[23:19] year isn't done yet, but it certainly hasn't started off on the right foot for altcoins. They keep bleeding to Bitcoin.
+[23:25] And you could argue it's because monetary policy remains restrictive. And unfortunately for the altcoin market, when you look at sort of expectations
+[23:33] for rate cuts, the market's not really expecting any rate cuts in 2026. So the the macro headwinds still exist for
+[23:42] altcoins because monetary policy is still likely to remain relatively tight and restrictive and the re or at least
+[23:50] closer to neutral. And the reason it won't become more loose, at least in the very short term, is because of rising energy prices caused by these major
+[23:58] geopolitical conflicts. Right? I mean, that's the reality.
+[24:03] Rising energy prices are causing inflation to provide more concerns to the Fed. And
+[24:11] now there's essentially no rate cuts priced in. Whereas previously there were rate cuts priced in before the
+[24:18] inflationary surge caused by by rising oil prices, but now they've all effectively been priced out. Not completely. Like there still are some
+[24:26] chances of rate cuts later on this year, but I think this this change in this curve kind of explains why you're
+[24:36] starting to see alts drop again against Bitcoin. Think about this. Think about since oil had that spike, alts have been
+[24:45] dropping, right? Look at if you look at uh the price of oil here,
+[24:51] you see how you see how right when oil spiked, that is exactly when alt started to sell off again against Bitcoin. This exactly when they started to sell off.
+[25:01] Why? Because of inflationary pressures making it so the Fed can't cut rates.
+[25:06] And when you can't go back to loser monetary policy, the memecoin you printed last Tuesday is not going to do that well. It shouldn't
+[25:15] do well. It should go to zero, let's be honest. But it's going to zero quicker now than it would have because of
+[25:24] tighter monetary policy. So, Bitcoin dominance tells a great story for anyone who cares to listen. And you
+[25:32] know, the reality is is despite all the money printing and and whatnot that we had in 2021, dominance, including stable coins, still put in a higher low. Think about that.
+[25:43] Even though stable coin dominance went up a lot from 2017 to 2022, Bitcoin dominance still couldn't go lower. That
+[25:50] shows you just how weak the altcoin market is and has been for a long time.
+[25:55] It shows you how weak it's been. you couldn't even get a lower low on Bitcoin dominance despite the fact that stable coin dominance was a lot higher taking up more market share and despite all
+[26:04] that money printing we had. So I see a low and a higher low. And when I
+[26:12] look at all Bitcoin pairs what I see I see a downward channel, right? I I see
+[26:20] a high and a lower high and I see a low and a lower low. And I I to me this chart just doesn't look that great.
+[26:29] I I don't I look I if Bitcoin rally if Bitcoin continues to rally I'm not going to pretend like alts can't ever go up with it. But you have to ask yourself
+[26:38] what's the point of holding the higher risk asset if it's just going to keep bleeding to the lower risk asset no matter the direction of the of the lower
+[26:45] risk asset. It's the same argument we've made for 5 years now. Like what what's the point of holding a a a long-term
+[26:52] investment in alts collectively when they just keep on bleeding? Now listen, I'm not you can do the what about game if you want and be like what about this altcoin and what about that altcoin.
+[27:00] There's always a few. Don't don't look at a few exceptions to dismiss what's generally happening. And usually the
+[27:07] exceptions that people look at fail and then the next year they have a different exception that they want to talk about.
+[27:13] In 2023 it was Salana. In 2024 it was XRP. In 2025, it was Ethereum doing well. At the end of 2025, it was a lot of the privacy coins. Those narratives
+[27:22] have all failed now, right? I mean, look at, you know, I told you guys three years ago, maybe two or three years ago,
+[27:28] that Salana was bleeding out to Bitcoin in the same way that ETH Bitcoin bled out. And look at it. It is, right? It
+[27:36] is. It's doing the same thing we saw ETH Bitcoin do, just delayed, right? Like Salana's Bitcoin valuation is arguably
+[27:43] kind of like somewhere in here right now. it's bleeding out. They all generally follow the same path
+[27:49] eventually. Okay. So, um, and I think when you look at it, like when you look
+[27:57] at all Bitcoin pairs in general and how they've been going down, while it might not be what you want to hear, it is the
+[28:05] truth. And one of the re like plenty of things confirm this. If you go look at um at like let's look first at the
+[28:14] advanced decline index of the top 100 cryptocurrencies that's been declining right I mean it's literally been it it found this high
+[28:22] over here in 2018 after I mean it sort of fell off right there been going down ever since I mean it it temporarily went up in 2020 and 2021 but when you look at
+[28:30] a chart like this it makes sense why alts keep bleeding to Bitcoin right like you can you can visually see it in the advanced decline index you can also see
+[28:39] it in some of the other things like we've we've added on um uh search interest like various Google trends and
+[28:47] if you look at say the term altcoin you had a you did have a very quick spike in August of 2025 but for the most part
+[28:57] you've you've seen relatively little interest in them for a long time. If you look at like cryptocurrency, look at that. Like look at the cryptocurrency
+[29:05] search interest. The high was put in in 2018 and then it was a lower high in 2021 and then another lower high in 2025.
+[29:13] Crypto search interest is a little bit higher and some of this is based on like sort of the world versus the United States. Um but it does go to show you
+[29:22] that the social interest just hasn't been there. And the other thing to remember is that when social interest is
+[29:29] dropping, right, when social interest is dropping, which is what you see historically, alts bleed to Bitcoin. And we're continuing to see that, right?
+[29:38] We're continuing to see social interest trend down. Now, recently it popped back up a little bit, but the reason that it did that is more of an artificial one.
+[29:46] It's because Twitter or X um they were cleaning up some bots and then after that like some of the accounts then got a few thousand followers back, I think. And so that's kind of why you see that.
+[29:55] If you look at like the Twitter ones, they we've seen an increase there, but you won't you don't see an increase in in YouTube stuff, right? Like YouTube
+[30:03] views and subscribers, that's still going down. If you look at like the Coinbase app ranking, that is still going down. Um, you know, if you look at
+[30:12] Google Trends, that is just continuing to drop. So, the interest
+[30:18] in alts has dried up. has completely been drying out for years and years and years. And you can sit around and follow
+[30:26] the influencers on Twitter that'll that'll promise you all season for the 30,000th time and say that it's always around the corner. Or you can look at a
+[30:34] chart and say, you know what, these are bleeding to Bitcoin. That doesn't mean they can't ever be a good
+[30:42] short-term play because there are opportunities that exist. But you I would argue that the only thing in crypto that is worthy of a long-term
+[30:51] investment in the sense of like you can just buy it and forget about it for 10 years is Bitcoin. Everything else arguably can come and go. And if Bitcoin
+[31:00] were to fail, then everything else will fail. But there does exist a world where everything else could fail, but Bitcoin doesn't. And so I want you to think
+[31:08] about that, right? There there does exist a world where Bitcoin is still around in 20 years, but
+[31:16] a lot of the stuff today is not. So hopefully these views on Bitcoin dominance have been have been useful. I
+[31:23] did want to briefly talk about uh Bitcoin right now. You know, it has been in a rally for a little bit. Counterturn rallies happen. You know, I I've had a
+[31:31] lot of people reach out and be like, you know, like what's going on, guys? I these things I don't even care. I mean, because the the things that I've recommended going into this year to the
+[31:38] ITC people, um, energy, manufacturing, those have done way better. Metals, they've taken a hit, but guess what?
+[31:46] They're still up a lot against Bitcoin. There's always a bull market somewhere.
+[31:50] You don't have to pine over every little counter trend rally that crypto has to make money. The reality is is like these rallies by Bitcoin happen in every bare
+[31:58] market. And I'm not saying that it can't go higher. It it could. It's just that I'm not really in the business of trying to predict every single counter trend
+[32:06] rally. And I told you guys that four months ago or five months ago when the bare market started in Q4 when so many people weren't even willing to call it a
+[32:14] bare market. It's just absolutely crazy to me that you can call it a bare market over here and then people are kind of
+[32:22] expressing their condolences for you as Bitcoin rallies back up to a price that a lot of people didn't think it would ever go below. So, you know, yes,
+[32:31] Bitcoin has had a nice rally. It always has nice rallies. Right now, it's just back at the bull market support band and and I don't know if it'll get rejected.
+[32:39] Maybe it does. Um, you know, we've had periods before, though, where it'll it'll get slightly above it in bare markets, too. So, I don't want to pretend like that can't happen. We know
+[32:48] historically that it does at some point in bare markets like to go up to the 200 day moving average. I'm not going to pretend like that can't ever happen
+[32:56] either. Like it happened in uh in in um May of 2018 and it happened in in
+[33:03] April of 2022. So, I'm not going to sit here and and try to limit Bitcoin on what it can do to the upside, but the reality is is like every single bare
+[33:12] market we have bare market rallies. I could be wrong and and maybe it leads into something else, but to me, this
+[33:19] still looks like 2018, right? You have a low in February, you get then a higher low in April, right? And then you rally into late
+[33:27] April, early May, and then you drop back down. I'm not, it doesn't have to do that, but that's certainly an outcome that I think people should consider. And
+[33:36] back then, I imagine all the sentiment was the same as well, like, oh, we're going back up. We're going back to all-time highs, and then we just came
+[33:43] right back down. And do not assume that just because the stock market is going to all-time highs, which we said very well could happen after the 10% drop,
+[33:51] don't assume that then Bitcoin has to because the reality is is the stock market
+[33:57] went to all-time highs in 2018, right? Let's look at this. In the the stock market, since Bitcoin's been
+[34:05] around in 20 2018, the stock market hit new highs. Bitcoin did not. In 2014, the
+[34:13] stock market put in new highs. Bitcoin did not. In 2022, they both went down.
+[34:18] Right now, the stock market is again putting in a new all-time high. Bitcoin still isn't. Right? So the point is is
+[34:26] you can't look at the stock market going to a new high as a reason that Bitcoin and the crypto market will because every midterm year even when the stock market
+[34:35] even the two years we have examples of the of the stock market going up at some point in the midterm year Bitcoin did not put new all-time highs in. So I'm
+[34:43] not going to say it's impossible but I think the odds of Bitcoin putting in a new high this year remain relatively low. It could happen next cycle, but I I
+[34:51] still think that this is more of a of a reset cycle. And the other thing I I I've been watching because we talked about stable coin dominance is if you
+[34:58] actually look at it, this is a metric we've talked about previously. I put out a whole couple of videos on it uh not too long ago saying that look guys,
+[35:07] we're going to break out of this, right? We talked about this. We're going to that we break out of this and then when we get that sort of that first move
+[35:15] sort of back test the bull market and go higher, test it again and go higher.
+[35:19] We're testing it now, you know. So, I feel like this is likely going to go back up as we get into the summer months
+[35:26] and and that's just the way it's going to go. And then most people are then going to forget about how they felt during this rally and everyone's going to then accept the bare market as always
+[35:34] being a sure thing or an obvious thing when right now it seems like a lot of people are all up in arms about this
+[35:41] rally back up to 80K. So, we'll see what stable coin dominance does, but I've seen these patterns a lot. And historically, when you get these
+[35:48] breakouts and you get a consolidation, you you back test the bull market support band. Sometimes we go slightly below it and then we we continue right
+[35:56] back up. And I think stable coin dominance will go back up as we get closer uh to the summer. That could also, of course, affect Bitcoin
+[36:04] dominance, right? Like if if stable coin dominance bounces, then maybe Bitcoin dominance comes back down a little bit.
+[36:09] But it also makes sense why when Bitcoin does go back into a true bull market, hopefully in the next cycle, it makes
+[36:17] sense why Bitcoin dominance would go back up again, just like it did last cycle. Because the only thing really suppressing dominance right now is stable coin dominance. If stable coins
+[36:26] weren't even a thing and everyone just went out to cash, Bitcoin dominance would already be back at the highs. So, think about that in the future when
+[36:33] another bull market happens, a true bull market where we go to all-time highs and stable coin dominance actually goes down, it makes sense why eventually
+[36:42] Bitcoin dominance will take out the high from June of 2025. I think we will go above the June 2025 high for Bitcoin dominance sometime in the next few
+[36:50] years. And the point of that is to say, if the ultimate direction for Bitcoin dominance, including and excluding
+[36:58] stables, is up, what's the compelling case for the altcoin market? If you guys like the content, make sure you subscribe to the channel, give the video
+[37:05] a thumbs up, and check out the sale on Into the Cryptoverse Premium at into the cryptoverse.com. Thank you guys for tuning in, and I'll see you next time.
+[37:13] Bye.

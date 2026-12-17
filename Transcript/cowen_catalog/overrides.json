@@ -1,0 +1,1025 @@
+{
+ "bear market ma cascade (50w to 100w to 200w)": "sma100w",
+ "weekly ma breakdown sequence (50w / 100w / 200w sma)": "sma100w",
+ "cycle length (days from low to top)": "roi-bottom",
+ "days since 50% drawdown": "time-from-top",
+ "roi after cycle peak": "drawdown",
+ "post-apathetic-top digestion phase (2019 analog)": "analog-2019",
+ "post-top digestion phase": "analog-2019",
+ "october 2019 rally analog": "analog-2019",
+ "apathetic vs euphoric top": "apathetic-top",
+ "distribution phase": "apathetic-top",
+ "global net liquidity": "liquidity",
+ "bitcoin as a risk asset (expression of excess liquidity)": "liquidity",
+ "core cpi inflation": "cpi",
+ "inflation & labor market concerns": "cpi",
+ "international inflation expectations": "cpi",
+ "job openings & hires (jolts)": "jolts",
+ "hires, job openings & layoffs (labor market internals)": "jolts",
+ "initial jobless claims & job openings": "jolts",
+ "adp employment report": "payrolls",
+ "precious metals (gold / silver)": "gold",
+ "metals & commodities": "gold",
+ "midterm-year stock market lows (q4)": "q4-weakness",
+ "itc liquidity risk metric": "itc-liquidity",
+ "percent deviation from fair value": "log-regression",
+ "deviation from fair value (% difference)": "log-regression",
+ "deviation from log regression fair value": "log-regression",
+ "mean-reversion anchor basket (fair-value deviation)": "log-regression",
+ "miner cap to thermocap ratio": "thermocap",
+ "wikipedia page views": "social-interest",
+ "x (twitter) follower growth": "social-interest",
+ "thanksgiving seasonality": "seasonality",
+ "fade the first half of the midterm year": "bear-accumulation",
+ "ignore btc in first half of midterm years": "bear-accumulation",
+ "midyear entry: ignore h1, buy from july 1": "bear-accumulation",
+ "wealth preservation in midterm years": "cash",
+ "control portfolio drawdown in midterm years": "cash",
+ "fade altcoin-rotation calls (favor lower-risk assets late in the cycle)": "rotate-btc",
+ "favor profitable projects over altcoin hype": "rotate-btc",
+ "hold btc until social risk rises, then rotate to alts": "rotate-btc",
+ "altcoin downside risk on failed breakout": "rotate-btc",
+ "avoid shorting (long-only approach)": "risk-mgmt",
+ "market-implied rate expectations": "fed-funds",
+ "jackson hole symposium (fed chair speech)": "fed-funds",
+ "2014 cycle analog": [
+  "analog-2014",
+  "2014 Analog",
+  "framework",
+  "cycle"
+ ],
+ "2022 cycle analog": [
+  "analog-2022",
+  "2022 Analog",
+  "framework",
+  "cycle"
+ ],
+ "prior-cycle analogs (2014 / 2018 / 2022)": [
+  "fractals",
+  "Historical Analogs and Fractals",
+  "framework",
+  "cycle"
+ ],
+ "historical cycle analogs (fractals)": [
+  "fractals",
+  "Historical Analogs and Fractals",
+  "framework",
+  "cycle"
+ ],
+ "fractals / historical analogs": [
+  "fractals",
+  "Historical Analogs and Fractals",
+  "framework",
+  "cycle"
+ ],
+ "fractal analysis (historical bar-pattern overlays)": [
+  "fractals",
+  "Historical Analogs and Fractals",
+  "framework",
+  "cycle"
+ ],
+ "cross-market analogs (other markets over btc fractals)": [
+  "fractals",
+  "Historical Analogs and Fractals",
+  "framework",
+  "cycle"
+ ],
+ "advance/decline index (top 100 cryptocurrencies)": [
+  "ad-index",
+  "Crypto Advance-Decline Index (Top 100)",
+  "indicator",
+  "relative"
+ ],
+ "crypto advance-decline index (top 100)": [
+  "ad-index",
+  "Crypto Advance-Decline Index (Top 100)",
+  "indicator",
+  "relative"
+ ],
+ "advance-decline index (top 100 cryptos)": [
+  "ad-index",
+  "Crypto Advance-Decline Index (Top 100)",
+  "indicator",
+  "relative"
+ ],
+ "bear goggles (bear-market mindset)": [
+  "bear-psychology",
+  "Bear-Market Psychology",
+  "framework",
+  "cycle"
+ ],
+ "bear market psychology": [
+  "bear-psychology",
+  "Bear-Market Psychology",
+  "framework",
+  "cycle"
+ ],
+ "bear market state of mind": [
+  "bear-psychology",
+  "Bear-Market Psychology",
+  "framework",
+  "cycle"
+ ],
+ "bitcoin after first rate hike (rate-hike cycle analog)": [
+  "rate-hike-analog",
+  "BTC After Fed Rate Hikes (Rate-Hike Analog)",
+  "framework",
+  "macro"
+ ],
+ "btc performance after fed rate hikes (rate-hike analog)": [
+  "rate-hike-analog",
+  "BTC After Fed Rate Hikes (Rate-Hike Analog)",
+  "framework",
+  "macro"
+ ],
+ "btc performance after rate hikes": [
+  "rate-hike-analog",
+  "BTC After Fed Rate Hikes (Rate-Hike Analog)",
+  "framework",
+  "macro"
+ ],
+ "bitcoin roi after fed rate hikes": [
+  "rate-hike-analog",
+  "BTC After Fed Rate Hikes (Rate-Hike Analog)",
+  "framework",
+  "macro"
+ ],
+ "bitcoin roi after first rate hike": [
+  "rate-hike-analog",
+  "BTC After Fed Rate Hikes (Rate-Hike Analog)",
+  "framework",
+  "macro"
+ ],
+ "running 1-year roi": [
+  "running-roi",
+  "Running 1-Year ROI",
+  "indicator",
+  "cycle"
+ ],
+ "running one-year roi": [
+  "running-roi",
+  "Running 1-Year ROI",
+  "indicator",
+  "cycle"
+ ],
+ "narrative follows price": [
+  "narrative-price",
+  "Narrative Follows Price",
+  "framework",
+  "ideas"
+ ],
+ "narratives follow price": [
+  "narrative-price",
+  "Narrative Follows Price",
+  "framework",
+  "ideas"
+ ],
+ "risk curve rotation (risk rolling down the curve)": [
+  "risk-curve",
+  "Risk Curve Rotation",
+  "framework",
+  "ideas"
+ ],
+ "risk curve (rolling down the risk curve)": [
+  "risk-curve",
+  "Risk Curve Rotation",
+  "framework",
+  "ideas"
+ ],
+ "risk curve framework": [
+  "risk-curve",
+  "Risk Curve Rotation",
+  "framework",
+  "ideas"
+ ],
+ "risk-curve rotation (alts to btc to stocks to gold)": [
+  "risk-curve",
+  "Risk Curve Rotation",
+  "framework",
+  "ideas"
+ ],
+ "crypto risk curve / alt season": [
+  "risk-curve",
+  "Risk Curve Rotation",
+  "framework",
+  "ideas"
+ ],
+ "late-cycle blue-chip leadership (no alt rotation)": [
+  "risk-curve",
+  "Risk Curve Rotation",
+  "framework",
+  "ideas"
+ ],
+ "blue chips outperform in tight conditions": [
+  "risk-curve",
+  "Risk Curve Rotation",
+  "framework",
+  "ideas"
+ ],
+ "bitcoin-led cycle / alt season rotation": [
+  "alt-season",
+  "Alt Season Conditions",
+  "framework",
+  "ideas"
+ ],
+ "altcoin season (rotation from btc to alts)": [
+  "alt-season",
+  "Alt Season Conditions",
+  "framework",
+  "ideas"
+ ],
+ "alt season requires looser monetary policy": [
+  "alt-season",
+  "Alt Season Conditions",
+  "framework",
+  "ideas"
+ ],
+ "altcoin season requires parabolic btc rally": [
+  "alt-season",
+  "Alt Season Conditions",
+  "framework",
+  "ideas"
+ ],
+ "alt season rotation (requires btc euphoria)": [
+  "alt-season",
+  "Alt Season Conditions",
+  "framework",
+  "ideas"
+ ],
+ "alt/btc pairs bottom first, usd pairs next": [
+  "alt-season",
+  "Alt Season Conditions",
+  "framework",
+  "ideas"
+ ],
+ "short-term price as random walk": [
+  "random-walk",
+  "Short-Term Price as a Random Walk",
+  "framework",
+  "ideas"
+ ],
+ "random walk (short-term price action)": [
+  "random-walk",
+  "Short-Term Price as a Random Walk",
+  "framework",
+  "ideas"
+ ],
+ "random walk / geometric brownian motion": [
+  "random-walk",
+  "Short-Term Price as a Random Walk",
+  "framework",
+  "ideas"
+ ],
+ "short-term price action as a random walk": [
+  "random-walk",
+  "Short-Term Price as a Random Walk",
+  "framework",
+  "ideas"
+ ],
+ "contrarian sentiment (crowd calling the low)": [
+  "crowd-sentiment",
+  "Crowd Sentiment (Contrarian Signal)",
+  "indicator",
+  "risk"
+ ],
+ "crowd sentiment (contrarian signal)": [
+  "crowd-sentiment",
+  "Crowd Sentiment (Contrarian Signal)",
+  "indicator",
+  "risk"
+ ],
+ "twitter sentiment polls": [
+  "crowd-sentiment",
+  "Crowd Sentiment (Contrarian Signal)",
+  "indicator",
+  "risk"
+ ],
+ "energy-yields-dollar macro thesis": [
+  "macro-chain",
+  "Energy, Yields, Fed and Dollar Chain",
+  "framework",
+  "macro"
+ ],
+ "macro chain thesis (energy -> yields -> fed hike -> dollar -> btc)": [
+  "macro-chain",
+  "Energy, Yields, Fed and Dollar Chain",
+  "framework",
+  "macro"
+ ],
+ "fiat currency debasement": [
+  "debasement",
+  "Fiat Debasement Trade",
+  "framework",
+  "ideas"
+ ],
+ "debasement trade unwind": [
+  "debasement",
+  "Fiat Debasement Trade",
+  "framework",
+  "ideas"
+ ],
+ "thematic etf launch analog (qqq 1999)": [
+  "etf-launch-analog",
+  "Thematic ETF Launch Analog (QQQ 1999)",
+  "framework",
+  "ideas"
+ ],
+ "thematic etf launch cycle": [
+  "etf-launch-analog",
+  "Thematic ETF Launch Analog (QQQ 1999)",
+  "framework",
+  "ideas"
+ ],
+ "qqq / etf-launch analog": [
+  "etf-launch-analog",
+  "Thematic ETF Launch Analog (QQQ 1999)",
+  "framework",
+  "ideas"
+ ],
+ "qqq launch analog (nasdaq vs s&p 500)": [
+  "etf-launch-analog",
+  "Thematic ETF Launch Analog (QQQ 1999)",
+  "framework",
+  "ideas"
+ ],
+ "lost decade analogy (s&p 500)": [
+  "lost-decade",
+  "Lost Decade Analogy",
+  "framework",
+  "ideas"
+ ],
+ "lost decade perspective": [
+  "lost-decade",
+  "Lost Decade Analogy",
+  "framework",
+  "ideas"
+ ],
+ "nvidia / google analog": [
+  "nvidia-analog",
+  "Nvidia / Google Low-Sweep Analog",
+  "framework",
+  "ideas"
+ ],
+ "nvidia/google low-sweep pattern (bull case)": [
+  "nvidia-analog",
+  "Nvidia / Google Low-Sweep Analog",
+  "framework",
+  "ideas"
+ ],
+ "government shutdown analog": [
+  "gov-shutdown",
+  "Government Shutdown Analog",
+  "macro",
+  "macro"
+ ],
+ "government shutdown risk": [
+  "gov-shutdown",
+  "Government Shutdown Analog",
+  "macro",
+  "macro"
+ ],
+ "major ipo rotation analog": [
+  "ipo-analog",
+  "Major IPOs and BTC (SpaceX, Anthropic)",
+  "indicator",
+  "relative"
+ ],
+ "major ipos draining attention (spacex, anthropic)": [
+  "ipo-analog",
+  "Major IPOs and BTC (SpaceX, Anthropic)",
+  "indicator",
+  "relative"
+ ],
+ "btc around major ipos (anthropic vs spacex ipo analog)": [
+  "ipo-analog",
+  "Major IPOs and BTC (SpaceX, Anthropic)",
+  "indicator",
+  "relative"
+ ],
+ "bitcoin etf flows around major ipos (spacex / anthropic / openai)": [
+  "ipo-analog",
+  "Major IPOs and BTC (SpaceX, Anthropic)",
+  "indicator",
+  "relative"
+ ],
+ "ipo profit rotation (spacex ipo signal)": [
+  "ipo-analog",
+  "Major IPOs and BTC (SpaceX, Anthropic)",
+  "indicator",
+  "relative"
+ ],
+ "btc/spacex ratio": [
+  "ipo-analog",
+  "Major IPOs and BTC (SpaceX, Anthropic)",
+  "indicator",
+  "relative"
+ ],
+ "hang seng index (china)": [
+  "hang-seng",
+  "Hang Seng Index",
+  "macro",
+  "macro"
+ ],
+ "hang seng index (hsi)": [
+  "hang-seng",
+  "Hang Seng Index",
+  "macro",
+  "macro"
+ ],
+ "bank of japan rate hikes / yen carry trade": [
+  "boj",
+  "Bank of Japan Rates / Yen Carry Trade",
+  "macro",
+  "macro"
+ ],
+ "bank of japan rate decisions": [
+  "boj",
+  "Bank of Japan Rates / Yen Carry Trade",
+  "macro",
+  "macro"
+ ],
+ "dow jones industrial average": [
+  "dow",
+  "Dow Jones Industrial Average",
+  "macro",
+  "macro"
+ ],
+ "dow jones": [
+  "dow",
+  "Dow Jones Industrial Average",
+  "macro",
+  "macro"
+ ],
+ "initial jobless claims": [
+  "jobless-claims",
+  "Initial Jobless Claims",
+  "macro",
+  "macro"
+ ],
+ "energy stocks": [
+  "energy",
+  "Energy Stocks and Prices (XLE)",
+  "macro",
+  "macro"
+ ],
+ "energy prices (xle)": [
+  "energy",
+  "Energy Stocks and Prices (XLE)",
+  "macro",
+  "macro"
+ ],
+ "energy stocks (xle) / energy prices": [
+  "energy",
+  "Energy Stocks and Prices (XLE)",
+  "macro",
+  "macro"
+ ],
+ "late-cycle energy outperformance": [
+  "energy",
+  "Energy Stocks and Prices (XLE)",
+  "macro",
+  "macro"
+ ],
+ "btc/energy ratio": [
+  "energy",
+  "Energy Stocks and Prices (XLE)",
+  "macro",
+  "macro"
+ ],
+ "world uncertainty index": [
+  "uncertainty",
+  "Economic Policy / World Uncertainty Index",
+  "macro",
+  "macro"
+ ],
+ "world uncertainty index / economic policy uncertainty index": [
+  "uncertainty",
+  "Economic Policy / World Uncertainty Index",
+  "macro",
+  "macro"
+ ],
+ "economic policy uncertainty index": [
+  "uncertainty",
+  "Economic Policy / World Uncertainty Index",
+  "macro",
+  "macro"
+ ],
+ "btc/silver ratio": [
+  "btc-silver",
+  "BTC/Silver Ratio",
+  "indicator",
+  "relative"
+ ],
+ "altcoins vs silver (total3/silver)": [
+  "btc-silver",
+  "BTC/Silver Ratio",
+  "indicator",
+  "relative"
+ ],
+ "btc / usdt dominance ratio": [
+  "btc-usdt-dom",
+  "BTC Price / USDT Dominance Ratio",
+  "indicator",
+  "relative"
+ ],
+ "btc/usd divided by usdt dominance": [
+  "btc-usdt-dom",
+  "BTC Price / USDT Dominance Ratio",
+  "indicator",
+  "relative"
+ ],
+ "russell 2000": [
+  "russell",
+  "Russell 2000",
+  "macro",
+  "macro"
+ ],
+ "russell 2000 / s&p 500 ratio": [
+  "russell",
+  "Russell 2000",
+  "macro",
+  "macro"
+ ],
+ "exchange inflow composition (top-10 inflow share)": [
+  "exchange-flows",
+  "Exchange Activity and Inflow Composition",
+  "indicator",
+  "valuation"
+ ],
+ "exchange activity score": [
+  "exchange-flows",
+  "Exchange Activity and Inflow Composition",
+  "indicator",
+  "valuation"
+ ],
+ "exchange inflow / outflow metrics": [
+  "exchange-flows",
+  "Exchange Activity and Inflow Composition",
+  "indicator",
+  "valuation"
+ ],
+ "microstrategy (mstr) bottom timing": [
+  "mstr",
+  "MicroStrategy (MSTR) and Crypto Stocks",
+  "indicator",
+  "relative"
+ ],
+ "microstrategy (mstr) as leading indicator": [
+  "mstr",
+  "MicroStrategy (MSTR) and Crypto Stocks",
+  "indicator",
+  "relative"
+ ],
+ "microstrategy (mstr) stock": [
+  "mstr",
+  "MicroStrategy (MSTR) and Crypto Stocks",
+  "indicator",
+  "relative"
+ ],
+ "crypto proxy stocks (coinbase / microstrategy)": [
+  "mstr",
+  "MicroStrategy (MSTR) and Crypto Stocks",
+  "indicator",
+  "relative"
+ ],
+ "day-of-week seasonality (best day to dca)": [
+  "calendar-patterns",
+  "Intra-Month and Weekday Patterns",
+  "indicator",
+  "cycle"
+ ],
+ "weekly rhythm (weekend weakness / early-week rallies)": [
+  "calendar-patterns",
+  "Intra-Month and Weekday Patterns",
+  "indicator",
+  "cycle"
+ ],
+ "intra-week pattern (weekend lows)": [
+  "calendar-patterns",
+  "Intra-Month and Weekday Patterns",
+  "indicator",
+  "cycle"
+ ],
+ "rally-top timing (21st of month pattern)": [
+  "calendar-patterns",
+  "Intra-Month and Weekday Patterns",
+  "indicator",
+  "cycle"
+ ],
+ "early-month capitulation lows (5th-of-month pattern)": [
+  "calendar-patterns",
+  "Intra-Month and Weekday Patterns",
+  "indicator",
+  "cycle"
+ ],
+ "repeating-date crash pattern (11/11, 10/10, 12/12)": [
+  "calendar-patterns",
+  "Intra-Month and Weekday Patterns",
+  "indicator",
+  "cycle"
+ ],
+ "intra-month timing pattern (mid-month lows / 21st highs)": [
+  "calendar-patterns",
+  "Intra-Month and Weekday Patterns",
+  "indicator",
+  "cycle"
+ ],
+ "buy end of midterm year, sell end of post-halving year": [
+  "cycle-sell",
+  "Cycle-Timed Selling (Q4 of the Post-Halving Year)",
+  "strategy",
+  "strategy"
+ ],
+ "sell at the cycle top (q4 2025 exit)": [
+  "cycle-sell",
+  "Cycle-Timed Selling (Q4 of the Post-Halving Year)",
+  "strategy",
+  "strategy"
+ ],
+ "time-based selling (q4 of post-halving year)": [
+  "cycle-sell",
+  "Cycle-Timed Selling (Q4 of the Post-Halving Year)",
+  "strategy",
+  "strategy"
+ ],
+ "time-based selling (ran out of time)": [
+  "cycle-sell",
+  "Cycle-Timed Selling (Q4 of the Post-Halving Year)",
+  "strategy",
+  "strategy"
+ ],
+ "keep a core btc position (partial selling in post-halving q4)": [
+  "cycle-sell",
+  "Cycle-Timed Selling (Q4 of the Post-Halving Year)",
+  "strategy",
+  "strategy"
+ ],
+ "act early on bear-market confirmation": [
+  "cycle-sell",
+  "Cycle-Timed Selling (Q4 of the Post-Halving Year)",
+  "strategy",
+  "strategy"
+ ],
+ "diversification beyond crypto (index funds)": [
+  "diversify",
+  "Diversify Beyond Crypto",
+  "strategy",
+  "strategy"
+ ],
+ "diversification (metals allocation)": [
+  "diversify",
+  "Diversify Beyond Crypto",
+  "strategy",
+  "strategy"
+ ],
+ "holding index funds alongside crypto": [
+  "diversify",
+  "Diversify Beyond Crypto",
+  "strategy",
+  "strategy"
+ ],
+ "low-cost index fund investing": [
+  "diversify",
+  "Diversify Beyond Crypto",
+  "strategy",
+  "strategy"
+ ],
+ "diversify sensitivities (not 10 altcoins)": [
+  "diversify",
+  "Diversify Beyond Crypto",
+  "strategy",
+  "strategy"
+ ],
+ "look beyond crypto (there's always a bull market somewhere)": [
+  "follow-bull",
+  "Allocate to Where the Bull Market Is",
+  "strategy",
+  "strategy"
+ ],
+ "allocate to where the bull market is": [
+  "follow-bull",
+  "Allocate to Where the Bull Market Is",
+  "strategy",
+  "strategy"
+ ],
+ "follow the bull market (rotate to stronger assets)": [
+  "follow-bull",
+  "Allocate to Where the Bull Market Is",
+  "strategy",
+  "strategy"
+ ],
+ "invest in other markets during midterm years (opportunity cost)": [
+  "follow-bull",
+  "Allocate to Where the Bull Market Is",
+  "strategy",
+  "strategy"
+ ],
+ "relative-value macro allocation": [
+  "follow-bull",
+  "Allocate to Where the Bull Market Is",
+  "strategy",
+  "strategy"
+ ],
+ "favor gold over btc in the midterm year": [
+  "follow-bull",
+  "Allocate to Where the Bull Market Is",
+  "strategy",
+  "strategy"
+ ],
+ "business-cycle sector rotation (manufacturing stocks, not altcoins)": [
+  "follow-bull",
+  "Allocate to Where the Bull Market Is",
+  "strategy",
+  "strategy"
+ ],
+ "buying after a confirmed low": [
+  "confirmed-low",
+  "Buy After a Confirmed Low",
+  "strategy",
+  "strategy"
+ ],
+ "momentum swing trading (wait for low to hold)": [
+  "confirmed-low",
+  "Buy After a Confirmed Low",
+  "strategy",
+  "strategy"
+ ],
+ "buy after heikin-ashi trend confirmation": [
+  "confirmed-low",
+  "Buy After a Confirmed Low",
+  "strategy",
+  "strategy"
+ ],
+ "match bias to the market regime": [
+  "plan-adapt",
+  "Have a Plan, Adapt to the Regime",
+  "strategy",
+  "strategy"
+ ],
+ "react, don't predict": [
+  "plan-adapt",
+  "Have a Plan, Adapt to the Regime",
+  "strategy",
+  "strategy"
+ ],
+ "pivot quickly when wrong": [
+  "plan-adapt",
+  "Have a Plan, Adapt to the Regime",
+  "strategy",
+  "strategy"
+ ],
+ "investing plan / scenario planning": [
+  "plan-adapt",
+  "Have a Plan, Adapt to the Regime",
+  "strategy",
+  "strategy"
+ ],
+ "avoid panic selling in capitulation": [
+  "buy-capitulation",
+  "Buy Capitulation, Don't Panic Sell",
+  "strategy",
+  "strategy"
+ ],
+ "buy capitulations, don't panic sell": [
+  "buy-capitulation",
+  "Buy Capitulation, Don't Panic Sell",
+  "strategy",
+  "strategy"
+ ],
+ "buy the dip / buy extreme fear": [
+  "buy-capitulation",
+  "Buy Capitulation, Don't Panic Sell",
+  "strategy",
+  "strategy"
+ ],
+ "buy a sweep of the low (take some risk)": [
+  "buy-capitulation",
+  "Buy Capitulation, Don't Panic Sell",
+  "strategy",
+  "strategy"
+ ],
+ "contrarian positioning": [
+  "contrarian",
+  "Contrarian Positioning",
+  "strategy",
+  "strategy"
+ ],
+ "sell into strength, buy into weakness": [
+  "contrarian",
+  "Contrarian Positioning",
+  "strategy",
+  "strategy"
+ ],
+ "neutral rate framework (fed funds vs 2-year yield)": [
+  "x-neutral-rate-framework-fed-funds-vs-2-year-yield",
+  "Neutral Rate Framework (Fed Funds vs 2-Year Yield)",
+  "framework",
+  "macro"
+ ],
+ "peak dovishness top / peak hawkishness bottom": [
+  "x-peak-dovishness-top-peak-hawkishness-bottom",
+  "Peak Dovishness Top / Peak Hawkishness Bottom",
+  "framework",
+  "macro"
+ ],
+ "monetary policy and valuation cycles": [
+  "x-monetary-policy-and-valuation-cycles",
+  "Monetary Policy and Valuation Cycles",
+  "framework",
+  "macro"
+ ],
+ "macro tide framework (four forces)": [
+  "x-macro-tide-framework-four-forces",
+  "Macro Tide Framework (Four Forces)",
+  "framework",
+  "macro"
+ ],
+ "market breadth (s&p equal weight / s&p 500)": [
+  "x-market-breadth-s-p-equal-weight-s-p-500",
+  "Market Breadth (S&P Equal Weight / S&P 500)",
+  "indicator",
+  "macro"
+ ],
+ "dow theory sell signal": [
+  "x-dow-theory-sell-signal",
+  "Dow Theory Sell Signal",
+  "indicator",
+  "macro"
+ ],
+ "left- vs right-translated cycles": [
+  "x-left-vs-right-translated-cycles",
+  "Left- vs Right-Translated Cycles",
+  "framework",
+  "cycle"
+ ],
+ "cycle skepticism (small sample / self-fulfilling prophecy)": [
+  "x-cycle-skepticism-small-sample-self-fulfilling-prophecy",
+  "Cycle Skepticism (Small Sample / Self-Fulfilling Prophecy)",
+  "framework",
+  "cycle"
+ ],
+ "pre-halving year early dip then rally": [
+  "x-pre-halving-year-early-dip-then-rally",
+  "Pre-Halving Year Early Dip Then Rally",
+  "framework",
+  "cycle"
+ ],
+ "on-chain reset thesis": [
+  "x-on-chain-reset-thesis",
+  "On-Chain Reset Thesis",
+  "framework",
+  "valuation"
+ ],
+ "active investor cost basis (retire the realized price)": [
+  "x-active-investor-cost-basis-retire-the-realized-price",
+  "Active Investor Cost Basis (Retire the Realized Price)",
+  "indicator",
+  "valuation"
+ ],
+ "cowen corridor": [
+  "x-cowen-corridor",
+  "Cowen Corridor",
+  "indicator",
+  "valuation"
+ ],
+ "stock-to-flow model": [
+  "x-stock-to-flow-model",
+  "Stock-to-Flow Model",
+  "indicator",
+  "valuation"
+ ],
+ "transaction fees": [
+  "x-transaction-fees",
+  "Transaction Fees",
+  "indicator",
+  "valuation"
+ ],
+ "address count by balance": [
+  "address-balance",
+  "Addresses and Supply by Balance",
+  "indicator",
+  "valuation"
+ ],
+ "bitcoin holdings by governments, companies & etfs": [
+  "x-bitcoin-holdings-by-governments-companies-etfs",
+  "Bitcoin Holdings by Governments, Companies & ETFs",
+  "indicator",
+  "valuation"
+ ],
+ "bitcoin divided by interest rates": [
+  "x-bitcoin-divided-by-interest-rates",
+  "Bitcoin Divided by Interest Rates",
+  "indicator",
+  "relative"
+ ],
+ "cme futures gaps": [
+  "x-cme-futures-gaps",
+  "CME Futures Gaps",
+  "indicator",
+  "trend"
+ ],
+ "momentum (all-time highs lead to all-time highs)": [
+  "momentum",
+  "Momentum / Trend Persistence",
+  "indicator",
+  "trend"
+ ],
+ "4-hour candle count (breakout to 50w)": [
+  "x-4-hour-candle-count-breakout-to-50w",
+  "4-Hour Candle Count (Breakout to 50W)",
+  "indicator",
+  "trend"
+ ],
+ "intermarket confirmation (btc-eth / s&p-dow)": [
+  "x-intermarket-confirmation-btc-eth-s-p-dow",
+  "Intermarket Confirmation (BTC-ETH / S&P-Dow)",
+  "strategy",
+  "strategy"
+ ],
+ "real estate bitcoin hybrid": [
+  "x-real-estate-bitcoin-hybrid",
+  "Real Estate Bitcoin Hybrid (Grant Cardone talk)",
+  "strategy",
+  "strategy"
+ ],
+ "multiple exit strategy (six exits)": [
+  "x-multiple-exit-strategy-six-exits",
+  "Multiple Exit Strategy (Six Exits) (Grant Cardone talk)",
+  "strategy",
+  "strategy"
+ ],
+ "buying below replacement cost": [
+  "x-buying-below-replacement-cost",
+  "Buying Below Replacement Cost (Grant Cardone talk)",
+  "strategy",
+  "strategy"
+ ],
+ "8% preferred return + 50/50 split": [
+  "x-8-preferred-return-50-50-split",
+  "8% Preferred Return + 50/50 Split (Grant Cardone talk)",
+  "strategy",
+  "strategy"
+ ],
+ "commercial real estate correction / debt maturity wall": [
+  "x-commercial-real-estate-correction-debt-maturity-wall",
+  "Commercial Real Estate Correction / Debt Maturity Wall (Grant Cardone talk)",
+  "macro",
+  "macro"
+ ],
+ "housing supply & rent affordability": [
+  "x-housing-supply-rent-affordability",
+  "Housing Supply & Rent Affordability (Grant Cardone talk)",
+  "macro",
+  "macro"
+ ],
+ "reits cannot hold bitcoin (structural moat)": [
+  "x-reits-cannot-hold-bitcoin-structural-moat",
+  "REITs Cannot Hold Bitcoin (Structural Moat) (Grant Cardone talk)",
+  "framework",
+  "ideas"
+ ],
+ "whale holder positioning": "whale-score",
+ "whale transaction activity score": "whale-score",
+ "whale transaction count": "whale-score",
+ "credit spreads": [
+  "credit-spreads",
+  "Credit Spreads (High Yield)",
+  "macro",
+  "macro"
+ ],
+ "credit spreads (high yield / ccc)": [
+  "credit-spreads",
+  "Credit Spreads (High Yield)",
+  "macro",
+  "macro"
+ ],
+ "supply by address balance": [
+  "address-balance",
+  "Addresses and Supply by Balance",
+  "indicator",
+  "valuation"
+ ],
+ "avoid altcoins in bitcoin bear markets": "rotate-btc",
+ "altcoin downside risk (failed breakout)": "rotate-btc",
+ "avoid panic selling lows": "buy-capitulation",
+ "pivot from bear to bull mindset": "plan-adapt",
+ "survive the midterm year (have a plan)": "plan-adapt",
+ "macro headwinds thesis (energy, yields, dollar up)": "macro-chain",
+ "momentum / trend persistence": [
+  "momentum",
+  "Momentum / Trend Persistence",
+  "indicator",
+  "trend"
+ ],
+ "midterm-year drawdown comparison (60 days pre-thanksgiving)": "midterm-returns",
+ "bitcoin roi after rate hikes": "rate-hike-analog",
+ "btc roi after fed rate hikes": "rate-hike-analog",
+ "fed funds rate vs 2-year yield (policy restrictiveness)": [
+  "x-neutral-rate-framework-fed-funds-vs-2-year-yield",
+  "Neutral Rate Framework (Fed Funds vs 2-Year Yield)",
+  "framework",
+  "macro"
+ ],
+ "microstrategy (mstr) as btc proxy": "mstr",
+ "post-ipo entry timing": "ipo-analog"
+}

@@ -1,0 +1,151 @@
+# #15 | Bitcoin and Thematic ETFs
+Date: 2026-12-01
+Duration: 18:35
+URL: https://www.youtube.com/watch?v=kSEUoL-VPI4
+Transcript Source: show_transcript
+Segments: 138 | Words: 2945
+Crypto/TA/On-Chain Indicators (1): Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and we're going to be looking at the ETF flows. If you guys like the content, make sure you subscribe to the channel.
+[0:14] Give the video a thumbs up and check out the Black Friday sale on ITC Premium.
+[0:20] Add into the cryptoverse.com by using the coupon code Black Friday at checkout. again, that coupon code will
+[0:27] be good to apply until December 4th. So, make sure you do so before then. Now, I
+[0:35] wanted to talk about something we don't really spend a lot of time talking about. We we talk more about the onchain data, but one of the things that has obviously affected Bitcoin are the ETFs.
+[0:48] Now, one thing that's important to note is that when thematic ETFs are launched,
+[0:58] they tend to be launched near the end of a long period of outperformance.
+[1:05] And shortly after the ETFs are launched, you can have a period of underperformance.
+[1:13] If you think about it, this is actually common sense. It takes a lot of interest in the in an industry to have enough
+[1:22] people willing to spend enough money to launch an ETF for an asset. So by the
+[1:30] time the ETF is launched and you get the the sort of the final hold outs to then go buy it because they
+[1:38] were waiting for the ETF that often marks the end of a long period of outperformance. That doesn't mean that asset can't ever outperform again.
+[1:50] It just often means you will frequently see underperformance shortly after the ETF launch. Maybe it can outperform for a year after the
+[1:58] launch, but often times you'll see that period of underperformance. And we're going to talk about that with Bitcoin.
+[2:03] But before we do, I want to give you an example. Right? So, Bitcoin is trading at around 60K. Now, we've talked about
+[2:11] this before, but remember when the QQQ launched?
+[2:16] Remember when the QQQ launched? It launched in 1999, and it rallied from around 48 up to about 120. Kind of the same as Bitcoin, right? 48 was around
+[2:24] where the where Bitcoin was, 48K around the ETF launch, and then we rallied up to about 120. Uh, and that ended up being a little over a year later. Okay.
+[2:34] Now, what's interesting is, you know, this obviously led into a a global recession, but what's interesting with
+[2:42] the QQQ is if you measure its performance against the S&P, if you measure the performance against
+[2:49] the S&P and you look at yearly candles, just look at yearly candles, what do you
+[2:56] notice? There was one year of outperformance followed by three of underperformance.
+[3:09] Did that mean that the QQQ was uninvestable? No. Right? It's not what it meant.
+[3:18] But the QQQ was launched near the end of a long period of outperformance. So, if
+[3:25] you were to look at the NASDAQ against the S&P, you'll see that the NASDAQ was outperforming the S&P for years, right?
+[3:35] Since 1987, the NASDAQ had gone up 500%
+[3:41] against the S&P 500 over about 13 years.
+[3:48] And then you had three years of underperformance. So, the ETF, remember, launched in 99. And it launched in this
+[3:55] candle here. And in that year, the NASDAQ outperformed the S&P by about 69%.
+[4:04] But then it underperformed it 30% the next year, 22 1.5% the next year,
+[4:11] and finally 19 or 18 1.5% in the third year. Okay? So there was one year of outperformance and then three of underperformance.
+[4:20] And then look what the QQQ went on to do. Look at what the NASDAQ went on to do. And then of course we know the QQQ.
+[4:28] So now look at Bitcoin divided by the S&P 500.
+[4:34] There's been a lot of outperformance, right? I mean, Bitcoin significantly outperformed the S&P 500. And a lot of people are like, well, this is
+[4:42] unprecedented that you're having two red years in a row for Bitcoin against the S&P. But remember, Bitcoin against the
+[4:51] S&P in the year that it la in the year the ETF launched went up about 79%.
+[4:59] And then it dropped 19.5% against the S&P and then it dropped so far this year about 35 12%.
+[5:07] The S&P. So what you're seeing right now is not that different from what we saw happen with the QQQ when it launched
+[5:16] against the S&P. Right? one year of outperformance marking the end of a very long period of outperformance. That was the last year.
+[5:27] Now we are in year two of underperformance.
+[5:32] It's possible we get a third year of underperformance. That does not mean Bitcoin has to go down next year, but
+[5:38] maybe the S&P goes up and and Bitcoin doesn't go up as much.
+[5:43] Or maybe Bitcoin does outperform the S&P next year. The point is is that what you're seeing right now is just simply an artifact of what typically happens with thematic ETFs.
+[5:55] When thematic ETFs launch, common sense would dictate that they
+[6:02] launch near the end of a multi-year period of outperformance.
+[6:08] So that when they launch it then is kind of like the last harrah of outperformance before a longer period of underperformance relative to the index.
+[6:21] Does that hopefully that makes sense? So some people are saying well you know Bitcoin is uninvestable in the future because of all this underperformance but
+[6:29] I mean that would have been like saying the QQQ was uninvestable in you know 2001 2002 forever because of three years
+[6:36] of underperformance but then the QQQ went on to go much much higher you know so
+[6:45] this is an important concept to understand about thematic ETFs okay and there's other thematic ETF s as
+[6:53] well. And we could go through those uh maybe in a different video, but the point is if you go through a lot of them, the the theme, the common theme,
+[7:02] the motif if you will, is brief outperformance followed by a longer period of
+[7:09] underperformance. And then if if that asset if the ETF is worth anything, you'll then see that outperformance come
+[7:17] back. Now, look at the ETFs. Look at the look at Bitcoin total holdings by governments,
+[7:26] companies, and ETFs. You'll notice that it actually, you know, since this goes back here, we have it going back to October 2025. You can see it was
+[7:33] generally going up, generally going up and then it opted recently and started going down.
+[7:44] Now if you separate it into company Bitcoin holdings that had been generally
+[7:51] going up but recently it started coming down some. And you know, you could you could sort this over here by companies
+[8:00] and see where those flows are coming from, right? You can see like which ones are are um you know like what is the flow, right?
+[8:09] What is essentially the flow over over sort of different time frames. Uh but what's interesting is that if you look
+[8:18] at the government Bitcoin holdings, it's been relatively flat, right?
+[8:26] makes some sense. Uh it's not like governments are generally accumulating, but sometimes they will sort of seize Bitcoin and then they just often will hold on to it. Okay.
+[8:37] Now, if you look at ETF Bitcoin holdings, this is the more interesting one, right? You can see the flows here.
+[8:45] I guess you don't see the the daily flows in the other one just because it's it's just over the the last day and a lot of companies aren't making a lot of changes over the last day. Um, but you
+[8:55] know, this one right here shows you uh where these, you know, where these flows are heading. And you can see that really
+[9:02] ever since October of 2025, ETF holdings have actually just been generally going lower, right? you you saw the high occur
+[9:10] in October 2025 when the top occurred and then you had a lower high in May in like sort of the March to May time frame
+[9:19] and then you had another lower high in late October early November and now it's heading down.
+[9:28] So the flows like this is the outper that the outperformance that you saw with Bitcoin
+[9:36] against the S&P was supported by the ETF flows.
+[9:41] But now Bitcoin is not being supported by the ETF flows. What was a tailwind has now become a headwind.
+[9:51] And when you look at the flows, right, maybe this this is the the chart. I don't know why I was looking at that table. This is the table I wanted to
+[10:00] look at with the flows. You'll see, you know, go back to November 2nd, right?
+[10:04] Total 398 million in outflows. And then November 3rd, 115 million. November 4th, it was 74 million in. But then you had 430 out, 411 out, 2011 out, 95 out, 298.
+[10:17] I mean, you can you can read the chart, right? And yes, November 27th, late last week, we had 327 out. I don't know what
+[10:25] it's going to be uh for November 30th, the the day that we just finished. Um but the general trend has been out. Now,
+[10:35] what's interesting is that you can actually we talked a little bit about how Bitcoin's ETF flows looked going into the SpaceX IPO compared to the
+[10:44] anthropic IPO. And you can see that in both cases the flows sort of leveled off about 50 days before the actual IPO and
+[10:54] then it started to head down into the IPO. Now with the SpaceX IPO, the flows actually leveled off for a bit before
+[11:02] getting one last drop. But going into the anthropic IPO, there hasn't really been much leveling off. I mean, you might say, well, it looks like it's
+[11:10] leveled off here, but that that's this is not a huge change, right? And this is just basically over over the weekend
+[11:18] essentially, like when there's no there's really no changes. Um, so, but at this point, you can see that there's
+[11:26] very similar like it's a very similar setup in the sense that the flows went down around that IPO. And we have
+[11:34] another IPO coming next year, the OpenAI IPO, where you likely could see something similar happen once again
+[11:41] where people leave their investments in in in Bitcoin potentially to chase yet
+[11:49] another IPO. And that could be the reason that could be one of the reasons why Bitcoin could underperform the S&P for potentially a third year in a row.
+[12:01] uh just like the QQQ underperformed the S&P for a third year in a row back after it launched, which would mean that it
+[12:09] there's a chance that Bitcoin doesn't start to outperform the S&P again. Maybe not until say 2028, right? And I know
+[12:18] that sounds kind of scary and crazy, but it's not impossible, right? Like it's not impossible. That doesn't mean
+[12:25] Bitcoin has to go down next year, but you you could just have a scenario where Bitcoin maybe rallies in early 2027 and then the OpenAI IPO happens and then
+[12:34] Bitcoin then comes back down maybe in like the August September time frame like it normally does in pre- having years and then by the end of the year you just don't have that same level of
+[12:42] outperformance and perhaps the S&P is doing better, you know. And then if you look at the Bitcoin's return going into
+[12:50] the IPOs, you can see that it it what what's happening now really mimics what happened going into the SpaceX IPO. This has actually been a
+[12:59] worse version of it, probably because it also happens to correspond to Q4, which historically is a somewhat weak time in
+[13:07] the cryptoverse. So the ETF flows have been fairly, you know, they've been they've been more of a headwind recently.
+[13:16] And I think that the common sort of discussion I've seen about how the ETFs change the market and make it so that
+[13:23] Bitcoin doesn't have to go down, you you should recognize that one of the reasons Bitcoin outperformed the S&P in 2024
+[13:31] could arguably due to the ETF flows. But now those flows have actually become a headwind, right? Because the the mark
+[13:40] the those flows have actually been sort of trending back out. Now, it's possible that that it, you know, that that they come back, especially as we get into
+[13:48] 2027 and that actually might align with this chart. Like, imagine if the flows just kind of continue down and then maybe in about 30 or 40 days they start
+[13:56] to level out and and go back up. That could actually be well in line with the 4-year cycle. But it just goes to show
+[14:03] you that just because you have an ETF is not a justification for why you can't have a bare market. And just because you
+[14:10] have an ETF is not a justification for why that asset will outperform the index. When I say the index, I mean the S&P 500, right? The index a lot of
+[14:18] people sort of compare to. The reason being, you know, a lot of people, if you're going to go buy something besides the the main index, the S&P, you want to make sure you're outperforming the S&P.
+[14:27] And if you're not outperforming the S&P, then it's going to make people not as sure as to why they're holding that asset in the first place. You might look at at some of these things like why
+[14:36] would people sell Bitcoin to go buy the SpaceX IPO, right? Or why would they sell Bitcoin to go buy the Open AI IPO
+[14:44] or the Anthropic IPO? But if you look at Bitcoin against SpaceX, like just since
+[14:52] um SpaceX launched, what you'll notice is that Bitcoin outperform SpaceX
+[14:59] initially, but then it hasn't really, you know, it hasn't really moved much.
+[15:04] And there's not there's a there's fairly significant chance that SpaceX could actually do a little bit better than
+[15:12] Bitcoin uh in in the short term. I mean, you can already see like Bitcoin's been falling against SpaceX uh basically for the last month or so, and it's kind of
+[15:20] sitting at where it was back over here in August. I guess the question is is does the support hold or or does it
+[15:27] break down? But when you think about like what Bitcoin has done against the
+[15:34] S&P this year, right, in general, and it might might it might not make sense to you why people are like panic selling
+[15:41] and going by AI stuff, but Bitcoin's Bitcoin dropped 19 and a half% against the S&P last year and it's down 35 and a
+[15:48] half% against the S&P this year. So yeah, it like might not make sense to you, but there's probably a lot of
+[15:55] people that bought the ETFs in 2024, watched it outperform, maybe got a little excited, FOMOed in more later on,
+[16:04] and then they watched it underperform for now two years in a row, and now they're looking at this saying like, well, at this point, they would have
+[16:11] just been it was a wash, right? like buying Bitcoin, buying the Bitcoin ETF in January 2024 didn't really outperform
+[16:20] just holding the S&P 500. Again, I'm not saying that might make a change to what you want to do, but there's a lot of
+[16:28] people that probably never bought Bitcoin in their life until the ETF launched, and they're probably sitting there thinking like, uh, like, why did I
+[16:36] get into this? you know, I have to deal with all these, you know, the AI threat and and all the rug pulls that you see
+[16:44] across the industry and all the drama and are the keys safe and all this stuff. Like, I'm dealing with all this, but yeah, Bitcoin didn't even outperform
+[16:52] the S&P 500. Note that this is a very common thing to happen with thematic ETFs. Like, this is a a normal thing.
+[17:00] Now, this is what I said for for a long time that oftentimes upon launch, while they might outperform
+[17:08] briefly, usually there's a longer period of underperformance of thematic ETFs, which is what make thematic ETFs
+[17:15] somewhat dangerous for like new investors because often times new investors want to just FOMO in to thematic ETFs because they're like, "Oh,
+[17:23] this is the next big thing." But what they're missing is that it takes a long period of outperformance of some
+[17:31] industry to justify the ETF in the first place. And so by the time you get it, it then often marks the end of a longer
+[17:39] period of outperformance and then can usher in, you know, a period of underperformance. Now, Bitcoin has underperformed the S&P in 2014 and in
+[17:46] 2018 and 2022, right? Okay. So, it's not like it never underperforms, but note this is the first time where you had two
+[17:53] years in a row. What does that also correspond to? The years right after the thematic ETF launched. Hopefully, this
+[18:01] has been insightful. And I know I don't talk about the ETFs a lot, but I do think that, you know, this having this
+[18:08] part of the picture can help make sense of the whole situation. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up,
+[18:16] and also check out the Black Friday sale on Into the Cryptoverse premium at into the cryptoverse.com. You can use the coupon code Black Friday at checkout to
+[18:25] get 50% off your first invoice. And that promotion will end on December 4th.
+[18:31] Thank you guys for being here and I'll see you next time. Bye. Bye.

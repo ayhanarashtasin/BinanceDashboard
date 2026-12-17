@@ -1,0 +1,100 @@
+# #74 | Bitcoin: Brief Window of Strength
+Date: 2026-07-08
+Duration: 11:23
+URL: https://www.youtube.com/watch?v=n9yTkx3r904
+Transcript Source: show_transcript
+Segments: 87 | Words: 2124
+Crypto/TA/On-Chain Indicators (2): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands
+Macro/Liquidity Indicators (1): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet)
+Actionable Strategies (2): DCA / Accumulation Strategy; Risk Management / Profit-Taking / Hedging / Portfolio Allocation
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for dipping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and we're going to discuss the brief window of weakness that often occurs in
+[0:12] July of midterm years after a pretty brutal uh beatd down in the price of Bitcoin going into late June. If you
+[0:20] guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:30] And also, as I've said previously as well, make sure you guys check out the first ITC conference. Link to that will
+[0:37] be in the description below. Let's go ahead and jump in. So, we've put out a lot of videos on this, the four-year cycle and and how the simulation is
+[0:46] confirmed. But basically, it's sort of tied around the idea that, you know, like June, late June, early July often marks a low in the market.
+[0:56] You can see June of 2022 and and of course June of 2018. And then what often happens is you get some type of counter
+[1:05] move out of it that then tops out in like late July or in like mid August.
+[1:14] That's just what happens, right? That's just what happens. And in in 2018, we had a brief move up and
+[1:22] then we had like a down week and then in sort of like mid July going into around the time the inflation report came out
+[1:29] and then a larger move on the other side of or sorry in the back half of July and ultimately it basically just got rejected around the 21week EMA 20we SMA.
+[1:41] So if you actually go to the daily time frame, you can see that it was rejected by the 200 day moving average uh back
+[1:48] then as well. So you had the rejection at uh in May of 2018 and then you had
+[1:55] the rejection in July of 2018 and then basically all the gains that Bitcoin had in July were just given back in August
+[2:03] in 2018 and then also in 2022 the same thing, right? there were some gains that to be had in in July and and August and
+[2:11] mid a going into mid August and then all those gains were essentially just given back in August and September.
+[2:18] So it's important to remember that the four-year cycle does not say that the market goes down only. What it says is that there is a window of weakness in
+[2:26] midterm years where major lows tend to occur and and that within that window of weakness you can't have sort of brief
+[2:33] pockets of strength. And one of the ways to visualize that is to look at monthly returns of Bitcoin in July and see that
+[2:41] a lot of times July is in fact a green month. Doesn't have to be, right? I mean, maybe this cycle will throw us a curveball, but if you look at 2022, Bitcoin went up about 19 to 20% in July.
+[2:53] And if you look at 2018, it went up about 38% in July. 2014, it was red by about neg 5%. But on average,
+[3:02] Bitcoin goes up about 9% in July. Of course, plus or minus 15 to 16%. So, not super statistically significant, but it
+[3:10] does show you, you know, and one of the reasons is because you're we're using some of the years going all the way back to 2012. If we were to calculate this
+[3:19] average just say from say like 2014, it kind of narrows that down a little bit.
+[3:23] 8.2% plus or - 13.6. Um, but what you'll see as well is that in 2018 and 2022,
+[3:31] June was was red, just like it was in 2026, and then you had a a green July, and then August and September. So, if
+[3:40] you look at 2022, August and September were both red. If you look at 2018, August and September were also both red.
+[3:47] And in 2014, where you had a red July, August and September were in fact still red. Now, we had there was this
+[3:55] announcement this morning that, you know, strategy sold some more Bitcoin and we had this wick all the way down here. But the fact that we got it back
+[4:04] so quickly kind of shows you where that seasonal strength that the seasonal strength is there, that doesn't mean that you won't eventually get a larger
+[4:12] drop and form a higher low. If you go back and look at at 2018, that's actually what happened, right? We had an
+[4:18] initial move off of 5700 Coincidentally, right off of 5,700, we
+[4:26] had a rally up to about like 6768K or 6,800. We came back down uh to form a
+[4:34] macro higher low in mid July. Okay. And then in that maybe not a macro higher low, but sort of you had a low, you had
+[4:41] a higher low, and then you swept that low. You swept the higher low in August.
+[4:48] So, I know it's not like we have a ton of data points, but look, the simulation continues to repeat itself. If it wants
+[4:55] to do something else, that's fine. I'm not saying you need to your base your investing strategy around it. As I've said previously, DCAing Bitcoin in the
+[5:03] second half of midterm years is normally the way to go. Uh, and one of the reasons for that is you get these periods of strength that can happen that
+[5:11] would could easily make a lot of people sort of FOMO in late only then sell the local top. I'm sure there's a lot of people that sold Bitcoin, you know, at
+[5:20] the November low only to then buy it back at the January high, right? I'm sure. And then to sell
+[5:28] it again at the February low only to buy it back at the May high. So, you got to make sure you don't fall into that trap
+[5:35] because it's really easy to. And what I've noticed is that every single time we get these counter trend rallies, a lot of people get really upset and they
+[5:44] sort of they attack anyone that was talking about the four-year cycle and and the bare market. But then you kind of fast forward to the next window of
+[5:51] weakness and then it no one really cares anymore. Like, oh well, well, okay, fine. It it it played out. So, I think
+[5:59] it's important to just kind of recognize that throughout the midterm years, there's like windows of weakness and windows of strength. The entire midterm
+[6:07] year typically is a window of weakness, but you can still have brief counter moves. And if you look at how it played
+[6:14] out in 2018, Bitcoin essentially stayed weak until July. And once July was here, it had a brief counter trend move, got a
+[6:22] pullback, and then it had a larger move back up to near that 200 day moving average. Now, right now, the 200 day
+[6:29] moving average is currently uh at around 74K, but again, it is moving down relatively quickly. And
+[6:38] arguably, you know, within the next uh couple of weeks, and let's say by by late July, the 200 day moving average
+[6:44] will probably be just north of 70K. By mid August, it'll probably be at 70K.
+[6:50] So, we've talked before about Bitcoin essentially being stuck between like a rock and a hard place. What I mean by
+[6:57] that is that it's kind of in between the 200E moving average and then also that bare market resistance band. And I think
+[7:06] it's going to be forced to make a decision a little bit later this year.
+[7:11] That's what I think is and by the way, I mean, even in 2022, you can see we came below the 200E moving average. uh got a
+[7:20] little bit of a bounce, came down again, and then got a larger move up into into July and August before then coming back down and then putting in the final market cycle bottom. Same thing, right?
+[7:31] You drop. The only difference is the next low was a slightly lower low.
+[7:34] Again, windows of weakness and windows of strength do not tell you exactly when the low is. It just tells you or it doesn't tell you what the low is or
+[7:42] whether it'll be a higher low or lower low. It just tells you when it should occur. So, you can see how it played out in in 2022. You had a low in June and
+[7:49] then a higher low in early July. This time it was a lower low in early July, but the window of weakness was still the
+[7:57] same, right? It was still the same. You had sort of a wick down in June, a wick down in June, and then a slightly higher low. This time it was a slightly lower
+[8:06] low in early July both times. And then what happened back then is we rallied on up into like late July, mid August.
+[8:15] See that? came back down and then eventually set our market cycle bottom in the fourth quarter. So, you know, as
+[8:24] far as I'm concerned, the cycle continues to play out. I know there's going to always be mental gymnastics, just as I said for the first half of this year, right? I'm not saying you
+[8:33] can't buy Bitcoin, right? It usually just dcing in the second half of the midterm years is the right strategy. My point is is is this stuff continues to
+[8:41] play out in the way it has has previously. I'm not saying it's a perfect science, but it's the best we have, right? It's the best we have in terms of trying to understand what
+[8:50] things are, you know, what's actually going to happen and what is the most likely outcome.
+[8:54] And, you know, throughout counter trend rallies that we had late last year and even going into May of this year, there were all sorts of mental gymnastics
+[9:02] about how Bitcoin wouldn't go back down to 60K and how everyone calling for the four-year cycle was was clueless. And yet, it happened anyways. And then those
+[9:10] narratives are just so quick to pop right back up when you get the next counter turn rally. I would say the only thing more predictable uh so far this
+[9:19] midterm year than than the bare market has just simply been the emotions of the people that faded the four-year cycle.
+[9:26] You know, you could basically say, all right, well, we're going to get a counter trend rally late 2025. We're going to get counter trend rally off of the February low. We're going to get one
+[9:33] off the June July low. and every single time it's going to lead to a lot of toxic emotions. Um, but I I do think
+[9:42] that the cycle is just playing out how it how it always does. There's nothing wrong in my opinion with DCAing Bitcoin in the second half of midterm years. Not
+[9:51] financial advice. That's what I've done and it's worked out pretty well. Um, and and and my main focus, you know, is
+[9:59] is just how do you prepare yourself for the next cycle? You know, I have people saying that anyone who follows four year cycle sideline, guys. I mean, look at
+[10:07] the chart. I mean, come on. This is a uh have a strategy for Bitcoin because if you don't, your emotions will take over.
+[10:17] Uh you'll make some probably poor decisions. I would say just have a strategy, stick to it. Don't fall for the mental gymnastics that occur every
+[10:25] single week. and to just say, you know what, July often allows for a brief window of weakness
+[10:34] and make hay while the sun shines, right? I mean, I I wouldn't try to fight this stuff. If it if it changes for what it
+[10:41] historically does, that's fine. It doesn't change my strategy, you know?
+[10:47] So, uh, so far so good. Same thing as always. getting a rally off of 57,000 just like we got one off at 5700 back in
+[10:56] in 2018 and we'll see if it continues to play out just as it always has and the four-ear cycle completes uh sometime
+[11:03] later this year and then from that point hopefully we can start a new 4-year cycle. If you guys like the content, make sure you subscribe, give the video
+[11:11] a thumbs up, and again check out uh the first ITC conference that'll be taking place in November uh in Miami. Check out
+[11:18] the link in the description below. Thank you guys for tuning in and I'll see you next time.

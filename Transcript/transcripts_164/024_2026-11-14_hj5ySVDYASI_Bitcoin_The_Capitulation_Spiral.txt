@@ -1,0 +1,164 @@
+# #24 | Bitcoin: The Capitulation Spiral
+Date: 2026-11-14
+Duration: 19:34
+URL: https://www.youtube.com/watch?v=hj5ySVDYASI
+Transcript Source: show_transcript
+Segments: 151 | Words: 3589
+Crypto/TA/On-Chain Indicators (8): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Realized Price / Cost Basis; Terminal Price / Balanced Price; MVRV / MVRV Z-Score; Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; ITC Risk Metric / Risk Levels (0–1 Scale); Social Risk / Social Interest; BTC Valuation Ratios (BTC/Gold, ETH/BTC, Volatility)
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (1): ITC Whale Watching Dashboard
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and the capitulation spiral. If you guys like the content, make sure you subscribe to the channel, give the video
+[0:12] a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:19] The conference is now only 6 days away.
+[0:22] So, if you don't have your ticket yet, be sure to go ahead and get it. Link is in the description below. It will be taking place in Miami next weekend.
+[0:30] Let's go ahead and jump in. So, Bitcoin has now fallen to just below $66,000. It looks like earlier it actually went all
+[0:39] the way down below 65,000. What you'll notice right now is that it's actually below the 200week moving average. This is something I mentioned yesterday that
+[0:47] often times when you get these capitulations um you know especially after a fake out move like in 2020 and 2015
+[0:56] in both cases we did not bottom at the 200E moving average. Actually in both cases Bitcoin went well below the 200E
+[1:04] moving average. I think about 30% below uh in in both outcomes. So do keep in mind that while the 200 week moving
+[1:12] average over a long period of time has historically provided fairly good entries for Bitcoin, that doesn't mean you can't go below it. And what I think is happening is we are in our
+[1:20] capitulation spiral right now. So in the same way that it played out in 2015 and the same way that it played out in say
+[1:29] 2020, you have a fake out above a high right above sort of this high here in 2019 and then that one there in 2015.
+[1:38] You then go into your sort of your spiral, your capitulation spiral where it's basically just down only for a number of
+[1:48] weeks and it's hard to know exactly where the bottom is and all the people that keep calling the bottom keep on getting wrecked, right? You know, they
+[1:55] first say it's 72, then 71, then 70, and so on and so forth. But it's hard to know exactly where the low is going to
+[2:03] be. And one of the things too is that if you look at it in other ways besides
+[2:10] sort of an apathetic top like 2019, you can also argue that 2015 was fairly apathetic as well. If you want to look
+[2:17] at it through the lens of of what does Bitcoin do after a rate hike? I mean, we're literally right on schedule, right? I mean, it really is. This is
+[2:26] what Bitcoin has done after the first rate hike in a rate hiking cycle. This is 2026 compared to March of 2022. Now,
+[2:33] the reason why that's an interesting comparison as well is because in March of 2022, Bitcoin also took out a prior
+[2:40] high, right? Like it took out the high from the month before and it also went above the 50we moving average. That's why I say to get above the 50week moving
+[2:49] average is not enough. You need to extend above it like we did in 2023 and like we did in 2019. without that
+[2:56] extension uh where you really go up 20 30 40% in in a short order, you know, you can get right back below it like we
+[3:03] did here, like we did in 2022 and [clears throat] like we did in 2020.
+[3:09] Um so just something to sort of keep in mind there. Now, when you go back and look at that chart,
+[3:17] I don't think it's going to have to take place on the the exact same time frame because I don't expect this rate hiking cycle to last as long as the one in
+[3:25] 2022. But I wouldn't be surprised to see kind of like a similar dump that we're seeing now
+[3:33] to have it find a low and then potentially find one more drop before the end of the year and then perhaps
+[3:40] start climbing from there. That's sort of my guess. Um, and it also depends on on what exactly happens because if Bitcoin were just to like really go down
+[3:48] now and if we go like 30% below the 200 moving average, then I don't think I'd be waiting for another lower low later on, right? I mean, at some point it
+[3:56] seems like it would be good enough, right? But again, like when you're in the capitulation spiral, which is what
+[4:04] we're in right now, it it's basically down only every single week. I mean, I saw a lot of people say that we've never had like down only like this uh in a
+[4:13] bull market, but again, like maybe it's not a bull market. If you compare back to March 2022 with a rate hike back then, you can see
+[4:21] we had like eight or nine red weekly candles in a row. We ended up getting a big drop, right? We ended up getting a big drop, stabilizing for a few weeks, and then we got sort of the final drop.
+[4:31] Yes, there was a postfinal drop right with the FT with FTX, but that was largely that was close enough to the
+[4:39] bottom [laughter] at that point. And then if you look at um what does Bitcoin do after a rate hike in September of a
+[4:49] midterm year, we're also on schedule, right? I mean, look at look at what Bitcoin is doing now compared to the average of prior rate hikes in September
+[4:57] of midterm years. It holds for about a month and a half and then we capitulate into the four-year cycle low. Look at what Bitcoin did going into the
+[5:06] anthropic IPO or what it's doing going into the anthropic IPO and then compare that to what it did going into the SpaceX IPO. It it's really really really
+[5:14] similar. So, I know a lot of people sort of pushed back on me recently and said that, you know, I'm I'm biased in this stuff, but you can see there was a
+[5:23] reason there was a reason to be bearish on Bitcoin going into Q4 and there was a reason to believe, you know, that that that
+[5:31] Q4 weakness could persist despite taking out a prior high. I just think it's been so long since we had sort of like a a
+[5:39] fake out above a prior high after a long bare market. Um, you can see 2020 and 2015. It's been so long and a lot of
+[5:47] people discount 2020. They say, "Well, that doesn't count because that was a pandemic." But we're not calling for a pandemic, but you can have a crisis,
+[5:54] right? And a lot of times, a lot of times a crisis likes to show up in Q4
+[6:01] of a midterm year. The other chart I haven't showed in a in a little while is the year-to- date ROI of Bitcoin. And if
+[6:09] if you look at the average of the last three midterm years, one of the things you'll notice uh is that we've actually
+[6:17] been holding up better than those years, right? This this is the average. And then here's 2026, but we're also falling
+[6:25] right around the time that we normally fall. So, and you can see there was once before where we got above the trend for a while and we fell back into it. It's
+[6:34] not impossible, right? It's not impossible for it to happen. And I think, you know, I think you still have to be cognizant of of important levels
+[6:43] like the realized price. And look, I'm not this isn't my first rodeo. Believe me, I know I know that whenever Bitcoin bounces, if it if it bounces before we
+[6:52] hit the realized price, which is a distinct possibility, that then the trolls will come out once again and say, "Well, look who's waiting for the realized price and how they're getting
+[7:00] wrecked." But, I mean, some point it all just gets kind of tiring, you know? Like it's like the same the same tired thing over and over and over again where you
+[7:09] know the the the people that are bullish sort of make fun of the people that are bearish anytime there's a counter trend rally and then we go down you know the
+[7:18] minute there's a bounce everyone then goes to dunk on the bears again. But listen,
+[7:25] it's okay to be bullish in a bull market and it's okay to be bearish in a bare market. There's no problem with that, right? There's nothing wrong with that.
+[7:34] If someone has convinced you that there's a problem with being bearish in a bare market, the problem's with them,
+[7:41] not with you. And if someone convinces you you shouldn't be bullish in a bull market, that doesn't make any sense
+[7:49] either. But when you're in a bare market and the signs are still there that you're in a bare market, I think it's reasonable, right? Like I
+[7:57] think it's reasonable to to sort of acknowledge that and be like look like I mean yeah like we'll we'll probably have a bull market again hopefully next year
+[8:06] but usually in midterm years Bitcoin sets a low in in February a low in the
+[8:14] summer and a low in Q4. And right now I feel like we're trying to sort of sniff
+[8:21] out the Q4 low. And I don't know exactly where it is. If Bitcoin is still holding the mid60s in a couple of months, then
+[8:30] we'll probably start to trend back up, but the window of weakness is still open and I I think it's going to take a
+[8:37] little while to convince the bulls that the bull market is back. I mean, if you look at prior midterm years, when did the final capitulations happen?
+[8:48] They happened after the midterms, right?
+[8:50] Every single time. Right after the midterms. 2014 after the midterms, 2018 after the midterms, and 2022 after the midterms. And turns out, guess what?
+[9:01] This time's not different. You're going into your capitulation just after the midterms. So, it's it's
+[9:10] deja vu in a sense. It's it's the same thing we have seen literally every single year. And you know, I know a lot
+[9:19] of people gave me a lot of crap this year for talking about this, but I want you to think about it from my perspective, right? Like I started off
+[9:27] this year, I started last year saying, "Look, we're likely going to have a top in Q4." And then at the beginning of this year, I said, "Expect a low in
+[9:34] February, a low in the summer, and then a low in Q4." What's difficult about it is that you
+[9:42] can call the lows all you want, but if as as long as you're predicting a future low, right, as long as you're eventually
+[9:49] saying, "Look, well, we're going to come back down in Q4." Everyone just piles on in the counter trend rallies, they pile on. They they they they sort of they
+[9:58] dunk non-stop. And and it just goes to show you that like none of these guys, you know, none of them were actually
+[10:07] aware of what was happening here in the markets, right? Like none of them were because the entire bare market has been filled with counter trend rallies,
+[10:16] right? I mean, and whether people wanted to blame the the the ISM for the reason why Bitcoin would go up, whether they
+[10:25] wanted to blame, you guys remember the Jane Street narrative back in February. About half you guys don't even remember it anymore.
+[10:32] But that was all everyone was talking about back then.
+[10:36] Whether you want to blame whether they wanted to blame the Clarity Act for the bare market never happen having happened in the first place back last year, none of that mattered.
+[10:45] the cycle still operated in the way that it always does. It did not matter that we had a an apathetic top. We still have
+[10:53] a Q4 drop nevertheless. And you might say, well, we're still technically above the prior lows. And that's true, but it doesn't mean we won't go below them
+[11:02] eventually, right? It doesn't mean we won't eventually go to the realized price. Furthermore, the other argument is that
+[11:09] in this year, Bitcoin hasn't really outperformed a lot of the benchmarks that you might want to compare it to.
+[11:14] Right? Right? If you look at Bitcoin's performance against the S&P 500 for the entire year, Bitcoin is down against the
+[11:22] S&P 32%. Right? Like I buy index funds every single month, and I've told you guys that a lot, but Bitcoin's down more
+[11:30] than 30% against the stock market this year. I also said that Bitcoin would bleed against gold this year, and it has. It's down about 16 and a half%. And
+[11:38] I also said Bitcoin would lead against energy this year [laughter] and it's down 48% against energy this year.
+[11:47] So there's a time and a place for Bitcoin, right? and and normally Q4 of midterm
+[11:55] years is where Bitcoin sort of goes into this final capitulation spiral. And you can see all the confluence and all the different indicators, you know, whether
+[12:04] it be the realized price or the balance price, whether it be the, you know, the MVRV Zcore, you know, sort of in the
+[12:11] process of res resetting. If you go look at the onchain risk, um you can see that it's dropped below 0.2. Historical lows
+[12:18] have occurred below 0.1. You know, you can look at all these things and and kind of see the confluence. And then you can also just go look at at some of the,
+[12:26] you know, more cute indicators that we have like Bitcoin's performance after a rate hike and look at it. I mean, Bitcoin's following the average path of
+[12:35] the last two rate hikes or the last two rate hikes of the when they were the first rate hike of a rate hiking cycle. This is exactly what they
+[12:43] did. Basically, they bounced then they fell and then they bounced and then they fell into the final low. Right? And guess what? That low, if it if it
+[12:52] actually plays out like on average, would be on day 94. We're currently on day 59. So that's just about 35 days
+[13:00] from now, which would put you, you know, still in 2026.
+[13:06] Um, so I mean, usually usually in the capitulation, you know, there's like one bounce and then and then the final drop.
+[13:17] Like that's how it normally has played out. 2022 was a little bit different because in 2022 it was just one drop. I
+[13:25] guess even then technically it still was because you got a little bounce and then it went a little bit lower a couple of weeks later. Right? Look at 2018. You
+[13:33] had your capitulation. You had a oneweek bounce and then the final drop. And then look at 2014. Right? You had this big drop. You had a big bounce back up. up.
+[13:42] I mean, it might not look like much, but we rallied from $255 back up to $33.
+[13:48] That's I mean, that's a that's almost a 20% move. And then the final drop occurred, right? So, it was it was 1 2 3
+[13:56] 4 5 weeks, five red weeks in a row, one green, and then the final capitulation.
+[14:02] Now, look at 2015. In this case, there was no bounce. And this is why I think it makes sense to be open-minded to a
+[14:09] balance on the way down. But if we like if we drop 30 or 40% in a single week
+[14:15] like we did in 2015 or like we did in 2020, right? When you get like 30 40 50%
+[14:22] drops in a single week, that's when you say to hell with the dead cat, you know, the the dead cat bounce. When you drop
+[14:30] at that point and you bounce, you're probably you've probably bottomed. Okay, I this is only a 12% drop. One of the
+[14:37] things you can look at too is the whale watching dashboard. And you know, I've pointed this out a number of
+[14:44] times, but that like we really haven't seen a lot of whale activity this year.
+[14:48] And if you look at prior major lows, like the end of 2022, there was a big spike in whale activity around the lows.
+[14:56] And then look at 2018, a big spike in whale activity at the lows. In 2014, a big spike at the lows. Guess what? There was not a big spike in whale activity at
+[15:05] any of these lows. Now, sure, you can point to a few whales buying. You can maybe point to a few ETF flows, but we're tracking a ton of stuff here.
+[15:12] Like, look at all the things up here.
+[15:13] We're tracking whale transactions, exchange activity, exchange inflow composition, and whale holder positioning. And we got seven different
+[15:20] indicators for for three of them, or seven for two of them, six for one, and five for the other. That's a lot of different metrics we're all putting onto
+[15:28] this chart. And it shows you that whales just haven't shown up this year. They didn't show up at the February.
+[15:34] I'm struggling, man. And I hope I'm good before the conference. They didn't show up before the February low. They didn't show up around the summer low. But guess when they normally show up? They
+[15:42] normally show up around the Q4 low. So I'd be watching this. I This is not the time to be complacent. I'd be watching this.
+[15:51] And then look at social interest. I mean, I don't feel like anyone cares anymore. I think everyone's just like, "All right,
+[16:00] you know, like whatever." And I I think part of that is the evidence is that we're not even bouncing. You know, I mean, look at this. Your your trusty 200
+[16:08] day moving average provided absolutely nothing in terms of support. To me, that's a market that's giving up and going into final capitulation, right?
+[16:18] Like that that's what it seems like to me. And and I I'm not I'm not saying we're there yet, but we're going into it, right? Like this is this is what it
+[16:27] would look like. And we're breaking down. We broke down from the from the same spot we broke down from back in the summer, right? Literally the exact same spot.
+[16:37] And what you'll notice is that it was just down only.
+[16:41] We got a big bounce and then the final drop.
+[16:49] So, it all seems familiar, right? Like this all seems familiar. Um,
+[16:57] this is a a a difficult market to say the least. And, you know, I think the conference next week will be a great time to talk about stuff. Who knows?
+[17:07] Maybe we'll get lucky and maybe the bottom will be while we're at the conference. Wouldn't that be something?
+[17:12] Like, imagine if Bitcoin just closes and then gets another big
+[17:19] drop the following week. Maybe that's it, right? Like I mean maybe that's it.
+[17:28] One week at a time, one day at a time, but it's all coming together. And in the same way, I mean, if you look at the
+[17:36] NASDAQ, the S&P, that's all dropping just like it normally does in Q4. You know, the NASDAQ's already dropped 15%.
+[17:43] We said 10 to 20. Um, stock market hasn't really dropped that much, but Q4 is not not over yet either. It's already dropped about six six and a half or so.
+[17:54] Um, but I do think that Bitcoin is sort of in its capitulation spiral right now where it's really hard because it's like
+[18:03] it's not giving people a real chance, you know, like it's just down every single week and then as you convince
+[18:11] more and more people that could eventually lead to a capitulation on high volume which could then lead to a
+[18:18] low actually occurring. Um, but again, let's just take it let's just take it one day at a time,
+[18:25] one week at a time. Let's hope that I can I can get my voice back here before the conference. And I hope to see you guys at the conference. And uh hopefully
+[18:34] we can have a realistic discussion about the markets and and and and my biggest thing is that with the conference is I
+[18:42] hope it becomes something that people look forward to, you know, every time we do it and that it it brings together a group of investors that really want to
+[18:50] come together and better understand the markets, bounce ideas off of each other.
+[18:54] The last thing I want is an echo chamber. It's the last thing I want. I want bullish views. I want bearish
+[19:01] views. I don't want to know why people think them. If you're going to get up there with pomp poms and just start cheerleading the price and say why your
+[19:09] bare case for Bitcoin is that it's going to be $10 million in three years.
+[19:15] No one wants to listen to that, right? Let's be realistic.
+[19:20] Let's be evidence-based and let's be respectful. That's the point of the conference. Hope to see you guys there. Anyways, we'll wrap it up.
+[19:28] Thank you guys for tuning in. Link is in the description below to all that stuff and I will see you next time.

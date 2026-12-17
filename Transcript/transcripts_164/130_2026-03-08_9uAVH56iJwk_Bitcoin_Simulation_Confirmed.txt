@@ -1,0 +1,102 @@
+# #130 | Bitcoin: Simulation Confirmed
+Date: 2026-03-08
+Duration: 11:22
+URL: https://www.youtube.com/watch?v=9uAVH56iJwk
+Transcript Source: show_transcript
+Segments: 89 | Words: 1858
+Crypto/TA/On-Chain Indicators (1): Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (1): Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin simulation confirmed. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up,
+[0:13] and also check out into the cryptoverse premium at into the cryptoverse.com.
+[0:19] For the last month or so, ever since Bitcoin got that capitulation into February, what we said was that Bitcoin
+[0:27] would likely find a low in February and then it would likely stay weak through February and then get a rally in
+[0:36] the first week of March. And that rally in the first week of March would in fact
+[0:42] get rejected and to fade the first week rally of March. And just a few days ago,
+[0:52] we got the rally and I put out this video.
+[0:56] We really do live in a simulation. You can see that Bitcoin was at 73.5K.
+[1:01] And in that video, it was hard to go against the permables that call me out every day on Twitter.
+[1:11] And every single one of them came out and sort of dunked and it ended up being a lower high. Now, what's fascinating is that we were
+[1:20] looking at this thing a month ago, right? It was about a month ago. We
+[1:27] looked at and we we the thing that's so crazy about this is how simple it is. How simple this thing has been.
+[1:37] We look at 2026.
+[1:40] We don't try to over complicate things by talking about the ISM, talking about Jane Street, whatever the
+[1:47] narrative is for the week. We don't care about any of that stuff. It's irrelevant. The news cycle is irrelevant
+[1:55] in this because despite all the crazy stuff you see happening, Bitcoin
+[2:03] is still following the average return in prior midterm years.
+[2:12] Look at this.
+[2:14] Look how it dropped into February, didn't go anywhere, got the rally into early March, and then sold off just like
+[2:23] the average of all prior midterm years for Bitcoin. All of them, three of them, right?
+[2:31] It's just fascinating how you can just sit around [laughter] and basically be like, "All right, low in February, early rally, early rally in March, fade it,
+[2:39] not going anywhere." Now, what's interesting is if you compare 2026 to 2014, look at
+[2:48] that very similar move. Rally early up, capitulate, rally into early March, go sideways for a bit, and then drop into
+[2:57] April. That's 2014 comparison. Look at 2018. 2018,
+[3:04] we bottomed around the same time. Just in 2018, it was a it was a larger drop.
+[3:09] And the reason why it was a larger drop, you said it because back then we topped on euphoria. This time we topped on
+[3:17] apathy. Therefore, the drop wasn't as big. But you see that find a low sort of rally, put in that local top, head down.
+[3:26] Now look at 2022. This one's a little different. The rally extended through late March, but it was only more or less
+[3:33] a sweep of the early March high. It didn't really go anywhere. Now you average them out and you get this. You
+[3:42] add one standard deviation onto that and you get that. And you can see that
+[3:48] despite the narratives, despite the ISM, despite the macro, despite even the price of oil and the labor market data,
+[3:57] despite all of it, Bitcoin is doing what it always does in midterm
+[4:05] years. And it just it drives people crazy. I think I think it does. And look, guys, I don't control this stuff,
+[4:13] right? I'm just over here pointing out what I think looks reasonable
+[4:20] and it just keeps on happening. Keeps on happening. It just keeps on playing out the same way that it always does. And I'm not here to say that it always will.
+[4:31] I, you know, I've talked to a lot of people and a lot of people are like, well, why does fouryear cycle have to exist? You know, just because everyone thinks it will. Will it eventually
+[4:39] break? Probably. Do I expect that for the next 50 years, Bitcoin will behave on a perfectly predictable four-year
+[4:47] cycle? No. But the problem is that I think you'll get wrecked more frequently, a lot more if you assume it will end. Not to say that it won't end.
+[4:59] It's just that how many times will it take thinking it's going to end before it
+[5:07] actually does? So, the problem is that people that keep thinking it's going to end, it keeps not. They get wrecked thinking it's it's going to do something different. It doesn't. The people that
+[5:16] keep betting on the four-ear cycle keep winning. Eventually, betting on the four-ear cycle will probably be a losing bet.
+[5:23] But maybe it's just worth that, right?
+[5:26] Maybe it's just worth that idea of betting on it until it doesn't work. And then when it doesn't work, maybe I'll
+[5:34] get wrecked. What's the count? What's the alternative? you know, just thinking it's going to change every cycle just because we want it to or just going with
+[5:43] what history shows us until proven otherwise. And then when otherwise is proven, then we adjust. You adjust when the market tells you there's a reason
+[5:51] to. There's not really a reason to adjust that if the market just keeps doing the same thing it always does, right?
+[6:00] So, I mean, I'm not saying this whole thing has to play out till the very end.
+[6:04] Uh but for now, this seems like a pretty reasonable assumption of how things are going to go in the short term.
+[6:13] So, let's see where it goes.
+[6:19] I mean, this wick here, you know what this looks like to me? You see that wick higher?
+[6:26] You know what it looks like? Looks a lot like 2014. You guys remember what happened in 2014 in March? Same thing.
+[6:34] Early week, early rally in March, Bitcoin went sideways for a week, then started to dump and then it put in a lower low in April.
+[6:45] You know what happened in 2018, local high in March, and then it dumped into early April. 2022 was a little bit
+[6:54] different, but it still started to dump as we got into April and May.
+[6:59] So, I hope this has been helpful because it it is really difficult, you know,
+[7:06] when you have a lot of people watching your stuff and and then you got all these guys, these toxic permables that that you know, constantly dunk anytime.
+[7:17] It's crazy because we talked about this rally and then we got it and people dunked anyways.
+[7:24] So it is difficult and and bare markets make fools of both bulls and bears. That's the reality of bare markets.
+[7:31] That's what makes them so hard is even if you're a bear, you can be right, but it doesn't necessarily make the journey
+[7:38] any less easier because a lot of times in bull markets, we go up or in bare markets, we go up in the bare market for months before we get the next leg lower.
+[7:46] As you can see back over here, that's what makes them so difficult is you just never really know, you know. um
+[7:55] when that next leg down's going to occur and over how long it's going to take place. I just think that the name of the game in midterm years is wealth
+[8:03] preservation. Preserve what you have so that you can live to fight another day in the markets when all this is over.
+[8:10] And if you need a narrative for why this has to play out like this and why we can't have a super cycle and why the
+[8:18] permables can't be right all the time, maybe oil. I mean, oil is spiking like crazy. And despite the weak labor market
+[8:28] report we just got, Fed's not really that much closer to cutting rates. So, if you need a narrative, you can run
+[8:35] with that one. But I What if you don't need one? What if you don't need a narrative? What if what if you just need this chart?
+[8:43] I'd be willing to pivot if we go outside of this these bounds, but I mean, what why change anything, you know? Now, over the macro scale, the permabulls make
+[8:51] money. The bears sound smart and the bulls make money, but the bears are right sometimes. And in crypto, they're usually right about every four years.
+[8:58] And this is that year where they're right. Starting in the fourth quarter of the post hopping year and usually going for about a year or so. So if you are a
+[9:07] bear, it's also important to remember that eventually we'll probably leave the bare market and enter another bull
+[9:14] market. But as I said last month, February is a little premature to call for that, right? You don't I don't think
+[9:22] if you call for the bull market to start in February that you'll likely have that work out because there's there's usually
+[9:29] lows put in in February, but historically they're not the low
+[9:35] if that makes sense. So simulation confirmed, right? Spend a few weeks saying we're going to have a rally
+[9:43] in early March and to fade it and then it plays out. And you know, if it plays out like it normally does on average,
+[9:51] then Bitcoin might not really go anywhere for a few days. It might be kind of like, what's going on? Like, and
+[9:57] if you look at it on on um here on the daily,
+[10:05] you can kind of see that it just it it gave back all these gains, right? And and it just went back to where it it sort of launched that little rally from
+[10:13] right back down there. So, it might bounce here for a little bit, you know, it might do something like this, but ultimately I think it probably will
+[10:20] break down as as time goes on. And um it's not like I want to bring this message to you, but you're not here to
+[10:29] hear me tell you what I you're not here to hear me say what you want to happen.
+[10:34] You're here probably for me to tell you what I think's going to happen so that you can use that to to at least think about the market in a different way. I
+[10:41] don't know. And I don't know if I'm right. I don't know if I'm right, but this is what I think is going to happen.
+[10:46] I think the market will go lower as the year goes on, and I I think that it's easy to label anyone that's bearish just
+[10:53] an outright doomer. Uh but remember, I mean, the the bulls have been wrong since October. And while the bears sound
+[11:02] smart and the bulls make money, once every four years or so, the bears are right. So, we'll wrap it up there. Thank you guys for tuning in.
+[11:11] Subscribe, give the video a thumbs up, and check out ITC Premium at the cryptoverse.com. You can also check out my new website at benjaminc.com. I'll see you guys next time. Bye.

@@ -1,0 +1,32 @@
+{
+ "id": 83,
+ "file": "083_2026-06-20_hXlR5xu0HK4_Bitcoin_MVRV_Z_Score.txt",
+ "title": "Bitcoin: MVRV Z-Score",
+ "date": "2026-06-20",
+ "duration": "5:08",
+ "url": "https://www.youtube.com/watch?v=hXlR5xu0HK4",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen explains the MVRV Z-Score (market cap minus realized cap, divided by the standard deviation of market cap): it calls tops inconsistently (peaks of ~10, ~7 and then only ~3-4), but sub-zero readings, which arrive roughly every four years and last for months, have marked attractive accumulation zones. It is now about 0.35, close to zero, which supports his approach of accumulating BTC in the second half of midterm years.",
+ "key_takeaways": [
+  "The MVRV Z-Score is about 0.35, approaching the sub-zero zone that has historically been a good accumulation area.",
+  "Sub-zero periods usually last months: June 2022-January 2023, November 2018-April 2019, late 2014-late 2015; only a pandemic-style crash would produce a one-day visit.",
+  "Accumulating in the second half of midterm years has worked out a couple of years later, even when the metric had not fully reset."
+ ],
+ "items": [
+  {"name": "MVRV Z-Score",
+   "type": "indicator",
+   "what_it_is": "(Market cap minus realized cap) divided by the standard deviation of market cap; shows how stretched price is versus the network's cost basis.",
+   "how_used_here": "Peaks fell from ~10 (2013) to ~7 (2021) to ~3-4 last cycle. Sub-zero readings marked attractive accumulation and lasted months (2022: June-January; 2018-19: November-April). Now about 0.35, near zero.",
+   "evidence": "[0:27] taking the market cap of Bitcoin minus the realized cap and then dividing that"},
+  {"name": "Bear Market Accumulation Plan",
+   "type": "strategy",
+   "what_it_is": "Buying Bitcoin gradually during the quiet, ignored late stage of a bear market rather than trying to time the exact low.",
+   "how_used_here": "The best investments are the quiet ones made when nobody cares, which is why accumulating BTC in the second half of midterm years often works. Early buys were hit or miss on the Z-Score reset, but didn't matter years later.",
+   "evidence": "[4:11] And that's why I say accumulating Bitcoin in the second half"},
+  {"name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year cycle of bull run, peak, bear market and bottom.",
+   "how_used_here": "The MVRV Z-Score resets roughly every four years (2011, 2015, 2018, 2022) and a new bull market starts from those reset levels, which could again line up with the 4-year cycle.",
+   "evidence": "[4:54] line up with that 4-year cycle."}
+ ]
+}

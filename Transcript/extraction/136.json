@@ -1,0 +1,94 @@
+{
+ "id": 136,
+ "file": "136_2026-02-23_6hszLDlcrxg_Bitcoin_Dubious_Speculation.txt",
+ "title": "Bitcoin: Dubious Speculation",
+ "date": "2026-02-23",
+ "duration": "6:17",
+ "url": "https://www.youtube.com/watch?v=6hszLDlcrxg",
+ "speaker": "Benjamin Cowen",
+ "summary": "With BTC about 50% off its high and selling off into late February near the 200-week MA, Cowen expects the usual midterm-year surge into the first week of March followed by another sell-off into April-May. Bottom signals (a 200W MA tag, price below realized and balanced price, a supply in profit/loss cross) have not appeared, so he sees the final low later, possibly as early as May and more typically October.",
+ "key_takeaways": [
+  "Midterm-year pattern (2014, 2018, 2022): weakness into February, a local top in the first week of March, then a sell-off into April-May.",
+  "BTC has followed the 50W to 100W to 200W MA sequence and now sits near the 200W; a wick below and a counter-trend rally are possible, but probably not the low.",
+  "February has rarely been the low; a May low would need BTC another 30-50% lower, and October fits the roughly 4-year cycle."
+ ],
+ "items": [
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template for Bitcoin in US midterm years: a bear market with recurring seasonal lows and counter-trend rallies.",
+   "how_used_here": "2014, 2018 and 2022 were weak into February, made a local top in the first week of March, then sold off into April (2022 into May-June). A March counter-trend move is likely but probably not the bear-market low.",
+   "evidence": "[0:54] of a surge going into the first week of March."
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, compared across years; here 2026 against the 2014/2018/2022 midterm-year average and standard deviation.",
+   "how_used_here": "Shows BTC often stays weak into late February, finds some strength into March, then sells off again into April and May; 2026 fits this path so far.",
+   "evidence": "[2:36] into late February, finds a little bit of strength into March, and then sells off"
+  },
+  {
+   "name": "50-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 50 weeks.",
+   "how_used_here": "Losing the 50W MA sets a 'date with destiny': historically BTC then falls to the 100W and then the 200W (2019, 2022), and the same sequence is playing out now.",
+   "evidence": "[3:48] we always have that date with Destiny. anytime Bitcoin goes below the 50we moving average"
+  },
+  {
+   "name": "100-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 100 weeks.",
+   "how_used_here": "The middle step of the sequence: after losing the 50W, BTC goes to the 100W before the 200W; this cycle it already went below the 50W and to the 100W.",
+   "evidence": "[3:55] Bitcoin first goes below the 50 then below the 100 then to the two."
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 200 weeks; a long-term cycle support level for Bitcoin.",
+   "how_used_here": "BTC is now near the 200W MA but has not hit it. It may wick down to it or below it and then get a counter-trend rally, but that is probably not the bear-market low.",
+   "evidence": "[4:18] go to the 100 and now we find ourselves near that 200."
+  },
+  {
+   "name": "Realized Price",
+   "type": "indicator",
+   "what_it_is": "Average price at which all bitcoins last moved on-chain, i.e. the network's aggregate cost basis.",
+   "how_used_here": "On the terminal price chart, BTC has historically bottomed only after dropping below both realized and balanced price; it has come close but not gone below yet.",
+   "evidence": "[4:47] Bitcoin bottoms when it goes below both of those values, both below the realized"
+  },
+  {
+   "name": "Balanced Price",
+   "type": "indicator",
+   "what_it_is": "On-chain valuation level derived from realized price and transfer-adjusted price; historically reached near cycle bottoms.",
+   "how_used_here": "BTC has not technically gone below balanced price; doing so (with realized price) would make him more confident the bear market is over.",
+   "evidence": "[4:54] price and below the balance price. And while it has gotten close, it still hasn't"
+  },
+  {
+   "name": "Supply in Profit / Loss",
+   "type": "indicator",
+   "what_it_is": "On-chain measure of how much BTC supply sits above versus below its acquisition price.",
+   "how_used_here": "Supply in profit and supply in loss have not crossed yet, one reason he thinks the bear-market low is still ahead.",
+   "evidence": "[5:11] we haven't seen the supply and profit and loss even cross yet"
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "How far Bitcoin's price has fallen from its cycle peak, in percent.",
+   "how_used_here": "BTC is only ~50% down and it is only February, so a bottom is unlikely yet. If in May BTC were another 30-50% lower, a discussion of whether that is the low would be worthwhile.",
+   "evidence": "[3:09] If if we were in May and Bitcoin were trading another 30 to 50%"
+  },
+  {
+   "name": "2019 Cycle Analog",
+   "type": "framework",
+   "what_it_is": "Comparison of this cycle's non-euphoric top with 2019, when BTC topped without a blow-off phase.",
+   "how_used_here": "Some argue no blow-off euphoria means a different bear market. Taking 2019 at face value (support at $6-7K, 10x now = $60-70K), even then BTC did not make a new high and eventually went lower (recession).",
+   "evidence": "[3:25] if you just take that 2019 comparison at face value"
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year pattern of cycle tops and bear-market lows.",
+   "how_used_here": "Because BTC tends to find lows about every four years, October is a reasonable expectation for this bear market's low, though it could come as early as May.",
+   "evidence": "[5:36] nature of Bitcoin and how often it tends to find lows approximately every four years."
+  }
+ ]
+}

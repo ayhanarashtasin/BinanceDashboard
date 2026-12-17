@@ -1,0 +1,80 @@
+{
+ "id": 132,
+ "file": "132_2026-03-03_T-Nf7ZfarOs_Bitcoin_A_Bear_Market_State_of_Mind.txt",
+ "title": "Bitcoin: A Bear Market State of Mind",
+ "date": "2026-03-03",
+ "duration": "19:11",
+ "url": "https://www.youtube.com/watch?v=T-Nf7ZfarOs",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen has operated with a 'bear market state of mind' since Q4 2025, assuming lower highs and lower lows as in the 2014, 2018 and 2022 bear markets, and notes this March rally is unusually weak because BTC is nowhere near the 21-week EMA (~$85-86K). He expects the next lower low in the April-June window, and its depth will shape his view for summer and Q4.",
+ "key_takeaways": [
+  "Prior March lower highs: Mar 3 (2014), Mar 5 (2018), Mar 2 (2022, high swept ~6% higher on Mar 28); 2026 has so far rallied into Mar 2.",
+  "Next major low likely April-May (before June); bear markets usually make 3-6 lower lows and there have only been two so far.",
+  "Pivot to a bear mindset in Q4 of the post-halving year and stay bearish 6-12 months; do not time counter-trend rallies; S&P 500 correction odds are rising."
+ ],
+ "items": [
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "Reading the trend from the sequence of swing highs and lows: lower highs and lower lows define a bear market, higher ones a bull market.",
+   "how_used_here": "Lows: Dec 2013, Feb/Apr/Sep 2014, Jan 2015; Feb/Jun/Dec 2018 (~1 year); Nov 2021, Jan/May/Jun/Nov 2022. This bear: November, then February; bears usually make 3-6 lower lows, so he expects at least one more.",
+   "evidence": "[2:53] characterized by lower highs and lower lows and it ultimately lasted about one year"
+  },
+  {
+   "name": "Bear Market State of Mind",
+   "type": "framework",
+   "what_it_is": "Cowen's operating assumption in bear markets: every low leads to a lower high and then a lower low until proven otherwise.",
+   "how_used_here": "Midterm years call for a bear-market mindset, unlike other cycle years. The best time to pivot is Q4 of the post-halving year, then stay bearish for 6-12 months; he does not expect it to last forever.",
+   "evidence": "[4:12] And then you just kind of stay bearish for like six to 12 months"
+  },
+  {
+   "name": "Avoid Timing Counter-Trend Rallies",
+   "type": "strategy",
+   "what_it_is": "Not trying to trade each bear-market bounce; waiting for the bear market to play out instead.",
+   "how_used_here": "He has tried timing counter-trend rallies before and it usually did not work; rather than time every rally, he will kick his feet back and wait while the market unwinds and the froth dies out.",
+   "evidence": "[5:21] try not to get swept up in trying to time every counter trend rally."
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template for Bitcoin in US midterm years: a bear market with recurring seasonal highs and lows.",
+   "how_used_here": "Lower highs formed March 3 (2014), March 5 (2018) and March 2 (2022, swept ~6% higher on March 28); 2026 has rallied into March 2. The next large drop tends to bottom April-June; he could call a low within months.",
+   "evidence": "[12:37] March, normally that first week of March is where you get a lower high."
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA and 21-week EMA (Bull Market Support Band) acting as overhead resistance once price is below it.",
+   "how_used_here": "Every prior midterm March rallied back to it (2014 to the 20W SMA, 2018 above the 21W EMA, 2022 to the 21W EMA). Now the 21W EMA is ~$85-86K and BTC is nowhere close, showing unusual weakness.",
+   "evidence": "[8:18] Like we're not even close to it. The 21week EMA is at like 86K"
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 200 weeks; a long-term cycle support level for Bitcoin.",
+   "how_used_here": "Ignoring seasonality, last cycle BTC struggled for a few weeks after breaking down from the highs and then dumped below the 200W MA; the current consolidation could be the same setup.",
+   "evidence": "[9:06] eventually it then dumped below the 200week moving average."
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, compared with the average of prior midterm years and a one-standard-deviation band.",
+   "how_used_here": "BTC is slightly underperforming the midterm average, which would be ~15% below the yearly open (mid-$70Ks). On average the next drop gets underway in late March into April; 2014 and 2018 sold off into April-May.",
+   "evidence": "[11:13] Bitcoin is currently underperforming the average of prior midterm years."
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "How far Bitcoin's price has fallen from its cycle peak, compared here with the average path after the last three peaks.",
+   "how_used_here": "Measured from the peak, BTC is outperforming the average of prior bear markets (not down as much), as expected after a top on apathy rather than euphoria, which brings a less deep, slower drop.",
+   "evidence": "[16:56] one, Bitcoin in this case is actually outperforming the prior bare markets on average, right?"
+  },
+  {
+   "name": "S&P 500",
+   "type": "macro",
+   "what_it_is": "The main US large-cap stock index.",
+   "how_used_here": "The S&P has been making lower highs and lower lows, and the odds of a larger correction keep rising as the midterm year rolls on; Bitcoin, further up the risk curve, sells off first.",
+   "evidence": "[17:45] the S&P is is going to be getting a a larger correction"
+  }
+ ]
+}

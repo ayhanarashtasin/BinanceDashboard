@@ -1,0 +1,89 @@
+# #68 | Bitcoin: Between a Rock and a Hard Place
+Date: 2026-07-24
+Duration: 10:00
+URL: https://www.youtube.com/watch?v=JY_wY8XXjYU
+Transcript Source: show_transcript
+Segments: 76 | Words: 1758
+Crypto/TA/On-Chain Indicators (2): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands
+Macro/Liquidity Indicators (1): Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (2): Time-Based vs. Price-Based Capitulation & Bottom Timing; 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin between a rock and a hard place. If you guys like the content, make sure you subscribe to the channel, give the video
+[0:13] a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:20] As a reminder, the ITC conference will be in late November, November 20th through the 22nd. So, make sure you guys
+[0:29] get your ticket if you have not already done so. We're still um curating the list of speakers. We've already got a lot of great speakers coming and we hope
+[0:37] to get even more. So, let's go ahead and jump in. What we've talked about this before, but the the reality is that
+[0:45] Bitcoin is essentially trading between two very key levels that it seems to not
+[0:52] get a durable move past. One of which, of course, as you guys know, is the bare market resistance ban.
+[1:01] Bitcoin continues to get rejected by it to the upside, but to the downside, it's the 200E moving average.
+[1:12] And what you'll notice is that the first time we approached the bare market resistance band,
+[1:19] we barely got to it. The first time we approached the 200week moving average, we didn't even get all the way there.
+[1:26] The second time we approached the bull market support band or the bare market resistance band, we got through it. We had a fake out above it. The second time we approached the 200E moving average.
+[1:37] We actually got below it. Again, a fake out. So, what's happening for Bitcoin right now is that it's pingponging
+[1:46] between the 200E moving average and the bare market resistance band. Now, what's fascinating is that this is all lining up with the
+[1:56] four-year cycle, right? It all it all lines up fairly well in the sense of how the markets tend to play out. We
+[2:03] normally get lows in like late June, early July, as you can see in um the summer of 22, the summer of 2018.
+[2:14] Sorry, that's February 2018. the summer 2018. And you'll notice that after Bitcoin gets down there to say sweeping
+[2:21] a prior low or even going lower, it then bounces back up in July.
+[2:27] And if you look at monthly returns for Bitcoin,
+[2:35] in midterm years, you'll see that in 2026, so far, Bitcoin's up about 9%. In 2022, it was up 20. In 2018, it was up
+[2:43] almost 40. Now, in 2014, it was slightly negative. So, it's not to say that it can't be negative, but usually in midterm years, July isn't as bad of a month as the month that surround it.
+[2:56] Look at May and June in midterm years.
+[3:00] This year, it was -3 12 and - 20%. In 2022, it was negative 17% and - 38%.
+[3:08] 2018 was - 21 and -20. And then 2014, we actually had a positive May um and only
+[3:16] a slightly red June, but then all the red, you know, still eventually came and we we did go lower. If you look on the other side of July, right, the other
+[3:25] side of it, look at 2022 after a green July, August and September were red. In 2018, after a green July, August and
+[3:32] September were red. And in 2014, July was red. And then August and September were also red. So
+[3:41] when you think about like how this could play out, I think that the time frame for Bitcoin
+[3:48] to to stay strong will be ending within two to two to four weeks. You have this brief window of weakness that opens
+[3:56] after the summer low, late June, early July. After that low, it opens up. It allows Bitcoin to head higher, but as we
+[4:04] get into that August, September time frame, we're probably going to give back those gains. Just like in 2022, we rallied in July and gave back those
+[4:13] gains into August and September. The rally did last through early August. We didn't really get the correction until about mid August. In 2022, or sorry, in
+[4:21] 2018, the correction actually started in late July, but the point is is the gains that we had in July were given back in
+[4:29] the August to September time frame. So, if we were to just kind of extend this out, the bare market resistance band and the 200E moving average, you're
+[4:37] essentially looking at a scenario here where Bitcoin keeps bouncing back and forth between them until it's forced to
+[4:46] make a decision. And what I'm saying is that if the four-year cycle were to remain intact in the sense of like the
+[4:55] the the seasonal weakness that we normally see, the expectation, although it doesn't have to play out like this, but the the the baseline expectation, I
+[5:03] would assume would be that it actually breaks down a little bit later on it breaks down and then from that level and
+[5:12] and it breaks down around the time that the stock market gets a 10 to 20% drop.
+[5:17] That's what we saw in 2014, 2018, and 2022. And then from that breakdown, you form the market cycle bottom, and
+[5:25] then we go into the next bull market. If we don't break down by the end of the year, then I would probably have to pivot that view and say, "All right,
+[5:34] look, we had the time to go lower and it just didn't happen." And and and now it's time to pivot. There's nothing wrong with pivoting. And I even told you
+[5:42] guys that back over here. like I don't think February is the low, but even if it's not the low, we're going to come back down and retest it in the summer
+[5:50] like we normally do. So, it's hard to say for sure about 57K. I mean, some of the onchain indicators have now
+[5:57] triggered, but still a lot haven't. I would say I would think we're going to at least retest it, probably go a little bit lower later in the year to fully
+[6:05] reset the onchain indicators. And if we haven't done that by the end of the year, then I would defer to the timebased capitulation and say, "All right, the bull market's back at that
+[6:13] point." But that's not where we are right now, right? We're in the period of bouncing back and forth between these
+[6:20] two levels because there hasn't really been a great reason to durably go up when you have, you know, this midterm
+[6:29] year weak seasonality, but also there hasn't been the catalyst necessarily to take us down, especially considering that the S&P hasn't really entered into
+[6:37] that correction yet. Right? The correction that Bitcoin had when it bottomed out in February sort of preceded this larger drop in stocks. We
+[6:45] haven't had that yet. And if you guys remember, what I said was expect a small drop, a small drop, a shallow drop by stocks in June followed by a move back
+[6:53] up in July and then look for it to top in August or September. And you might say, well, why why do I keep saying August or September? If you look at the
+[7:01] last three midterm years in 2018, you can see the S&P found a top in August.
+[7:06] If you look at 2018, you'll see that it found a top in September. And if you look at 2014, you'll see that it topped
+[7:12] out um in September. So my argument is just simply I think we're going to see a top in in August or September. The S&P
+[7:21] will then drop and then Bitcoin will then drop and then that will allow the sort of that market cycle bottom to
+[7:29] form. And that is my guess as to how this plays out. But in the short term, Bitcoin is stuck between a rock and a hard place. And until we really break
+[7:37] through one of these, it's just it's a waiting game. It's like 2018, right?
+[7:42] Like in 2018, we weren't getting squeezed between the 200week moving average at all, right? The 200E moving average was a lot lower.
+[7:50] But the point is is the setup was the same, right? You had a low in February and June just like you have it over
+[7:58] here. And back then it did eventually break down, but it back then it took until November to break down.
+[8:06] Right?
+[8:08] If you look at how much higher the 20week moving average was than the range low back then, it was about 40% higher.
+[8:18] Now, from the June low, it was only about 20% higher. So, when I say that
+[8:25] Bitcoin in 2026 is just a less volatile version of 2018, you can see what I mean. Like, look at this. how the lows are forming around the same time. The
+[8:33] high in May formed around the same time, the low in the summer around the same time, and then you get your counter trend rally again around the same time.
+[8:41] And in 2018, that counter trend rally persisted through the end of July. And then we gave everything back. And then
+[8:49] the market got even more boring for basically the rest of the year. Then we had our big liquidity event in Q4. It
+[8:58] reset all the onchain indicators. it was the last thing to go and then the rest is history. Now, the biggest counterpoint
+[9:06] is that a lot of the people that you would expect to sell Bitcoin in a capitulation low arguably never even bought Bitcoin this past cycle because we topped on apathy.
+[9:15] The difficult thing is that the only example in history where Bitcoin did go through this apathetic top was 2019 and
+[9:23] it ended on a pricebased capitulation due to the pandemic. And so this is kind of the first test of like well what if you don't I mean I'm not calling for a
+[9:31] pandemic which is why I'm deferring to timebased capitulation. We'll see what happens but that's the best example we have and it ended with this more of black swan event that you couldn't
+[9:39] really predict. But those are my views again between a rock and a hard place for Bitcoin. The conference in November
+[9:48] is set in November so that it's around the theoretical market cycle bottom give or take, right? So I hope to see you guys there. Make sure you guys get your ticket. Thank you guys for tuning in.
+[9:58] Subscribe and I'll see you next time.

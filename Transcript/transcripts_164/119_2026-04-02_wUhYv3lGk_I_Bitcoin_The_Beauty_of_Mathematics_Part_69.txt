@@ -1,0 +1,51 @@
+# #119 | Bitcoin: The Beauty of Mathematics (Part 69)
+Date: 2026-04-02
+Duration: 4:47
+URL: https://www.youtube.com/watch?v=wUhYv3lGk_I
+Transcript Source: show_transcript
+Segments: 38 | Words: 813
+Crypto/TA/On-Chain Indicators (2): Social Risk / Social Interest; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, the beauty of mathematics part 69. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:20] Let's go ahead and jump in. So to just kind of reiterate what we've already talked about, the asset class as a whole
+[0:29] continues to remain below the quote unquote fair value. And you could argue
+[0:36] that this cycle was similar to all prior cycles with the exception of the final
+[0:44] euphoric sort of blowoff top transition rotation to altcoin phase. like
+[0:51] everything else in the cycle was sort of going how it normally goes, right?
+[0:55] Bitcoin leads the bull market, but you didn't have the that sort of that final um transition into the euphoric phase of
+[1:05] the market cycle. And we this is one of the reasons why we spoke so much about social interest and about monetary policy because you can see that in prior
+[1:14] cycles during these uptrends below the fair value, they were mostly led by Bitcoin and in order for the market to
+[1:23] go durably overvalued, it sort of required the altcoin market to to participate. So, as of right now, the
+[1:31] asset class is about 50% below that quote unquote fair value. And if you
+[1:38] take the percent difference between the total market cap and that red line, you get a chart that looks like this. And
+[1:46] you can see that things are are are pretty pretty low right now. Like they they look pretty bleak. Um, and one of
+[1:53] the reasons is because when you don't have the euphoric rally and you still drop, then you basically go to these lower valuations. The last time we saw
+[2:02] the valuation this low was back in 2015 and before that all the way back in, you know, 2010, 2011. My guess is that we
+[2:11] will eventually tag this green trend line down here.
+[2:16] We actually did tag it back in the last cycle. It might not look like it, but if
+[2:23] you look at the intraday wick, we actually saw the total market cap go all the way down to about a hundred billion.
+[2:30] By the end of the daily close, we were back up to like 150 billion. But the intraday wick did take us down to 100 billion, which is really close to what
+[2:38] that fair value or that lower bound was on that regression band back in 2020.
+[2:43] So, I'm going to guess that we're going to tag this lower trend line sometime as the year goes on. It seems like a likely
+[2:52] outcome to me. And um perhaps next cycle we will see a bit of a change. But for
+[2:59] now, I think one of the reasons why this cycle did not go more durably overvalued other than just blaming monetary policy
+[3:08] is, you know, frankly, is because the the economy, right? the economy has been struggling with re, you know, rising
+[3:15] unemployment, rising inflation. When you have, you know, these two big things causing issues, that's normally when
+[3:23] when markets start to show a lot of weakness. And a lot of that starts with sort of the excess. So, you can see that
+[3:30] when the macro is well behaved, you get more euphoric rallies. When the macro is not as well behaved, you top out on
+[3:39] apathy. We saw the same thing happen over here in 2019, but because it happened in the middle of warrior cycle, we still had the crisis followed by the
+[3:47] money printing. This time, we haven't really had the crisis yet. We could be at the beginning of one, but it's too early to know that right now.
+[3:55] Ultimately, I do still think the asset class will eventually make its way to that 10 trillion milestone, plus or
+[4:02] minus a few trillion, even if it takes us, you know, many more years uh to get there. It was never very likely for it
+[4:09] to happen this cycle, let's put it that way. Uh so we'll see, you know, we'll see if we end up tagging that lower trend line or not. Uh currently the
+[4:17] lower trend line sits at around 1 and a.5 trillion or so. And currently we're at around 2.3 trillion. So that would
+[4:25] still represent a fairly sizable drop in the market for us to get there. Um but again, there's still plenty of time in the midterm year for it to ultimately
+[4:33] happen. So again, as I said, ideally we will eventually make it to that $10 trillion mile milestone, plus or minus a few trillion. And as we go to sleep at
+[4:41] night, we cannot help but wonder what's a few trillion dollars among friends.

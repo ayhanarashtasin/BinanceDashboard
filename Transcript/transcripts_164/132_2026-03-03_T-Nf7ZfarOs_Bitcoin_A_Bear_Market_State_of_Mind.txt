@@ -1,0 +1,157 @@
+# #132 | Bitcoin: A Bear Market State of Mind
+Date: 2026-03-03
+Duration: 19:11
+URL: https://www.youtube.com/watch?v=T-Nf7ZfarOs
+Transcript Source: show_transcript
+Segments: 144 | Words: 3074
+Crypto/TA/On-Chain Indicators (3): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:01] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, a bare market state of mind. If you guys like the content, make sure you
+[0:13] subscribe to the channel, give the video a thumbs up, and also check out into the cryptoverse premium at into the cryptoverse.com.
+[0:21] Link is in the description below. Let's go ahead and jump in. So, yesterday we put out a video talking about what
+[0:30] Bitcoin normally does in the first week of March. Okay? And I had some people reach out and ask like, why does it have
+[0:39] to yield a lower high? First of all, it doesn't have to do anything. I could absolutely be wrong about the market.
+[0:50] Um, but for me, ever since, you know, Q4 of last year,
+[0:58] I've been operating under a bare market state of mind where I just naturally assume that, especially
+[1:07] early in a midterm year, that lower highs will in fact be lower highs and they will not yield higher highs and
+[1:15] that lows will eventually lead to lower lows. So, I want to talk about that and kind of go through some of the prior
+[1:23] midterm years. In the first midterm year we had after like a major rally, you can see that Bitcoin had several lower lows
+[1:32] throughout the entire year. And the first one occurred actually in the post having year. So, you had December of
+[1:38] 2013. We then had another lower low here in February of 2014. Another lower low in April
+[1:47] and then we continued on another lower low in September and then a final low in January of the preh havinging year. So,
+[1:56] Bitcoin had a series of lower lows and it also had a series of higher or sorry
+[2:03] of lower highs as well where maybe there were times where you would sweep a prior high but in general that was what the
+[2:10] bare market was characterized by. So, I live through that bare market and I remember vividly lower highs and lower
+[2:18] lows. And in 2018 we had something similar. It was slightly different but very very similar in how it played out.
+[2:27] We had a series of lower highs and we also had lower lows as well. But the
+[2:34] first drop that Bitcoin had was such a large drop it took a little while through the bare market to take it out.
+[2:40] So we had a high here in December. We had a major lower low in February. We
+[2:46] then had a lower low in June and then the final low in December. But you'll
+[2:53] notice we had lower highs throughout the bare market. So it was characterized by lower highs and lower lows and it ultimately lasted about one year. Okay.
+[3:04] Now go to 2022. You had similar thing, right? You had a series of lower lows
+[3:11] and lower highs. So you first had your high in November. You then set a low in
+[3:19] November, then a lower high. You had lower lows and lower highs throughout this entire thing. And um one of the
+[3:27] last major lower lows was in June, another lower high, and then the final lower low was in November. But you can see how it played out, right? So in
+[3:36] midterm years, it typically is best to have a bare market state of mind. It's
+[3:44] different than every other year of the cycle where you have more like a bull market state of mind where it's
+[3:50] generally characterized by higher lows and higher highs. It can be difficult,
+[3:57] of course, to pivot to being in a bare market state of mind when you're just used to watching Bitcoin go up three
+[4:04] years in a row. But if you're going to pivot to that bare market state of mind, the best time to do so usually is in the
+[4:12] in the fourth quarter of the post having year. And then you just kind of stay bearish for like six to 12 months and
+[4:19] and just assume that every lower low could will lead to a lower high which will then lead to another lower low.
+[4:26] Again, will that eventually change? I think so. Yeah. Like I don't expect to go on forever. But for now, I am
+[4:33] operating under the assumption that we are in a bare market, right? And this is just a series of lower lows and lower
+[4:42] highs. And a lot of times you would expect it, you know, to to take place over a longer period of time, right? You
+[4:49] have your first major low in November, you have another one in February. It seems like similar bare markets, right?
+[4:56] In 2014, sorry, starting in 2013 it was December and then February and then April. Okay. 2018 it was you had one way
+[5:05] up here in December and then another one in February and then the next one was in June. And then in 2022 it went uh
+[5:14] November, January, May,
+[5:21] June, November. What I would recommend is try not to get swept up in trying to
+[5:29] time every counter trend rally. Like I've tried to do that in the past and it usually doesn't work out and so I don't
+[5:37] want to try to time those things. We talk about, you know, what Bitcoin on
+[5:43] average is likely to do. And one of the things that we've talked about for the last few weeks is how Bitcoin will often
+[5:52] see a sort of a slight renewed interest in early March. And you can see in, you know, 2018,
+[6:01] Bitcoin found a lower high in early March.
+[6:05] Um if we go look at all the days for each year, we could we could sort of um put those in like a table like we did yesterday.
+[6:16] So you can see here we had a lower high in 2014. On March 3rd, okay, so 2014 it was March 3rd. I guess we can we can
+[6:25] write that down. So we have what we have 2014 it was March 3rd.
+[6:32] 2018.
+[6:34] What was it in 2018? In 2018, it was March 5th, right? March 5th. 2022.
+[6:44] I think it was March 2nd in 2022. Yeah, March.
+[6:50] Let me just zoom in to make sure.
+[6:54] So, it was March 2nd with a sweep of the high on March 28th. So March 2nd with a
+[7:02] sweep of the high on March 28th. So let's go ahead and put that in. So March 2nd swept high March 28th. So 2026 so far.
+[7:14] We don't we don't know what it's going to be, right? I mean it's always possible that it's already in. If it is, that's the more most pathetic bare
+[7:20] market move in March we've seen. Um but that's what you have, right? You have March 3rd, March 5th, March 2nd. So far,
+[7:29] all we've seen is a rally into March 2nd. Now, this is very weak so far. And
+[7:37] one of the reasons is when you look at the prior bare market rallies
+[7:43] in March that have occurred, they got us back up to the bare market resistance band. Right? You can see March 2022,
+[7:52] Bitcoin hit the 21week EMA. Um, March 2018, Bitcoin even went above the 21week EMA.
+[8:03] March 2014, what do you notice?
+[8:10] Bitcoin went up to the 20 20week SMA, right? Like so far, every March, it's gone up to those levels. This time,
+[8:18] we're so far away from it, right? Like we're not even close to it. The 21week EMA is at like 86K, right? Maybe like 85K when we look at like weekly candles.
+[8:29] Um, so it's at a little less than 85K.
+[8:35] That kind of shows you just how weak the market has been because every other midterm year we would have already
+[8:42] rallied back up there. This time we're nowhere close. And what I would say is,
+[8:49] you know, you you have to at least look at this pattern right here as well where after Bitcoin, you know, broke down
+[8:58] um from the highs after I broke down from the highs last cycle. If you exclude seasonality, you can see that
+[9:06] Bitcoin really struggled for a few weeks and then eventually it then dumped below the 200week moving average. Right? So
+[9:12] that is why you have to be careful and be a little um timid about trying to
+[9:20] time sort of these counter trend rallies is there's no guarantee. You know like it's possible that this move right here
+[9:27] is this one and that we've gotten this drop down just like here and now we're just consolidating for a few weeks
+[9:35] before we drop down again. And so it's relevant to think about it like that
+[9:42] because a lot of times Bitcoin will find resistance in early March. Now in 2022 there was resistance in early March. You
+[9:51] can see right here at the 21week EMA we got a pullback and then we went right back up again and swept the high. Right?
+[10:00] So there's a lot of different ways this could play out. The point though is I think it makes sense to operate under
+[10:10] the bare market state of mind where the natural assumption for now is that Bitcoin is putting in lower highs and
+[10:19] lower lows. That is the assumption. And so you got, you know, you got a couple of choices. You could try to time every
+[10:26] counter trend rally. Uh or you could just kind of kick your feet back and wait for this thing to play out. Right?
+[10:32] And I'm doing the latter. Um I'm just trying to wait for this whole thing to play out. Couldn't tell you where every lower high is going to be.
+[10:40] Couldn't tell you where every lower low is going to be. But usually in bare markets, they occur every few months, right? So we had one in November. We had
+[10:48] another one in February. We'll probably have our next one before June. Um April, May time frame.
+[10:57] Seems like that could be when the next major low for Bitcoin forms. Um, and if you look at the year-to- date ROI, let
+[11:04] me actually reload this because I it probably hasn't updated with today's data. I guess it had updated. If you look at 2026 and look at the average of
+[11:13] prior midterm years and then we look at, you know, one standard deviation, Bitcoin is currently underperforming the
+[11:20] average of prior midterm years. Not by a lot, but by a little bit. If it were actually at the average, Bitcoin would
+[11:29] only be down about 15% from the yearly open. Well, the yearly open, if we go back up to where Bitcoin was, say like
+[11:37] in January, you know, 15% down would put Bitcoin in say like the mid70s. So, you
+[11:44] can see that Bitcoin is underperforming what it normally does, but it's also generally been tracking
+[11:52] the average as well, right? like it's not that different. And so when I look at a chart like this, it's hard to know like when each move is going to happen.
+[12:03] Uh like when we actually get those moves back up to the top of the bands where we when we go to the lower part of the bands. Earlier this year, we're kind of at the top part, then we went to the
+[12:11] lower part. Now we're a little bit below it. But ultimately, it's hard to assume it's it's hard to
+[12:20] ignore this trend, right? like it's hard to assume that it's going to be anything different than lower lows and lower highs for a little while. So that is how
+[12:30] I am navigating this. And as far as Bitcoin here in the midterm year in
+[12:37] March, normally that first week of March is where you get a lower high.
+[12:49] One example, one example where we had a lower high and then we came back down and then we
+[12:58] rallied into late March where we then swept the prior high. Not by a lot. Not by a lot. We went about
+[13:05] 6% above it, right? 6% above it. I mean, 6% above this high that we just put in is not very high, right? like it's still
+[13:12] only about 74 to 75K uh which would be around where that average is but
+[13:19] normally that occurs now um rather than you know sooner rather than later. So, if you look at this
+[13:26] though, like if you look at the year-to- date ROI, what you'll notice is that on average, the next drop tends to start.
+[13:37] Doesn't mean the high starts then, but the next drop can often really get underway once we get into late March
+[13:45] going into April. So, late March going into April is when on average, Bitcoin really starts to drop. Now, every single
+[13:53] year is different, but you can see how, you know, Bitcoin does tend to hold up for a little while, but then as you get out into, you know, late March, April,
+[14:02] May time frame, that's usually when the floor falls out, and that's usually when the market goes lower. Now, let's compare 2026.
+[14:11] Let's compare 2026 to um let me reload this again so we just get a fresh fresh page. I don't want to
+[14:19] delete everything. If we look at 2026 and compare it to say 2014, you'll see that Bitcoin kind of did the same thing,
+[14:27] right? Like it went up and then went sideways and then sold off and then it went sideways, popped up a little bit into early March, but held it for a
+[14:34] while and then sold off into April and May. You see that? It's a very common trend. Okay, now look at 2018. In 2018,
+[14:42] it also popped up a little bit, sold off, went sideways. It then dropped again, but it did not go to the low from
+[14:50] February. It did not go there until we were like in early April, I believe.
+[14:56] Okay, we can go verify that. I don't I don't want to tell you incorrectly if if that's wrong, but I I think that's how it played out. Um, you can see there was
+[15:03] a low in February, and we did not revisit that low until late March, early April. Technically, I think it was was it was it early April?
+[15:15] Yeah, technically it was April 2nd or April 1st when we reit when we sort of set the next low.
+[15:28] So that's 2018. And then 2022, you can see we had a longer rally, right? Like we had a longer rally. But in in all of
+[15:36] these cases, in all these cases, you know, the next large drop tend to bottom
+[15:43] out in sort of that April, May, April to June time frame if you want to be really
+[15:50] flexible. April to June time frame is when you then got like the next lower low in the bare market and every other move ended up just being a lower high.
+[16:01] Okay. So, for me, I think the best thing to do is to just kind of try to wait
+[16:09] this thing out, let the market unwind, let the froth die out. Um, and we'll see where we are. And, you know, I would be
+[16:18] willing to call for a low as early as a few months from now, depending on how
+[16:24] the market evolves. Um, you know, if if we just get a lower high in March and then we go lower, depending on how low
+[16:32] we go will then dictate how I would view going into the summer and going into like Q4, October time frame.
+[16:41] So, we'll see um how this plays out. The other thing I wanted to mention is if you look at the ROI of Bitcoin after the peak. So if you look at it after the
+[16:50] peak and we average out the last three peaks and then compare it to the current
+[16:56] one, Bitcoin in this case is actually outperforming the prior bare markets on average, right? It's actually
+[17:03] outperforming. So depends on how you look at it. You know, as measured from the peak, Bitcoin isn't down as much, but it's also because we had a non-uporic top.
+[17:14] So again, when you when you top more on apathy rather than euphoria, you wouldn't expect as deep of a drop as
+[17:23] quickly. So anyways, those are my thoughts. Um, that's why I'm operating under the assumption of sort of like a
+[17:31] bare market state of mind. And also too, like if you look at the S&P 500, we've been talking about getting a correction
+[17:38] over here for a while. and um you know it's been putting in lower highs and lower lows as well. And so I think the
+[17:45] odds continue to mount uh that the S&P is is going to be getting a a larger correction as the midterm year rolls on.
+[17:55] Remember, Bitcoin sells off first and it eventually works its way down the risk curve uh and gets to sort of higher risk assets and and Bitcoin is, you know, uh
+[18:04] riskier. It's it's further up the risk curve than than the S&P like than the S&P 500 like in an index an index fund that tracks the US markets. Um so let's
+[18:13] see where the next lower low ends up being.
+[18:18] My guess is it'll be sometime April, May, June time frame. We'll set a low and then depending on how low that low is will then dictate if it's the low or
+[18:26] if we eventually go lower. Usually we get a few lower lows, right? Like usually we get a few before the bare
+[18:33] market is over and and sometimes it can be three, four, five or six of them before it's over. And so far you could argue we just have two, right? We have
+[18:41] one low and then we have a lower low. I would guess we'll get at least one more.
+[18:47] Um, you know, bare markets tend to take a little while to play out. You could look at like 2014 and see all these lower
+[18:54] lows that we got and eventually the market bottomed and we then built up into the next bull market. If you guys
+[19:02] like the content, make sure you subscribe to the channel, give the video a thumbs up, and again check out Into the Cryptoverse premium at into the cryptoverse.com. I'll see you guys next time. Bye.

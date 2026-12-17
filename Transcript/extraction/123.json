@@ -1,0 +1,143 @@
+{
+ "id": 123,
+ "file": "123_2026-03-24_yBJDk4a0e24_Bitcoin_Preparing_for_the_Next_Leg_Down.txt",
+ "title": "Bitcoin: Preparing for the Next Leg Down",
+ "date": "2026-03-24",
+ "duration": "17:16",
+ "url": "https://www.youtube.com/watch?v=yBJDk4a0e24",
+ "speaker": "Benjamin Cowen",
+ "summary": "After BTC fell from a ~$98K local top (flagged in his Jan 15 memo) to ~$60K, Cowen argues the midterm-year pattern (February low, March lower high, weakness into April) points to another leg down, possibly to $50K or $40K, rather than a 60-70K range for the rest of the year. Bottoming signals such as MVRV Z-Score below zero, price below realized/balanced price, the monthly RSI low and a 200-week MA test have not happened yet.",
+ "key_takeaways": [
+  "Prepare for the next leg lower; he would admit he was wrong if BTC is not rejected below the 21W EMA and does not head lower into summer.",
+  "$60K is an important level (like $6K in 2018-19), but he does not think it holds for the rest of the bear market; $50K-$40K possible.",
+  "Every bear market has tagged the 200-week MA and the last two went below it; he expects it to come into play again."
+ ],
+ "items": [
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template that US midterm years are bearish for Bitcoin, with a recurring seasonal shape within the year.",
+   "how_used_here": "2014, 2018 and 2022 each had a February low, a lower high in March and weakness into April; March closes in about a week, so it makes sense to prepare for the next leg down.",
+   "evidence": "[2:06] prior midterm years uh were characterized with a low in February and"
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, compared across years to find typical seasonal paths.",
+   "how_used_here": "Day 82 of the year; in midterm years the average YTD ROI turns down within a week or two. 2026 tracks 2014: February drop, March rally, April drop, then a ~4-5 month hold before a lower low into October.",
+   "evidence": "[3:47] it starts heading down within a few days from now"
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where Bitcoin has repeatedly bounced or been rejected.",
+   "how_used_here": "Local top at $98K (his Jan 15 memo called it), then a drop to $60K. $60K mirrors the $6K level of 2018-19, but he doubts a $60-70K range all year; a break toward $50K or $40K is possible.",
+   "evidence": "[1:37] Now 60K is an important level"
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The Bull Market Support Band (20-week SMA and 21-week EMA) acting as overhead resistance when price is below it.",
+   "how_used_here": "March lower highs formed at the band in 2014, 2018 and 2022; BTC has not reached it yet. If BTC is not rejected below the 21W EMA and does not fall into summer, he will admit he was wrong.",
+   "evidence": "[2:48] bull market support band or bare market resistance band if you will"
+  },
+  {
+   "name": "BTC vs S&P 500 / Nasdaq",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's valuation measured against the S&P 500.",
+   "how_used_here": "Despite a rally, BTC/SPX is still down 47% from its peak and has not touched its 20W SMA since October; weaker than 2022, when it had at least tagged the 21W EMA by now. Rejects 'Bitcoin is outperforming stocks' narratives.",
+   "evidence": "[4:24] still down a lot from the peak. Like, it's still down 47% from the peak."
+  },
+  {
+   "name": "BTC/Gold Ratio",
+   "type": "indicator",
+   "what_it_is": "Bitcoin priced in gold, showing whether BTC outperforms or underperforms gold.",
+   "how_used_here": "Rallied a few weeks but has not been at its 20W/21W EMA since October and is still down 62% from the cycle top. He sees it oscillating between highs and lows, expecting the lows later this year.",
+   "evidence": "[5:31] from the cycle top in December when measured against gold is still down 62%"
+  },
+  {
+   "name": "RSI (Relative Strength Index)",
+   "type": "indicator",
+   "what_it_is": "Momentum oscillator (0-100) showing how overbought or oversold price is; used here on weekly and monthly charts.",
+   "how_used_here": "The weekly RSI looks near prior lows, which bulls cite, but last cycle BTC went lower after a similar reading (FTX). The monthly RSI is still trending down and has not reached bottom levels, leaving room for a big drop.",
+   "evidence": "[7:20] One of the most common indicators is the weekly RSI."
+  },
+  {
+   "name": "MVRV Z-Score",
+   "type": "indicator",
+   "what_it_is": "On-chain valuation measure comparing market value to realized value (aggregate cost basis), standardized; below zero marks deep undervaluation.",
+   "how_used_here": "In midterm years it historically bottoms below zero; that has not happened yet, so a bottom is not confirmed.",
+   "evidence": "[8:31] Zcore, historically in midterm years, it bottoms below zero. That hasn't happened yet."
+  },
+  {
+   "name": "Realized Price",
+   "type": "indicator",
+   "what_it_is": "The average price at which all bitcoins last moved on-chain, i.e. the network's aggregate cost basis.",
+   "how_used_here": "In midterm years BTC historically falls below realized price; it has not done so yet.",
+   "evidence": "[8:38] and the realized price, historically in midterm years, Bitcoin goes below both of them"
+  },
+  {
+   "name": "Balanced Price",
+   "type": "indicator",
+   "what_it_is": "On-chain valuation model (realized price minus transferred price) that has historically marked deep bear-market bottoms.",
+   "how_used_here": "In midterm years BTC historically falls below balanced price as well; it has not gone below it yet.",
+   "evidence": "[8:31] If you look at the balance price"
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "Average weekly closing price over the last 200 weeks; long-term cycle support for Bitcoin.",
+   "how_used_here": "Every bear market has tagged it and the last two went below it (pandemic, then bankruptcies). Overextended late crypto treasury companies, some down 99%, could play a similar role, so he expects it to come into play.",
+   "evidence": "[12:14] the 200 week won't come into play when it's come into play every single cycle."
+  },
+  {
+   "name": "Business Cycle Framework",
+   "type": "framework",
+   "what_it_is": "A model that places markets in early or late phases of the economic expansion; late phases have historically ended in recession.",
+   "how_used_here": "We are in a late business cycle environment like 2019; every late cycle for decades ended with a recession. 2014 and 2018 were normal 4-year cycles, not late business cycles; several 4-year cycles can fit in one business cycle.",
+   "evidence": "[10:50] every late business cycle environment going back for decades ended with a recession."
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year pattern: a top in Q4 of the post-halving (post-election) year, then a bear market.",
+   "how_used_here": "Bitcoin has always topped in Q4 of the post-election year and did again despite no alt season; claims that the cycle is dead or a super-cycle is coming are, in his words, gaslighting.",
+   "evidence": "[14:27] Nothing about the four-year cycle is dead."
+  },
+  {
+   "name": "ROI After Cycle Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return measured from each cycle's low, overlaid across cycles to compare timing of tops.",
+   "how_used_here": "Measured from low to high, the last cycle topped within a week of the timing of the previous two cycles, and it is now slowly trending down as the year goes on, as usual.",
+   "evidence": "[15:09] The last cycle topped within a week of the last two cycles."
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Bear-market counter-trend rallies that pull buyers back in before the downtrend resumes.",
+   "how_used_here": "Bear markets spend more time trending up than down, but breakdowns are fast; the Nov-Jan rally to $98K was such a rally. He does not try to time counter-trend rallies and focuses on the overall trend.",
+   "evidence": "[0:28] generally spend more time trending up than trending down."
+  },
+  {
+   "name": "Bear-Market Range Duration (Daily)",
+   "type": "indicator",
+   "what_it_is": "Counting the days a post-crash range lasted before it topped out, to time the next range.",
+   "how_used_here": "The first range took ~54 days to top out; the current one is at 39 days. Matching 54 days would put a top around April 1, so another sweep of the high or a 21W EMA test is possible.",
+   "evidence": "[16:30] range take before it it topped out took about 54 days."
+  },
+  {
+   "name": "Narrative Follows Price",
+   "type": "framework",
+   "what_it_is": "The view that news narratives are invented after price moves, so cyclical price patterns matter more than headlines.",
+   "how_used_here": "No one remembers why BTC made a February low and March lower high in 2014 or 2018; whatever takes BTC to $50K or $40K later this year will get a narrative after the fact.",
+   "evidence": "[12:43] the narrative follows price not the other way around."
+  },
+  {
+   "name": "Plan for the Next Leg Down (Don't Bet on Counter-Trend Rallies)",
+   "type": "strategy",
+   "what_it_is": "Positioning for continued bear-market downside instead of trading short-term rallies.",
+   "how_used_here": "He says it makes sense to mentally plan for the next leg lower; another rally to sweep the high or reach the 21W EMA is possible but not worth betting much on.",
+   "evidence": "[9:06] So, I think it makes sense to start preparing for the next leg down."
+  }
+ ]
+}

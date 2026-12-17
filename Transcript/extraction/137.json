@@ -1,0 +1,143 @@
+{
+ "id": 137,
+ "file": "137_2026-02-18_XOdE_tP8RGA_Bitcoin_The_Bear_Market_Blues.txt",
+ "title": "Bitcoin: The Bear Market Blues",
+ "date": "2026-02-18",
+ "duration": "15:56",
+ "url": "https://www.youtube.com/watch?v=XOdE_tP8RGA",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen says the market has a classic case of the 'bear market blues': BTC topped on apathy like 2019 (during QT and high rates), is already down ~50% to the $60-70K prior-cycle high zone, and midterm years like 2026 are usually red. He sees October as the most likely bottom (May second) and would turn bullish if BTC trades below realized and balanced price by May or summer.",
+ "key_takeaways": [
+  "Expects weakness into late February, a counter-trend rally into early March, then another drop into April-May; the 200-week MA could be tagged or lost.",
+  "Most likely bottom is October, second most likely May; below realized and balanced price by summer, he would turn bullish.",
+  "Bias roadmap: Q1 at -50% means bearish into May but less so; -70% by Q2/Q3 means neutral-leaning-optimistic; still only -50% means leaning bearish into Q4."
+ ],
+ "items": [
+  {
+   "name": "Apathy Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Cowen's thesis that bull markets run during QT and high rates top on apathy, not euphoria, and then bleed slowly instead of crashing 70%.",
+   "how_used_here": "This top resembles 2019: it came ~2 months before QT ended while rates fell. Euphoric tops bring quick 70% drops; non-euphoric tops bring slower bleeds with slightly lower lows and highs, and maybe no final Q4 flush.",
+   "evidence": "[1:48] usually when it tops out, it actually tops out on apathy rather than euphoria."
+  },
+  {
+   "name": "Fed Balance Sheet / QT / QE",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's total assets; quantitative tightening (QT) shrinks them and quantitative easing (QE) expands them.",
+   "how_used_here": "As in 2019, BTC topped about two months before QT ended and kept falling after QT was over (and QE started in 2019), so ending QT has not stopped the decline.",
+   "evidence": "[1:31] now where Bitcoin's going down despite the fact that QT is over."
+  },
+  {
+   "name": "Fed Funds Rate / FOMC Decisions",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's policy interest rate.",
+   "how_used_here": "Rates were dropping in 2019 and Bitcoin still fell; the same is happening now. Much tighter monetary policy this cycle is one reason most of the crypto market did not join the bull run.",
+   "evidence": "[1:07] interest rates were also dropping back then and Bitcoin still fell."
+  },
+  {
+   "name": "Risk-Curve Rotation (Alts to BTC to Stocks to Gold)",
+   "type": "framework",
+   "what_it_is": "Idea that after an apathetic top, money rolls down the risk curve from the riskiest assets to safer ones instead of rotating into altcoins.",
+   "how_used_here": "There has been no rotation into higher-risk assets: altcoins bleed to Bitcoin, Bitcoin bleeds to stocks, and stocks bleed to gold.",
+   "evidence": "[2:01] to Bitcoin, then Bitcoin bleeds to stocks, and then stocks bleed to gold."
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "How far Bitcoin's price has fallen from its cycle peak, in percent.",
+   "how_used_here": "BTC is already ~50% off its high, similar to 2019's ~50% drop; there are worse times to buy. 50% drops usually bring short-term upside. Euphoric tops lead quickly to ~70% drops; apathetic tops bleed more slowly.",
+   "evidence": "[2:12] there's worse times to buy Bitcoin than when it's down 50% from the high."
+  },
+  {
+   "name": "Bear-Market Bias Roadmap (Drawdown by Quarter)",
+   "type": "strategy",
+   "what_it_is": "Cowen's written plan for how bearish to be depending on the quarter and how far BTC has fallen from its high.",
+   "how_used_here": "Q4: easy to be deterministically bearish. Q1 at -50%: still bearish into May, but less. Q2/Q3: if BTC is -70%, neutral leaning optimistic; if still only -50%, leaning bearish into Q4.",
+   "evidence": "[13:54] neutral, leaning, optimistic, if 70% down. Okay."
+  },
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's full-year performance in US midterm-election years, read from yearly candles.",
+   "how_used_here": "Yearly candles show the red years tend to be midterm years (2014, 2018, 2022 and now 2026). He rejects the idea that a red 2025 means a green 2026 and sees a very high chance 2026 is red.",
+   "evidence": "[3:08] the red years tend to be the midterm years"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template for Bitcoin in US midterm years: a bear market with recurring seasonal lows and counter-trend rallies.",
+   "how_used_here": "Typical path: fall into February, strength into early March (a local high), sell-offs into April and May. October is the most likely bottom, but May is second; faster capitulation could bring the low earlier.",
+   "evidence": "[7:46] the second most likely time for a low could actually be as early as May."
+  },
+  {
+   "name": "S&P 500",
+   "type": "macro",
+   "what_it_is": "The main US large-cap stock index, which Cowen uses as an analog for Bitcoin.",
+   "how_used_here": "The S&P often bottoms in October (2022, 1966, 1974) but sometimes in May (1970, after Arthur Burns became Fed chair) before a slightly lower low later. Any stock-market weakness could push BTC lower.",
+   "evidence": "[7:08] October, just like it did in October 2022, October 1966, October 1974."
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where buying or selling has repeatedly appeared, such as a prior cycle's all-time high.",
+   "how_used_here": "$60-70K was always flagged as important because it matches the prior cycle's all-time high; a 50% drop simply returns BTC there. Last cycle price fell below the previous cycle's highs, so a break lower is possible.",
+   "evidence": "[5:22] important level because 60 to 70K also corresponds to the to the prior all-time"
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 200 weeks; a long-term cycle support level for Bitcoin.",
+   "how_used_here": "BTC may eventually reach the 200W MA and could go below it as it did last cycle; a drop to it followed by a bounce into March is one possible path.",
+   "evidence": "[5:57] maybe eventually go to the 200E moving average, perhaps go below the 200E moving average"
+  },
+  {
+   "name": "Realized Price",
+   "type": "indicator",
+   "what_it_is": "Average price at which all bitcoins last moved on-chain, i.e. the network's aggregate cost basis.",
+   "how_used_here": "Prior bear-market lows went below realized price. If BTC is below realized and balanced price by May, it is hard to stay deterministically bearish; this could happen as early as summer.",
+   "evidence": "[8:18] prior bare market lows tend to go below the realized price and the balance price"
+  },
+  {
+   "name": "Balanced Price",
+   "type": "indicator",
+   "what_it_is": "On-chain valuation level derived from realized price and transfer-adjusted price; historically reached near cycle bottoms.",
+   "how_used_here": "If BTC trades below balanced price and realized price by summer, he would probably turn bullish, since that is historically when the cycle bottoms.",
+   "evidence": "[10:29] below the balance price by by the summertime, like I would probably just turn bullish"
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, compared with the average of prior midterm years and a standard-deviation band.",
+   "how_used_here": "2026 is right where midterm years usually are, slightly below one standard deviation. If BTC is two standard deviations below the average by May, he would lean toward an earlier low.",
+   "evidence": "[10:46] compare it to the average of prior midterm years within one standard deviation, we're right"
+  },
+  {
+   "name": "Supply in Profit / Loss",
+   "type": "indicator",
+   "what_it_is": "On-chain measure of how much BTC supply sits above versus below its acquisition price.",
+   "how_used_here": "Bear-market lows tend to occur after the supply-in-profit and supply-in-loss lines cross; they have not crossed yet, and he expects they probably will.",
+   "evidence": "[14:27] might be instrumental is the supply of Bitcoin in profit or loss."
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Bear markets produce counter-trend rallies that lure buyers back before the next drop.",
+   "how_used_here": "After a 50% drop expect some bids and short-term upside, as in 2019. Price action resembles 2022's first break below the lows; early March tends to be a local high before dropping again.",
+   "evidence": "[9:32] identified that early March tends to be a local high."
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year halving-linked pattern of a top in the post-halving year followed by a bear market.",
+   "how_used_here": "BTC still made its all-time high in Q4 of the post-halving year, as it always does, so he expects 2026 to be a bear-market year.",
+   "evidence": "[3:33] in Q4 of the post having year, which is when it always does."
+  },
+  {
+   "name": "Bear Market Accumulation Plan",
+   "type": "strategy",
+   "what_it_is": "Using bear markets to buy at lower prices so you benefit fully from the next bull market.",
+   "how_used_here": "Bull markets make you money, bear markets make you rich: bear markets let you get in at cheaper prices; waiting for the bull market to get in means enjoying it less.",
+   "evidence": "[14:59] bull markets make you money, bare markets make you rich."
+  }
+ ]
+}

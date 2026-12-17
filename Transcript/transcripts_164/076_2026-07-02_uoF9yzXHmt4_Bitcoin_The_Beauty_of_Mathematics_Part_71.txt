@@ -1,0 +1,36 @@
+# #76 | Bitcoin: The Beauty of Mathematics (Part 71)
+Date: 2026-07-02
+Duration: 3:08
+URL: https://www.youtube.com/watch?v=uoF9yzXHmt4
+Transcript Source: show_transcript
+Segments: 23 | Words: 549
+Crypto/TA/On-Chain Indicators (2): Bitcoin / Stablecoin / USDT Dominance; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (1): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, the beauty of mathematics, part 71. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:21] Also remember to check out the first ITC conference taking place this November in Miami. Let's go ahead and jump in. So
+[0:30] the the asset class as a whole, we've been talking about this forever, but the asset class as a whole remains below
+[0:37] that quote unquote fair value logger regression trend line. And I think it will remain below it for the rest of this year. And I know we didn't really
+[0:45] get that durable move into overvaluation territory, but we also said we were not going to, right? But we said this was mostly like the 2019 2020 era in terms
+[0:55] of monetary policy and therefore there was no just justification for that rotation into higher risk assets which means there was
+[1:03] not really a justification for durably going overvalued. So I think Bitcoin and the asset class will spend more of its
+[1:11] time this year below that fair value logarithmic regression trend line. Try to find support at it, you know, in the
+[1:18] coming months and then hopefully trend back up into 2027 2028. The total market cap of crypto now is about 2.125
+[1:27] trillion. So it's well off the highs uh from 2025.
+[1:33] and it's actually, you know, slightly below where it was in 2021. So, when you think about the entire 2023 to 2025
+[1:43] move, it's justifiably what we saw in 2019. Bitcoin dominance went up, rate
+[1:50] cuts occurred, QT ended, no rotation into altcoins. So, that's where I think we are. I do think that the rest of this year will likely be somewhat sluggish.
+[2:02] You know, probably form a low a little bit later in the year after a counter turn reality in the summer and uh call it a day and then hopefully go into a
+[2:10] new bull market and then we'll see if we can muster up the energy to get back up to that fair value and hopefully go over it in the next cycle. But, you know,
+[2:19] that's still a ways off. So I think in the short term we will remain below that fair value and um
+[2:28] you know hopefully things things will change next year. I mean the we are getting fairly low um in terms of the
+[2:35] extent below the fair value like if you take the percent difference the total market cap and the fair value logarithm regression trend line looks like this but is getting fairly below it. But in
+[2:44] terms of time, right, like I mean it has been this low before, but you have to go all the way back to 2010. In terms of time, I think we just have a little bit
+[2:53] longer to watch this play out. Um, so those are my views. Eventually, I do think the asset class is going to 10 trillion, plus or minus a few trillion.
+[3:02] And as we go to sleep at night, we cannot help but wonder what's a few trillion dollars among friends.

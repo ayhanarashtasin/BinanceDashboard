@@ -1,0 +1,16 @@
+data 2010-07-18 -> 2026-12-16
+
+== end date 2025-10-06 (price $124824, price-risk 0.478)
+  start 2014-01-06 ($61400 deposited): fixed 1.00x (cash 0%) | dash-rule 0.97x (cash 7%) | cowen-$ladder 0.69x (cash 56%) | cowen-%ladder 0.66x (cash 23%) | all-in<0.3 0.72x (cash 22%)
+  start 2018-01-01 ($40600 deposited): fixed 1.00x (cash 0%) | dash-rule 1.03x (cash 8%) | cowen-$ladder 0.84x (cash 57%) | cowen-%ladder 0.88x (cash 35%) | all-in<0.3 1.04x (cash 34%)
+  start 2020-01-06 ($30100 deposited): fixed 1.00x (cash 0%) | dash-rule 1.01x (cash 11%) | cowen-$ladder 0.65x (cash 64%) | cowen-%ladder 0.67x (cash 48%) | all-in<0.3 0.77x (cash 46%)
+  start 2022-01-03 ($19700 deposited): fixed 1.00x (cash 0%) | dash-rule 0.95x (cash 17%) | cowen-$ladder 0.72x (cash 70%) | cowen-%ladder 0.68x (cash 73%) | all-in<0.3 0.68x (cash 70%)
+
+== end date 2026-12-16 (price $43947, price-risk 0.108)
+  start 2014-01-06 ($67600 deposited): fixed 1.00x (cash 0%) | dash-rule 0.97x (cash 2%) | cowen-$ladder 0.70x (cash 52%) | cowen-%ladder 0.67x (cash 2%) | all-in<0.3 0.72x (cash 0%)
+  start 2018-01-01 ($46800 deposited): fixed 1.00x (cash 0%) | dash-rule 1.04x (cash 0%) | cowen-$ladder 0.97x (cash 51%) | cowen-%ladder 0.92x (cash 3%) | all-in<0.3 1.06x (cash 0%)
+  start 2020-01-06 ($36300 deposited): fixed 1.00x (cash 0%) | dash-rule 1.03x (cash 0%) | cowen-$ladder 0.91x (cash 55%) | cowen-%ladder 0.77x (cash 3%) | all-in<0.3 0.83x (cash 0%)
+  start 2022-01-03 ($25900 deposited): fixed 1.00x (cash 0%) | dash-rule 0.99x (cash 0%) | cowen-$ladder 1.12x (cash 56%) | cowen-%ladder 0.88x (cash 5%) | all-in<0.3 0.81x (cash 0%)
+
+== share of days with price-risk < 0.3 (and < 0.2) by calendar year
+  2012:30%/0% 2013:0%/0% 2014:54%/35% 2015:75%/43% 2016:0%/0% 2017:0%/0% 2018:52%/13% 2019:26%/22% 2020:11%/2% 2021:0%/0% 2022:81%/63% 2023:12%/3% 2024:0%/0% 2025:8%/0% 2026:69%/30%

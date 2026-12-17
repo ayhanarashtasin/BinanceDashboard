@@ -1,0 +1,87 @@
+{
+ "id": 74,
+ "file": "074_2026-07-08_n9yTkx3r904_Bitcoin_Brief_Window_of_Strength.txt",
+ "title": "Bitcoin: Brief Window of Strength",
+ "date": "2026-07-08",
+ "duration": "11:23",
+ "url": "https://www.youtube.com/watch?v=n9yTkx3r904",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen says the late-June/early-July low in midterm years is usually followed by a brief July window of strength, with rallies topping between late July and mid-August near the 200-day MA (now ~$74K and falling toward ~$70K) before the gains are given back in August-September and the cycle bottom forms in Q4. Bitcoin is rallying off $57K just as it did off $5,700 in 2018, and he advises DCAing in the second half of the midterm year rather than chasing counter-trend rallies.",
+ "key_takeaways": [
+  "July is usually green (average ~+9% +/-15-16%, +8.2% +/-13.6% since 2014); August and September were red in 2014, 2018 and 2022.",
+  "The 200-day MA (~$74K, likely just above $70K by late July and ~$70K by mid-August) is the likely ceiling; BTC is stuck between the 200-week MA and the Bear Market Resistance Band.",
+  "He expects the four-year cycle to complete with a bottom in Q4 2026; DCA in the second half of the midterm year and do not FOMO into rallies."
+ ],
+ "items": [
+  {
+   "name": "Monthly / Quarterly Seasonality",
+   "type": "indicator",
+   "what_it_is": "Average Bitcoin return by calendar month across years, showing which months tend to be strong or weak.",
+   "how_used_here": "July averages about +9% (+/-15-16%), or +8.2% +/-13.6% since 2014, so the edge is not very statistically significant. A quick recovery from a wick down on news that Strategy sold BTC suggested the seasonal strength is there.",
+   "evidence": "[3:02] Bitcoin goes up about 9% in July. Of course, plus or minus 15 to 16%."
+  },
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's historical monthly returns during US midterm-election years, used as a seasonal guide.",
+   "how_used_here": "July was +19-20% in 2022, +38% in 2018 and about -5% in 2014. June was red in 2018, 2022 and 2026; August and September were red in all three midterm years, even 2014 with a red July.",
+   "evidence": "[3:40] you look at 2022, August and September were both red."
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model of the midterm year as one long window of weakness, with brief windows of strength, in which major Bitcoin lows tend to form.",
+   "how_used_here": "A late-June/early-July low is followed by a counter-move topping late July to mid-August, then given back in August-September with the cycle bottom in Q4 (as in 2018 and 2022). Windows tell when, not how low.",
+   "evidence": "[5:59] throughout the midterm years, there's like windows of weakness and windows of strength"
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year cadence of tops and bottoms, with major lows typically in US midterm years.",
+   "how_used_here": "The cycle is not 'down only'; it defines a window of weakness where major lows occur. He expects this cycle to complete later in 2026 and a new four-year cycle to start from there.",
+   "evidence": "[2:18] the four-year cycle does not say that the market goes down only"
+  },
+  {
+   "name": "200-Day SMA",
+   "type": "indicator",
+   "what_it_is": "The average daily closing price over the last 200 days; a widely watched medium-term trend line.",
+   "how_used_here": "In 2018 BTC was rejected at the 200-day MA in May and July. It is now ~$74K and falling quickly - likely just north of $70K by late July and ~$70K by mid-August - marking the likely rally ceiling.",
+   "evidence": "[6:29] moving average is currently uh at around 74K, but again, it is moving down"
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA / 21-week EMA band acting as overhead resistance when Bitcoin is in a bear market.",
+   "how_used_here": "In July 2018 the counter-trend rally was rejected around the 21-week EMA / 20-week SMA. BTC is now stuck between the 200-week MA and this band and will be forced to decide later this year.",
+   "evidence": "[1:29] it basically just got rejected around the 21week EMA 20we SMA."
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 200 weeks; a long-term cycle support level for Bitcoin.",
+   "how_used_here": "In 2022 BTC dropped below the 200-week MA, bounced, fell again, rallied into July-August, then made the final cycle bottom; BTC is again caught between the 200-week MA and the resistance band.",
+   "evidence": "[7:11] even in 2022, you can see we came below the 200E moving average."
+  },
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "The sequence of swing highs and lows that defines a market's trend.",
+   "how_used_here": "In 2018 BTC bounced off $5,700 to ~$6,800, made a higher low in mid-July, then swept it in August. 2022 had a June low then a higher low in early July; 2026 a slightly lower low, now rallying off $57K.",
+   "evidence": "[4:41] and then you swept that low. You swept the higher low in August."
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Counter-trend rallies within a bear market that feel like a new uptrend but usually fade back to lower prices.",
+   "how_used_here": "Counter-trend rallies came in late 2025, off the February low and now off the June-July low; each fueled claims the four-year cycle failed. Many sold at the November and February lows and rebought at the January and May highs.",
+   "evidence": "[9:26] we're going to get a counter trend rally late 2025."
+  },
+  {
+   "name": "Dollar-Cost Averaging (DCA)",
+   "type": "strategy",
+   "what_it_is": "Buying a fixed amount at regular intervals instead of trying to time a single entry.",
+   "how_used_here": "DCAing BTC in the second half of midterm years is normally the way to go (not financial advice); it avoids FOMO-buying late into strength and then selling the local top. Have a strategy and stick to it.",
+   "evidence": "[8:33] just dcing in the second half of the midterm years is the right strategy"
+  }
+ ]
+}

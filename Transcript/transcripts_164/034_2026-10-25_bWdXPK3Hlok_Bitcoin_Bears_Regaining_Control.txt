@@ -1,0 +1,262 @@
+# #34 | Bitcoin: Bears Regaining Control
+Date: 2026-10-25
+Duration: 32:20
+URL: https://www.youtube.com/watch?v=bWdXPK3Hlok
+Transcript Source: show_transcript
+Segments: 249 | Words: 5515
+Crypto/TA/On-Chain Indicators (4): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Realized Price / Cost Basis; Bitcoin / Stablecoin / USDT Dominance
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (2): DCA / Accumulation Strategy; Risk Management / Profit-Taking / Hedging / Portfolio Allocation
+Cycle/Playbook Frameworks (2): Time-Based vs. Price-Based Capitulation & Bottom Timing; 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and discuss how the bears are regaining control of the market. If you guys like
+[0:13] the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:23] Additionally, the upcoming investing through the cycles conference is less than a month away. So, make sure you
+[0:31] guys go ahead and get your tickets. The prices will be going up in less than a week. So, uh go ahead and get your ticket if you want to come. Bitcoin is
+[0:40] trading around $80,000. And one of the things that we've talked about before is
+[0:45] that a weekly close below 83K would be the shift of considering the
+[0:54] bears being back in control, but two weekly closes would more or less confirm
+[1:00] it. Now, you can see that Bitcoin last week closed below 83K, right? The close
+[1:09] last week was actually at around $82,000 and this week we even followed that up.
+[1:16] Now, at the time of this video, we are not yet at the weekly close, right? So, I don't know what Bitcoin is going to do
+[1:23] between now and the weekly close, but I just want to I wanted to make a video now so that people can kind of know what
+[1:31] to look for uh over the coming weeks if in fact we accept back below. Okay, so
+[1:38] in in this case, we have a May high in 2026 and then we took out the May high
+[1:46] back in September. Now, I was not expecting Bitcoin to take out the May high, right? That is something I clearly
+[1:54] got wrong and I should have been a little bit more open-minded to Bitcoin taking that out. So what happened next
+[2:02] though is that Bitcoin extended the gains right all the way up to 87K but ever since then you know Bitcoin has
+[2:11] struggled and the entire move now has been more or less faded right if you look at the daily time frame for Bitcoin
+[2:19] you see the move that took us above the May high started on September 21st but
+[2:27] that entire move has now been unwound Right? Like I mean it you wouldn't even know what happened at this point if you
+[2:34] just didn't didn't know what happened over the last couple of weeks because Bitcoin is below where the candle that
+[2:42] took us above the May high occurred from. And like I I'm trying to be lenient on it. Like I'm trying to be
+[2:50] open-minded and not jump to conclusions so quickly because the the person in this case me that did not expect the
+[2:59] move above the May high will be the first person to try to figure out a reason why it's going to go back down, right? Like obviously. So I'm I'm trying
+[3:08] to be open-minded, but Bitcoin just continues to accept below the Mayhe high. And we we talked about this the
+[3:16] other day uh in the video maybe like a week ago or so about how there's been this pattern
+[3:23] where Bitcoin keeps finding like local highs on the 21st or at least that's where the impulsive move uh is sort of terminating for the most part.
+[3:33] You have July 21st, August 21st,
+[3:40] September 21st, and then October 21st. And the only one of those times where Bitcoin went a
+[3:49] little bit higher over the next like couple of weeks was in August and then it topped on September 3rd.
+[3:56] Coincidentally, November 3rd is the midterms, right? So, I'm not closeminded
+[4:05] to the idea of, you know, potential spikes and whatnot. What makes this market so exhausting is that it feels
+[4:13] like everyone is just simply waiting around for a headline and then the headline happens and then a few like a a
+[4:22] few hours later it turns out the headline wasn't true. Okay? And and this has actually happened many many times
+[4:29] over the last year or so where you see a headline and you think one thing and then a few hours later you're like, "Oh,
+[4:36] it wasn't actually true." And and so I think that it it makes the markets exhausting
+[4:44] to some degree because everyone's out there trying to trade trade these things and then those things end up not being true and then the market just kind of
+[4:51] unwinds. Um and this happened just a few days ago, right? there were there were some headlines and then those headlines were basically walked back almost
+[4:59] immediately. So I I think part of it is yes there could always be another rally,
+[5:07] right? I can't deny that. I mean a lot of people are are way more bullish on this stuff than I than I am in the short
+[5:15] term. Longterm I'm I'm very bullish on Bitcoin. But if you were to say, you know, what would
+[5:22] a fake out look like? Is this not what it would look like, right? Where you get above the prior high and you just
+[5:30] convince everyone over the span of a few weeks that, you know, Bitcoin's going back to new highs and then it just
+[5:37] continues to accept below. And if you look, we are now back below the 50-day moving average. I told you guys, you
+[5:45] know, several days ago to watch for that because if you get a week, a daily close below the 50-day, that starts to make the case a lot stronger that it's a fake
+[5:55] out and you're at least going to the bull market support band, right? And what's interesting is that
+[6:02] the bull market support band for Bitcoin currently ranges from around 76K to
+[6:08] about 72. So 72 to 76K. Now, that might sound hard to imagine that that Bitcoin
+[6:16] could go back there, but the stock market is already it it, you know, it closed below the 50-day and then it went to the to the bull market support band.
+[6:27] The NASDAQ closed below the 50-day and then it went to the bull market support band and now it's below the bull market
+[6:34] support band. The Dow Jones went below the 50, went down to the bull market support band, went even lower, and then
+[6:41] bounced. Uh, if you look at the Russell, right, below the 50-day, and then
+[6:48] straight to the bull market support band, a bounce and then lower. If you look at ETH, below the 50-day,
+[6:56] eventually to the 21week EMA, the bull market support band. If you look at total total total has not made it there yet because it it you know because of
+[7:04] Bitcoin is included in it. But total two does not include Bitcoin. Guess what?
+[7:08] It's already it went below the 50-day and then went to the to the 21week EMA.
+[7:13] Total three, same thing. Went below the 50-day and then to the 21week EMA. Even like Micro Strategy, if you look at
+[7:20] Micro Strategy, Micro Strategy went already to the bull market support ban, right? And this is something that you're
+[7:29] seeing happen like across the markets, right? Like mark risk assets are dropping. They're first going below the 50-day and then once they confirm below
+[7:38] that, then they head to the bull market support band. So to me, it seems like the bears are regaining control
+[7:47] of the market. I'm not going to deny you can't have any more rallies. Who knows what market headline you're going to
+[7:54] see, you know, a week before midterms just to try to get people excited. But so what, right? People have been calling
+[8:01] for a rally into midterms for for months now, and it hasn't happened, right? I mean, the the the NASDAQ has been dropping. The Dow Jones topped back in
+[8:10] August, and and I I've always pushed back on the idea that markets can't drop until after the midterms, right? Right?
+[8:19] I mean, a lot of times the markets start dropping before the midterms. They can still drop after the midterms, but if
+[8:26] you look at what the stock market did even in 2018 when Trump was president, it actually started dropping well before
+[8:33] the midterms. Right? If you go all the way back to 2018, you'll see that the stock market back then, it first topped
+[8:40] in September 21st, the 21st. Notice how the 21st is is is a theme, a recurring
+[8:47] theme, a motif if you will, and then it put in a lower high on October 3rd, right?
+[8:55] The 3. Remember how in this year it was August 21st and then September 3rd. Um,
+[9:03] and you can see the stock market dropped into late October, right? It dropped into October
+[9:10] 29th, right? It's currently October 25th. And then it rallied into the midterms. But
+[9:18] guess what? It had already dropped 11% before the rally. And then the rally was
+[9:25] to a lower high and then the market dropped again.
+[9:30] So if imagine in 2018 if you said, oh, you know, the stock market won't drop until after the midterms. Half the drop already occurred before the midterms.
+[9:39] The second half was after. And I think I think that's part of it is like yeah no one's saying that the market can't drop
+[9:46] at all after the midterms but it is something to consider. And by the way I mean if you look at Bitcoin historically
+[9:54] the sort of the and again maybe this time is different but historically and I honestly I thought this time was
+[10:02] going to be different right I mean I thought there was a good chance that Bitcoin uh would have bottomed uh about a year after the top. But I mean we're
+[10:10] we're sort of at that point now and it's you know it's trading at 80k well off the lows. But if you look at
+[10:16] you know 2014 2015 and you look at like when the midterms occurred the final drop in Bitcoin actually occurred after
+[10:25] the midterms right you can see it was after and that bare market was actually longer than a year. Instead of being 52 weeks that bare market lasted about 59
+[10:34] weeks before we really started to bottom out. Okay. So that was 2014. And then in 2018, if you look at when the midterms
+[10:43] were, the final drop by Bitcoin actually occurred after the midterms. And then again in 2022, the final drop by Bitcoin
+[10:52] occurred right after the midterms.
+[10:56] So, we'll see. I mean I to to me it looks like there is some level of
+[11:05] acceptance by Bitcoin below the May high and I've showcased markets that have done that very thing in the past right
+[11:13] where you have and silver was a great example silver is a great example where in the in the rally into 2011
+[11:24] you had lows that were set and then you had a fake out above the prior high and you
+[11:33] still came down, right? And you eventually came back down to the lows and then you got another rally. And so
+[11:40] like it it it's part of the part of the [clears throat] thing I think with with crypto is that so many people feel so
+[11:47] strongly about it because there's been this cadence to everything and then like once the indicators flash that means it's bull market. You know, I think part
+[11:55] of the issue is that like crypto has never really gotten rocked. Uh, and in a way that is different than normal is
+[12:04] what I mean. I mean, obviously crypto's gotten rocked. I mean, it's dropped 80% multiple times, but fake outs haven't occurred in a while, right? I mean, you
+[12:11] could argue that Bitcoin had a fake out back in in 2015 where it it took out a high like on the weekly and then it went
+[12:21] right back down. By the way, back then, this is where I was sort of talking about why you want to look for two weekly closes. Um, especially if you
+[12:29] look here, I mean, you can see the weekly close to the upside and it was we had once we had one weekly close below it and then a second weekly close below
+[12:37] it, then the final drop started. You see that? Now, if you measure it from the
+[12:43] actual wick high, you can see there was one weekly close below and then two and
+[12:50] then we we continue to go down. This was where I sort of developed that framework was saying, all right, if it's a fake
+[12:59] out, look for two weekly closes below 83K. Now, you could take it from the
+[13:06] wick or the weekly candle. In this case, they're not that different, right? The
+[13:13] wick is around 82.8K, which we've already closed below it once. And if nothing changes between now
+[13:21] and the weekly close, which is later today, then we'll have two weekly closes below it. And then the actual close was around 82.2K.
+[13:32] It was it was 82,179. Last week we closed at 82,042.
+[13:38] So whether you take it from the wick or the candle, Bitcoin already had one weekly close below. And so this is
+[13:47] potentially the second weekly close below. And if this is the case, then at what point do people
+[13:56] throw in the towel, right? And and say, "All right, maybe it is a fake out." Now, historically, what I've said, I think DCA is probably the best way to
+[14:05] go. And I'll be honest with you guys about like what I, you know, I do this every, you know, once every couple years where I talk about what keeps me up at
+[14:13] night. What keeps me up at night is not, you know, oh, does Bitcoin go back up?
+[14:19] No. No. I mean, I, you know, I bought some Bitcoin in July, as I mentioned, and I've said, "All right, I think the strategy is to just DCA in the second half of the midterm year, right? That's
+[14:28] what that's what I've said. What keeps me up at night is more so what if it follows like the silver path, right?
+[14:38] Where it it and I hope it doesn't and I'm I'm constantly looking for reasons for why it won't. Okay. And one of the reasons is the fact that silver back
+[14:46] then never got a weekly close above the 50we in that fake out, but it did over here and it went it still went down. So the point is, and I've pointed this out
+[14:54] a few times, is you know, imagine imagine you start DC. Imagine this is the Bitcoin chart. This is your February low and then your July low. And then
+[15:03] imagine Bitcoin comes back down for a Q4 low. You get all these rallies, but what if they never actually result in anything and then eventually we break down?
+[15:15] That's what more so keeps me up at night, right? You know, what if people just DCA and then 2027 2028 we finally
+[15:22] get some type of like recession or something? I hope that doesn't happen. I really do. I don't I don't want it to happen. What would make me more
+[15:31] convinced that that is the likely outcome is if Bitcoin
+[15:39] were to drop back to like say 60K and then rally again.
+[15:46] That to me would not be the best look. Not because Bitcoin wouldn't be able to rally off of
+[15:54] that low. It probably would. And it could even go put in a new high, right?
+[15:57] Like maybe it it does something like that and and goes up and and goes even to the 90s or something. But what would make me concerned about it is that a lot
+[16:07] of the indicators that most people have relied on for Bitcoin for so many years to sort of time bottoms and tops, they
+[16:15] would have all failed at the at the September high if we break back down to
+[16:22] the range lows. So those guys will then become resistance. That would be that would be the concern is that the people
+[16:30] that all that are breakout traders that don't DCA, right, that are breakout traders, anyone who bought up here
+[16:37] becomes resistance if we go back down and then come back up.
+[16:42] Now, if Bitcoin were to do what it did in 2028, sorry, 208,
+[16:50] 2022, or late 2014, early 2015, where it puts in a new low
+[16:58] and it takes out the realized price and all that stuff, then I think that would be a much better reason to become more
+[17:06] bullish, right? Because then you've taken out all those things that people thought weren't going to happen. that would wipe people out. The thing is is
+[17:13] if you just go back to 60K, I don't think I don't think the breakout traders capitulate that. You know, if
+[17:21] you go below that, then you start seeing real capitulation and that, you know, could could certainly get the the four-year cycle to the upside back back
+[17:29] in order, right? I mean, same same playbook. So it's it's just something to watch for because you know there's a lot
+[17:37] of people right now that feel very very strongly about one outcome one outcome or the other. Like I mean there are people that are perma bears and they're
+[17:45] calling for Bitcoin to go to zero and there are people that are perma bulls and anytime Bitcoin rallies at all in 2026 they immediately call for new
+[17:54] highs. And I'm trying to like show you that there's there's maybe something in between where
+[18:01] yes, we can go down, but it doesn't mean that Bitcoin's going to zero.
+[18:08] Are there going to be hard times as an investor in markets? Absolutely.
+[18:12] Absolutely. Are there going to be fake outs that convince you of something?
+[18:16] Yeah, that's going to happen, right? And I'm going to be wrong. You're going to be wrong. We're all going to be wrong.
+[18:22] But the point of being an investor is not about, you know, whether you're right or wrong. It's just coming up with a plan and sticking to it over the long haul and and hopefully it works out over
+[18:30] a long enough period of time. And usually it does if you pick the right assets to invest in.
+[18:36] In this case, to me, it it seems like the bears are starting to regain some level of control.
+[18:47] I'm not going to pretend like you can't have a rally. You could. I don't know what I don't know what headlines going to come out that they're going to try to, you know, shift things in the short
+[18:56] term, but to me, just from a chart perspective, ignoring the noise, ignoring the news, I'm seeing everything
+[19:03] else go below the 50-day and then go to the bull market support band. And a lot of those things then go below the bull market support band after bouncing. So,
+[19:11] I just have to think, why would Bitcoin be any different? I I think it's probably going to be the same thing. And then we're going to spend the rest of Q4
+[19:19] just thinking about can we get back above the high 80s, right? This big move to the upside. Can we get back above that
+[19:28] in 2027? And I hope we can, you know. So that that's my view and I I sort of put out the sort of the framework for this
+[19:36] yesterday. Um, the first thing to watch for is a second
+[19:43] weekly close below 83K, right? Number two, that would be fake out confirmed.
+[19:54] Nothing's really ever confirmed because it's not like Bitcoin can't go to 77K and then bounce right back up, right?
+[20:00] But for purposes of trying to actually have a story and sticking with it, bear with me for a moment. Right. Second
+[20:07] weekly goes below 83K. Fake out confirmed. Third point would be um
+[20:15] Bitcoin goes to bull market support band.
+[20:21] Next week, FOMC Fed does not raise rates October 28th.
+[20:33] Then on the 29th, let's say PCE comes in hot,
+[20:40] 10-year yield goes back up. And I think I think the long end bouncing now would
+[20:47] be bad for risk assets. earlier it was good because I meant things were fine. I think we've reached the point where if the long end were to bounce now with all
+[20:55] the uncertainty that's going currently going on I think it would actually be bearish for risk assets. So the 10ear going back up into the midterms like it
+[21:02] normally does if you look at 2018 2022 the 10 year like sort of tops finds a top in October then goes down and then it bounces back up into midterms.
+[21:12] sometimes a lower high, sometimes a higher high. And if that's the case, then Bitcoin and stocks drop.
+[21:20] And then probably Fed raises rates in December, even despite the drop in stocks, because I think the drop in
+[21:29] stocks after the midterms could be attributed or maybe before the midterms could be attributed to the fact that the Fed's not willing to raise rates.
+[21:38] Imagine the Fed does not raise rates and then the long end bounces and then stocks drop. It could be the market
+[21:45] sending the the the Fed a memo that hey, the reason stocks are going down is because you're not willing to raise rates despite the fact that inflation is
+[21:52] running rampant again. So then even with stocks dropping, I still think the Fed could raise rates in December
+[22:00] because of that, right? The dollar will go will go up
+[22:08] into December FOMC and then eventually after all that happens, we could see some of the rate
+[22:17] hikes next year get priced out. Same thing happened in 2018, by the way. At the end of 2018, a lot of the the market was expecting two rate hikes in 2019. We
+[22:26] got zero rate hikes in 2019. We actually got three rate cuts. So from there,
+[22:33] I think the long end drops into end of year.
+[22:40] And I'm not saying that this playbook is right, but for me it's as good as any
+[22:47] other playbook, right? Like could I come up with a different one? Yeah, maybe Bitcoin rallies back above 83K before the weekly close and it's not a fake
+[22:54] out. Perhaps Bitcoin is more resilient than the stock market and does not go to the bull market sport band. Perhaps the Fed does raise rates and the long end
+[23:02] drops in October. Or maybe they don't raise rates and the long end drops because the stock market is still dropping. Or maybe the I don't know. But
+[23:10] there's so many different things. I I missed one in here too. Um I think that uh oil
+[23:19] goes to 120, right? And it probably happens sooner rather than later. Like I don't know that it has to wait until
+[23:25] December. I mean it could be um maybe it's like 08 or something. Uh oil
+[23:33] goes to 120, right? So then you got you know your your sort of your uh the various points here.
+[23:49] But I think I think this to me is as good a playbook as any. And What I would say is if any of these things don't come
+[23:56] true, then you have to question whether the rest of it is true. Like if we get a second weekly close below, okay, then I start to think the fake out's confirmed.
+[24:05] If that's the case, Bitcoin should go to the bull market. If the Fed does not raise rates and PCE comes in hot, by the
+[24:12] way, the PCE thing would be on the 29th, right? So that would just be literally like one day later.
+[24:22] So imagine the Fed does not raise rates and then the next day later we get like a really bad inflation print. That's why the tenure could go back up. So imagine PC comes in hot right after the Fed
+[24:31] refuses to raise rates. Then the 10ear goes up. Bitcoin and stocks drop. Oil goes to 120. Fed raises rates in December. People freak out because
+[24:39] they're raising rates into a drop in stocks. Dollar goes up into December.
+[24:44] But then the long end finally drops because now the market is is okay that the Fed has finally raised rates and they're not willing to just not raise
+[24:52] rates despite the fact that the stock market's dropping. If something if one of these things does not come true, then maybe you have to question it. But if like if PCE doesn't come in hot, but it
+[25:00] comes in at expectations, that doesn't mean abandon everything. But if Bitcoin were to rally back up to say 84K by the weekly close, then it might mean okay,
+[25:09] everything else probably isn't isn't going to follow suit. But in terms of like just having a a thesis that sounds
+[25:16] plausible to me, this is a plausible thesis. The biggest counterpoint to any of this stuff to me is just the QT
+[25:25] ending bare market chart for Bitcoin, right? Like where if Bitcoin can kind of hold on then maybe it can get another rally after the midterms. Like this is
+[25:34] following what happened after the 2019 2020 move. But the reason why I don't think this fractal is going to play out forever is because in 2020 we had
+[25:42] pricebased capitulation which led to looser monetary policy and and money printing.
+[25:50] We haven't had that this time which is why I think it's it's less likely you know to play. And if you zoom in I mean I know it looks like this fractal
+[25:57] matches perfectly but if you zoom in you can see it's it's actually deviated multiple times where one will go down while the other is going up. And so
+[26:04] perhaps we do get some type of capitulation and then and then we connect back with it, right? Like that's not impossible. But I do think that like
+[26:12] if I were to try to find a piece of evidence to kind of push against my views, it would be something like this where you know you had this rally by Bitcoin and then it just stalled out for
+[26:21] many many months and then eventually got another rally.
+[26:26] We then gave those gains mostly back, not entirely. we kind of held held support at the prior high and then we got a larger rally after that. This would be the biggest counterpoint.
+[26:37] But back then again we had this capitulation which significantly changed monetary policy and when that happened
+[26:44] it allowed everything in the asset class to go up. Like if you look at the advanced decline index of the top 100 cryptocurrencies back then in 2020 when
+[26:52] that was happening the ADI was trending up and it was putting in higher lows. You see that it was it was trending up.
+[26:59] Um it was even trending up before the pandemic crash. Whereas if you look today, it's not. And it and it looks
+[27:06] like it just put in a new low again. So I don't think it's the same thing yet. It could turn into the same thing.
+[27:12] Imagine if Bitcoin has a a big capitulation with stocks that could then yield the policy response that then leads to a similar outcome.
+[27:25] But in this case, it's like people want that outcome without going through the pain to reach that outcome. And that's
+[27:33] what makes it so hard for me to get on board with it. Right? Again, if Bitcoin gets back above 83K on weekly closes,
+[27:41] I'm willing to just shut up about it, right? And to be quiet and be like, "All right, I don't understand." You know,
+[27:47] just let the market do its thing. But beyond that, I I look at these markets and I'm like, the thing that drove the
+[27:56] markets back then was a was a capitulation that led to a response that just simply hasn't happened this time.
+[28:02] And so, until you have a reason to have a response, why would I assume that a fractal is going to play out the same way? Most fractals don't play out the
+[28:11] same way, right? Like I think about all the all the bare market fractals people look at. Think about how many of those for the stock market ever line up. they
+[28:17] always sort of do something different which is why I don't think you know fractals are the best thing. We look at them occasionally just to give us an
+[28:25] idea but they usually don't line up uh for the most part. So those are my views, right? And and I I
+[28:32] think I think if you know, objectively, I can't promise you that this is a fake
+[28:40] out. But what I would say is that weekly closes here, this is what a fake out would look like, right? I mean, this is if if you had to guess, this is what a
+[28:49] fake out would look like. You get everyone to believe.
+[28:53] You get everyone to call for 90K, 100K new alltime highs and then you just give it all back and then before you know it,
+[28:59] you're trading at where you were before the breakout even began in Q4 of a midterm year just around the time where
+[29:09] Bitcoin normally drops. And I know people have given up on things like the realized price.
+[29:15] Maybe I should, but I haven't, right? I mean, I just haven't. If you look at at the realized price, I mean, in 2018, we didn't even
+[29:24] go below the realized price until November, November 21st.
+[29:28] The cycle before that, we didn't go below the realized price until October. It's October now.
+[29:34] Yes, last cycle it occurred in June. But it's just one of those things where like just because it hasn't happened doesn't
+[29:41] mean it can't happen. And in 2020, we went below the realized price in a recession. So, even if we don't go below the realized price this year, who's to
+[29:49] say the AI bubble won't pop within the next couple of years and then take us there anyways, just when people least expect it. All of these things are still
+[29:58] very much in the cards, but I think that like people want to sort of move on from these potential outcomes because of other indicators.
+[30:08] But I'm telling you guys, these things can still happen. They just might not happen on the timetable that we previously imagined they would happen on. So,
+[30:17] just like with Bitcoin dominance, you know, like I was I was so bullish on Bitcoin dominance last cycle and I kept calling it for it to go to 60% and then
+[30:23] 66%. And it it it did, but it took a long time for it to get there, right?
+[30:29] Like in 2021 and 2022 when I was calling for Bitcoin dominance to hit 60%. Like I didn't think it was going to take until
+[30:36] late 2024 to happen, but we still eventually got there, right? Like it still eventually did happen. That's why
+[30:44] with things like the realized price, yes, we haven't gone there yet, but who's to say it won't still eventually
+[30:52] happen, just when people least expect it.
+[30:56] That's kind of what happened with Bitcoin dominance, right? People assumed it would have happened in 2022, but then it still happened in 2023 and
+[31:05] it kept happening in 2024. And the entire time people just kept calling for alt season and it just never happened
+[31:13] because normally by that point in the cycle you get an alt season right as you get later and later into the cycle. So
+[31:20] that's what I I want to sort of leave people with is like just because something doesn't happen on the timetable that you previously imagined
+[31:27] it would doesn't mean that it won't, right? It still could um still could happen. Perhaps just not in the way we
+[31:35] we necessarily expect. Anyways, those are my views. Let's see what what Bitcoin does here. And maybe there's some shenanigans going into the
+[31:42] midterms. We'll see. But those are my views. Thank you guys for tuning in. Subscribe. Give the video a thumbs up.
+[31:46] We should have a great discussion at the first ITC conference. Prices are going up on November 1st. So that's just about, you know, a week away. Uh less
+[31:54] than a week away. So go ahead and get your tickets if you have not done so. Uh and I look forward to seeing you guys there. We got a lot going on at the
+[32:01] conference. By the way, we will have um we normally have a party each year for ITC members. We're going to have a party here at the uh Investing Through the
+[32:09] Cycles conference uh as well. We got a lot of great speakers coming. Um so, make sure you guys check it out and I will see you guys there. Bye.

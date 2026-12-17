@@ -1,0 +1,135 @@
+# #137 | Bitcoin: The Bear Market Blues
+Date: 2026-02-18
+Duration: 15:56
+URL: https://www.youtube.com/watch?v=XOdE_tP8RGA
+Transcript Source: show_transcript
+Segments: 122 | Words: 2802
+Crypto/TA/On-Chain Indicators (4): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Realized Price / Cost Basis; Terminal Price / Balanced Price; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (1): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, the bare market blues. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up,
+[0:13] and also check out into the cryptoverse premium at into the cryptoverse.com.
+[0:18] You can use the coupon code ITC50 to get 50% off your first month. That coupon code will no longer work after the end
+[0:25] of the month. Um, I also wanted to mention that we did publish a recent report on February 15th. It's a macro risk memo. Uh, you can find that at Benjamin.com.
+[0:35] Let's go ahead and jump in. So, I think what we are, you know, what people are experiencing right now is, as we call it, a classic case of the bare market
+[0:43] blues. And essentially, there's a lot of apathy in the market right now, especially off the back of this
+[0:50] nonuporic top. a top very similar to the 2019 top in the sense that it happened
+[0:58] two months before quantitative tightening ended. It happened while rates were dropping uh as well. So you
+[1:07] can look at at interest rates were also dropping back then and Bitcoin still fell. Um you'll you can look at the uh
+[1:16] total assets. If you look at total assets of the Federal Reserve back then, you can see we also have a very similar
+[1:24] thing where, you know, quantitative easing had started, QT was over, but Bitcoin still went down. And that's kind of the same thing you're seeing right
+[1:31] now where Bitcoin's going down despite the fact that QT is over. And this was the whole point of of what we talked about all these years about this 2019
+[1:40] comparison is that when you have a Bitcoin le bull market during quantitative tightening and high rates,
+[1:48] usually when it tops out, it actually tops out on apathy rather than euphoria.
+[1:52] And so because of that, there's not been a rotation into higher risk assets because what happens is we start with the higher risk assets, altcoins bleed
+[2:01] to Bitcoin, then Bitcoin bleeds to stocks, and then stocks bleed to gold.
+[2:05] It just kind of rolls down the risk curve. And so now Bitcoin has already
+[2:12] dropped 50% from the high, which historically there's worse times to buy Bitcoin than when it's down 50% from the high. In 2019, we had about a 50% drop.
+[2:23] We got another rally and then of course we had the pandemic where it ultimately went down more. But I think the reason why, you know, this does feel like a
+[2:30] classic case of the bare market blues is because, you know, whether people believe it or not, whether people on social media, no matter what they're
+[2:39] posting, if they're if they're super cycle posting or permable posting or or calling out the bears for being too
+[2:45] bearish, everyone has to know deep down that there's a good chance this midterm year
+[2:54] is like all the other midterm And what I mean by that is when you look
+[3:01] at say yearly candles of Bitcoin, when you look at yearly candles, what
+[3:08] you'll notice is that the red years tend to be the midterm years, right? 2014,
+[3:16] 2018, 2022, 2026. Now, some people have pointed out
+[3:24] that because 2025 was red, perhaps 2026 will be green. I don't think that's the case. Bitcoin still had an all-time high
+[3:33] in Q4 of the post having year, which is when it always does. And I think there's an argument to be made that Bitcoin did
+[3:42] not go up as much as it could have perhaps because there was a lot more uncertainty this cycle. There was a lot of, you know, there was a much tighter
+[3:50] monetary policy this cycle, which is one of the reasons why the rest of the market did not really, the rest of the crypto market did not really participate in the bull market except for a few cryptocurrencies.
+[4:00] So, I would argue that there's a very high chance that this year is a red
+[4:07] year. And I know there's people on the other side of it that wholeheartedly believe that in the super cycle idea and
+[4:14] and some of them that used to discount the idea of the 2019 comparison, funnily
+[4:20] enough are relying on the 2019 comparison, right? They're basically saying, "All right, if we're here, then
+[4:28] hopefully this can just be over soon and then we can resume the bull market because let's assume we don't have a pandemic crash, right?" Which is not like the worst assumption.
+[4:37] The problem is assuming that this downtrend has to match this downtrend when this uptrend in 2019
+[4:46] was not anywhere close to being the same that we got this cycle. Right? So I I almost wonder if it makes sense to to to
+[4:53] just say look in a bare market that tops on apathy you get slightly lower lows and slightly lower highs. You don't
+[5:00] necessarily get that immediate 70% drop from the highs, which was characterized after you get euphoric tops, right? When
+[5:08] you get euphoric tops, you pretty quickly get 70% drops from the highs.
+[5:13] Under non-uporic tops, you get slower bleeds that occur. Now, we always said 60 to 70K was going to be a pretty
+[5:22] important level because 60 to 70K also corresponds to the to the prior all-time
+[5:30] high, right? Like if you go look at at the highs from the last cycle, that's where those highs were, right? 60 to
+[5:37] 70K. And this is why all along I said that look, a 50% drop is reasonable in
+[5:44] terms of the 2019 comparison. and it just simply gets us back to where we were last cycle. Now, one thing to note
+[5:52] is that last cycle we actually went below the highs from the cycle before.
+[5:57] So, it's not impossible for Bitcoin to drop below these levels, maybe eventually go to the 200E moving average, perhaps go below the 200E moving average like it did last cycle.
+[6:09] The reason why this is a classic case of the bare market blues is because no matter what anyone says on social media, deep down,
+[6:17] everyone sort of knows there's a really good chance this midterm year is just going to be like every other midterm year and be a bare market. And the
+[6:26] difficult part with accepting that is that it's only February.
+[6:32] And we're not even 2 months into the year and the realization of it being a bare market is hard for some people to
+[6:41] accept. For other people, they've accepted it for months. For others, it's harder to accept. I want to push back a little bit. I mean, I I do think October
+[6:48] is the most likely time for a low, but that is subject to change. I mean, if everyone just gives up and capitulates quicker, there's a chance Bitcoin could bottom before October.
+[6:59] If you look at the S&P 500, which we frequently compare to, and use the S&P to then learn about what Bitcoin may do, there's times where the S&P bottoms in
+[7:08] October, just like it did in October 2022, October 1966, October 1974. But there's occasionally where the market
+[7:16] bottomed in May. So, like in 1970, 1970 was when um I believe it was when uh
+[7:24] Arthur Burns was the Fed chair and he got he got put in I believe in early 1970 and and the
+[7:32] market ended up bottoming out going higher and then eventually we had a collapse but it took a while and to a
+[7:38] slightly lower low. So, I want to say that the most likely low for Bitcoin, in
+[7:46] my opinion, is October, but the second most likely time for a low could actually be as early as May. So, if you
+[7:53] do have a classic case of the bare market blues and you're just sitting there thinking like, gosh, how long we have to wait another seven, eight months, there's a chance it happens
+[8:01] sooner. And I just want to say like if if Bitcoin ends up you know dropping below the 200E moving average and it's
+[8:09] May and if Bitcoin is say um like if we're looking at at the balance price like if you look at the terminal price
+[8:18] chart on the term we're not looking at the terminal price here but if you just look at prior bare market lows tend to go below the realized price and the balance price. And if we're in May and
+[8:27] Bitcoin is below the realized price and it's below the balance price, it would probably be hard to be
+[8:34] deterministic too deterministically bearish at that point. It already makes sense to not be as bearish as Q4, right?
+[8:42] Like Q4 was the easy time to be bearish because that's when Bitcoin always tops.
+[8:46] After you have a 50% drop, it makes sense to be a little bit more open-minded to at least some short-term upside because a lot of times when
+[8:53] Bitcoin gets 50% drops, there is short-term upside just like there was after the 50% drop in 2019. And um
+[9:01] there's been other times where Bitcoin dropped about 50%. Where you had sort of knee-jerk reactions back up for a little
+[9:08] while. Okay. So, I I just want you to be aware that after a 50% drop, you will have some bids going on. Right now, this
+[9:16] is actually playing out a lot like it did right here in 2022 where on that first drop below the lows, you have a
+[9:25] wick and then you get these candles down, a little bit of upside, and then down again. So, what I would like to say is you guys remember how we've
+[9:32] identified that early March tends to be a local high. Let's say Bitcoin drops maybe even to the 200 week. I mean in
+[9:39] 2014 there was a wick in early February and then another wick down in late February. So but even in that case there was still a counter trend rally into
+[9:48] early March. So what if the way this plays out is weakness for the rest of this week some renewed strength going
+[9:56] into March. I don't know how low it goes. Maybe it drops here and then back up. Maybe it goes down to the 200E moving average and then back up. and then another local high in March for
+[10:04] then dropping again. I could see it playing out like that and then potentially going back down here and then maybe going below the balance price and the realized price potentially as
+[10:13] early as this summer. And if that happens by May, then maybe the case of the bare market blues won't last as long. Now, if the low is in May, we're
+[10:21] still going to have to wait until October to actually prove that it's the low. you know, um I think if Bitcoin's trading below the realized price and
+[10:29] below the balance price by by the summertime, like I would probably just turn bullish on it and hope for the best, you know, at that point because that's historically when the cycle
+[10:38] bottoms. We also can look at the year-to- date ROI of Bitcoin in midterm years. And charts like this are a great reason why we all have a classic case of
+[10:46] the bare market blues. If you look at the year-to- date ROI of Bitcoin in midterm years and you compare it to the average of prior midterm years within one standard deviation, we're right
+[10:54] where we always are at this time. In fact, we're actually a little bit below one standard dev standard deviation from the low from from from the year-to- date
+[11:03] ROI from the yearly open. So, this cycle is not anomalous so far in terms of the year the cycle draw down in the midterm
+[11:11] year. It's tracking generally the prior midterm years. You can see that we tend to fall into February and then we get a little bit of strength going into early
+[11:20] March and then we sell off and then sell off again going into April and May. This is a pretty common pattern for Bitcoin.
+[11:27] If it plays out like that, if we see weakness into February, late February, strength back into early March, and then a big drop again in like April and May,
+[11:37] depending on how deep that drop is, could dictate whether it's actually the bottom or not. So that those are my thoughts on the market. I don't think it
+[11:45] makes sense to resign yourself to the idea, you know, that it has to play out a certain way just because it has before. Let's see where we are in May
+[11:53] and then we can make the the sort of an adjustment if we need to on expectations. Like if if Bitcoin is already trading below one standard
+[12:00] deviation below, like let's say it's trading two standard deviations below the um the average year-to- date ROI in
+[12:09] May. If it's trading all the way down there, then at that point perhaps you
+[12:16] defer towards the low being earlier rather than later, but we're just not at that point yet. Like I don't know where
+[12:24] Bitcoin's going to be in in April or May. I just think that we we're going to have a little ways to go to get there. Like we we're showing weakness now.
+[12:31] Probably will continue for a little bit longer. Maybe some strength into early March and then another drop into April and May. And I think that's how it's going to play out. And then from there, we'll see if that's enough. That might
+[12:39] be enough. Maybe you don't have to have the final drop in Q4 if you don't have all that euphoria excess that occurred
+[12:47] at the top. Perhaps we can skip it this time. But in the short term, the way I would say it is this.
+[12:55] So I'll sort of write out my thoughts.
+[12:57] So in Q4, in Q4, easy to be overly
+[13:07] deterministically deterministically um I misspelled that. Deterministically uh bearish.
+[13:16] Okay. In Q1, 50% down.
+[13:23] still bearish into May but not as bearish. Okay.
+[13:33] in Q2, Q3,
+[13:38] let's say if Bitcoin is 70% down,
+[13:46] then not deterministically not bearish,
+[13:54] neutral, leaning, optimistic, if 70% down. Okay.
+[14:03] If if instead if in Q2 Q3
+[14:10] we're still only 50% down, then leaning bearish into Q4.
+[14:20] That's kind of what I'm thinking. So, I I just want people to be aware of of, you know, some of the things that'll likely play out. Another chart that
+[14:27] might be instrumental is the supply of Bitcoin in profit or loss. and just kind of recognizing that cycles tend to end or bare market lows tend to occur after
+[14:35] these two cross. They haven't crossed yet. My guess is they probably will at some point. What could get Bitcoin down there? Like, you know, people keep saying like, well, why does it have to go down there? There's no reason it has
+[14:44] to, but if if the stock market starts to show any type of weakness, that would be a great reason for why, you know, could could be something that takes Bitcoin
+[14:51] lower and maybe drops Bitcoin off of these support levels higher up. So, those are my thoughts. I know a lot of people have a classic case of the bare
+[14:59] market blues, but remember over the long term, bull markets make you money, bare markets make you rich. It's the bare markets that allow you to get in at cheaper prices so that you can then
+[15:07] enjoy the bull market. If you wait for the bull market uh to get in, then you end up not enjoying it as much. Again,
+[15:15] if you guys like the content, make sure you check out ITC Premium at into the cryptoverse.com. Links in the description below. Use the coupon code ITC50 to get 50% off your first month.
+[15:23] that coupon code will expire uh by the end of the month. And then the last thing I'll say, subscribe, give the video a thumbs up, and again, if you
+[15:32] want to read that research report we wrote on the macro where we do talk a little bit about Bitcoin, uh we were published one in January and now one in February. Make sure you check those out
+[15:40] at bjamincow.com. And you can always reach out if you have any o inquiries like speaking it if you want me to speak somewhere um or or anything like that.
+[15:49] If you're looking for more direct access, those options do exist. So, we're going to wrap it up. Thank you guys for tuning in. Subscribe and I'll see you next time.

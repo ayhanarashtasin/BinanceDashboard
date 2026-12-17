@@ -1,0 +1,194 @@
+# #140 | How low will Bitcoin go?
+Date: 2026-02-11
+Duration: 23:29
+URL: https://www.youtube.com/watch?v=WUJwW3mf6to
+Transcript Source: show_transcript
+Segments: 181 | Words: 3975
+Crypto/TA/On-Chain Indicators (6): Bull Market Support / Bear Market Resistance Bands; Realized Price / Cost Basis; Terminal Price / Balanced Price; Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; Social Risk / Social Interest; BTC Valuation Ratios (BTC/Gold, ETH/BTC, Volatility)
+Macro/Liquidity Indicators (3): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and we're going to be discussing two levels that Bitcoin historically drops
+[0:13] below in bare markets and especially in midterm years. If you guys like the content, make sure you subscribe to the
+[0:20] channel, give the video a thumbs up, and check out Into the Cryptoverse Premium at into the cryptoverse.com.
+[0:27] Link is in the description below. You can use the code ITC50 to get 50% off your first month. Let's go ahead and
+[0:35] jump in. If you want more information on why Bitcoin is dropping, as I said before, we did publish a report um about
+[0:43] a month ago on Bitcoin. And you can go find that at my website, bjaminckowan.com. It explains what crypto is currently going through right
+[0:52] now. What I'd like to talk about in this video though are two levels that Bitcoin historically drops below in bare
+[1:01] markets. Now, what's interesting is there's actually three lines apart from the price on this chart. So, the blue
+[1:09] line is the price. So, you can even remove the blue line and you'll see three other lines. The top one is the
+[1:17] terminal price. Now the terminal price is used to be a top indicator.
+[1:24] The realized price and the balance price are generally seen they're more important to follow in the bare market.
+[1:34] So in this case the terminal price this upper line up here that Bitcoin will sometimes go to in euphoria phases. It's
+[1:42] calculated by 21 times the transfer price. And the balance price is equal to
+[1:49] the transferred price minus the realized price. I'll put some of the stuff in the description below if you want to read about it. I know it's somewhat
+[1:57] complicated, but you can also just pause the video right here and read this paragraph if you want to learn more about how these things are calculated.
+[2:05] Now the first thing to recognize is that when we have euphoria, when we have blowoff tops by Bitcoin under euphoric
+[2:14] conditions, Bitcoin tends to top somewhere above the terminal price. When Bitcoin starts hitting that terminal
+[2:22] price, it's the reason to become cautious. It happened in 2011. It happened a couple of times in 2013, and it also happened in 2017. And then finally, it happened in early 2021.
+[2:34] that was the time to be cautious. Now, this cycle, Bitcoin did not go to the
+[2:41] terminal price. But the reason it did not, and we can all say in unison at this point, is because Bitcoin topped on
+[2:49] apathy rather than euphoria. If you go look at the social interest of Bitcoin,
+[2:57] what you'll see is that it's most similar to 2019 when Bitcoin topped on apathy. It didn't top because everyone from retail was fomoing in at the top.
+[3:08] It topped because basically no one was fomoing in. People just generally didn't care.
+[3:16] This same phenomenon occurred in mid 2019 which was a top that Bitcoin formed two months before quantitative
+[3:22] tightening ended. So this is familiar even if it feels very unfamiliar. It has happened before. It's just that this time it's happening on a grander scale.
+[3:33] All right. Now, in the same way that Bitcoin did not go to the terminal price
+[3:40] in 2019, you can see that it did the same thing this time where it doesn't really get close. Not even close. In
+[3:47] fact, in 2019 when Bitcoin topped, the price of Bitcoin was around 134K. At the
+[3:54] time, the terminal price was double the actual Bitcoin price. Just like in 2025,
+[4:02] Bitcoin topped at around 120 126K and the terminal price was more than double that at 275.
+[4:11] So in both cases, Bitcoin topped out about 50% of the terminal price. Now, what you'll
+[4:20] notice is that despite the fact that it topped out before getting to the terminal price, it still eventually went
+[4:28] below the realized price and below the balance price. Now, the difficult thing here is how do we know what would have happened if the pandemic did not occur?
+[4:38] We don't know, right? We don't know for sure. But what is true is that every
+[4:45] after every euphoric top, after every euphoric top, Bitcoin first goes below
+[4:51] the realized price and then later it goes below the balance price. And when Bitcoin goes below the balance price, that is normally when Bitcoin bottoms.
+[5:01] So Bitcoin bottomed in October of 2011.
+[5:05] um sort I mean it it bottomed right there in 2011 when Bitcoin went below the balance price. If you look at 2015,
+[5:13] Bitcoin bottomed when it capitulated below the balance price. In 2017 or 2018, Bitcoin bottomed when it went
+[5:20] below the balance price. And then in 2022, Bitcoin bottomed when it went right to the balance price right here.
+[5:29] Now on on the on the realized price or sorry, the balance price back then was 15.6. 65K. We know that Bitcoin went
+[5:36] about $100 below that, maybe $200 below that. So, every cycle, every midterm year, Bitcoin has ultimately gone below
+[5:45] first the realized price and then it goes below the balance price every single time.
+[5:54] The one scenario where Bitcoin topped on apathy rather than euphoria,
+[6:02] it also went below the balance price eventually.
+[6:07] So obviously we could debate what would 2019 have looked like without the pandemic.
+[6:14] We can talk about a lot of things, but the fact is is that every midterm year bare market has led to Bitcoin
+[6:22] eventually going below the balance price before you get a durable bull market to
+[6:29] all-time highs. The only other time in history where we topped on apathy, we also went below the balance price during
+[6:37] the pandemic crash. I'm not suggesting we are going to have a pandemic style
+[6:44] crash. What I am suggesting is that in 2019 we had an inverted yield curve that
+[6:51] then uninverted and then we had a crash and it was because of the pandemic. this cycle we had an inverted yield curve that
+[7:00] recently uninverted and I can't tell you the narrative for what it will be but my guess is that it'll ultimately play out
+[7:08] the same way in the sense that there's a good chance that before Bitcoin gets a
+[7:15] durable bull market to all-time highs I would say there's pretty good odds that Bitcoin would drop below the realized
+[7:23] price which is currently at 55k K and the balance price is currently at 40K. Now,
+[7:33] everyone keeps asking me where is Bitcoin going to bottom. The reality is is no one knows, right? No one really
+[7:40] knows. All we can say we we can look at the charts and say look all the prior bare markets have been a little bit easier to manage. The first one was 93%
+[7:48] 94. The second one was 87. The third one was 84. The next one was 77.
+[7:56] If you look at this, what you'll notice is that about every cycle, it tends to be about 7% better, right? So like 94,
+[8:03] 93, let's just call it 93 to 87, then 87 to 84, maybe not 7%, but that was only about 3%, but then the next one was
+[8:12] about 7 to 8%. You know, is it possible that the next bare market ends up being about 70%.
+[8:20] If it is, that would put Bitcoin just below the balance price.
+[8:27] If it goes a little bit lower, it would put it below the realized price. Now, if we go below the balance price, it'll
+[8:35] likely take some time to get there, right? I mean, it we wouldn't like we likely would not go there overnight. If
+[8:42] Bitcoin were to go there, let's say by May, then there's a chance that could actually be the bottom. If it doesn't go
+[8:49] there by May, then we still have to contend with the fact that hey, we still might have that capitulation that we normally get in the fourth quarter of
+[8:57] the po of the midterm year. And and it's it's difficult to navigate that because what usually happens is Bitcoin gets a
+[9:05] pretty big drop early on in the midterm year and then it'll just go sideways for a while, right? It'll go sideways for a
+[9:13] while and it'll feel calm and then at the end of the year we get the final drop, right? All right. In this case, it ended up being late 2014, early 2015.
+[9:22] But it's a very common pattern where the first pattern is down. Eventually, we go sideways. Usually, we go sideways until
+[9:29] the the bull market support band, in this case, the bare market resistance band catches up to the price and then it pushes Bitcoin to make a decision. And historically, it pushes it down into Q4.
+[9:40] So, that is what I would look at. These are these are different indicators that you can use to try to better understand where Bitcoin might bottom. Recognize
+[9:49] that both the realized price and the balance price are moving targets. So while the realized price today might be
+[9:57] 40K and while the balance price today or sorry while the realized price might be 55K and the balance price might be 40K
+[10:06] they're going to be different in 6 months, right? Like they're not going to be the same. You know, if you go back and look at at where these things were
+[10:13] back in uh November 2024, the terminal price or the the balance price was 25K and the realized price was 33K. So
+[10:20] there's they're not set in stone. It's just that historically this is how it plays out. Now you might think, well, if everyone is watching this, then surely
+[10:28] it can't happen. But I would encourage you to go back to some of the stuff we talked about in 2022 because we also
+[10:35] talked about this stuff back in 2022 and Bitcoin ended up bottoming right below the balance price and it occurred right
+[10:43] after FTX fell. Even though at the time it felt like the world was falling, you know, caving in and and we were never going to go back to all-time highs.
+[10:50] That's ultimately where Bitcoin bottomed. So perhaps the way we get Bitcoin into a more
+[10:58] durable bull market is to go first below the realized price and then below the balance price. It
+[11:07] could take some time to get there. I'm not suggesting it has to happen immediately. Um but at the same time when you look at a chart like this, it's
+[11:16] not like it doesn't have to happen immediately either. you know, uh, in 2022, in fact, after Bitcoin broke the
+[11:24] lows, after Bitcoin broke these prior lows, it it didn't really spend a lot of time waiting around, right? Like it it
+[11:32] essentially broke these lows. It consolidated for about a month and then Bitcoin from the
+[11:39] level that from the low, Bitcoin then dropped another 40% or so, right? So, a 40% drop from say 75K
+[11:48] would put Bitcoin a little above it would put it a little above the balance price. But it does go to show you just
+[11:57] how cyclical the market is. I get the counterpoint, right? Like if you're a bull, you're going to look at this and say, "Well, the the the silver lining is
+[12:06] that we topped on apathy rather than euphoria." And so if you exclude the pandemic, maybe there's a chance that this capitulation doesn't have to
+[12:14] happen. And that might be true. But the one thing I've found over the last few months, and and maybe you guys can
+[12:21] correct me if I'm wrong, but it seems to me that the people that were very bullish in like December are the ones
+[12:31] that seem a lot more convinced that the low is in. the people that were more bearish in December seem to be a lot
+[12:39] more open-minded to the price going lower eventually.
+[12:44] So, I I've seen a lot of people put out these videos and these tweets and they're they're basically saying that, you know, this has to be the bottom, but
+[12:51] if you go back and and listen to what they told you, say 3 months ago, they would have called for a super cycle and for a, you know, for for an extended
+[13:00] cycle. So what what typically happens is when bare markets start when when the Bitcoin bare markets start
+[13:09] no one believes it. Hardly anyone believes it. We try to tell people that's happening but we get a lot of push back. Everyone's like but the business cycle but liquidity but M2 whatever narrative they want to say.
+[13:19] That's what normally happens and only a few people believe in the bare market.
+[13:23] The next leg more people start believing but the super cycle guys still believe that they are right. there there's some
+[13:30] hold outs for believing in it. But then by the time we get the next leg down eventually then they finally capitulate
+[13:39] and they believe in the bare market but they normally believe in the bare market by the time the bare market is over. So
+[13:45] then the people that were bearish up here, they were able to have a more of a level
+[13:54] head and think a little bit clearer. But think about it. If you're a if you're an influencer and you've been bullish on
+[14:03] Bitcoin ever since October, you're going to try to find the reason for why it's not a
+[14:11] bare market, right? You're going to try to find the rationale for why, you know,
+[14:18] the super cycle will happen because, you know, that's what you've been telling people. So, you're you're going to have bullish goggles on. You're not going to
+[14:26] have bear goggles on. you're going to have bull goggles on. So, anytime you look at a chart like this, you're going to say, "Oh, yeah, but look at this this scenario. What if it hadn't been the
+[14:33] pandemic? Like, would it have happened?" We don't know. What we can say is that every bare market for Bitcoin has
+[14:41] bottomed after especially in going into the midterm years after Bitcoin goes below the
+[14:49] realized price and below the balance price. That is what has always happened.
+[14:55] It's happened in every midterm year or going into the next year and it even happened in 2019 2020 because of the pandemic crash. There's always a reason.
+[15:04] I don't know what it's going to be this cycle, but my guess is that it's going to play out the same way. And if and when that happens later this year, what
+[15:13] you'll likely see happen is a lot of the people that were bullish early on and
+[15:20] even over here, they will finally flip bearish. they'll have a harder time buying because they'll finally realize
+[15:28] they need to take their bull goggles off, but then they'll take their bull goggles off and put their bear goggles
+[15:34] on just as the bottom is forming. Just as the bottom is forming. And this is the way the cycle works.
+[15:44] No one wants to believe it's a bare market early on.
+[15:48] Half the people want to believe it when we're in the middle of it. by the end of it, everyone believes. And when everyone
+[15:55] believes, that's when it's time to turn bullish. So, to some degree, the fact that I see people continuing to bull
+[16:03] about about stuff and say that, you know, like that that the cycle is is going to continue from here and and go to new highs, it makes me somewhat more
+[16:12] confident, right, in the views that that that I've expressed because if if there was no push back, then I would start to question my own views a little bit more.
+[16:20] Um, but I I'm curious as to what you guys think because that that's at least my experience. It seems like the people that haven't really expressed any
+[16:27] bearish outlook at all are a lot more convinced that this is the low than the people that were bearish over here. And
+[16:37] I think it's it's a and I've fallen into that before, right? Like I've fallen into that before. If you if you miss the top, you you pine for it, right? Like you really just hope that you can get a
+[16:45] move back up there just so you can say I told you so. Um, but a lot of times the market doesn't give, you know, give
+[16:52] people what they want. Um, and especially with Bitcoin going into a midterm year, this pretty clearly looks like the bare market resistance band.
+[17:00] And the way I think it's going to play out is you have your you you have your capitulation low here in February. It
+[17:07] can hold for a little while. My guess is there's a good chance it could hold until March, maybe even April. we could see a little counter trend move, but
+[17:15] ultimately I I do think Bitcoin um will drop again going into April and May and and perhaps then we can talk more about
+[17:23] what does the market look like? You know, where are we with respect to the terminal price? Where are we with respect to the realized price? You know,
+[17:31] if you look at the supply in profit and loss, when you look at that, have these two
+[17:38] lines crossed? because these two lines always cross every bare market.
+[17:43] Just always happens even in the pandemic, right? Like they crossed. So that's where I am with this stuff. And I
+[17:50] I hope you guys can appreciate like why sticking to the data makes a lot of sense. One thing I will say and I'll go
+[17:59] is that bare markets make fools of both bulls and bears. They really do. And you
+[18:06] might not appreciate that yet, but sometime during this bare market, the bears are going to look like absolute
+[18:13] morons. But that doesn't mean they're wrong. And it happens every cycle. There is a big counter trend rally at some point. It draws a lot of people back in.
+[18:25] It makes the bears look like idiots, but the bears are right. Okay. And one of the things about that, like one of
+[18:33] the ways the reasons why this plays out is because usually in and I know this seems counterintuitive. Oftentimes in
+[18:40] bare markets, price goes up more often than it goes down. So there's a lot of times in like bare markets where the
+[18:49] price is trending up. So it feels a lot of times it feels like a bull market
+[18:56] because most days you log on and look at the price, it's going up.
+[19:01] It's just that when there's drops, they tend to occur very quickly. And you can already look at the current bare market.
+[19:08] We just had a period from mid November to mid January where price was going up, right? Like it's two months where price was going up.
+[19:18] Yes, it's been going down for the last month and there was a month before that.
+[19:22] But at some point, we're probably going to have another twomonth counter trend rally.
+[19:28] And when that happens, maybe it happens now, I don't know. When it happens, the bears will look like morons.
+[19:37] But remember, bull bull markets make everyone seem like they're a genius, but bare markets make fools of both bulls
+[19:46] and bears. Did you know that the most insane rallies tend to happen in bare markets?
+[19:54] It's because a lot of people just get caught off sides. They come in late.
+[19:57] They bet on the trend late and then the market rips them a new one, goes back up, liquidates them, and then goes down.
+[20:03] And this is why, you know, I don't really recommend leverage trading and all that stuff because you could be directionally correct, but the short-term movement can wipe you out.
+[20:12] So, those are my views um on on sort of this current price action by Bitcoin and and some of the indicators that might be useful for identifying an actual low.
+[20:23] Um, I don't think it makes sense to get married to a single price. I think it more so makes sense to look at it in terms of time and the cyclical nature of
+[20:31] Bitcoin. If by October or May, if by either of those two months a lot of these things are are are aligning, then
+[20:39] it would be hard to remain bearish on it. But for now, I will say this, I'm not as deterministically bearish as I
+[20:47] was because I feel like the first 50% is the easy part of the bare market. It's that it's that next. It's like that 60%
+[20:54] draw down, the 70% draw down. That's what's harder, right? That's what's harder because you have to be a little bit more patient. And it can take time
+[21:02] to get there, but historically it it does get there.
+[21:07] I'm not suggesting that you can't buy Bitcoin or anything. What I am saying is that look, despite how many of you love Bitcoin, I also like Bitcoin. There's
+[21:16] just better things right now. And one of those things, as I've mentioned, is gold, right? You don't have to like it, but just like for three or four years I
+[21:24] told you guys altcoins were bleeding to Bitcoin, I've been telling you guys for a long time that Bitcoin is bleeding to gold. And every single week, people
+[21:33] think they can time the momentum shift of this. And every single week, Bitcoin continues to bleed against gold. Yes,
+[21:40] there will be counter trend rallies, but my guess is that if Bitcoin can sweep the high on gold from the prior cycle,
+[21:47] it can probably sweep the low, too. So, that's kind of how I deal with the FOMO.
+[21:52] Uh, the fear of missing out on on what if you miss out on a bull market is that look, if you want to put your money somewhere, typically putting it into Bitcoin in the early part of the midterm
+[22:00] year is not the best idea. Especially when you consider that over over the yearly time frame, Bitcoin bleeds to
+[22:07] gold every midterm year, 2014, 2018, 2022, 2026. Some people are going to say, "Well, it bled in 2025." That's
+[22:15] Bitcoin's problem. That's not gold's problem. Just because it bled in 2025 don't mean it won't bleed in 2026. This is the initial capitalization phase of
+[22:24] Bitcoin. Now it's found a new normal. I I told you guys the same thing about altcoins a long time ago. A lot of people didn't want to believe it and yet
+[22:32] here we are where altcoins had their initial capitalization phase. Look at the look at the longer term time frame
+[22:39] on this. Altcoins had their initial capitalization and then they've stalled out. This is all it's against Bitcoin. So those are
+[22:46] my views. If you guys like the content, make sure you subscribe. Give the video a thumbs up. Let's try to get to a million subscribers. Remember, ITC50.
+[22:53] Use that coupon code at checkout to get 50% off your first month of ITC Premium.
+[22:58] We do three videos a week. We have two pre pre-recorded videos. I also do an AMA typically on Thursdays. So, make sure you guys check that out. We also
+[23:05] have a lot of other stuff included in the subscription. Links in the description below. And if you want a written report for why, you know, for for this kind of stuff, just check out
+[23:14] the website benjamincount.com. Go to reports, get report, and you can view the risk memo that we published back on January 15th when Bitcoin was at 97,000.
+[23:25] Thank you guys for tuning in again. Subscribe and I'll see you next time. Bye.

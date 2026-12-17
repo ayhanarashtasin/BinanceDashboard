@@ -1,0 +1,69 @@
+# #82 | Bitcoin: Bear Market Resistance Band
+Date: 2026-06-21
+Duration: 7:21
+URL: https://www.youtube.com/watch?v=d71wYhwKpFY
+Transcript Source: show_transcript
+Segments: 56 | Words: 1426
+Crypto/TA/On-Chain Indicators (4): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Realized Price / Cost Basis; Social Risk / Social Interest
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and we're going to be discussing the bare market resistance band. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at intothecryptoverse.com.
+[0:19] We are going to be ending that sale very soon. So, make sure you guys check that out. And uh let's go ahead and jump in.
+[0:24] So, Bitcoin is still well below the bare market resistance band. And one of the things we talked about previously is how
+[0:31] within bare markets, Bitcoin will test that band multiple times. And some of those times it even goes above it
+[0:38] slightly. But you can see that to expect multiple rejections by the bare market resistance band in bare markets, right?
+[0:47] I mean, that's why we call it the bare market resistance band is because in the bare market, Bitcoin really struggles to sustain itself to sustain itself above
+[0:55] it. The only time, you know, the only bare market where we really got above it for any longer period of time was in 2014, you know, where we got above it
+[1:04] for a little while, but it still was relatively shortlived.
+[1:10] Like, it's not like it lasted that long before we ended up continuing down. So
+[1:17] right now what it seems like is happening is you have the 200week moving average kind of trending up.
+[1:26] You have the bare market resistance band trending down and Bitcoin is is like moving between these two things and
+[1:35] trying to figure out which way it's going to break.
+[1:38] Now, clearly knowing the four-year cycle history of Bitcoin, like you have to at least be open-minded to the idea that it could
+[1:46] eventually break down like it did in, you know, the end of 2022 and the end of 2018 and the end of 2014, right? Like I
+[1:53] mean, like I'm not saying it has to. Uh but, you know, it would it would be foolish to pretend like it can't happen
+[2:00] because this is what we've seen happen every midterm year. And you know, we go through these discussions and I make these videos and then someone I I I
+[2:08] offend someone who's convinced the low is in like they have been multiple times before. And you know, the the hard thing is like you could believe the low is in
+[2:16] for Bitcoin. And maybe you're right, but you can believe that and still kind of recognize that, hey, yeah, you still
+[2:24] could see it go a little lower as the year goes on. And and one of the reasons I say that frankly is just because if you look at things like the the realized
+[2:33] price for Bitcoin, you know, like normally it goes below it in bare markets and we just simply haven't gone below it yet, right? And and so for me
+[2:42] it makes me think that all right well we we likely will go below it at some point later on this year. I don't know exactly when, but it seems like a a likely
+[2:49] outcome. Now right now the bare market resistance band to the upside is around $70 to $74,000.
+[2:56] Okay. So, we're not really that far removed from it. I know that feels like a lot, but I mean, we had a week in June
+[3:03] where Bitcoin opened the the week at 73K and closed the week at 63K. So, we dropped $10,000 in a single week. So,
+[3:14] let's see how this plays out. What usually happens, and again I I I can't say what will happen, but I'll say what usually happens is that Bitcoin will
+[3:21] form a form a low in the early part of the summer and then it'll get some type of counter trend rally in the later part
+[3:28] of the summer. So if you look at at Bitcoin in, you know, in 2022, you can see that it it found a low in June uh
+[3:37] and still stayed still stayed weak into early July and then had this counter trend rally into like late July and August. And then if you look at 2018,
+[3:45] you can see that Bitcoin found a low in like really late June, still stayed weak in in about mid or early July, had that
+[3:52] counter trend rally in late July. So, and then in 2014 was a little bit different because we didn't really top until June. So, that's not the best comparison, but I mean, you can see like
+[4:00] what what usually happens is that Bitcoin forms a low sometime kind of in the early part of the summer. I I would say June is is when it tends to form,
+[4:09] but a lot of times the weakness will still persist into July. The last two bare markets. It the July weakness was
+[4:17] still a higher low, but obviously it's not guaranteed to be that way. If you look at the 2014 move, you know, Bitcoin
+[4:24] actually was dropping in July, okay, after a pretty big move at the very end of July. So, I'm not like the path to
+[4:34] get to to the market cycle low is very hard to nail down. And this is why I said at the very beginning of the year, late last year, I was like, "Look guys, just pretend like Bitcoin doesn't even exist for the first half of this year.
+[4:44] Ignore it. Assume all counterturn rallies get faded and that we eventually go lower and then start looking at it more seriously in the second half of the year." Well, we're only about a week, a
+[4:53] little over a week away from the second half of the year. And some of the onchain indicators have reset, but not all of them.
+[5:00] What I would say is is you know Bitcoin is my guess is that it will eventually
+[5:07] break lower but that doesn't mean you can't have counter trend rallies before that happens. Um, so you know, I don't
+[5:16] really want to try to nail down timing of exact things. Like I don't know exactly when things are going to occur, but it is true that you will often find
+[5:25] sort of these lows that occur somewhat cyclally cyclally like ear like Q1 um like tends to be around February and
+[5:34] then June and then Q4. And you can kind of see it over here too like February, June and then Q4.
+[5:41] What's interesting is the altcoin market in 2018 bled out while Bitcoin was going sideways. So you might actually see and that happened in July like the altcoin
+[5:49] market got annihilated in July 2018 and Bitcoin was basically doing okay. So you could and it's not impossible for something like that to happen because if
+[5:57] you look at at social interest it's completely dropping off like if you look at the social risk that we talked about
+[6:04] the other day like it's been dropping fairly quickly for a long time. Um, and so when you think about like the
+[6:13] hundreds of thousands of altcoins that exist and you have fewer and fewer retail buying those alts, then it wouldn't be like the most outlandish idea to say that, hey, maybe some of
+[6:22] these alts will won't have, you know, the best time. Um, and so like that's a consideration to
+[6:29] make, but I mean, as far as Bitcoin goes, you know, like it's still it's basically, as I've said before, like it's kind of between a rock and a hard
+[6:37] place, right? like you're you're getting rejected by the bare market resistance band and then you're also trying to hold support at the 200E moving average which it has previously found some success at.
+[6:47] It's just that last cycle it it managed to go through it. But when it went through it, it was it was in June and we're in June now. And so if if we can
+[6:55] continue to hold it, then it would it would raise the odds of of maybe a brief counter trend rally into July kind of like we got in 2022.
+[7:07] So, just some things to consider. Those are my thoughts. That's the update to the bare market resistance band. If you guys like the content, make sure you subscribe. Give the video a thumbs up.
+[7:14] Again, check out the sale on Into the Cryptoverse premium at into the cryptoverse.com. I'll see you guys next time. Bye.

@@ -1,0 +1,157 @@
+{
+ "id": 63,
+ "file": "063_2026-08-06_CmGkfyot8qY_Bitcoin_Where_in_the_Cycle_Are_We.txt",
+ "title": "Bitcoin: Where in the Cycle Are We?",
+ "date": "2026-08-06",
+ "duration": "24:00",
+ "url": "https://www.youtube.com/watch?v=CmGkfyot8qY",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen argues the four-year cycle, which dictates when lows occur, is intact: Bitcoin topped on schedule and, at day 1,354 of cycles that usually last 1,430-1,440 days, is in the back ~30% of the bear market with the low most likely between late September and mid-December (October favored). Every lens he uses (from the low, from the peak, from the halving, presidential terms, YTD, midterm averages, weekly MAs) says the same thing, and he is DCAing for the next bull market.",
+ "key_takeaways": [
+  "Day 1,354 from the last low versus prior bottoms on days 1,432 and 1,436; day 304 of the bear versus an average bottom on day ~406.",
+  "Bottom window late September to mid-December; lows drifting January to December to November make October a candidate; this is time-based capitulation, which takes about a year.",
+  "2025 resembles 2019 (top ~2 months before QT ended, three Fed cuts, no alt rotation, rising BTC dominance); BTC sits at the 200-week MA after losing the 50W and 100W, as in prior bears."
+ ],
+ "items": [
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring pattern of lows (and highs) roughly every four years, driven by psychology, liquidity and the presidential cycle.",
+   "how_used_here": "The cycle refers to the lows, not the highs: tops can shift, but lows recur about every four years (stocks show it too). Being in a four-year cycle does not make Bitcoin a bad investment.",
+   "evidence": "[5:50] The four-year cycle tells you when the bottoms tend to occur."
+  },
+  {
+   "name": "ROI After Cycle Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return measured from each cycle's low, plotted by day count to compare when tops and bottoms occur.",
+   "how_used_here": "Tops came on days 1,069, 1,059 and ~1,050, so BTC topped when it always tops. Prior bottoms came on days 1,432 and 1,436; today is day 1,354 of cycles that normally take 1,430-1,440 days.",
+   "evidence": "[8:50] of cycles that normally take 1430 to 1440 days."
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "How far price sits below its prior cycle peak, compared across bear markets.",
+   "how_used_here": "Measured from the high, this bear has been milder than the last three and BTC is well above the average path, probably because the apathetic top had fewer retail panic sellers.",
+   "evidence": "[9:31] this bare market has not been as bad as the last three"
+  },
+  {
+   "name": "Time from Cycle Top / Bottom",
+   "type": "indicator",
+   "what_it_is": "Counting days since the cycle top to estimate how far along the bear market is.",
+   "how_used_here": "On average the bottom comes around day 406 after the top; BTC is on day 304, about three-quarters through. He places BTC in the back 30% of the bear market after 10 months.",
+   "evidence": "[10:10] on average the bottom occurs uh on day 406 or so"
+  },
+  {
+   "name": "Halving Cycle ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's price path measured from each halving date, compared across halving cycles.",
+   "how_used_here": "Halving-to-halving, this stretch has always been weak: the last two cycles were trending down, and after the first halving BTC hugged its lows for a year (Jan 2015 low ~$166 vs ~$162 in August on some exchanges).",
+   "evidence": "[10:38] during this time, Bitcoin has always been sort of trending down or somewhat weak."
+  },
+  {
+   "name": "Presidential-Cycle Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return path measured from each US presidential inauguration day, compared across terms.",
+   "how_used_here": "Under Trump's second term BTC is at the same drawdown as at this point of Biden's term; back then a small rally faded, the cycle bottom formed and the next bull began.",
+   "evidence": "[14:01] from the presidential terms compared compare Bitcoin and Trump's second term to to Joe Biden."
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, overlaid across years.",
+   "how_used_here": "Seasonally, 2026 looks like a less volatile version of 2018: the lows and the lower highs line up.",
+   "evidence": "[14:34] less volatile version of 2018. The lows align with each other, the lower highs align."
+  },
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's average path in US midterm years, here shown with a one-standard-deviation band.",
+   "how_used_here": "2026 remains within one standard deviation of the average of the last three midterm years.",
+   "evidence": "[14:51] still within one standard deviation ban of the average of the last three midterm years"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model that midterm years are Bitcoin bear years lasting about a year, with the low late in the year.",
+   "how_used_here": "Prior bears lasted about a year, hence his October call; the typical bottom window is late September to mid-December (2018 fell out mid-November and bottomed in December, 2022 in November).",
+   "evidence": "[12:47] through mid December is normally when you would expect it to bottom."
+  },
+  {
+   "name": "Cycle Low Timing Drift (Lows ~1 Month Earlier Each Cycle)",
+   "type": "framework",
+   "what_it_is": "Observation that Bitcoin's cycle lows have arrived about one calendar month earlier each cycle.",
+   "how_used_here": "Speculating 'dubiously', lows went from January (2015) to December (2018) to November (2022), so 'why not October?'",
+   "evidence": "[13:16] We're going to speculate dubiously, right? to a December bottom to a November bottom."
+  },
+  {
+   "name": "Time-Based Capitulation",
+   "type": "framework",
+   "what_it_is": "A bear market that bottoms through a long grind in time rather than a single sharp crash (price-based capitulation).",
+   "how_used_here": "2019-2020 bottomed via price-based capitulation (pandemic); this bear has had none, so it looks like time-based capitulation, which normally takes about a year to play out.",
+   "evidence": "[18:17] We haven't really had that. we've had where we're looking more at timebased capitulation"
+  },
+  {
+   "name": "Business Cycle Framework",
+   "type": "framework",
+   "what_it_is": "Interpreting Bitcoin through the macro business cycle (Fed policy, liquidity) alongside its own four-year cycle.",
+   "how_used_here": "Both can be true: Bitcoin runs a four-year cycle inside a business cycle. 2019 is the best macro comparison to 2025, and its post-apathetic-top downtrend aligns with the 2026 bear.",
+   "evidence": "[16:34] basically have Bitcoin operating within a four-year cycle that's also operating within a business cycle."
+  },
+  {
+   "name": "Fed Balance Sheet / QT / QE",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's balance-sheet policy: quantitative tightening (shrinking) or easing (expanding).",
+   "how_used_here": "Bitcoin topped about two months before QT ended in both cases: June 2019 versus QT ending August 2019, and similarly in 2025.",
+   "evidence": "[16:57] Bitcoin topped about two months where QT ended in both cases."
+  },
+  {
+   "name": "Fed Funds Rate / FOMC Decisions",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's policy interest rate and its rate decisions.",
+   "how_used_here": "In both 2019 and 2025 Bitcoin topped in a year with three Fed rate cuts around the same time.",
+   "evidence": "[17:06] Bitcoin topped in the year there were three rate cuts around the same time."
+  },
+  {
+   "name": "Bitcoin Dominance",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's share of total crypto market capitalization.",
+   "how_used_here": "In 2019 and 2025 Bitcoin topped on apathy, with social interest trending down and Bitcoin dominance trending up instead of rotating into altcoins.",
+   "evidence": "[17:12] Bitcoin topped on apathy where social interest was trending down and Bitcoin dominance was"
+  },
+  {
+   "name": "Apathetic Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Distinguishes cycle tops driven by retail euphoria and altcoin rotation from quiet tops with little retail participation.",
+   "how_used_here": "The lack of an altcoin rotation or euphoric rally does not matter: BTC still topped on schedule, and the apathetic top explains the shallower drawdown.",
+   "evidence": "[7:21] It does not matter that there was not a rotation into altcoins."
+  },
+  {
+   "name": "S&P 500",
+   "type": "macro",
+   "what_it_is": "The US large-cap stock index.",
+   "how_used_here": "Stocks also show lows about every four years (2018, 2022) yet index funds are great long-term investments. BTC does not follow stocks in midterm years: in 2018 stocks fell 6% while BTC fell 73%.",
+   "evidence": "[15:13] Bitcoin never follows the stock market in midterm years."
+  },
+  {
+   "name": "Weekly MA Breakdown Sequence (50W / 100W / 200W SMA)",
+   "type": "indicator",
+   "what_it_is": "The 50-, 100- and 200-week simple moving averages, which Bitcoin loses in sequence during bear markets.",
+   "how_used_here": "In every bear BTC first loses the 50-week, then the 100-week, then reaches the 200-week (last cycle even ~300-week). Now BTC is right around the 200-week MA - 'this time is not different'.",
+   "evidence": "[20:53] once you lose the 50 then you lose the 100 then you go to the"
+  },
+  {
+   "name": "Dollar-Cost Averaging (DCA)",
+   "type": "strategy",
+   "what_it_is": "Buying a fixed amount at regular intervals instead of trying to time a single entry.",
+   "how_used_here": "DCAing in the second half of the midterm year is likely fine long term. He started buying below $60K; buying in summer 2018 and 2022 hurt for months but did not matter 6-12 months later.",
+   "evidence": "[9:06] if you start DCAing Bitcoin in the second half of the midterm year"
+  },
+  {
+   "name": "Into The Cryptoverse (ITC) Platform",
+   "type": "tool",
+   "what_it_is": "Cowen's subscription website of crypto and macro charts.",
+   "how_used_here": "He shows the platform's cycle charts: ROI from the low, from the peak, from the halving, presidential returns, YTD ROI and midterm-year averages.",
+   "evidence": "[3:49] Before we get into the the charts on the platform"
+  }
+ ]
+}

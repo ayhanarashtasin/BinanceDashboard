@@ -1,0 +1,80 @@
+{
+ "id": 66,
+ "file": "066_2026-07-30_7vNA0geUryY_Bitcoin_The_End_of_July.txt",
+ "title": "Bitcoin: The End of July",
+ "date": "2026-07-30",
+ "duration": "7:41",
+ "url": "https://www.youtube.com/watch?v=7vNA0geUryY",
+ "speaker": "Benjamin Cowen",
+ "summary": "July 2026 (+10.5%) delivered the typical midterm-year relief rally after the June low, but Cowen expects the next window of weakness to begin within two to three weeks, with a correction in the latter part of Q3 helped by a rising 10-year yield as in 2023. If it follows prior bear markets, he hopes the cycle bottom is in or close by around November.",
+ "key_takeaways": [
+  "Midterm Julys: 2026 +10.5%, 2022 ~+20%, 2018 ~+38%, yet August and September were red in 2022, 2018 and even 2014.",
+  "No one knows if BTC reaches the Bear Market Resistance Band or 200-day MA; in 2022 it did not, in 2018 it tagged the band in late July.",
+  "The 10-year yield is rising again ('the bond market is starting to revolt'); he expects a late-Q3 correction and a bottom around November."
+ ],
+ "items": [
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's historical monthly returns during US midterm-election years.",
+   "how_used_here": "July 2026 is up ~10.5%, versus ~+20% in 2022 and ~+38% in 2018. July often brings relief, but August and September were red in 2022, 2018 and 2014; August 2022 ended -15% despite a strong start.",
+   "evidence": "[1:09] So July in midterm years often acts as some relief."
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Counter-trend bear-market rallies that bring temporary relief before weakness resumes.",
+   "how_used_here": "Every June low in midterm years led to a rally into July, sometimes into August (to mid-August in 2022), before the window of weakness returned later in Q3. 2014 was the exception, with an October low.",
+   "evidence": "[2:16] every time you get a low in June, you get a rally"
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA / 21-week EMA band acting as overhead resistance in a bear market.",
+   "how_used_here": "No one knows if BTC will reach it. In 2022 BTC did not reach it after the June low and only reached it in November; in 2018 it hit the band near the end of July.",
+   "evidence": "[3:19] whether Bitcoin's going to reach the bare market resistance band"
+  },
+  {
+   "name": "200-Day SMA",
+   "type": "indicator",
+   "what_it_is": "The average daily closing price over the last 200 days; a medium-term trend line.",
+   "how_used_here": "After the April 2022 rejection BTC did not regain the 200D until January 2023; in 2018 it almost reached it in late July/early August but did not touch it from ~April 2018 to April 2019.",
+   "evidence": "[3:39] the 200 day moving average until January of the following year."
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, overlaid across years.",
+   "how_used_here": "2026 overlaid on 2018 more or less lines up; in 2018 the window of weakness resumed within a day or two of this point, while in 2022 it took a bit longer.",
+   "evidence": "[2:39] the year-to- date ROI of Bitcoin in 2026 and overlay that"
+  },
+  {
+   "name": "10-Year Treasury Yield",
+   "type": "macro",
+   "what_it_is": "The yield on 10-year US government bonds, a key gauge of long-term borrowing costs and financial conditions.",
+   "how_used_here": "In 2023 BTC fell from July as the 10-year yield rose; it is rising again with the Fed not raising rates, pointing to a correction in the latter part of Q3 like 2014, 2018, 2022 and 2023.",
+   "evidence": "[4:55] the 10-year yield is starting to make that"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model of midterm years: a low by late June/early July, a July counter-trend rally, weakness in August-September, then a late-year cycle bottom.",
+   "how_used_here": "The low by late June/early July and the July rally both played out ('check'). The next window of weakness should start within 2-3 weeks (mid-August in 2022, early August in 2018); bottom hoped for around November.",
+   "evidence": "[4:14] if history is any indication, the next window of weakness is going to"
+  },
+  {
+   "name": "ROI After Cycle Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return measured from each cycle's low, used to compare low-to-low cycle lengths.",
+   "how_used_here": "Measured low to low, just a few more months would bring this cycle to the same length as prior bear markets.",
+   "evidence": "[6:45] If you go to the ROI from the low chart"
+  },
+  {
+   "name": "Dollar-Cost Averaging (DCA)",
+   "type": "strategy",
+   "what_it_is": "Buying a fixed amount at regular intervals instead of trying to time a single entry.",
+   "how_used_here": "Not financial advice, but he says a DCA strategy normally works better than trying to time the exact bottom.",
+   "evidence": "[7:01] normally a DCA strategy is going to work best rather than trying to time"
+  }
+ ]
+}

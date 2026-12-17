@@ -1,0 +1,113 @@
+# #129 | Bitcoin: The Structure of a Bear Market
+Date: 2026-03-10
+Duration: 12:59
+URL: https://www.youtube.com/watch?v=xH1eaS-Gkfg
+Transcript Source: show_transcript
+Segments: 100 | Words: 2223
+Crypto/TA/On-Chain Indicators (1): BTC Valuation Ratios (BTC/Gold, ETH/BTC, Volatility)
+Macro/Liquidity Indicators (1): Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (1): Risk Management / Profit-Taking / Hedging / Portfolio Allocation
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and we're going to discuss bare market structures. If you guys like the
+[0:11] content, make sure you subscribe to the channel, give the video a thumbs up, and also check out into the cryptoverse premium at intothecryptoverse.com.
+[0:20] Link is in the description below or the pinned comment. You can also check out the newsletter we put out monthly. We put out macro memos. You can find that at bjamancow.com.
+[0:31] Let's go ahead and jump in. So, in this video, what I'd like to do is generally talk about a bare market structure
+[0:40] versus what we saw this past cycle in the bull market.
+[0:45] One of the reasons why bare markets are so challenging to navigate is that a lot
+[0:52] of times Bitcoin spends a lot more time going up in bare markets than going
+[1:00] down. Now, that might seem counterintuitive, but when you think about it, for months at a time, the
+[1:07] price of Bitcoin will generally trend higher and then for like a week or two, it'll capitulate to a new low. And and during that time, there's a lot of
+[1:16] people panicking and and the people that have been bullish since the top will keep telling you to buy the dips. It
+[1:22] keeps dipping and then eventually you form a low that then holds as the low for a while until it doesn't. And so in
+[1:31] bare markets, what you'll notice is that a lot of times Bitcoin will spend more time generally trending higher than
+[1:40] trending lower. Think about the low that Bitcoin set on November 21st. Think
+[1:47] about that low. Now, what you'll notice is how Bitcoin generally trended up for for a couple of months, right? It it
+[1:55] ended up putting in a local high on January 14th.
+[2:01] But when you think about when the low was set, so when the high was set, Bitcoin was trending up for about 54
+[2:08] days before It fell off and then broke down. Now, think about how long Bitcoin dropped
+[2:16] before setting the new low. It only dropped for 23 days. So, in this area, Bitcoin
+[2:25] went up about twice as long, more than twice as long, then it went down. You
+[2:32] see that in terms of where the lows were. So, you had a low, you generally trended up for two months. I'm not saying every day was a higher high.
+[2:40] Okay, I'm saying that the market was putting in higher lows for two months almost and then it it it dropped down.
+[2:48] So, you spend two months going higher and everyone that has everyone that was
+[2:55] bullish at 120K will then call for the super cycle and and and say that this is a bull market and then it's not, right?
+[3:02] And the bull market is in fact over and they just don't want to believe it. And then what happens is Bitcoin then breaks down.
+[3:11] And when it breaks down, they get quiet, right? And they start, you know, they get quiet because they know they're they knew they were wrong. And then when
+[3:20] another low is set, they then start the the price cheerleading again, which is difficult for a lot of people. And what I would tell a lot of people here watching is, and I've said this many
+[3:29] times, there's two different types of I think people out there when it comes to to Bitcoin price action. There's people
+[3:36] that actually try to analyze the markets. Not that those people are always right. Anyone is going to get things wrong all the time. There's
+[3:43] people that try to analyze the markets and manage risk. And then there's price cheerleaders. And price cheerleaders are
+[3:51] always bullish no matter what. Now, you could argue that being a macro perma bull is better than being a perma bear.
+[4:00] There is nothing wrong with being a price cheerleader. I myself at times just fall into that category. You know,
+[4:09] if you buy Bitcoin in the depths of the bare market and you come out of it, it's okay to just cheerlead the price for a while. Where it becomes difficult is the
+[4:17] people that don't really pivot when the bare market arrives because then a lot of people sort of take their price cheerleading as market analysis or risk
+[4:27] management when all they would ever do is bull. Okay. Now, is it true that Bitcoin has generally trended higher for years and years and years? Absolutely.
+[4:37] Right. Absolutely. So, there's nothing necessarily wrong with being a permable bull. But one problem is when you look
+[4:46] at like the price of Bitcoin against gold, it's at the same valuation today
+[4:53] that it was in 2017. So you'll have people that will say you should never trade it or that, you know, you should
+[5:02] just hold it and and you never sell your Bitcoin and whatnot. And I'm not suggesting that you need to go panic sell now. Certainly not after Bitcoin
+[5:10] has dropped 50 60% or 53% or so. But the point is is you know selling if you sold
+[5:16] Bitcoin at the end of post having years that was better than just holding it and
+[5:24] realizing that you broke even compared to gold if you bought Bitcoin in 2017.
+[5:31] Now that's that's a a crazy thing because that was almost a decade ago.
+[5:36] Think about that. Bitcoin is at the same price today against gold that it was in 2017. So you're talking about a decade because it's 2026 now. A decade and the
+[5:46] price of Bitcoin hasn't really gone anywhere with respect to gold. And so that is at least some justification for for not just saying that the that assets
+[5:55] always just go up and to the right on their USD pairs. A lot of them do, but when measured against other things, they don't always necessarily do that. Okay.
+[6:03] So again, there's a difference between a price cheerleader and and someone trying to manage risk. Now look at this. Look
+[6:11] at the bare market structure. You see how it's it was trending up? You set a low at 80K and then the market trended
+[6:21] up for two months basically before breaking down. And where did it find support?
+[6:28] 60K. And guess what's been happening since 60K?
+[6:32] Bitcoin generally trending up. You see that same structure?
+[6:38] Bottom at 80, trended up. Bottomed at 60, trending up.
+[6:46] But it will likely break down. That's my guess. My guess is that this will eventually break down within the next
+[6:53] couple of months. Usually, you'll find the next area, the window of weakness for Bitcoin in midterm years is around that April, late March, April time frame.
+[7:03] So now you see the bare market structure, higher lows and then you quickly capitulate to a new
+[7:11] low. So then the bears don't even really feel like they're right. A lot of the times they they're right for like a week or two and then the market trends up for
+[7:18] a while and they're right for a week or two and then the market turns up. But then you look back and you realize, oh well the whole thing was bare market.
+[7:25] You just couldn't convince people of that in the bare market. They were always convinced of another narrative.
+[7:30] Whether it be Jane Street, whether it be the ISM, whether it be whatever, the price of oil, the labor market, there's
+[7:38] always something. Now, compare that, compare this structure to the bull
+[7:45] market structure and look how it's the polar opposite. In the bull market, Bitcoin was trending down for a lot of
+[7:53] the time. You see that? You see how Bitcoin would generally trend down?
+[8:00] Isn't it fascinating how Bitcoin did that back then and it does the reverse today? So in the bare
+[8:07] market, sorry, in the bull market, Bitcoin would go down and then pop up and then go down and then go like see
+[8:14] that structure how it would trend down and then from those lower lows would go higher
+[8:22] and then it changed. You can see the structure change. Then it would trend up
+[8:28] and go down. Trend up and go down. So you can see the difference, right? You see the difference there? How we went
+[8:37] from putting in lower lows to the continuation of the bull
+[8:44] to higher lows to the continuation of the bear. So to me, this still looks
+[8:52] like a bare market structure. Still looks like a bare market structure.
+[9:00] Is it true that at some point we'll put in higher lows and it'll be the end of the bare market? Yeah. Look what happened in 2022, right?
+[9:07] You trend it up and then eventually we started the new the new trend. And and back then it was similar, right? You would trend up for a while and then you
+[9:15] would break down. You see how it was the same thing? You would trend up and break down.
+[9:22] We're doing the same thing. We trend up, we break down. We trend up, we break down. The problem is that February in
+[9:31] the midterm year is typically far too early to call a low, right? It would have been like calling the low in
+[9:37] February of 2022 or in February of 2018 or in February of 2014. Was it a low?
+[9:47] Yeah, it was. But it wasn't the macro low. It was far too early to call for the macro low in February.
+[9:57] So that is why I remain bearish on Bitcoin. That is why I continue to fade all these narratives that will pop up.
+[10:05] And that is why I think the best course of action for me is to just tune out the price cheerleading and look at this
+[10:13] objectively and say, you know what, as much as I would like to see Bitcoin go up, I still own some, but it's not like I don't own any. As much as I would like
+[10:20] to see it go up and as great as that would be, you know, to get new people into the space, it's just not the most likely outcome right now. And I've
+[10:29] gotten on uh Twitter spaces a lot with people and they all have their narratives. They're talking about ETF flows. They're talking about institutions. They're talking about, you
+[10:36] know, all sorts of things. But the the the harsh reality that I think it's difficult for people to accept is every
+[10:43] single one of those narratives was just as relevant 5 months ago as it is today.
+[10:48] And that it still did not stop Bitcoin from dropping 50%. Right? You could have said, "Oh, but the institutions, but the ETFs." You could have said all of that
+[10:56] back in October and Bitcoin still topped out and Bitcoin still dropped 50%. So,
+[11:03] narratives are easy to come by and a lot of people flip-flop. They'll be bearish when the market goes down. They'll be bullish when the market goes up in the
+[11:11] bare market, right? Like there's a lot of guys that I see do that. They'll be bearish in these phases, but the minute that the market starts going up, they'll
+[11:19] flip and then they'll flip back when the new low is set. That doesn't help anyone, right? That's just trading on emotions. A lot of people do that. That doesn't help you at all. So, be aware of
+[11:28] that. Be aware of of the constant flip-fpping. It's okay to flip-flop a position, right? Like, it's okay to pivot, but if you flip-flop every week
+[11:37] based on the short-term price action, that's how you get wrecked in midterm years. And the name of the game in midterm years is to control the draw
+[11:46] down in your portfolio to survive the midterm year so that you have capital in to enjoy in the next bull market. That's
+[11:54] what I've fallen into in the past is trying to get to cute, you know, timing counter trend rallies and then not fully
+[12:02] knowing exactly where they happen and and and why and when. And you know, you could have looked at a lot of these lows and thought they were going to be lows
+[12:10] at other levels, right? I mean, look at this. You could have made the argument that 75K could have been an area we bounced, but instead or 74K, but instead
+[12:17] we went low it and it's been providing resistance. So perhaps the reason why Bitcoin struggles to get through 75 is because a lot of people bought there and
+[12:26] water and now anytime it goes back up, they sell. They just want to get out of their position because they didn't time the counter trend rally as best they
+[12:34] could. Right? Instead of buying at 75K, they should have bought at 60K. But it's so hard to know exactly where things are going to bounce on the way down. So far,
+[12:43] it's been 80, 60. Maybe the next one's 40, maybe 50. I I don't know. But we'll take it one step at a time. Thank you guys for tuning in. Subscribe, give the
+[12:51] video a thumbs up, and again, check out Into the Cryptoverse premium at into the cryptoverse.com. I'll see you guys next time. Bye.

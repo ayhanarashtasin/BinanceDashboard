@@ -1,0 +1,88 @@
+# #13 | Bitcoin Drops Below the Realized Price
+Date: 2026-12-04
+Duration: 9:41
+URL: https://www.youtube.com/watch?v=No0vAtraNq0
+Transcript Source: show_transcript
+Segments: 75 | Words: 1641
+Crypto/TA/On-Chain Indicators (4): Realized Price / Cost Basis; Terminal Price / Balanced Price; Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; ITC Risk Metric / Risk Levels (0–1 Scale)
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:01] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:05] Today we're going to talk about Bitcoin as it has now dropped below the realized price.
+[0:15] If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and make sure to check out the Black Friday sale on Into
+[0:23] the Cryptoverse Premium at into the cryptoverse.com.
+[0:27] You can use the coupon code black Friday at checkout to get 50% off your first invoice.
+[0:35] Let's go ahead and jump in. And as I said on Twitter, hello darkness, my old friend, it is
+[0:43] time for Bitcoin to meet the realized price again. Now,
+[0:51] the last time the Bitcoin that Bitcoin traded at the realized price or below it was all the way back in January of 2023.
+[0:59] You can see that in 2022, we went below the realized price, bounced back above it, came down, and
+[1:07] then eventually bottomed near something called the balance price.
+[1:12] If you go back and look at 2018, there wasn't much of a bounce. Bitcoin after after losing the $6,000 floor, it went
+[1:20] all the way down into the the 4700s, bounced a little or sorry, no, it went
+[1:27] into the 3700s, bounced, and then went all the way down to the 3,100, but it went below the realized price.
+[1:36] And then if you look at 2014 2015, you can see we also went below the realized price. We went below it in October, then again in November, and then we went more
+[1:44] durably below it in December of 2014, and then mostly stayed below the realized price until October of 2015.
+[1:54] You see, so what's interesting is that this time wasn't different, right? A lot
+[2:02] of people were giving the argument that because Bitcoin did not go to the terminal price or because it did not have a euphoric rally, therefore it
+[2:11] would not need to reset below the realized price. However, when you're dealing with highly speculative assets, just because they don't give you the
+[2:19] upside does not mean they won't give you the downside. It'd be like saying it'd be like the people who said you wouldn't
+[2:26] have a drop in altcoins this year because there was no alt season. In fact, the opposite is often true. It's
+[2:34] typically more likely that from apathetic tops, you can have brutal bare
+[2:41] markets because an apathetic top just means that no one really cares about the industry, you know? I mean, that's the
+[2:48] reality. That doesn't mean it'll always stay that way, but that's the reality.
+[2:52] And so if you can't convince people to care about the industry while Bitcoin rallies from 15K to 126K,
+[3:02] that's what makes the bare market that follows an apathetic top more difficult because then you really you when the
+[3:09] tide goes out, you really you really see what's going on in the market. You actually see the the real demand uh for some of this stuff. So, a lot of people
+[3:19] I've seen some people on Twitter say that the four-year cycle is dead. And I'm like, why would you say that? I don't get it. I mean, could it be over?
+[3:26] Could Could the four-year cycle not be correct and we just go down forever and we go to zero? It's possible. But as it stands right now, if you're looking at
+[3:35] the market and you're like, "All right, we went to the below the realized price at the end of 2014. We went below the realized price at the end of 2018. We went below the realized price at the end
+[3:43] of 2022. and now we're going below the realized price at the end of 2026. Why would you then come to the conclusion that the 4-year cycle is dead? It it it
+[3:52] makes no sense. It's like the cycle is playing out just like it always has, but people are over complicating it. They're making it as something that it's not.
+[4:03] But the realized price is at around is a little less than 53K, right? You can see it's at 52.87K.
+[4:11] And currently Bitcoin is trading at around 51 a2.
+[4:19] We are in capitulation mode, right?
+[4:23] We've seen this story before. Bitcoin's done the same thing before. It did the same thing in March 2022 where it broke down on a wick on a wick below a prior
+[4:32] low, consolidated for a couple of weeks, and then crashed lower.
+[4:39] This is normal stuff. Now the thing that obviously comes to mind after the balance price or sorry after the
+[4:46] realized price 40 and flip is the balance price right the balance price would be the next level to keep an eye
+[4:53] on. Now with the balance price it might not make as much sense to be so deterministic about it because a while
+[5:01] back we went well below it. That was back in 2011. Then in 2015 we went a little below it. And then in 2018, we
+[5:09] barely went below it. And then in 2022, we just like tagged it. So if you take the price of Bitcoin divided by the balance price, what you'll notice is
+[5:17] that it's trending towards not even tagging it. So I don't encourage people necessarily to be as deterministic about the balance price as the realized price.
+[5:27] But if we were to go below the balance price, it's not like it would be that crazy of a thing. I've said before, to
+[5:34] me it looks like Bitcoin is just following what silver did. If you look at Bitcoin, you can see it set lower lows here and now it's breaking down.
+[5:43] Silver did the same thing. Remember, silver rallied about the same amount that Bitcoin rallied. Silver rallied
+[5:49] from around or sorry, 17 up to 120 and now it just dropped all the way back down to 38.
+[5:58] Same thing, right? A series of lower lows.
+[6:02] We even had the lows occurring at the same time. A February low, a summer low, a fake Q4 low in November, and then now
+[6:11] it's trying to carve out a real low. And we don't know exactly where that is.
+[6:14] Hopefully, it's already in. But if it's not, it just means Bitcoin's going to go even lower, right? So when you look at
+[6:20] at Bitcoin, when you look at silver and you can see that it rallied nearly the same amount as Bitcoin, 500%, and then it dropped about 70%.
+[6:33] Now look at Bitcoin. Bitcoin rallied 700%, right? It rallied even more and then now it's only down about 60.
+[6:46] But the point is is the realized price is a price that Bitcoin has always traded. And if you faded it this year,
+[6:55] you were just simply fading the weight of history. You were suggesting that this time is different. Now, there's a lot of people that are concerned because
+[7:03] they're all a lot of their models are broken and they're like, "Well, Bitcoin's broken in this." Yes, there's obviously risks with AI, but in terms of
+[7:12] what Bitcoin is doing right now, it's not broken. What's broken is the overfitted models that were created to describe Bitcoin.
+[7:23] But if you actually look at a lot of the onchain metrics and just normalize the moves,
+[7:30] we're not even at historic lows yet in terms of the four-year cycle low. You can see that historic lows have occurred when the onchain risk goes below 0.1.
+[7:38] We're almost there, but we're not there yet. So, this is the point that I'm trying to make is that the realized
+[7:44] price is a is a price that we talked about all year. Yes, people faded it.
+[7:51] Yes, people were confident that it would not happen because of all sorts of reasons, but it happened anyways. So, I
+[7:59] would encourage people in future bare markets, keep an open mind to this stuff because just because you don't like the
+[8:07] idea of a price doesn't mean it won't happen. Silver already experienced the move, Bitcoin's experiencing it now. If you guys like the content, make sure you subscribe, give the video a thumbs up.
+[8:17] Again, check out the Black Friday sale at into the cryptoverse premium at end uh by using the code Black Friday at checkout to get 50% off your first
+[8:25] invoice. And also just a few days ago, if you haven't read it yet, I released the monthly report on Bitcoin and macro.
+[8:32] So if you go to bingjamincowan.com, go to reports, read the Q4 correction for November 2026, and we talk about all this stuff, right? We talk about all
+[8:40] this stuff and you can get my thoughts there. And this is obviously completely free to get to read these reports. By the way, if you go through and read
+[8:48] these reports from this year, they're they they're a pretty good job.
+[8:53] I mean like I don't think I feel like out of all the years I could have started publishing report this is the most accurate I could have been. I don't
+[9:01] believe that my reports in future years could possibly be as accurate as they have been in 2026. I just don't I know
+[9:10] that I will get things wrong more frequently in future years or this year.
+[9:14] Maybe I just got lucky this year. I don't know. Yes, I was wrong about a few things. But for the most part, if you go read through these memos going back to
+[9:22] January of 2026, we basically described a lot of this stuff. So, I would encourage you to take
+[9:29] some time, go read those memos, maybe send it to someone if they don't like watching YouTube, and a lot of this stuff starts to make a lot more sense.
+[9:37] So, thank you guys for being here. Subscribe, and I'll see you next time. Bye. Bye.

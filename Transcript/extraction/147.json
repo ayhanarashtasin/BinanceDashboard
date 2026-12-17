@@ -1,0 +1,101 @@
+{
+ "id": 147,
+ "file": "147_2026-01-29_pxFxcr11dMI_Why_is_Bitcoin_Dropping.txt",
+ "title": "Why is Bitcoin Dropping?",
+ "date": "2026-01-29",
+ "duration": "10:19",
+ "url": "https://www.youtube.com/watch?v=pxFxcr11dMI",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen says Bitcoin is dropping simply because the cycle is over: it topped in Q4 2025 at a cycle length matching prior cycles, and this apathy top mirrors 2019 (no alt rotation, a top just before the Fed balance sheet expanded, stocks rising while crypto fades). He expects further declines toward the 200-week MA with a bear-market low around October 2026, supported by one-year bear-market lengths and MicroStrategy's 98-week bottoming analog.",
+ "key_takeaways": [
+  "Bear market since October 2025; most bear markets last about a year, pointing to a low around October 2026.",
+  "Watch global net liquidity, not M2; until stocks weaken and liquidity returns, BTC likely keeps bleeding against stocks.",
+  "No rotation from metals into crypto: when gold drops ~1%, BTC often falls ~6%."
+ ],
+ "items": [
+  {
+   "name": "Cycle Length (Days from Low to Top)",
+   "type": "indicator",
+   "what_it_is": "The number of days from a cycle's bear-market low to its bull-market peak, compared across Bitcoin cycles.",
+   "how_used_here": "Reason number one he is bearish: cycle five peaked in October 2025 around day 1,062, between the prior two cycles' ~1,059 and 1,068 days, so the cycle is simply over.",
+   "evidence": "[1:55] length, cycle five, lasted right in between the length of the last two cycles."
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year rhythm, topping in Q4 of the post-halving (post-election) year, followed by a roughly one-year bear market.",
+   "how_used_here": "Tops came in Q4 2013, 2017, 2021 and 2025, with bear markets running through the midterm year, so BTC is dropping 'because this is when it always drops'. Altcoins not rallying is no reason for the bull to continue.",
+   "evidence": "[3:03] dropping arguably is just because this is when it always drops."
+  },
+  {
+   "name": "Pi Cycle Top Indicator",
+   "type": "indicator",
+   "what_it_is": "A top signal that fires when Bitcoin's 111-day moving average crosses above twice its 350-day moving average.",
+   "how_used_here": "It never triggered this cycle, not even close, which bulls cite as proof there was no top; but it also didn't trigger at the 2019 apathy top, so its absence doesn't rule out a top.",
+   "evidence": "[3:45] cycle top, it did not trigger this cycle. It didn't even come close"
+  },
+  {
+   "name": "Apathy Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Cowen's distinction between tops driven by retail euphoria and tops formed amid apathy, which lead to slower, grinding declines.",
+   "how_used_here": "2019 was the only prior apathy top; like now, it had no alt rotation and a slow decline of slightly lower lows and highs, driven by time-based capitulation. Metals, by contrast, look set to top on euphoria.",
+   "evidence": "[4:48] 2019 is the only time in history where Bitcoin topped on"
+  },
+  {
+   "name": "Fed Balance Sheet / QT / QE",
+   "type": "macro",
+   "what_it_is": "Total assets held by the Federal Reserve; it shrinks under quantitative tightening and expands under easing.",
+   "how_used_here": "In 2019 Bitcoin topped a couple of months before the Fed's balance sheet started to expand, just like this time, and in both cases there was no rotation into altcoins.",
+   "evidence": "[5:10] topped a couple of months before the balance sheet of the Fed started to expand,"
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average of Bitcoin's last 200 weekly closes; a long-term support Bitcoin revisits in bear markets.",
+   "how_used_here": "Bitcoin keeps doing what it always does (rally, lower high, deeper drop), and every few years it checks in with its 200-week moving average; he expects that to happen again.",
+   "evidence": "[6:34] every few years Bitcoin likes to check in with its 200E moving average."
+  },
+  {
+   "name": "BTC vs S&P 500 / Nasdaq",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's performance relative to the stock market, showing whether crypto is leading or lagging equities.",
+   "how_used_here": "As in 2019, stocks keep rising while crypto drops: in risk-on periods without excess liquidity crypto falls even as the S&P climbs. Stocks must weaken for liquidity to return; until then BTC likely keeps bleeding against stocks.",
+   "evidence": "[8:21] Bitcoin's likely going to keep bleeding against the stock market."
+  },
+  {
+   "name": "Global Net Liquidity",
+   "type": "macro",
+   "what_it_is": "Combined central-bank balance sheets of the Fed, Japan, China, the UK and the ECB, minus the reverse repo and Treasury General Account.",
+   "how_used_here": "What people should watch instead of M2, since BTC always tops before M2 tops. In 2019, after a long net-liquidity drop, BTC faded while stocks rose; it's almost the exact same setup now, so crypto likely keeps dropping.",
+   "evidence": "[7:47] What you should be looking at is global net liquidity,"
+  },
+  {
+   "name": "Into The Cryptoverse (ITC) Platform",
+   "type": "tool",
+   "what_it_is": "Cowen's subscription analytics website with crypto, macro, metals and stock charts.",
+   "how_used_here": "He shows a newly added global net liquidity chart (central-bank balance sheets minus reverse repo and TGA) on the site, which he had previously discussed via TradingView.",
+   "evidence": "[7:12] we have a new uh chart here on the website"
+  },
+  {
+   "name": "Gold",
+   "type": "macro",
+   "what_it_is": "The precious metal, a safe-haven asset whose moves Cowen compares with Bitcoin's.",
+   "how_used_here": "Many expect a rotation from metals into crypto when metals top, but not in the short term: when gold drops ~1%, BTC often falls ~6%, so sitting in crypto waiting for metals to drop makes no sense.",
+   "evidence": "[8:36] when we see gold dropping like 1%, Bitcoin's down 6%."
+  },
+  {
+   "name": "MicroStrategy (MSTR) Bottom Timing",
+   "type": "indicator",
+   "what_it_is": "The time MicroStrategy (Strategy) stock took to go from its cycle high to its bear-market bottom, used as a timing analog.",
+   "how_used_here": "Last cycle MSTR took ~98 weeks to bottom from its February 2021 high; 98 weeks after its latest top points to October 2026, matching his October low target for Bitcoin.",
+   "evidence": "[8:59] last cycle it took Micro Strategy approximately 98 weeks to bottom."
+  },
+  {
+   "name": "Time from Cycle Top / Bottom",
+   "type": "indicator",
+   "what_it_is": "Measuring how long Bitcoin's bear markets last from the cycle top to the cycle low.",
+   "how_used_here": "Most bear markets last about a year; the last ones ran December 2017-December 2018 and November 2021-November 2022, so he thinks this one runs October 2025-October 2026.",
+   "evidence": "[9:26] What if this just simply is October 2025 to October 2026?"
+  }
+ ]
+}

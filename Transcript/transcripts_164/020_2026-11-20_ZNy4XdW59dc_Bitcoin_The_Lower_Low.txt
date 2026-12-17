@@ -1,0 +1,182 @@
+# #20 | Bitcoin: The Lower Low
+Date: 2026-11-20
+Duration: 22:02
+URL: https://www.youtube.com/watch?v=ZNy4XdW59dc
+Transcript Source: show_transcript
+Segments: 169 | Words: 4042
+Crypto/TA/On-Chain Indicators (4): Realized Price / Cost Basis; Terminal Price / Balanced Price; Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; ITC Risk Metric / Risk Levels (0–1 Scale)
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (1): DCA / Accumulation Strategy
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (1): ITC Website / Platform Interactive Charts & Metrics
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, the lower low. If you guys like the content, make sure you subscribe to the
+[0:12] channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:20] Frankly, I don't think I could have picked a better weekend to have the
+[0:27] inaugural ITC conference than this weekend because right before the
+[0:34] conference began, Bitcoin actually went to a lower low and now it is currently trading at around $55,000.
+[0:41] So, there's actually a lot to talk about. Um, depending on, you know, what Bitcoin does here, it might actually change some of the things I'll say
+[0:50] tomorrow, uh, at the second conference day. We had the first conference day today. And if you want to watch it, you can just join as a member to the YouTube channel, and you'll be able to watch it.
+[1:00] You'll be able to stream it. If you don't want to do that, that's fine.
+[1:02] We'll we'll publish it for free uh the week of December 7th. So, it will all be out there. Um, and I get it, you know, if you don't want to if you don't want
+[1:10] to join and do that. But let's just go through a few things because this is something we've talked about all year.
+[1:17] And now that it's here, I want people to, you know, have a plan, right? I want you to have a plan. I I don't want you
+[1:26] to, you know, to make the mistakes that that are often made um you know, in in
+[1:34] Q4 of midterm years. and and I want to show you guys like just kind of a few levels to keep in the back of your mind uh because they're approaching
+[1:42] relatively quickly. Okay, so the first thing is that Bitcoin is currently trading at around $55,000.
+[1:50] Now, Bitcoin is rapidly approaching a very important level throughout
+[1:57] Bitcoin's price history. And if you're not familiar with what it is, it's something called the realized price.
+[2:05] Okay. So, if if you're on the ITC website, you just click on the terminal price a and you can kind of just hide that one. We also have the realized
+[2:13] price and the balance price on here. But the realized price is something that Bitcoin has sort of
+[2:19] traded at basically every bare market, right? So to not go there would actually
+[2:26] indicate that this time is different, right?
+[2:30] One of the things I have said before, and I actually stand by this, I could be wrong, right? I could be wrong, and I'll
+[2:38] be the first to admit if I am, but I think that resetting these onchain
+[2:46] indicators is actually really bullish for next year.
+[2:52] Not resetting them, in my opinion, would actually be bearish. So what's happening right now in the crypto industry is is
+[3:02] something that is it happens every few years and it's like a cleanse that that that happens and it and it really resets
+[3:11] everything and then it it leads to a shift in the preh havinging year. It's hard when you're living through it
+[3:19] because you don't ever really know how low it's going to go, right? Like no one really knows. I mean there's a chance that it's bottoming as I make this video. There's a chance the bottoms
+[3:28] below the realized price. There's even a chance it goes all the way down to the balance price. And we'll talk about that. But there's all sorts of like levels that it could be at. But I want to I want to sort of hone in on this.
+[3:39] The realized price is is a really interesting metric because what you'll see is that we traded below the realized price in 2014.
+[3:50] The very first time we traded below it in 2014 was not until October.
+[3:55] [cough]
+[3:56] In 2018, we didn't trade below the realized price until November
+[4:04] 19th, right? It's November 20th now. At least at the time that I'm making this video, it's obviously about to be the
+[4:09] 21st, but it's November 20th now. So, this is actually playing out like 2018,
+[4:18] right? It's playing out like 2018. We're capitulating at the exact same time, right? It's literally like the exact
+[4:27] same weekend basically that Bitcoin is is dropping. And and so I remember 2018
+[4:34] because what happened in 2018 that arguably caused Bitcoin to drop, you could argue it was the protocol wars, you could argue it was a number of
+[4:42] things, but the only thing in my mind that actually matters and what actually caused Bitcoin to drop back then was it
+[4:51] was the the stock market dropping, right? I mean, if you look at at the stock market at the end of 2018,
+[4:59] the the NASDAQ dropped about 23%. And if you look at what the NASDAQ is doing in
+[5:07] 2026, remember back then it was 23% drop.
+[5:11] We're currently about 20% down. So, this all feels like deja vu, right? It feels
+[5:19] like we're living in a simulation to some degree because the Q4 correction in equities is occurring when it when it
+[5:28] tends to occur. And what you'll notice is if you actually look at the year-to-
+[5:34] date ROI of of the NASDAQ in 2018, right? In 2018, compare it to 2026.
+[5:44] It's almost a carbon copy recently, right? like it's almost a carbon copy recently. So, I I've heard some people say they're like bullish on Bitcoin but
+[5:52] bearish on on on the stock market. I'm like, guys, like that makes no sense. If the stock market's dropping, it's likely
+[6:01] going to take Bitcoin down with it. We should do away with the idea that Bitcoin is a riskoff asset, right? It's not a riskoff asset. It's a risk asset.
+[6:10] If it were a riskoff asset, you probably wouldn't care about Bitcoin because it would have done what gold did for like 15 years. Bitcoin is is an expression of
+[6:19] excess liquidity, right? That's what it's an expression of. And so, one of the things to think about with that is you might say, "Well, Ben, isn't isn't
+[6:28] liquidity, you know, isn't it isn't it loose? Isn't it free flowing? Like the money supply is at alltime high." But here's the issue. When you actually look
+[6:37] at at liquidity risk, we have a liquidity risk metric. It's actually been tight since 2022. When has Bitcoin
+[6:43] been underperforming? since 2022, right? So, the thing that arguably needs
+[6:50] to happen to get Bitcoin to a point where it can start outperforming again
+[6:57] is for the liquidity risk score to start dropping. How does it start dropping?
+[7:03] One of the ways it starts dropping is with a correction in the stock market. A deep correction in the stock
+[7:11] market. And that is something that can really help Bitcoin because it also helps it helps future rate hikes get
+[7:19] priced out. For example, if you look at expectations for the Federal Reserve next year, you'll notice that now there
+[7:28] is actually an 11% chance in December actually that they won't raise rates.
+[7:33] And a lot of the rate hikes that were already getting priced in are now getting priced out. The exact same thing happened in 2018. We had two rate hikes
+[7:42] in the in the December summary of economic projections by the Fed.
+[7:47] Two rate two rate hikes pencileled in for 2019. Guess how many rate hikes we got? Zero.
+[7:54] Okay. At the end of 2025 when people were really bullish on Bitcoin when they were cutting rates, how many guess how many rates we got? Guess how many rate cuts we got in 2026?
+[8:04] Zero. So the way this probably plays out in my opinion is that we form this like
+[8:13] capitulation low that allows for some type of policy response
+[8:22] that then allows for the four-year cycle low to happen once again. And then once again, everyone just spent all year over
+[8:31] complicating what was always going to happen. So, [laughter] this is a really important time, right?
+[8:38] Like, it's a really important time. If you look at at at Bitcoin, this is one of those things where like we're probably going to be talking about it in a few years, right? Like, it's like the
+[8:46] uh like the FTX collapse. It's like the the the capitulation in 2018, the capitulation in 2014, the capitulation
+[8:52] in August 2015. In August 2015, there was a big recession scare in the stock in in the in the US. We didn't have a recession, but Bitcoin put in a new low
+[9:01] anyways. So I think we'll be talking about this for the next several years.
+[9:06] The tricky thing is like where does it actually bottom? Now you can see that we have in fact taken out the lows.
+[9:11] Arguably we are kind of at an interesting level right now. But one thing I'd like to point out and I've I've mentioned this a few times before.
+[9:20] I think there might be some validity to the idea that silver is showing you where Bitcoin is going to go. Let me
+[9:29] explain myself. And I think it's kind of like a it's one of those things that's really dubious and it's kind of like it's kind of a dumb idea, but maybe it's so dumb that it just might work, right?
+[9:42] It just might work. If you actually look at at silver and Bitcoin's bull markets, they were essentially the same. They
+[9:49] both rallied from around the same level from like 15 to 17 up to 120 to 126, right? They basically had the same type
+[9:57] of rally. and silver is capitulating sooner than Bitcoin. But remember, commodities tend to bottom in
+[10:06] mid-term years before crypto does. So, it's hard to, you know, want to call the bottom on crypto when commodities like
+[10:15] gold and silver keep on going down. In my experience, and you can you can verify this by looking at what gold did in 2018 and 2022, you'll see that gold
+[10:24] tends to bottom before Bitcoin. Now, silver is currently trading at 41. I'm not going to like promise you that Bitcoin has to go that low or anything.
+[10:34] I don't really want to scare people out of buying Bitcoin during a time where it's historically going to some pretty good levels. In fact, if you look at the
+[10:42] onchain risk of Bitcoin, it's getting pretty low, right? Like it's.149.
+[10:48] Historically, the low ends up coming in below 0.1. So, we're getting pretty close. [cough]
+[10:55] So, so I I I don't like I don't mean to sort of ring the alarms now, right? If you're going to sell Bitcoin, the time to do it would have been a year ago, right? Not in a capitulation in Q4 of a
+[11:04] midterm year. That's like the that's like the one time you don't sell Bitcoin if history is any indication. But with that said, when you look at at things
+[11:13] like like some of the onchain metrics, you have the terminal, you have the realized price, right? And if you take the price of Bitcoin divided by the
+[11:21] realized price, you can see that we're about we're really really close to hitting it. But we also have something called the balance price. And the
+[11:28] balance price is something that's a bit lower. And the thing about the balance price is we've we've been actually trending towards not touching it. Like if you look at the price divided by the
+[11:37] balance price, we went well below it in 2011, not as far below it in 2015, only barely below it in 2018, and then we
+[11:44] tagged it in 2022. So, like I'm not I don't know that it I don't know that it makes sense to be overly deterministic about it having to go below the bounce
+[11:52] price because we've been we've been trending towards not actually going below it, but the balance price is pretty low. Like it's all the way at
+[11:59] around 37. And that might sound really really low and like it's impossible.
+[12:04] It's actually Yeah, it's like 37.3. And that might sound kind of crazy. Um, but you know, when you think about it, in
+[12:11] 2018 and 2019, 6,000 was essentially the floor in both 2018 and 2019. And then
+[12:18] when we lost 6,000, the bottom ended up being between 3 and 4,000, right? That's where the low occurred. And arguably,
+[12:26] you know, in both cases, in both cases, once the capitulation started, the low occurred like relatively
+[12:34] quickly, right? like it it occurred within just a few weeks, not like 6 months, right? Like it occurred
+[12:41] relatively quickly. So, I want people to not lose sight of this because it can be
+[12:49] easy to like want to go panic sell and then you sell then you watch it go lower and then you feel like a genius and then you wake up the next day and then it's
+[12:57] back above where you sold it at. So, I I don't think it makes sense to like fall into that trap because that can be an easy trap to fall into and then you might find yourself in a position where
+[13:06] you then end up selling the bottom and you're like, well, like what what was I thinking, you know, like why did I wait until Q4 of a midterm year to sell
+[13:14] and then you end up having to spend the next like several years regretting that decision? So, you know, if you have been bearish this year, okay, I'll say this.
+[13:24] If you've been bearish this year and you've been in the bear camp, what's the thing I said at the beginning of the year? [cough]
+[13:34] Bare markets make fools of both bulls and bears. You do not go through a bare market as a bear feeling like you're right. Right.
+[13:45] you tend to feel like you're wrong because the market spends a lot of the time in bare markets actually trending
+[13:53] up and then when it goes down it just goes down very quickly. So the bears only have like a few weeks to celebrate and then they keep celebrating and then
+[14:02] before they know it like the low is in again and then they spend the next three months watching Bitcoin trend back up.
+[14:06] So that's why bare markets are so hard is because they make fools of both bulls and bears. The bulls get made look they're like they look like fools
+[14:14] because they keep every time there's a counter trend rally they go dunk on the bears but then the bears look like fools because we just kind of spend a lot of the time trending up you know we trend
+[14:23] up and then break down trend up and then break down. So it's brutal, right? Like it's really brutal that it that it plays
+[14:30] out like that. Now if you look at silver, you know, you can see that it was also setting lower lows here. And you can see that it actually did
+[14:39] initially find support on sort of this trend line, right? Like where it it it tagged it, got a rally, and then the and arguably I think silver is sort of
+[14:47] entering into its final capitulation. I think we're going to see silver bottom relatively soon, right? Like really really soon. I think silver could
+[14:55] bottom. Um, [clears throat] but if Bitcoin were to do something like that, right? You, you know, if you look at Bitcoin and you look at the lower
+[15:03] lows that it's setting, you know, we're kind of at that support level, I don't know if we're going to hold it temporarily or not. But I will say if we
+[15:11] do hold it, I think it would likely follow the silver trajectory where it maybe bounces a little bit and then just
+[15:18] keeps going down and and then potentially forms a low, you know, sometime soon. My guess is that the
+[15:27] again I we'll have to take it one day at a time because it's hard to call the bottom on crypto when metals keep dropping. But if if you force me to
+[15:37] identify like when the low would be I would say I think it would be within the next 7 weeks probably not quite that
+[15:45] long. Um I I I'm only leaving it until mid January because I know in 2015 it took until mid January. I don't know that it needs to take that long. like I
+[15:54] think it'd actually make a lot more sense if the low just occurs maybe within the next couple of weeks or something. Um maybe the next few weeks, maybe even around the next December
+[16:02] FOMC. But one of the things to keep in mind, what have I told you guys when people are talking about it? You got to look at something else. We talked about what Bitcoin does going into the
+[16:11] anthropic IPO compared to the SpaceX IPO way back over here in late October. Now everyone's talking about it. So when everyone's talking about it, you got to
+[16:18] go to the next thing. And the next thing potentially is a government shutdown, right? The next thing is a I don't know if it's going to occur, but if you look
+[16:27] at what Bitcoin's currently doing and what it's done on the average going into the average of the last seven government shutdowns, this is kind of what it does.
+[16:35] And if you look at what Bitcoin normally does going into a rate hike, the first rate hike of a rate hiking cycle, if you
+[16:42] compare March 2022 to today, this is what it does. If you compare what Bitcoin does after a rate hike in
+[16:50] September of a midterm year, right, this is what it does, right? Like it it stalls out for a month and a half and
+[16:57] then it drops and it tends to drop into the cycle low. You can see it dropped into the cycle low in 2022. It dropped into the cycle low in 2018.
+[17:07] In 2022, it occurred on day 49 after the rate hike.
+[17:12] In 2018, it occurred on day like 80 after the rate hike. We're currently on day 66.
+[17:19] This is why I'm saying like don't get complacent here because things can happen very very quickly and before you know it, the low could be in and we're
+[17:27] back in the next bull market. Don't get complacent. Recognize that what Bitcoin is doing right now is actually really
+[17:35] common. We saw it at the end of 2014. We saw it at the end of 2018. We saw it at the end of 2022. And now we're seeing it
+[17:42] at the end of 2026. What you're seeing right now is par for the course for Bitcoin. This
+[17:50] was always the most likely outcome. It was always the most likely outcome for Bitcoin to
+[17:59] rally into Q4 of a midterm year would have been doing something different, right? That would be saying this time is
+[18:06] different. And in my mind, that outcome would actually have been a lot more bearish if that had happened. And like it would have been bullish in the short
+[18:13] term, but longer term I think that would have been actually bearish. What Bitcoin's doing right now, while it may not feel like it, what it's doing right
+[18:21] now will actually be good, I think, for next year. It'll be good for next year, even though right now it feels like it feels really bad, right? Like it feels
+[18:30] really bad. And you know, no one really knows exactly where it's going to stop.
+[18:34] Obviously, you you know, you should keep the real life price in the back of your mind. You should keep balance price in the back of your mind. At the end of the day, you know, I I really do stand by
+[18:43] what I said. I think just a DCA strategy throughout the second half of the midterm year is the right approach. And
+[18:50] when I told you guys that in July, I said back then, I said, "Look, I think we're going to have a rally in Q3, and that's the reason why you buy in the
+[18:59] summer." And the reason is if you don't buy in the summer, then you run the risk of FOMOing in in the Q3 rally. Now, I
+[19:08] was right about the February low and the July low, and I was right about the Q3 rally. What I got wrong was just how
+[19:15] high the Q3 rally went, right? I was expecting more like mid to high70s, not mid to high 80s. But I have to basically
+[19:22] tell myself, look, as an investor, I'm going to get things wrong, right? And that's okay. It's more so, do we learn
+[19:29] from our mistakes? Do we admit we're wrong? And if we can admit we're wrong and kind of face, you know, the public humiliation of it, I actually think it
+[19:38] makes us a better investor at the end of the day, right? I really do. So hopefully you guys can see the process this year, the bare market that has been
+[19:46] playing out this year and remind yourself that when this bare market is over and we go into another bare market in the
+[19:54] future, just remind yourself, you know what, I bet this bare market's going to make a fool of both the bulls and the bears. And that's okay. And all you got
+[20:02] to do is come up with a plan, stick with it no matter what, and and it usually works out, right? It's sometimes hard to
+[20:10] tune out the outside noise and and and you know, the the pressure and whatnot, but but looking back on this year, you
+[20:18] know, I feel like I did as good of a job as I as I could have, right? I I I recognize maybe I made a few wrong turns, but I think I did as good of a job as I could have. And I hope that I
+[20:27] hope that you know we we reset everything and and we can start 2027 off on on the right foot. So those are my
+[20:35] views. The lower low is here. Bitcoin, you know, at 55K. Um and we'll see, you know, we'll see what it does. But I'll tell you this, this is one hell of a
+[20:43] week to throw my first conference. Uh I mean, I can't even I mean I I just can't I feel like I'm gonna be I'll remember this um forever.
+[20:53] Uh, but it's it's a crazy time to throw a conference and I'm giving a talk tomorrow morning at 9:00 am and and so
+[21:01] that'll be interesting and I I mean I I feel like you know the lower that Bitcoin goes I mean I made the presentation when Bitcoin was at like 65
+[21:09] 70K kind of expecting this but now it's now it's there right like now it's at 55k and and you know the lower low is here
+[21:17] and and we're we're sort of nearing all these major onchain milestones. So, I think we'll wrap it up. I should probably go to sleep, but I just wanted
+[21:25] to put something out there because I know a lot of you guys have questions and you're, you know, you're curious about what's going on. And I just wanted to communicate, you know, some of my
+[21:32] views and uh those are my views. So, thank you guys for being here.
+[21:36] Subscribe. If you want to view the conference tomorrow, just join the YouTube channel. Join the YouTube channel and you can you should be able to view it live. And you can also watch
+[21:44] the live stream from today as well. And if you don't want to do that, that's fine. We'll probably we'll not probably we will launch it for free the week of December 7th. So, those are my views.
+[21:56] Thank you guys for tuning in. Subscribe, give the video a thumbs up, and I'll see you guys next time. Bye.

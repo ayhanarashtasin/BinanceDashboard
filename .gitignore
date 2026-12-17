@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.cache/
+.env
+.env.local
+.playwright-mcp/
+*.log
+.next-verify/
+.next-dev/
+.vercel/
+tsconfig.tsbuildinfo
+__pycache__/
+*.pyc

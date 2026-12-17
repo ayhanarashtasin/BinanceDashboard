@@ -1,0 +1,249 @@
+# #146 | Bitcoin: Damage Report
+Date: 2026-01-31
+Duration: 31:15
+URL: https://www.youtube.com/watch?v=yLhApa2vv3s
+Transcript Source: show_transcript
+Segments: 236 | Words: 5272
+Crypto/TA/On-Chain Indicators (6): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; Bitcoin / Stablecoin / USDT Dominance; RSI / MACD / Fibonacci / Heikin-Ashi / Pi Cycle / Volume; Cycle ROI / YTD ROI / Presidential & Seasonal Return Curves; BTC Valuation Ratios (BTC/Gold, ETH/BTC, Volatility)
+Macro/Liquidity Indicators (2): Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): Time-Based vs. Price-Based Capitulation & Bottom Timing
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and we're going to pro be providing a damage report on the recent drop. If you
+[0:12] guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out into the cryptoverse premium at into the cryptoverse.com.
+[0:22] Link is in the description below. We also did launch uh the direct access option just a few weeks ago as well for anyone interested. Let's go ahead and
+[0:29] jump in. So, this has been a fairly sizable drop by Bitcoin. And this is one of the things I
+[0:36] was I was mentioning a few days ago was that when metals find a top,
+[0:44] usually when they drop, it then leads to an immediate drop by risk assets, right? Which is why I said
+[0:51] don't expect this like immediate rotation into crypto whenever metals drop. Now there there is an idea that a
+[1:00] lot of people have expressed that there would be a rotation. But I think what what a lot of people might be missing is
+[1:08] when you look at say like the value um when you look at like the value of of
+[1:14] say the S&P against gold and you see where it previously broke down from
+[1:21] these levels in 1973 and uh 2008. You know when it happens it usually then
+[1:29] leads to a correction in risk assets. it doesn't really lead to a rotation. If you overlay the S&P 500 onto this chart,
+[1:38] you can pretty clearly see what I'm talking about, right? You have a you have the S&P breaking down against gold in 1973 that ended up marking the top
+[1:47] for the S&P 500, right? And then you look at 2008 when it broke down. I mean, it wasn't the top uh
+[1:54] but you know, it wasn't wasn't the top right here, but it did lead to um a fairly sizable correction.
+[2:01] So the reason I was saying there would likely not be a rotation is because of these charts because this doesn't really
+[2:09] exist for when Bitcoin, you know, since Bitcoin has been around. I mean, like the this the S&P has never broken down
+[2:16] from these levels since Bitcoin has been around because Bitcoin was created out of the financial crisis, right? it was
+[2:23] created over here. And so it's only ever been like down in these areas and then kind of coming back up here and then holding it as support several times. And
+[2:31] now it's kind of struggling to hold it as support. And so you can't really learn about this macro regime by crypto
+[2:41] when when the S&P and gold are doing what they're doing if you don't look back to before Bitcoin's existence. And so that was the argument for why we
+[2:49] would likely see um you know Bitcoin continue to drop. Now, the interesting thing, and I I've said this for a while,
+[2:57] is that when you have a I hate saying it now cuz now everyone just laughs at me,
+[3:04] but when you have a non-uporic top, when you top on apathy, for the people sitting in the back of the classroom who
+[3:11] didn't hear me say it the first 20,000 times, when you top on apathy, the the sort of the draw downs tend to be a lot
+[3:18] slower. you don't get as drastic of a draw down immediately, right? So, what I
+[3:26] mean by that is when you look at say the silver chart, when you top on euphoria, you get a a pretty sizable drop, right?
+[3:36] 30 to 50% drop. And um this ended up being at least about a 40% drop so far.
+[3:42] So, that that is fairly normal when you have a top on euphoria. When you have a top on apathy, it's more of like a slower drop, right?
+[3:54] Because even from the highs, Bitcoin dropped about 40%. Right? So, Bitcoin from the highs has dropped about 40%.
+[4:04] Which is essentially the same thing that silver dropped on Friday, right? Not a huge difference there, but it should be
+[4:13] remembered, right? And I I think this detail is lost on a lot of people. It should be remembered that when you look
+[4:21] at the valuation of Bitcoin against silver, it is down even with the drop that that
+[4:28] silver had. Bitcoin is down 74% against silver over the last year. So, you know,
+[4:36] it's easy to to sort of frame narratives and say, well, you know, look at that, you know, store of value, blah, blah,
+[4:44] blah. You know, make fun of metals just like the metal guy people make make fun of the crypto guys. But the reality is that silver has been a better investment
+[4:52] than Bitcoin for the last year. It just has been, right? I don't control the chart. It just has been. Um, and so, so
+[5:01] one of the things that I think we have to look at here is, you know, what does this low tell us right here, right? Is it a
+[5:09] sweep of the prior low? Is it kind of testing it? You can see that, you know, more or less it has gone down to these levels, right?
+[5:18] Like it's it's gone down into the zone that it hit in April of 2025.
+[5:25] I think technically it would have to go a little bit lower to actually go below it. Uh the lowest price 7 7441.
+[5:34] Yeah. So it looks like the lowest price back then was 74441.
+[5:38] But it did sweep this low from March of 2025, right? So it did sweep that one because that one was at 7672 and Bitcoin just went down to 75632.
+[5:50] So we talked about kind of the way this plays out. usually.
+[5:55] Again, is it going to be different this time? Maybe. But it's not my base case.
+[5:58] And the way that it plays out is like this.
+[6:02] You have the 50, 100, and 200E moving averages, right? And so, historically, the way it
+[6:11] works is Bitcoin first falls through the 50, consolidates at the 100, and then
+[6:18] goes to the 200. That was in 2014. 2018, no different, right? 50, 100, 200. Same
+[6:26] thing in 2022, right? You break through the 50, you break through the 100, you eventually go to the 200. So, we already
+[6:35] broke through the 50 and then we consolidated for a little while at the 100. Kind of like we did in 2022 and kind of like we did in, you know, 2014.
+[6:45] Very similar idea.
+[6:48] And then eventually it just goes to the 200E moving average. Now, where it gets tricky are trying to time counter trend
+[6:55] rallies. Okay? Now, I'm going to be honest with you guys. I always am, but
+[7:03] to be brutally honest, I'm not trying to time a counter trend
+[7:10] rally, right? Like, I've done it before in prior bare markets and with varying degrees of success. Sometimes it it
+[7:19] works and you get lucky and you can time the counter trend rally and then other times you can't and then you just kind of get wrecked. Okay, so I'm not going
+[7:29] to sit here and pretend to know if and when there might be a counterturn rally.
+[7:35] Like yes, does it make sense that there could be one given that Bitcoin is is sweeping the lows from it from April?
+[7:44] Yeah. Like absolutely. I mean, anyone would say that and it and it seems like the the reasonable thing to say that
+[7:51] when you sweep a low from a while ago, Bitcoin then likes to have a counter trend rally. But and you can see that Bitcoin has done that many many times,
+[8:00] right? It's done it a lot where it'll sweep a low and then get a nice rally on the other side of it. You can see it's happened many times throughout the entire the entire bull market, right?
+[8:12] But here's the thing, right? Here's the thing. I have to ask myself, what what am I trying to accomplish here, right?
+[8:18] Am I trying to accomplish a short-term trade that may or may not work out,
+[8:25] or am I trying to accomplish just getting a good macro entry into Bitcoin when I think the bare market is over?
+[8:35] And my answer to that is the second option, right? I'm I'm more so interested in trying to time
+[8:44] a more macrobottom, even though I don't think I'm going to be able to perfectly, but I'm more interested in trying to time that than
+[8:52] trying to trade counter trend rallies all the way down. You know, in 2022 when
+[9:00] Bitcoin broke through the 100 week, there wasn't really a counter trend rally. I mean, it just kind of just kept going. had a long wick down, had a little bit of a rally, but I mean, it
+[9:08] just kept going. If you go back to 2018, once we fell through the 100 week, we just went straight to the two. And in 2014, when we fell through the 100, we
+[9:17] went straight to the two. So, like, I don't want to sit here and tell people that you have to have a counter. You
+[9:23] might not. You might not, but I'm sure there are going to be a lot of
+[9:30] people that are betting on one, and I'm not. It makes sense, right? Like it makes sense for some people to take that
+[9:37] view because when you look I if you didn't know anything about Bitcoin, right? If if you were just looking at a chart like this, what would you think?
+[9:46] What would you notice? You'd say, "Okay, we have a slightly higher high and we're pretty close to sweeping low." And then
+[9:55] what I would do, again, if I didn't know it was Bitcoin, knowing that it's Bitcoin, I feel somewhat deterministic about where it
+[10:03] eventually ends up. but because of the cyclical nature of it. But if I didn't know, if you just said, "Hey, Ben, this is some random stock." How would you
+[10:11] view this? Well, the first chart that would come to mind would be the uh the Nvidia chart, right? Because I mean,
+[10:20] Nvidia had this exact same pattern and, you know, it basically had a slightly higher high and then it swept a low and
+[10:29] then it went to a new all-time high, right? You can see that pretty clearly, right?
+[10:34] A low, sweep the low, new all-time high after a slightly higher higher high here, right? So, you have a high, a low,
+[10:41] higher high, lower low, new all-time high. Now, if you look at Google, similar pattern, right? Similar pattern
+[10:50] where you had a slightly higher high, you swept the prior low, and then you had this massive rally.
+[11:00] You can see it pretty clearly. Okay. So, if you told me if you if you if you had me look at this chart and you just simply told me, "Hey, Ben, this is a
+[11:08] stock, what pattern are we looking at here?" I would draw comparisons to the Nvidia and Google chart and say, "Well, you
+[11:16] know, I mean, it seems like if you break below that low and you sweep it, uh, then perhaps you could have a nice rally and maybe it would go to all-time highs.
+[11:28] But the problem that I have is that it seems to me like there's this
+[11:35] cyclical nature to Bitcoin. And so if there is a counter trend rally, right, if there is a counter trend rally out of
+[11:43] this sort of the hole that Bitcoin has dug here, I think it is more likely to form a lower high than to go to a new
+[11:51] all-time high. That is what I think. Now eventually I think Bitcoin will go to a new all-time high. I just don't think it's going to happen this year, right?
+[12:00] At least not I mean I I I I think Bitcoin will likely continue to sort of slowly go lower for at least a few more
+[12:08] months. And one of the reasons for that is if you look at this QT ending bare market chart, we talked about this a while. I mean this is tracking
+[12:16] perfectly. I mean if you exclude the pandemic, it's tracking perfectly. In fact, in 2019, as a function of time, the ROI of Bitcoin today and back then,
+[12:25] as measured from the peak is nearly identical. Now, what you will notice is that Bitcoin found a low within a few
+[12:32] days and then had a nice rally back up, but then it just formed a lower high and then a little bit
+[12:40] later, it then put in another slightly lower low.
+[12:44] The reason why nonuporic tops are so hard is because it
+[12:52] takes so long to get the same thing that you would get in another asset class on a euphoric top. So if you go look at
+[13:00] silver and you have a euphoric top, it dropped almost 40% in a day. Whereas it
+[13:09] took Bitcoin months to drop that same amount. Months.
+[13:15] That's the difference between a euphoric top and a non-uporic top. That's the main difference.
+[13:24] The way that it typically plays out for non-uporic tops. You go back through history
+[13:33] is it's a slower bleed. It looks something like this. It's a slower bleed and then eventually you get a breakout,
+[13:42] right? You get a breakout. Now, in the 2019 in the 2019 breakout, it led to the pandemic. It led to the pandemic. I
+[13:51] don't know what would have happened without the pandemic. maybe we would not have had a deep correction. The problem is we'll never know. But, you know, we also had an inverted yield curve back
+[14:00] then. Inverted yield curves when they uninvert, they almost always lead to recessions within a year or two. So, you
+[14:08] could argue that it we would have had a a crash eventually. It just might have been for a different reason. So, what usually happens
+[14:17] is you get a draw down. It looks something like this.
+[14:22] a slow drop. At some point you get a breakout
+[14:29] and then at some point you get a final drop into a low and then a lot of times you can kind of build out of that. Now
+[14:37] that's what happened with Bitcoin during the last one, right? During the last one. So, I can't make a ton of
+[14:45] conclusions for this cycle based on the pandemic because I'm certainly not calling for a repeat of the pandemic. I do not expect the unemployment rate to
+[14:54] go to 15% overnight. So, I don't think you're going to have that same type of move. With that said, there is a lot of underlying weakness in the labor market.
+[15:05] Like, hires are down, quits are down. You can go look at at the macro stuff. Look at hires. They're really low.
+[15:14] Really low. People aren't really hiring. Job openings, they're also really low.
+[15:19] There's not a lot of people uh um with a lot of job openings. The job quits rate is really low as well.
+[15:28] The unemployment rate is trending higher, but it has not entered into a nonlinear phase
+[15:36] because despite everything being weak, layoffs remain low.
+[15:42] So, there's a lot of underlying weakness in the labor market, but it's just not obvious because layoffs are low. The
+[15:50] problem is that if and when layoffs start to increase, that's how the unemployment rate can go
+[15:59] into that nonlinear phase where it goes up quickly. And the reason it would go up quickly is because if people get laid off, but also people aren't getting
+[16:08] hired and there's no job openings and people aren't quitting, that's what can lead to an unemployment rate that starts to move up very, very quickly. So, what
+[16:16] I could see happening in general, what I I I I could see a scenario playing out like this where,
+[16:23] you know, Bitcoin does this thing where it just puts in like slightly
+[16:30] lower lows, slightly lower highs kind of going into the summer, maybe even a little before this summer if if this
+[16:36] chart is any indication. Um, but I would say end of the summer because usually when the unemployment rate trends up, it kind of starts going up kind of into the
+[16:44] summer. Um, and if you look at the last several years, the main weak times for
+[16:52] Bitcoin were kind of going into the summer, right?
+[16:56] Going into the summertime. Um, I guess last last year it was a little bit different, but that was when we had a
+[17:03] drop into March and April. So, I think that one of the things to consider here and the way that I think
+[17:11] this could play out would be just a series of lower lows and lower highs.
+[17:18] It's going to get really quiet would be my guess uh later this summer, maybe after a counter trend rally or something. Um, and then I think there's
+[17:26] going to be some type of like final drop that could be as late as October. If you go to the the ROI from the low chart,
+[17:34] which I think you guys have seen me show several times, we usually show it like this and and I kind of keep it like this and I don't show anything else. But if
+[17:42] you extend the cycles here to then show the bare markets, what you'll notice,
+[17:50] what you'll notice is that Bitcoin topped when it always does plus or minus a few days and then it just goes into a bare market for a while. Now, if you
+[17:59] look at where we are now and then look to see when the last two bare markets ended and you you kind of push that out, it would suggest that the bare market
+[18:07] low would occur in the first two weeks of October. I think it was like October
+[18:14] 3rd to this the 10th or the 11th, something like that. But I let's just say within the first half of October is
+[18:20] when this chart would suggest the low would be, right? First half of October.
+[18:28] that doesn't but the problem with saying that is like I'm not suggesting that it's down only until then. It probably isn't. Um there's going to be times
+[18:36] where it goes up and but in general I I think that the low will likely be later
+[18:44] this year, probably Q4. Probably Q4 of this year. It's always difficult at the beginning of midterm years kind of talking about that because it it just
+[18:52] seems like it takes a long time. There's usually like two or three counter trend rallies along the way that that draw people back in and and kind of like call
+[19:02] into question that thesis. And you know, if you're wondering about the dollar, I mean, you might be like, "Well, Ben, hold on a second. The dollar is capitulating. What about these
+[19:09] narratives surrounding the dollar?" The the one push back I would have about the dollar is that in 2017 it topped in January and then bottomed in Q1 of 2018.
+[19:22] And then this cycle, it topped in January 2025 right there. What if it just ends up bottoming a year later, right? What if it's just the same thing about a year bare market for the dollar?
+[19:33] The narrative gets the loudest and then the dollar starts to go up. So there's a lot of people calling for the sort of the continued devaluation of the dollar.
+[19:44] I'm not as married to this idea, by the way. like if if the dollar does drop, I I don't know if it would even affect my other views on the market, but I could
+[19:53] certainly see a scenario where the dollar sort of comes back out of this and goes up for for a good part of uh of
+[20:00] 2026. Even though it's capitulated early on, it also capitulated early on in 2018. Additionally,
+[20:08] what if the blowoff top by metals is suggesting that the dollar's about to rebound?
+[20:18] Perhaps the dollar was just simply sweeping the lows itself before getting a nice rally back up. So, that's a
+[20:26] consideration I I think that's worth thinking about.
+[20:30] But my thought process generally is this, right? When you have a non-uporic top, you don't get as deep of a correction as
+[20:38] quickly. And you can you can see that pretty clearly when you look at the ROI after the peak and you look at like this bare market compared to the last few
+[20:47] bare markets, it hasn't had as deep of a draw down. So if you go one by one and you compare say this bare market to the
+[20:54] last one, Bitcoin at at had already dropped almost 50% earlier than this before getting a counterturn rally. In
+[21:02] the cycle before that, it had already dropped over 50%, over 60% by this point. And then the cycle before that,
+[21:09] it had dropped by this point. It had already dropped over 50%. So, you can see when you come off of that apathetic top, Bitcoin just doesn't really seem to
+[21:18] drop as quickly in general.
+[21:24] So, it makes it difficult when making videos because like when you don't have these catastrophic drops. I
+[21:33] think one of the things about having catastrophic drops is that it allows people to be more confident in counter trend rallies. Like if if Bitcoin drops 50% usually then rallies regardless
+[21:41] whether the highs in or not. When it's just slowly dropping, it makes it a lot more painful to know, right? because it's like, you know, just a slow drop.
+[21:53] People are giving up. It's timebased capitulation, right? People are just tired of watching Bitcoin trade at the same price essentially for the last
+[22:01] year. I mean, Bitcoin was at the same price in October 2024, November 2024, like the same price. So, over a year
+[22:09] ago. So, anyone who's bought Bitcoin since then is underwater. The other thing I would like to draw your attention to is that normally the bare
+[22:18] market for for Bitcoin is over when the two metrics here, the supply and profit and loss when they cross.
+[22:25] So that's when the bare markets usually end or they're getting closer to ending.
+[22:30] And you can see that those have not even crossed yet. They will cross. I mean, if Bitcoin were to drop into the 60s, uh,
+[22:37] maybe the between mid or around maybe 60 to 70K, you might start to see those things cross. That would also roughly
+[22:46] correspond to that 200E moving average, which is approaching 60K as we speak.
+[22:52] Um, those are my views, right? Those are my views. I I don't want to spend a lot of time speculating on exactly where a
+[23:00] counter trend rally will go if we get one. I wanted to show you guys the Google and Nvidia trends just because I know there are some bullish people out
+[23:09] there. That's your bull case. I'm not a big believer in it. Just being honest, right? I'm not a big believer in it. Um
+[23:17] I think it's more likely that if there is a counter trend rally, it would still be a lower high.
+[23:24] There's also been a lot of people talking about the RSI for a while and how it's everything's oversold and whatnot, but you can see that all the
+[23:32] lows for all the prior bare market bottoms on the weekly RSI were at lower levels than where Bitcoin currently is,
+[23:40] right? Lower levels than where Bitcoin currently is. Last cycle, the weekly RSI bottom to 25 and even that wasn't the low for Bitcoin. Like you had a
+[23:48] divergence. So, I'm not convinced that you should be using the RSI to make macro trades. Um, because I I remember
+[23:56] with like Bitcoin dominance, people talked about the RSI for years as to like why Bitcoin dominance was bearish.
+[24:03] But then like dominance kept going higher even though the weekly RSI topped in October of 2023, right? Bitcoin dominance continued to go up even though
+[24:12] the weekly RSI was putting in lower highs. So, I don't think it makes sense to put a lot of confidence in the RSI. I occasionally talk about it, but I think
+[24:19] that we the RSI should more so be used for confluence with a lot of other indicators. I don't think it should be used in a vacuum by itself.
+[24:28] So that's essentially the damage report.
+[24:32] As far as Bitcoin dominance goes, one of the things I've noticed is that every time dominance like gets back above 60, the market tends to do something bad.
+[24:40] Um, and while I do expect dominance to eventually come back up and sweep these highs, the time frame on that is is
+[24:49] really hard to know because it it certainly does feel like we're kind of in this range over here where where dominance is it's struggling to go up
+[24:58] because every time it starts to break out, Bitcoin then gets a big drop and then Bitcoin will then drop more than the altcoins. So, I'm wondering I'm
+[25:08] wondering if we're kind of in this phase where like, you know, it's after the top, right? Like, it's after the top and
+[25:17] it's kind of a slow drop, but then eventually I would expect it to come back up.
+[25:24] Now, you could argue that we front ran some of this already. Like, it's possible that, you know, like if you
+[25:31] look at the percentage drop here, that was only like a 7% drop. But dominance already dropped 12 13%. Which is more
+[25:38] akin to the second drop that we had where it then like went up, it dropped again and then it went up again and then it dropped and then after that Bitcoin
+[25:46] dominance drop then you had a a much larger rally up. So there are some scenarios,
+[25:54] right? There are some scenarios where ultimately I think that dominance will come back up to the highs base case. I
+[26:04] just don't know the path to get there. I don't know if it's going to go like this and go back up or if it's going to come down here maybe on a deep Bitcoin correction to the 200E moving average
+[26:12] and then spike up. That's the hard part to figure out. But the point is given enough time I think it will come back up
+[26:20] to the highs before you get any type of durable move by altcoins. Okay. And that's the point is that, you know, while Bitcoin dominance isn't as bullish
+[26:29] as it used to be, it still likely will go back up to the highs at some point before any type of good moves happen in the altcoin market.
+[26:39] And then also with espec especially durably related to Bitcoin, but also even if it goes down, it's likely just going down because Bitcoin is dropping
+[26:47] more than altcoins. Remember, altcoins drop against Bitcoin first, then they drop against the US dollar second. And
+[26:55] the reason they drop against the US dollar second is because they drop then when Bitcoin transitions from the bull market during QT to the bare market during the early stages of QE.
+[27:06] So those are my thoughts about the market. Bitcoin from the highs currently down about 40%. The last chart I want to
+[27:15] show you the advanced decline index. I have a feeling not the advanced decline index. I have a feeling if you look at
+[27:22] the number of days is what I want to look at. Number no days since percentage decline that's what I want look at.
+[27:34] If you look I keep not clicking on the right thing. If you look at this chart the number of days since Bitcoin had a 50% drop is now at 1180.
+[27:45] the only other time in history that it reached the levels this high 27 2018
+[27:53] right and then and then it dropped it had that 50% drop to the high from the highs on February 2nd and that's when it
+[28:02] hit that 50% draw down February 2nd. So, keep this chart in mind. There's a lot of similarities between like this chart here and then the dollar.
+[28:14] The dollar, see, like everyone's fading the dollar just like they faded it in 2018 here.
+[28:25] Um, and so, you know, I've said this before, like there is a chance that, and I I
+[28:33] mean, I've been really clear that we're in a bare market for months now, right?
+[28:37] Like for for months I've said that Bitcoin's in a bare market, that crypto is in a bare market. Obviously, just being in cash has been a much better place to be than in crypto. Being in
+[28:45] metals has been better than being in cash. With the recent drop by silver, that starts to change the game. Gold
+[28:52] still looks potentially okay. Like it could still go on to put in new all-time highs sooner rather than later. I'm not sure about silver. I mean, there's of
+[28:59] course always scenarios where gold does not, but there's two examples 1973 and then 2011 where gold topped after
+[29:06] silver, not before and not during the same time it topped after silver. So, do keep that in mind. But I mean the
+[29:15] reality is is that altcoins this year, sorry, altcoins already this year, if
+[29:24] you look at just the yearly candles, they're already down 7%. Already down 7%.
+[29:33] My guess is that this trend will continue, meaning that cash is going to be better than crypto more than likely
+[29:41] when you look at 2026 as a whole. Yes, counter trend rallies will happen, but when you look at 2026 as a whole, that's the most likely outcome.
+[29:50] There will likely be some things that outperform cash. Uh maybe some energy things, energy stocks, maybe some
+[29:57] riskoff assets. Like there could be a scenario where gold outperforms cash in 2026. I could see that. Um
+[30:05] but I think cash might outperform a lot of risk assets. And I think that's something that you have to think about because it is hated right now.
+[30:15] So those are my views. That's your damage report. Uh that's kind of my thought process going into into February. Thank you guys for tuning in.
+[30:23] Subscribe. Give the video a thumbs up.
+[30:24] Again, check out into the cryptoverse premium at into the cryptoverse.com. And if you like reading reports, you can go to uh Benjamin Cowan.com and you can
+[30:34] read the report there that I put out a few weeks ago when Bitcoin was at 97K.
+[30:38] So, make sure you check that out. It's at benjaminc.com. You can even check it out right here.
+[30:43] Right. So, if you just go to that website, you go to reports, get report.
+[30:47] You can then read it. You can put in your email if you want to get the PDF mailed to you or you can just scroll down and read the report. And I published it when Bitcoin was at 97K.
+[30:55] And we talked about like what Bitcoin is facing and the macro regime that we're up against right now and why, you know, rallies would be tactical and not, you
+[31:04] know, not the start of a new bull market. more just likely lower highs, which is essentially what we got, right?
+[31:09] Just another lower high. So, those are my views, guys. I'll see you guys next time. Thank you for tuning in.

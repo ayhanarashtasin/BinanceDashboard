@@ -1,0 +1,99 @@
+# #18 | Bitcoin and the Realized Price
+Date: 2026-11-25
+Duration: 11:05
+URL: https://www.youtube.com/watch?v=mPDwkBYWJo8
+Transcript Source: show_transcript
+Segments: 86 | Words: 1711
+Crypto/TA/On-Chain Indicators (3): Realized Price / Cost Basis; Terminal Price / Balanced Price; Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL
+Macro/Liquidity Indicators (1): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and how I believe we are in route to the realized price. If you guys like the
+[0:14] content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Black Friday sale on
+[0:21] Into the Cryptoverse Premium at into the cryptoverse.com. you can get 50% off your first order. That'll go on for just
+[0:29] about one week. Link is in the description below.
+[0:33] So, Bitcoin is currently trading uh at around $58,000.
+[0:38] And one of the onchain metrics that we have talked about this year a lot is the realized price. Now, there's another
+[0:47] onchain metric that Bitcoin historically goes to as well called the balance price, but we're going to save our
+[0:56] discussions about the balance price until after we get to the realized price. Right now, as I said yesterday, a
+[1:04] lot of people are saying all these models are dead and everything, but what's really dead in a sense is the
+[1:13] really optimistic models. Okay. Models that are overfitted to Bitcoin's price
+[1:20] history. Those are not necessarily they were useful for the time that they were useful. But all models are wrong.
+[1:31] All models are wrong. That's a reality that we all have to face. But one model
+[1:38] that historically does come up for Bitcoin that has panned out in the past past is something called
+[1:46] the realized price. Now, right now, Bitcoin is trading at 58K.
+[1:53] If we go look at the realized price, you will see that the realized price is currently around 53K.
+[2:06] Now remember, does Bitcoin bottom at the realized price?
+[2:13] Historically, not. We have bounced off of it like in August of 2011 before going lower. We bounced off of it in um
+[2:22] in 2014 a couple of times before going lower. We kind of just went below it briefly, then bounced.
+[2:29] If you look at 2018, we just went through it and we dropped below the realized price November 19th, kind of around this time. Back then, the
+[2:37] realized price was around 4,800 and then we dropped below it. Now, the realized price is around 53,000 and we're really close.
+[2:48] So, and you look at 2022, you can see we went below the realized price, got above it, and then capitulated below it um as the year went on.
+[2:57] So the realized price is likely going to come into play. Now there is an argument that some people
+[3:04] are making that it won't that this time will be different. Some of the reasons one of the most popular reasons is to
+[3:12] say well if we didn't go to the terminal price which is where we normally go to the upside maybe we don't have to go to where we have to go to the downside.
+[3:24] It's a reasonable argument right? Like I I'm not going to pretend like there's no merit to it. But in my experience,
+[3:32] just because you don't experience the upside doesn't mean you're immune to the downside. It's the reality of the
+[3:39] cryptoverse, right? It's like people saying, "Well, altcoins don't have to crash because there was no alt season."
+[3:46] No, altcoins can drop, right? And I've said before, just because an altcoin is down 80% doesn't mean it can't go down
+[3:53] another 80%. There is no like the markets don't owe us anything. Just because something didn't pan out to the
+[4:02] upside doesn't mean that the indicators to the downside won't still eventually
+[4:09] play out. The only example we have where we still went below the realized price was in 2020, right? An apathetic top.
+[4:19] Notice how in 2019 we did not get to the terminal price. You might say, "Well, Ben, this doesn't make any sense. You're
+[4:26] comparing 2019 to 2025. I'm frankly exhausted with this conversation." But the point is is they both topped about
+[4:35] two months for quantitative tightening ended. They both topped in the same year that we had three rate cuts. There was no rotation into altcoins after the top.
+[4:44] And look what happened. We still went below the realized price. You might say, "Well, we had the pandemic." But
+[4:52] at the end of the day, who cares what the reason was, right? I mean, in in three years, people might say, "Well, the only reason we went
+[5:00] below it in 2026 was because of, you know, the war in Iran or um the the scare with AI, you know,
+[5:09] vulnerabilities. Does P equal MP?" Right? I mean, if you want to go down a rabbit hole, look into that, right?
+[5:14] Because if that is true, which I talked about a few weeks ago, I don't know if it's true or not, but if if AI proves P
+[5:22] equals MP, then there's some there's some some significant implications for the cryptoverse. Now, polomial time
+[5:30] could still be theoretically too computationally expensive to, you know, to really affect crypto, but who knows?
+[5:39] Who knows? So, there's always a reason, right? There's always a reason for why things play out
+[5:47] the way they play out. There's always a reason for why Bitcoin don't think Q4 of a midterm year. But the point is that
+[5:53] this is just what happens, right? If this bad news we're having now had occurred last year or two years ago, we
+[6:02] still could have been in a bull market because in bull markets, people just don't care about bad news. In bare markets, people don't care about good
+[6:08] news. So, let's keep an eye on the realized price. And if you're on the website, if you sign up and you use the
+[6:16] Black Friday discount code, um, just type in Black Friday in in the discount code,
+[6:23] go to this page, price divided by the metric, okay?
+[6:31] And you can see how all these prior lows by Bitcoin occurred below the realized price.
+[6:38] and we haven't gone below the realized price yet. Another common, you know, disagreement is that because
+[6:45] there's not a lot of coins moving these days because the keys were lost that we don't have to go below the realized price, right? But the the the
+[6:54] counterargument to that is just simply, well, you could have said the same thing in 2022 and we still went below the realized price. You could have said the same thing in 2018 and we still went
+[7:03] below the realized price or in 2020 and we still went below the realized price realized price. So yes, I get the arguments.
+[7:11] I'm not completely unsympathetic to those views, but those arguments could have been made in every other bare market.
+[7:21] And yet we still went below the realized price. So that's why I continue to sort of say I think this is still a likely
+[7:31] outcome, right, for Bitcoin to go below the realized price, which is currently at around $53,000.
+[7:38] All right.
+[7:40] Now, the balance price is a lot lower, and we'll talk about the balance price if
+[7:48] and when we drop below the realized price. But I just want to take one step at a time, right? One step at a time.
+[7:57] Just trying to get through the bare market.
+[8:00] Trying to say, you know what, the weight of history is still weighing down on us. We can pretend like the
+[8:07] realized price doesn't matter and we can pretend like the balance price doesn't matter.
+[8:13] Doesn't mean it's not going to come into play whether we want it to or not. Okay.
+[8:18] So the realized price is around 53 and Bitcoin's currently trading around 58.
+[8:25] For the realized price to be fully reset and for that to be kind of a check mark on our bare market checklist, we would
+[8:32] need to go below 53K. Really, if you want to get specific, and really we should because being, as I say before,
+[8:40] being technically correct is the best way to be correct. Someone at the party told me that they told their wife that.
+[8:46] That didn't go so well. So, if you're going to use my sayings, maybe don't use it in that context because [clears throat] that's not that may if
+[8:54] you're if you're married, I don't know that being technically correct, saying being technically correct is the best way to be correct is the best way to go.
+[9:00] Um, but when you look at the realiz or sorry, when you look at the um the realized price,
+[9:09] it's currently trading at 53.16,000.
+[9:16] So, a little over 50. Let's just call it 53.2K.
+[9:20] That's kind of around where it is. It's not that much further down than where we are right now. Now, you might say, "Well, this is a pretty convincing low,
+[9:28] maybe." But counterpoint is that for gold, it sort of looked like maybe that could be a convincing low and then we
+[9:38] broke through it, right? And for silver, maybe that was a convincing low and then we broke through it.
+[9:46] So it it seems like all these markets are just kind of in outright, you know, they're in outright capitulation.
+[9:54] Silver, by the way, is currently trading at 38. And I've often said that I think Bitcoin Bitcoin and silver's bull market were essentially the same, right? Right around 16 to 120.
+[10:07] And now silver is back to 38. Silver, if you want to think about it like Bitcoin, which this is kind of a, you
+[10:14] know, sort of a tongue and cheek, but silver is nearly below its balance price if you just kind of equate it to to where Bitcoin's balance price is and the sort of the extent of the bull market.
+[10:24] So remember, metals should bottom first.
+[10:31] I say that to myself a lot. Metals should bottom first and metals keep going down.
+[10:39] until metal's bottom.
+[10:43] It's hard to say that Bitcoin has. Okay, so let's see if we go to the realized price that I think is going to come into
+[10:51] play really, really soon. And if you want uh access to ITC Premium, you can use the discount code Black Friday to
+[10:58] get 50% off your first invoice. Thank you guys for being here, for subscribing, and I will see you next time. Bye.

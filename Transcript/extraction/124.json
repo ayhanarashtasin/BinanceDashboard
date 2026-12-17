@@ -1,0 +1,80 @@
+{
+ "id": 124,
+ "file": "124_2026-03-19_jiehja20gFE_Bitcoin_The_Bear_Market_Blues.txt",
+ "title": "Bitcoin: The Bear Market Blues",
+ "date": "2026-03-19",
+ "duration": "11:37",
+ "url": "https://www.youtube.com/watch?v=jiehja20gFE",
+ "speaker": "Benjamin Cowen",
+ "summary": "BTC made its usual midterm-year February low, rallied into March, faded and then swept the high; Cowen believes another leg down will very likely set a new bear-market low below the ~$60K level, possibly via capitulation into the first half of April as in prior midterm years (2026 YTD tracks 2014 most closely). Time-based capitulation (people giving up) has not happened yet, so he keeps his bear goggles on.",
+ "key_takeaways": [
+  "Expects BTC to revisit and likely break the ~$60K lows; a 21W EMA tag first cannot be ruled out but is not required.",
+  "In every prior midterm year BTC capitulated into the first half of April; a low may then hold for months before being taken out in Q4.",
+  "He is not trading counter-trend rallies: trade the market you have, not the one you want."
+ ],
+ "items": [
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template that US midterm years are bearish for Bitcoin, with recurring timing of lows and rallies.",
+   "how_used_here": "February low, early-March rally faded, then a sweep of the high (as in March 2022). In 2014, 2018 and 2022 BTC capitulated into early April; those lows held one month (2022) to months (2018 to June, 2014 to October).",
+   "evidence": "[5:17] and midterm years, Bitcoin capitulated into the first half of April."
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, compared across years to find seasonal analogs.",
+   "how_used_here": "2026 resembles 2022 but tracks 2014 most closely: rally to start the year, sell-off into February, counter-trend rally in March, new low in April, near-sweep of the March high, then another low in the first half of October.",
+   "evidence": "[3:32] but the one that it's actually tracking the closest, and that is 2014."
+  },
+  {
+   "name": "21-Week EMA",
+   "type": "indicator",
+   "what_it_is": "21-week exponential moving average of price; one half of the Bull Market Support Band, acting as resistance in bear markets.",
+   "how_used_here": "Every prior midterm March tagged it, so a rally there cannot be ruled out, but if BTC is further along (like 2014 or summer 2022) the next leg down may come without tagging it.",
+   "evidence": "[1:41] it to the 21week EMA before the next leg down."
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where Bitcoin has previously bottomed or topped.",
+   "how_used_here": "Many think ~$60K was the bear-market low; he expects BTC to come back to these lows and likely go below them, scaring holders into another capitulation low.",
+   "evidence": "[8:43] especially the people that thought 60k was the low."
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year pattern: a top in Q4 of the post-halving year followed by a bear market.",
+   "how_used_here": "Despite super-cycle and 5-year-cycle arguments (lagged liquidity, ISM, money supply, altcoins not having rallied), BTC topped in Q4 of the post-halving year as always and entered a bear market.",
+   "evidence": "[2:30] Bitcoin topped when it always tops, and that's the fourth quarter of"
+  },
+  {
+   "name": "Time-Based Capitulation",
+   "type": "framework",
+   "what_it_is": "The idea that bear markets end when holders give up over time, not just when price drops to a level.",
+   "how_used_here": "The most important thing is people giving up, and it has not happened yet; bottoms come once everyone is bearish. Influencer pushback against his bearish views suggests further downside.",
+   "evidence": "[9:50] is not a price. It It's time base capitulation. It's It's people giving up."
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Bear-market counter-trend rallies that give bulls false confidence before the next breakdown.",
+   "how_used_here": "In bear markets BTC spends more time trending up than down: people capitulate at a low, price grinds up for a couple of months, then breaks down quickly with little time to react.",
+   "evidence": "[7:31] in bare markets, Bitcoin spends more time trending up than trending down."
+  },
+  {
+   "name": "Bear-Market Range Duration (Daily)",
+   "type": "indicator",
+   "what_it_is": "Counting days from a bear-market low to the following rally high to compare rally lengths.",
+   "how_used_here": "The prior rally took ~54 days low to high and the current one ~39 days; in 2022 they took ~63 and ~20 days, so lengths vary even though the pattern repeats.",
+   "evidence": "[8:04] high, it took about 54 days."
+  },
+  {
+   "name": "Avoid Timing Counter-Trend Rallies (Trade the Market You Have)",
+   "type": "strategy",
+   "what_it_is": "Not trying to profit from short bear-market bounces; focusing capital on assets that are in bull markets instead.",
+   "how_used_here": "He does not try to time every Bitcoin counter-trend rally; many stocks are in bull markets and doing much better (discussed on ITC Premium), and midterm-year weakness is just what Bitcoin does.",
+   "evidence": "[6:35] Trade the market you have, not the market you want."
+  }
+ ]
+}

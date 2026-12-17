@@ -1,0 +1,152 @@
+# #139 | Bitcoin Dominance
+Date: 2026-02-14
+Duration: 18:09
+URL: https://www.youtube.com/watch?v=3PCBcXqTx2g
+Transcript Source: show_transcript
+Segments: 139 | Words: 2888
+Crypto/TA/On-Chain Indicators (2): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bitcoin / Stablecoin / USDT Dominance
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (1): TradingView (Charts / Regression Rainbow / Indicators)
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin dominance. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also
+[0:13] check out into the cryptoverse premium at into the cryptoverse.com.
+[0:17] Again, you can use the coupon code ITC50 to get 50% off at checkout. Link is in the description below or the pinned
+[0:25] comment. Let's go ahead and jump in. So, Bitcoin dominance has been a really interesting topic the last few years.
+[0:32] Many of you probably listened to at least a few of the videos I've done about Bitcoin dominance over the years.
+[0:39] And I would frequently say that Bitcoin was a better investment than altcoins, you know, for several years because
+[0:46] Bitcoin dominance was essentially in this macro uptrend. All right. Now, one
+[0:53] of the things that I frequently wrestled with was dealing with the idea that
+[1:00] people thought that whenever Bitcoin dominance does find a local top, that doesn't necessarily mean alt season has to happen right away. And this was
+[1:09] something we talked about at length. And we we really looked at it more closely when looking through it looking at it
+[1:15] through the lens of total 3 minus USCT divided by Bitcoin. And so what we said
+[1:22] was that look when you know by the time this thing gets down to the range lows when it did that in 2019 Bitcoin then
+[1:30] went into a bare market. So why are people expecting Bitcoin to not go into a bare market as it gets down to those
+[1:37] range lows. And if you look here at the drop that we had in October where all Bitcoin pairs hit around. 29. If you
+[1:46] include USDC they actually went down to 0.25. But if you look at it like this, one of the things you might notice is
+[1:53] that that's essentially when the bare market started when all Bitcoin pairs had this major capitulation near to
+[2:01] where they've had those capitulations in in prior cycles. If you look at this chart and we include USDC,
+[2:09] which is something we've mentioned, you can see the wick actually went all the way down to um to 0.25 right now.
+[2:18] there's good chance eventually this thing will go lower because as I've said before altcoins are oscillators at best
+[2:25] against Bitcoin. Now what's essentially going on is last cycle all Bitcoin pairs
+[2:33] started to um uh we want to look at total assets held by the Federal Reserve. All Bitcoin pairs last cycle
+[2:40] started to show a little bit of strength after quantitative tightening ended. And you can see they they actually went up for a little while, but what's
+[2:48] interesting is that they still eventually capitulated to new lows in the next Bitcoin bull market. And that's
+[2:57] the important piece that I think people should remember is that while all Bitcoin pairs bled for years, even by
+[3:05] the time they started going up, they initially started going up because Bitcoin was dropping more than the
+[3:13] altcoins. Why was Bitcoin dropping more than the altcoins? Well, the altcoins, frankly, had already been annihilated in
+[3:21] the bull market. And we've we've talked about that many times. A lot of altcoins that were, you know, some major players
+[3:29] in a prior cycle, they're already at their 2022 lows. So when you have altcoins bleeding to Bitcoin year after
+[3:38] year after year and then Bitcoin then finally goes into a bare market then you can see all Bitcoin pairs
+[3:46] sometimes go up even while they bleed on their USD pairs. If you follow me long enough, if you'll remember one of the
+[3:54] things I said and what it was, what what what I said was that all Bitcoin pairs
+[4:00] bottom first, all USD pairs, bottom next.
+[4:10] Now, what's really fascinating about the Bitcoin dominance chart to me, what's really fascinating is this is the stable
+[4:19] coin dominance. If you look at Bitcoin dominance, you can see that it has in fact
+[4:27] been kind of steady for a while. We talked about how September could be a pivot point for Bitcoin dominance and
+[4:34] how usually it starts going back the other direction out of September, but it looks like it sort of stalled out. Now,
+[4:41] what's interesting about this chart, and we're going to dive into this, what's interesting about this is if you only looked at that,
+[4:50] you might think that altcoins are outperforming Bitcoin collectively, at least the last few months.
+[4:59] What's interesting though is if you look at total 2 minus USDT divided by Bitcoin, you can see that it's been
+[5:07] bleeding since September. So why is it that this chart has been bleeding but
+[5:15] then Bitcoin dominance also seems to not be going up. Right? If all Bitcoin pairs collectively are going
+[5:23] down then Bitcoin dominance should be theoretically be going up. What's happening when we're looking at total 2 minus USDT divided by Bitcoin? You're
+[5:31] not looking at like all the stable coins in this chart. You're you're not looking at all the stable coins in the chart.
+[5:38] And so one of the things that we did on the website and we've showed this chart before including stable coins, Bitcoin
+[5:46] dominance is around 58% which is in agreement with what you see on Trading View more approximately. And you can see on our website, the ITC website, it
+[5:55] looks pretty similar qualitatively to what you see on Trading View, how dominance had a nice bounce in September, but ever since then it hasn't really moved higher.
+[6:04] The reason it hasn't is not really because altcoins have been bleeding out or not it's not because altcoins have
+[6:13] been rallying much against Bitcoin. In reality, if you exclude stable coins from the chart, what you'll notice is
+[6:21] that ever since September, Bitcoin dominance has been going up. In fact, excluding stable coins, Bitcoin dominance is
+[6:30] actually at 67%. The highest it got back over here in June was around 70%. But you can see it's actually never stopped
+[6:39] going up. So if you're curious, like if you're if you're over here looking at these charts and you're like, "All right, well, if I look at most
+[6:48] individual altcoins, I can see that they've been bleeding to Bitcoin, right?
+[6:52] Like if you look at ETH Bitcoin, it's been bleeding since September. If you look at Soul Bitcoin, right? that's also
+[6:59] been bleeding since September. If you look at BNB, Bitcoin, you can see that's been dropping since September. And you
+[7:07] can go through the list and see that a lot of these major cryptocurrencies have in fact been dropping against
+[7:15] Bitcoin since September. But yet, Bitcoin dominance isn't budging.
+[7:23] The reason is because if you look at something like USDT dominance plus USDC dominance,
+[7:33] they are spiking. Now, do you guys remember the video we did on this a few months ago where I called this an unfortunate pattern where you have a
+[7:41] high, another high, you break through, you get that last pullback, and then you more durably break through. And we
+[7:49] talked about how we've seen this pattern so many different places. We saw the stable coin dominance pattern. We saw
+[7:56] this exact pattern on the Bitcoin dominance chart. If you look at the Bitcoin dominance chart, we saw a very
+[8:04] very similar thing where you know dominance had these levels that it was trying to break through and then
+[8:11] eventually it did. Had one final pullback.
+[8:17] broke through one final pullback here and then it's just been going up ever since. Right? So, we said, look, stable coin dominance could do the same thing
+[8:25] where it's just going to get one more pullback. It's going to draw people back in and it did. Right? A lot of people fell into the trap. When Bitcoin rallied
+[8:33] back up to 97K, I put out a report, a macro crypto memo saying, "Look guys, this is not the
+[8:41] signs of a healthy market. It looks like this is a distribution phase, a continued distribution phase from what we saw in late Q4. And if you guys want
+[8:49] to read that report again, you can read it over on the website bjamincan.com.
+[8:54] I would encourage you guys to go read it. We're actually going to be um publishing another memo here really really soon. So, make sure you you can
+[9:02] put your email address in and you'll get access to the next one. It's going to be more of a macro report. It'll have a little bit of crypto in it, but it'll mostly be geared more towards the macro.
+[9:10] And so this pattern that Bitcoin dominance went through, we said, "All right, stable coin dominance going to do the same thing." And it has, right? Like
+[9:18] it's broken through and it'll probably continue to go up. So the reason why Bitcoin dominance is struggling,
+[9:28] it's not really because altcoins are rallying against Bitcoin, although you could make the case that this wouldn't be the worst time for them to do it
+[9:36] because that's what they did last cycle after QT ended. But I think one of the differences right now and last cycle is
+[9:43] that last cycle when QT ended the Fed funds rate was a lot lower. You know, especially relative to the neutral rate
+[9:50] for that cycle, it was a lot lower. And interest rates arguably also have an effect.
+[9:56] And so when you look at this chart, it feels like qualitatively it's stalled out a little bit, right?
+[10:05] Like it's stalled out a little bit. But the main reason it's stalled out is not because alts are rallying against Bitcoin.
+[10:13] It's because stable coin dominance is going up. And in Trading View, we actually have an
+[10:21] approximation here for for for stable coin dominance. And you can see that it's been moving up, right? It's been moving up since September. It moved up.
+[10:33] It found support at the 20week SMA and it continues to move higher. When you exclude more stable coins, right? When
+[10:40] you look at USD, when you exclude USDC and USDT and die and uh B USD, right?
+[10:46] When you exclude more stable coins, it's more apparent that dominance is actually still going up despite the fact that if
+[10:55] you look at it including stables, it's not. Now, where this starts to get interesting is when you look at like
+[11:02] USDT market cap, that is actually now starting to drop a little bit. And it also dropped in 2022 as well. You can see that that it dropped here in 2022.
+[11:15] And it looks like it's also starting to drop here in 2026.
+[11:20] So the actual market cap of some of the stable coins might start dropping which would eventually be a tailwind for
+[11:29] Bitcoin dominance. Remember last cycle the final top for Bitcoin dominance
+[11:36] before you actually had a rotation a more durable rotation into altcoins. It was actually during quantitative easing
+[11:45] and low interest rates. All right. the the the QT top was not the actual top.
+[11:52] Bitcoin dominance got weak for a while, but then when the bare market was over and money poured back into the market and people, you know, rushed to go buy
+[12:01] Bitcoin, there was yet another rally where Bitcoin dominance went back up to the highs. So, I do ultimately think
+[12:10] Bitcoin dominance, including stables, will likely eventually come back up to sweep the highs. I do. I I think that
+[12:19] will eventually happen. In the meantime, you're going to have people that are going to say, "What about Bitcoin dominance?" But, you know, there exists
+[12:27] scenarios where it could fall back to some of these prior support levels and then still run back up to the highs. And
+[12:36] remember, when you exclude stable coins, it's still moving up, right? Like it's
+[12:42] still it's at 66% now. It's actually at the same level now. It's actually higher now than it was in May of 2025. But if
+[12:50] you go look at the chart, including um stable coins, you'll see that it's
+[12:57] below where it was in May of 2025. In May of 2025, it was 63%. Now it's 58.
+[13:05] But the reason it's so far down again, it's not because of altcoins doing well against Bitcoin
+[13:13] because total 2 minus USDT minus USDT divided by Bitcoin shows that they've been bleeding since September.
+[13:24] So yes, Bitcoin dominance has struggled, but it's not really because altcoins are doing well. And you don't really need to
+[13:31] go clarify that with anyone else. I mean, anyone holding altcoins the last few years are are struggling with most of them. So, there's a lot of nuances to
+[13:39] this Bitcoin dominance chart. And and I I think when you really tear back the layers and understand like what's going on in the chart, Bitcoin dominance has
+[13:48] dropped not because altcoins are are durably going up against Bitcoin. It's dropped because Bitcoin is in a bare
+[13:56] market and altcoins already got annihilated and Bitcoin's dropping somewhat commensurate with altcoins. But
+[14:04] furthermore, the main reason Bitcoin dominance is dropping is because stable coin dominance is going up and I think that's important. And so
+[14:13] when you look at Bitcoin dominance plus USDT dominance plus USDT do plus Yeah.
+[14:19] plus USDT dominance plus USDC dominance, you get a chart that looks like this.
+[14:23] And you can see that it's working its way back up towards the highs. So that flight to safety has never gone away.
+[14:33] It's just that Bitcoin reached the end of its four-year cycle and entered into a bare market and it was no longer seen as safe of a trade because a lot of
+[14:41] people have been through this rodeo many, many times. They've seen this movie before and they know that historically Bitcoin tops out in Q4 of
+[14:50] the post having year and in midterm years it's not the great hold. But what I will say is this, as we get further into the bare market, right? And as as
+[14:58] we go hopefully into another bull market in the future, we should see a lot of that go back into Bitcoin. So just keep
+[15:05] that in mind there. There will be phases where altcoins can outperform. But look, this macro uptrend for Bitcoin dominance
+[15:12] excluding stables still looks pretty much intact. All these are higher lows.
+[15:19] Including stables, it doesn't look as good. But when you start like pulling back the layers and trying to understand like what's going on, you can see that
+[15:28] that Bitcoin is actually losing dominance primarily because of stable coins going up, not because altcoins are are getting major rallies against
+[15:36] Bitcoin, which is interesting because last cycle after QT, alts did have some more durable rallies against Bitcoin where Bitcoin dominance started to drop.
+[15:47] But I think one of the reasons it hasn't as much yet is because, as I said earlier, is because, you know, the Fed
+[15:55] funds rate is still relatively high with respect to the 2-year yield, which I'm approximating as neutral rate. Um, you could even overlay that, right? We could
+[16:03] overlay US interest rates minus the 2-year yield, and you'll sort of see what I'm talking about. So, if we just
+[16:12] move this to a new scale, and then we draw, let me actually fix this over here. So we'll go to regular and then regular on regular scales. So if you
+[16:20] draw a line at zero here when this started to you know when
+[16:29] when this started to to really drop over here you can see that the two-year the Fed Fed funds rate relative to the
+[16:37] neutral rate had actually dropped below this level for a little bit. Right? It actually dropped below that level. We haven't seen that yet. Right? But we
+[16:45] haven't seen that yet, which might be the reason why Bitcoin dominance excluding stables continues to go up
+[16:52] because the Fed funds rate hasn't really come down enough to justify it. What I could see happening um is Bitcoin
+[17:01] dominance not really getting any major moves in the short term. Um but I do think it will go back up to the highs,
+[17:09] but it might not happen until the next bull market. A lot of times when you get these like pretty big lows in all
+[17:16] Bitcoin pairs, we then will retest those lows at some point and sometimes we'll even go below those lows. So if you want
+[17:24] to think of this low here as similar to this low here, I think that makes a lot
+[17:31] of sense. And what you'll notice is that back then we did, you know, we would occasionally come back down and and and
+[17:39] test those lows, right? So, we probably will go back down there and test it multiple times, right? And and that's
+[17:46] the point is that so many people keep thinking we're here when we're actually like in this phase.
+[17:55] So, those are my thoughts on Bitcoin dominance. Thank you guys for tuning in.
+[17:58] Make sure you subscribe, give the video a thumbs up, and again, check out ITC Premium. Links in the description below, and you can use the coupon code ITC50 to
+[18:05] get 50% off at checkout. I'll see you guys next time. Bye.

@@ -1,0 +1,192 @@
+{
+ "id": 146,
+ "file": "146_2026-01-31_yLhApa2vv3s_Bitcoin_Damage_Report.txt",
+ "title": "Bitcoin: Damage Report",
+ "date": "2026-01-31",
+ "duration": "31:15",
+ "url": "https://www.youtube.com/watch?v=yLhApa2vv3s",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen's damage report says Bitcoin (down ~40% from its highs after sweeping the March 2025 low with a drop to ~$75.6K) remains in a slow, apathy-top bear market tracking the 2019 QT-ending analog, and he expects it to keep falling toward the 200-week MA (~$60K) with any counter-trend rally likely a lower high. He sees the low probably in Q4 (the first half of October per the ROI-from-low chart), cites a weakening labor market, and expects cash to beat crypto in 2026.",
+ "key_takeaways": [
+  "The 50W-100W-200W cascade points to the 200-week MA (~$60K), near where supply in profit and loss may finally cross.",
+  "Any counter-trend rally, for example after sweeping the 2025 lows, more likely forms a lower high; the cycle low is probably in the first half of October.",
+  "Falling metals signal risk-off rather than rotation into crypto; cash likely beats crypto in 2026, while gold could still make new highs."
+ ],
+ "items": [
+  {
+   "name": "S&P 500 / Gold Ratio",
+   "type": "macro",
+   "what_it_is": "The S&P 500 priced in gold, showing whether stocks are outperforming or underperforming gold.",
+   "how_used_here": "Breakdowns from these levels in 1973 (S&P top) and 2008 brought risk-asset corrections, not rotation. It's struggling to hold support now, a regime Bitcoin has never seen, so falling metals should drag crypto down, not rotate into it.",
+   "evidence": "[1:14] say the S&P against gold and you see where it previously broke down from"
+  },
+  {
+   "name": "Silver",
+   "type": "macro",
+   "what_it_is": "The precious metal, here compared with Bitcoin as a competing store-of-value investment.",
+   "how_used_here": "Silver's euphoric top produced a ~40% drop (typical 30-50%), about what BTC fell from its highs over months. Even so, BTC is down 74% against silver over the last year; silver was the better investment.",
+   "evidence": "[4:28] Bitcoin is down 74% against silver over the last year."
+  },
+  {
+   "name": "Gold",
+   "type": "macro",
+   "what_it_is": "The precious metal, a traditional safe-haven asset Cowen tracks against Bitcoin and cash.",
+   "how_used_here": "Gold still looks potentially okay and could make new all-time highs soon; in 1973 and 2011 gold topped after silver. Gold could outperform cash in 2026, while silver's outlook is less clear.",
+   "evidence": "[28:52] it could still go on to put in new all-time highs sooner rather than later."
+  },
+  {
+   "name": "Apathy Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Cowen's distinction between euphoric tops, which crash fast, and apathy (non-euphoric) tops, which bleed slowly.",
+   "how_used_here": "Silver's euphoric top dropped almost 40% in a day; BTC took months to fall as much. Non-euphoric tops usually bleed slowly, break out, then make a final drop into a low before building out.",
+   "evidence": "[3:04] when you have a non-uporic top, when you top on apathy,"
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "How far Bitcoin's price has fallen from its cycle peak, expressed as a percentage.",
+   "how_used_here": "BTC is down about 40% from its highs. By this point of prior bears it was already ~50% down (last cycle), over 60% (the cycle before) and over 50% (before that), so this non-euphoric bear is shallower.",
+   "evidence": "[3:54] Because even from the highs, Bitcoin dropped about 40%."
+  },
+  {
+   "name": "QT-Ending Bear Market Analog (2019)",
+   "type": "framework",
+   "what_it_is": "Comparing the current bear market with 2019, when Bitcoin topped on apathy shortly before quantitative tightening ended.",
+   "how_used_here": "Excluding the pandemic it tracks 'perfectly': BTC's ROI from the peak is nearly identical. In 2019 a quick low led to a rally, a lower high, then a slightly lower low; he expects months of slow declines.",
+   "evidence": "[12:08] if you look at this QT ending bare market chart,"
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Prior price lows and highs where Bitcoin previously found buyers or sellers, watched for sweeps and reactions.",
+   "how_used_here": "BTC swept the March 2025 low (~$76.7K) with a drop to $75,632 and reached the April 2025 zone, though the April low ($74,441) wasn't broken. Sweeping an old low often triggers a counter-trend rally.",
+   "evidence": "[5:34] Yeah. So it looks like the lowest price back then was 74441."
+  },
+  {
+   "name": "Bear Market MA Cascade (50W to 100W to 200W)",
+   "type": "framework",
+   "what_it_is": "Cowen's observation that in bear markets Bitcoin falls through the 50-week MA, consolidates at the 100-week, then reaches the 200-week.",
+   "how_used_here": "Seen in 2014, 2018 and 2022; this cycle BTC broke the 50W and consolidated at the 100W like 2014 and 2022. After losing the 100W, 2014 and 2018 went straight to the 200W, and 2022 had no counter-trend rally.",
+   "evidence": "[6:11] works is Bitcoin first falls through the 50, consolidates at the 100, and then"
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average of Bitcoin's last 200 weekly closes; historically the key bear-market support near cycle bottoms.",
+   "how_used_here": "Now approaching ~$60K. He expects BTC to eventually go to it; a drop into the ~$60-70K area would roughly coincide with supply in profit and loss crossing, a classic bear-market-end signal.",
+   "evidence": "[22:46] correspond to that 200E moving average, which is approaching 60K as we speak."
+  },
+  {
+   "name": "Avoid Trading Counter-Trend Rallies",
+   "type": "strategy",
+   "what_it_is": "Not trying to trade bear-market bounces; instead aiming for a good long-term entry near the macro bottom.",
+   "how_used_here": "He isn't trying to time counter-trend rallies (past attempts had mixed results). His goal is a good macro entry into Bitcoin once he thinks the bear market is over, even if he can't time the bottom perfectly.",
+   "evidence": "[7:03] to be brutally honest, I'm not trying to time a counter trend"
+  },
+  {
+   "name": "Trendlines / Chart Patterns",
+   "type": "indicator",
+   "what_it_is": "A chart pattern where a slightly higher high is followed by a sweep of the prior low and then a rally to new all-time highs.",
+   "how_used_here": "Viewed as a random stock, BTC's chart resembles Nvidia and Google before their big rallies; that is the bull case. He's not a big believer: given Bitcoin's cyclical nature, a rally more likely forms a lower high.",
+   "evidence": "[10:11] the first chart that would come to mind would be the uh the Nvidia chart,"
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Counter-trend rallies within a bear market that draw people back in but usually end in lower highs.",
+   "how_used_here": "A rally after sweeping old lows is plausible but more likely to form a lower high than a new all-time high. Midterm years usually bring two or three counter-trend rallies that call the bear thesis into question.",
+   "evidence": "[11:43] more likely to form a lower high than to go to a new"
+  },
+  {
+   "name": "ROI After Cycle Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return measured from each cycle's bear-market low, extended across cycles to compare tops and bear-market lengths.",
+   "how_used_here": "BTC topped when it always does, plus or minus a few days. Projecting the last two bear markets' endings onto this cycle suggests the low in the first half of October (roughly October 3-11).",
+   "evidence": "[18:07] low would occur in the first two weeks of October."
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model that US midterm years are Bitcoin bear-market years with rallies, a quiet summer and a final low late in the year.",
+   "how_used_here": "Expects a series of lower lows and lower highs into summer, a quiet period later in the summer, perhaps after a counter-trend rally, then a final drop as late as October; the low is probably in Q4.",
+   "evidence": "[18:44] this year, probably Q4. Probably Q4 of this year."
+  },
+  {
+   "name": "Unemployment Rate",
+   "type": "macro",
+   "what_it_is": "The share of the US labor force without a job; a rapid rise signals recession.",
+   "how_used_here": "Trending higher but not yet in a nonlinear phase because layoffs remain low; he doesn't expect a pandemic-style jump to 15%. It usually trends up into the summer, matching his view of BTC weakness into summer.",
+   "evidence": "[15:28] The unemployment rate is trending higher, but it has not entered into a nonlinear phase"
+  },
+  {
+   "name": "Job Openings & Hires (JOLTS)",
+   "type": "macro",
+   "what_it_is": "US labor-turnover data covering job openings, hires, quits and layoffs; a gauge of hidden labor-market strength or weakness.",
+   "how_used_here": "Hires, quits and job openings are all really low, showing underlying weakness masked by low layoffs. If layoffs start rising while no one is hiring, unemployment could rise very quickly.",
+   "evidence": "[15:05] Like, hires are down, quits are down."
+  },
+  {
+   "name": "Yield Curve (10Y-2Y / 10Y-3M)",
+   "type": "macro",
+   "what_it_is": "The gap between long- and short-term Treasury yields; inversions followed by un-inversion have preceded recessions.",
+   "how_used_here": "In 2019 the yield curve was also inverted; when inverted curves uninvert they almost always lead to recession within a year or two, so a crash might have come even without the pandemic.",
+   "evidence": "[14:00] when they uninvert, they almost always lead to recessions within a year or two."
+  },
+  {
+   "name": "DXY (US Dollar Index)",
+   "type": "macro",
+   "what_it_is": "An index of the US dollar's value against a basket of major currencies.",
+   "how_used_here": "The dollar topped January 2017 and bottomed Q1 2018; it topped January 2025, so it may bottom a year later and rally in 2026. Everyone is fading it as in 2018; metals' blow-off may hint at a rebound.",
+   "evidence": "[19:09] in 2017 it topped in January and then bottomed in Q1 of 2018."
+  },
+  {
+   "name": "Time-Based Capitulation",
+   "type": "framework",
+   "what_it_is": "Capitulation through exhaustion over time, as holders give up after prolonged sideways or slowly falling prices, rather than one sharp crash.",
+   "how_used_here": "With no catastrophic drop, the slow bleed is more painful: BTC trades where it was in October-November 2024, so everyone who bought since is underwater and people are giving up.",
+   "evidence": "[21:53] People are giving up. It's timebased capitulation, right?"
+  },
+  {
+   "name": "Supply in Profit / Loss",
+   "type": "indicator",
+   "what_it_is": "The share of Bitcoin supply held at a profit versus at a loss, based on the price each coin last moved.",
+   "how_used_here": "Bear markets usually end, or near their end, when the supply-in-profit and supply-in-loss lines cross. They haven't crossed yet; a drop to roughly $60-70K might make them cross.",
+   "evidence": "[22:18] the supply and profit and loss when they cross."
+  },
+  {
+   "name": "RSI (Relative Strength Index)",
+   "type": "indicator",
+   "what_it_is": "A momentum oscillator (0-100) measuring the speed of recent price moves; low readings are called 'oversold'.",
+   "how_used_here": "Despite 'oversold' talk, every prior bear-market bottom had a lower weekly RSI than now; last cycle it hit 25 and still diverged before the low. He uses RSI only for confluence, not macro trades.",
+   "evidence": "[23:40] Last cycle, the weekly RSI bottom to 25 and even that wasn't the low"
+  },
+  {
+   "name": "Bitcoin Dominance",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's share of the total crypto market capitalization.",
+   "how_used_here": "Every time dominance gets back above 60%, the market tends to do something bad. He expects dominance to eventually sweep its highs before any durable altcoin move, though the path and timing are unclear.",
+   "evidence": "[24:32] every time dominance like gets back above 60, the market tends to do something bad."
+  },
+  {
+   "name": "Alt/BTC Pairs Bottom First, USD Pairs Next",
+   "type": "framework",
+   "what_it_is": "Cowen's thesis that altcoins first lose value against Bitcoin and only later fall against the US dollar.",
+   "how_used_here": "Altcoins drop against BTC first, then against the dollar when Bitcoin shifts from a QT-era bull market to a bear market in early QE; any dominance decline likely reflects BTC falling more than alts.",
+   "evidence": "[26:47] altcoins drop against Bitcoin first, then they drop against the US dollar second."
+  },
+  {
+   "name": "Days Since 50% Drawdown",
+   "type": "indicator",
+   "what_it_is": "A count of days since Bitcoin last suffered a 50% decline from a high.",
+   "how_used_here": "Now at 1,180 days, a level reached only once before, in 2017-2018, which ended when BTC hit a 50% drawdown from the highs on February 2, 2018.",
+   "evidence": "[27:34] the number of days since Bitcoin had a 50% drop is now at 1180."
+  },
+  {
+   "name": "Holding Cash / Dry Powder",
+   "type": "strategy",
+   "what_it_is": "Keeping capital in cash during a bear market to avoid losses and preserve buying power for later.",
+   "how_used_here": "Cash has beaten crypto (metals beat cash) and, with altcoins already down 7% on the yearly candle, he expects cash to outperform crypto and many risk assets over 2026; energy stocks, risk-off assets or gold may beat cash.",
+   "evidence": "[29:33] cash is going to be better than crypto more than likely"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": 58,
+ "file": "058_2026-08-19_9avrSmPczP4_Bitcoin_Rallies_to_the_Bear_Market_Resistance_Band.txt",
+ "title": "Bitcoin Rallies to the Bear Market Resistance Band",
+ "date": "2026-08-19",
+ "duration": "16:32",
+ "url": "https://www.youtube.com/watch?v=9avrSmPczP4",
+ "speaker": "Benjamin Cowen",
+ "summary": "Bitcoin (below $70K, still ~50% off its highs) rallied ~20-22% off the July 1 low back to the Bear Market Resistance Band, but Cowen argues it is premature to call the bear market over because midterm-year rallies have repeatedly failed and MVRV Z-Score/realized price have not yet hit typical bear-market extremes. He keeps DCAing through the second half of the midterm year and says that if no lower low comes by year-end he would turn bullish into 2027.",
+ "key_takeaways": [
+  "BTC must power through the Bear Market Resistance Band and hold it as support; otherwise it keeps ranging between the band and the 200-week MA until one breaks.",
+  "Time invalidation: if there is no lower low before the end of 2026, he would stop calling for one and be a bull going into 2027.",
+  "MVRV Z-Score has not gone below zero and price has not dropped below realized price (as in 2011/2014/2018/2022), so a lower low is still possible."
+ ],
+ "items": [
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA / 21-week EMA band (the Bull Market Support Band) acting as overhead resistance when price is below it in a bear market.",
+   "how_used_here": "BTC is back at the band; it must break through and hold it as support. Midterm-year rallies are usually rejected here until the pre-halving year; in 2018 BTC reached it the week of Aug 27 (~$7,300).",
+   "evidence": "[16:10] We typically find ourselves getting rejected by the bare market resistance band"
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 200 weeks; a long-term cycle support level for Bitcoin.",
+   "how_used_here": "For 4-5 months BTC has been compressed between the Bear Market Resistance Band and the 200W MA as volatility shrank. The 20W SMA and 200W have converged before: 2014-15 (fakeout, lower low), 2019 (higher low), 2022 (broke down).",
+   "evidence": "[0:41] compressed between the bare market resistance band and the 200 week moving average"
+  },
+  {
+   "name": "200-Day SMA",
+   "type": "indicator",
+   "what_it_is": "The average daily closing price over the last 200 days; a widely watched medium-term trend line.",
+   "how_used_here": "BTC got a daily close above the 200D, which matters. That was bullish after the 2018 low and in 2023, but failed in 2014 (fell into the October low) and 2019 (slightly lower low followed).",
+   "evidence": "[7:54] the 200 day because we did get a daily close above that"
+  },
+  {
+   "name": "MVRV Z-Score",
+   "type": "indicator",
+   "what_it_is": "An on-chain valuation metric comparing market value to realized value, normalized by volatility; low or negative values mark historically cheap zones.",
+   "how_used_here": "In this bear market the MVRV Z-Score has still not gone below zero, which it normally does in bear-market years; cited as evidence that BTC could still go lower.",
+   "evidence": "[10:41] hasn't gone below zero and normally it does in bare market years"
+  },
+  {
+   "name": "Realized Price",
+   "type": "indicator",
+   "what_it_is": "The average price at which all bitcoins last moved on-chain, i.e. the network's aggregate cost basis.",
+   "how_used_here": "Historically BTC drops below the realized price in bear markets (2011, 2014, 2018, 2022) but has not done so in 2026. It does not have to, but it leaves room for a lower low.",
+   "evidence": "[10:47] historically, Bitcoin goes below the realized price in bare markets"
+  },
+  {
+   "name": "Dollar-Cost Averaging (DCA)",
+   "type": "strategy",
+   "what_it_is": "Buying a fixed amount at regular intervals instead of trying to time a single entry.",
+   "how_used_here": "His midterm-year strategy is to DCA BTC in the second half of the midterm year starting July 1 (which so far was the low), because bottoms are hard to catch and DCA counters FOMO during rallies.",
+   "evidence": "[1:30] midterm years is to DCA it in the second half of the midterm year, right?"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model that US midterm years are typically Bitcoin bear-market years, with the cycle low usually set late in the year.",
+   "how_used_here": "Says it is premature to call the bear over given its length versus prior bears. Invalidation in time: if BTC goes the rest of 2026 without a lower low, he would stop calling for one and be bullish into 2027.",
+   "evidence": "[6:16] if we go for the rest of the year without a lower low"
+  },
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's historical monthly returns during US midterm-election years, used as a seasonal guide.",
+   "how_used_here": "Every prior midterm year BTC finished August down, yet August 2026 is currently up 10%. A red August is less likely now, but big intra-month rallies have still ended in red monthly closes before.",
+   "evidence": "[12:00] gone down in August and right now it's actually up 10%."
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Sharp bear-market rallies that feel like a new bull market but fade back to lower prices.",
+   "how_used_here": "The current ~20-22% rally is not unusual: in 2022 BTC rallied 23% from the September low and ~19% later, then fell; in 2018 it rallied ~50% (June-July) and ~26% in August to the resistance band, then gave it all back.",
+   "evidence": "[6:50] Bitcoin rallied up 23% and then still fell back down"
+  },
+  {
+   "name": "Weekly / Monthly Candle Close",
+   "type": "indicator",
+   "what_it_is": "Where a weekly or monthly candle settles; used to judge whether breakouts above prior highs actually hold.",
+   "how_used_here": "In August 2022 BTC traded above July's high but still closed the month red; in 2026 March, April and May each wicked higher before a sell-off, so taking out a prior monthly high does not mean the bear is over.",
+   "evidence": "[13:18] there's some precedent for just because you take out the monthly high"
+  },
+  {
+   "name": "Heikin-Ashi Candles",
+   "type": "indicator",
+   "what_it_is": "Averaged candlesticks that smooth price action to make trend direction easier to read.",
+   "how_used_here": "The monthly Heikin-Ashi candle is now slightly green, but one was also green in May before the decline, so BTC still has something to prove.",
+   "evidence": "[14:09] if you look at the monthly hyenashi candles, you can see that the monthly"
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, overlaid across years to compare cycle paths.",
+   "how_used_here": "2026 YTD ROI lines up with 2018: lows at similar times (2018 August low ~$5,800-5,900 vs ~62K in 2026) and rallies at the same time; the 2018 rally lasted until early September before selling off.",
+   "evidence": "[15:22] looking at the year-to- date ROI of Bitcoin in 2026 compared to"
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "How far price sits below its prior cycle peak, expressed as a percentage.",
+   "how_used_here": "Even after the rally BTC is below $70K and still down almost 50% from the highs, so buyers convinced the low is in can still capture most of the trend without timing the exact bottom.",
+   "evidence": "[2:49] from the highs, Bitcoin is still down almost 50%."
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year pattern of halving-linked bull runs followed by bear markets.",
+   "how_used_here": "He looks forward to 2027 (the pre-halving year) to be bullish again and off the bearish side of the four-year cycle, and believes there will always be more cycles.",
+   "evidence": "[13:50] being on the other side of the four-year cycle."
+  }
+ ]
+}

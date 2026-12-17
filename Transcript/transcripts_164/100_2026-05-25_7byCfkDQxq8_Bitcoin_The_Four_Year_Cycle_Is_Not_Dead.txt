@@ -1,0 +1,210 @@
+# #100 | Bitcoin: The Four Year Cycle Is Not Dead
+Date: 2026-05-25
+Duration: 25:36
+URL: https://www.youtube.com/watch?v=7byCfkDQxq8
+Transcript Source: show_transcript
+Segments: 197 | Words: 4156
+Crypto/TA/On-Chain Indicators (3): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Bitcoin / Stablecoin / USDT Dominance
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (2): Time-Based vs. Price-Based Capitulation & Bottom Timing; 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone, and thanks for jumping back into the cryptoverse.
+[0:04] Today, we're going to talk about Bitcoin, and we're going to be providing the evidence for why the 4year cycle is
+[0:12] not dead. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on Into the
+[0:20] Cryptoverse Premium at into the cryptoverse.com.
+[0:24] Let's go ahead and jump in. So, over the last year or so, there's been a lot of discussion as to why people think that
+[0:34] the 4-year cycle is dead. Some of the reasons include the ETFs, obviously, at one point it was talk about a strategic
+[0:42] Bitcoin reserve, companies buying Bitcoin, etc. And so, a lot of people have taken that to believe that the
+[0:49] 4-year cycle was broken. But I'd like to provide the evidence for why it actually hasn't broken and also refute some of
+[0:58] the main points that people provide for why it why it will fail this time by looking at data but not for Bitcoin but
+[1:06] for the S&P 500 going back in other cycles. Okay. So, the idea behind the
+[1:14] four-year cycle for Bitcoin is that there's this cycle that exists where
+[1:20] Bitcoin finds a low approximately every four years. You'll find a low near the end of 2014.
+[1:28] Technically, it was the very beginning of 2015, but more or less the end of 2014, the end of 2018, the end of 2022.
+[1:39] And I've I've speculated for a while now that the next low would probably be near
+[1:46] the end of 2026. Okay, so we've talked about that a lot and who knows exactly where the low would be, but it's not
+[1:54] really a price. It's more so a time that's important. It's a time that you have to look at in terms of the four-ear cycle. The four-year cycle does not
+[2:03] predict where the price will be. It predicts when the price will likely bottom. Now, the 4-year cycle is not
+[2:12] really about TOPS, but Bitcoin has operated under a fairly similar four-year cycle with TOPS as well. And
+[2:21] so far, it has been right translated cycles. Now, in every cycle, you could have a left translated cycle or you
+[2:29] could have a right translated cycle. A left translated cycle would mean that Bitcoin would top out sooner than it normally does and then spend more than
+[2:38] one year going down. But throughout all of Bitcoin's history, it has topped in the fourth quarter of the post having
+[2:47] year. You'll see it very clearly. the fourth quarter of 2013, the fourth quarter of 2017, and of course the
+[2:56] fourth quarter of 2021, and most recently the fourth quarter of 2025. And again, the lows generally Q4 of 2014,
+[3:05] though technically you could argue it was Q1 of 2025, Q4 of 2018,
+[3:12] Q4 of 2022, and what we're speculating is Q4 of 2026. Okay? So, you should know
+[3:22] though that when we talk about the four-year cycle, we're not actually referring to the highs. In fact, had
+[3:31] Bitcoin topped in say late 2024, it could have still had a four-year cycle where the low still occurs near
+[3:40] the end of the midterm year. Now, one of the most popular things that people do in in crypto and
+[3:48] all markets is they they search for narratives to explain price action. And one of the narratives that I think a lot
+[3:56] of people were hopeful for last year was that because of the ETFs and because of Micro Strategy buying Bitcoin and
+[4:04] because of a potential strategic Bitcoin reserve that the 4-year cycle would break and that we wouldn't actually top out and go into a bare market. Now, on
+[4:14] this channel, we said, look, we likely will have a toin Q4 and then we're likely going to see Bitcoin bleed going into at least the first half of the
+[4:23] midterm year, and my guess is it'll extend into the second half as well. So,
+[4:30] what I want to do is talk about some of the main criticisms.
+[4:36] One of the main criticisms of why the four-year cycle will fail is because Bitcoin this cycle topped on apathy
+[4:45] rather than euphoria. Okay. Now, this is something that we flagged years ago. For years, we have stated that the bull
+[4:54] market that Bitcoin has been in was actually a lot more similar to the 2019 bull market where Bitcoin topped two months before quantitative tightening
+[5:01] ended, just like it did this cycle. The main difference between this cycle and the 2019 top is that this top happened
+[5:09] to correspond at a 4-year cycle top where the 2019 top was more of a midcycle top. Now, you could argue that
+[5:16] maybe this was a midcycle top, but even in that case, it just coincidentally happens to line up that the
+[5:23] postappathetic top digestion phase happens to line up in 2019 happens to just line up with 2026, which is a
+[5:32] midterm year, which historically is a bearish year for crypto. Okay. So I would say this, all the narratives that
+[5:40] were given last year as to why we wouldn't go into a bare market, they all failed and Bitcoin actually went into a bare market anyways.
+[5:49] Nothing is different this time with the exception that Bitcoin topped on apathy rather than euphoria.
+[5:57] But just because an asset tops on apathy rather than euphoria does not mean that it can't enter into a bare market
+[6:05] regardless. If you look at the S&P 500 right now it's still putting in new all-time highs and the cycle goes on. If
+[6:14] you go back to many decades ago and you look at the S&P 500 you'll notice the four-year cycle pattern also intact
+[6:22] where lows in the market occurred approximately every four years. 1962, 1966, 1970, 1974,
+[6:30] um, 1978, 1982. So, you can see the lows occurred approximately every four years,
+[6:37] but the highs did not always occur approximately every four years.
+[6:42] Sometimes the bare market was only about a year, like from late 1965 into October of 1966.
+[6:52] But there are examples where you only had a 2-year bull market followed by a 2-year bare market. And what you'll notice is that when you look at the high
+[7:01] that was set by the S&P 500 in 1966, it was about 93.
+[7:09] The next high that occurred a couple of years later, or sorry, this was 1965.
+[7:14] The next one late 1968 was not that much higher than the prior high, right? right? It was only about
+[7:22] 15% higher. And then the high that came a few years after that was only about 11 or 12% higher. And in both cases, you
+[7:32] still had a 2-year bare market. You had a left translated cycle and you had a 2-year bare market. Now, the first one
+[7:40] was a one-year bare market, and then the next two were two-year bare markets.
+[7:44] Both of them theoretically topped on apathy, right? I mean, I can't imagine going 12% above a high from 3 years
+[7:52] earlier would have been classified as a euphoric top. If you bought the S&P in 1965,
+[8:01] by 1973, 8 years later, you were only up 28%, but
+[8:08] yet the market still sold off 50% into a bare market. So, one of the reasons why
+[8:16] I would say that the four-year cycle is still alive is that topping on apathy doesn't mean you don't have a bare
+[8:22] market because you can see how in the past the stock market topped on apathy arguably and it still had a bare market.
+[8:31] So, I think that's a major point in favor of the 4-year cycle. Now, let's suppose you don't want to measure this
+[8:39] from the low, but instead you want to look at the actual entire cycle, like from the low to the high instead of low to low. If you go from the low to the
+[8:47] high, what you'll see is that Bitcoin actually topped when it always does in
+[8:53] terms of time. You could even take a bar pattern from the low we had in 2015 and
+[9:00] then overlay it to the last cycle and see how the tops line up in time almost
+[9:09] to within a week of each other. You could also look at it from the 2018 bottom and see
+[9:18] the same thing that if you actually overlay these bull markets, they topped
+[9:24] all around the same time. And so there's a chart that looks at this. It's this one. This one does it a little bit more
+[9:32] precisely. You can see that the last two cycles topped on day 1,059 and 168. And yet the current cycle
+[9:42] topped on day 1 162. So Bitcoin topped within one week of when it historically tops
+[9:50] despite the narratives for calling the four-year cycle dead.
+[9:55] If you extend it out to the next low, it would suggest that there is still some bare market ahead of us.
+[10:05] That doesn't mean that Bitcoin has to go to $10,000. I'm not saying that. I'm just saying that in terms of a timebased
+[10:11] capitulation component, I would expect a another sell-off by Bitcoin as we get, you know, as we continue on through the
+[10:20] year. Now, other people have speculated that the reason why the four-year cycle is broken is because the current rally
+[10:29] is actually different than all the rallies we had in prior bare markets. And I would push back on that as well.
+[10:35] When you're living through a bare market rally, it always feels different than prior bare market rallies and prior cycles because it's hard to sort of
+[10:43] confront the emotions that come with it, especially if you didn't buy it, right?
+[10:47] So, if you didn't buy Bitcoin at 60K and you just sat in cash, then you might experience that FOMO. But if you did buy
+[10:55] Bitcoin at 60K, then obviously you're all bowled up. You're ready to go.
+[10:59] You're ready for the super cycle. The problem is that when you look at this objectively, this rally by Bitcoin is
+[11:06] actually one of the weaker rallies that Bitcoin has had in midterm years. If you look at the one we had last cycle,
+[11:14] Bitcoin actually rallied about 46% off the low. The current rally off the low
+[11:20] is only about a 35 to 36% rally. So, the rally we had in 2022 was actually much more impressive. Now, if the argument is
+[11:30] we've never had, you know, it's never looked quite like this, look at how similar they are. Look at 2022. You'll
+[11:36] see we had a 52% drop. This cycle before the current rally also a 52% drop. After
+[11:45] we had that, right, Bitcoin came up, it came back down, and then it went up even higher. It's the same pattern, right?
+[11:53] It's the same pattern. And this is not just something we saw in 2022. We saw
+[12:00] some similarities as well in 2018. A little some differences. I will give you that. But in the sense of you had a low
+[12:08] in February of 2018 just like you had a low in February of 2026. You then set a
+[12:14] higher low in April of 2018 just like we set a higher low in late March or April of 2026.
+[12:23] The high was then set in early May of 2018, just like we set a high in early
+[12:29] May of 2026. So for me, I remember vividly the bare market rally we had in
+[12:37] 2022 and I remember vividly the bare market rally we had in 2018. Okay? And
+[12:45] when that happened, it felt different, right? And by the way, in 2018, the support level was around $6,000,
+[12:54] about onetenth of the current price. You know, in fact, the higher low in late April or sorry, late March, early April
+[13:01] of 2018 was around 6,500. In 2026, it was around 65,000.
+[13:07] So, what's interesting is just how similar it actually is. In 2014, you
+[13:14] will also find very convincing rallies by Bitcoin where we even got above the bull market support band for a couple of
+[13:21] months. Yet, it still did not mean that the four-year cycle wouldn't ultimately play out or or begin, I guess, back then.
+[13:32] So, the other argument is that it's never gone on this long, right? that we've not had bare market rallies that lasted this long before and that's why
+[13:40] the four-year cycle is broken. And if you look at kind of how long this one's been going on for is about 16 weeks now.
+[13:47] That includes the fact that we just dropped for 2 weeks and now we're in a third week after that drop. That's 16 weeks. But the point is we haven't put
+[13:54] in a new low in 16 weeks. If you look though in 2022, you'll see it took 21
+[14:00] weeks from June of 2022 to then put in a new low. From the low that Bitcoin put
+[14:07] in in um in January, it didn't take as long. It only took about 15 weeks. We're only one week past that, right? So, it's
+[14:16] not that different in my opinion. If you look at 2018 from the February low, it
+[14:22] took 19 weeks to put in a new low. From that low, it then took 21 weeks. So, you
+[14:30] have a lot of bare market rallies where they take about 20 weeks or so. In 2014,
+[14:37] from the April low to the October low, it took about 25 weeks. So, when you look at this cycle and say, "All right, well, it's been about 16 weeks.
+[14:48] Therefore, this time is different.
+[14:49] That's actually very much ignoring the bare market rallies we had in the past.
+[14:54] And and I think that's an important thing for people to realize because, you know, I've been putting out a lot of bearish videos for the last 6 months on Bitcoin. And every time we have a
+[15:03] counter trend rally, a lot of people come out to dunk. Um, and that's fine.
+[15:09] They have their their their absolute right to do that. And there's always a chance that I'm wrong about this being a bare market rally. But I have to ask myself, is this time really different?
+[15:21] Or is it just doing the same thing that it always does, where it draws people back in over a long enough period of
+[15:28] time to make them think it's different, but then it ends up actually not being different. One of the arguments as to why the four-year cycle is breaking is
+[15:37] that the stock market keeps putting in new all-time highs. But you could easily refute that by noting that in 2018, the
+[15:45] stock market actually put in all-time highs and Bitcoin still went down. And
+[15:51] in fact, it was an early correction in the stock market that led to Bitcoin's first drop to 6K. And it was a second
+[16:01] correction in the stock market in the second half of the midterm year that led to a subsequent drop by Bitcoin. Now, if you look at this cycle, you can see that
+[16:10] Bitcoin's first drop corresponded to a drop in the S&P 500. So perhaps there will be another drop in the S&P 500 in
+[16:19] the second half of the year, which will then lead to Bitcoin putting in a low at the end of the midterm year, which is when it always does, sometime the fourth
+[16:27] quarter of the midterm year. In 2015, it actually ended up being January of the preh havinging year. So again, it's hard
+[16:33] to know exactly, but Q4 of the midterm year seems like a a fairly likely outcome.
+[16:43] So there's a lot of reasons why people will say it. And then another one is the rally that Bitcoin just had to its 200
+[16:50] day moving average. That feels like a pretty impressive rally, right? Like it it does. Bitcoin just had a massive rally to the 200 day moving average. Now
+[16:59] imagine in 2022 when Bitcoin rallied to the 200 day moving average and people were saying that the cycle would
+[17:06] continue and then what happened? It didn't and the four-year cycle prevailed. What happened in 2018 after Bitcoin rallied to the 200 day moving
+[17:15] average and people thought it was different and that the super cycle would happen. It didn't and the four-year
+[17:22] cycle prevailed in 2014. What happened when Bitcoin rallied off even slightly above the 200 day moving average and people thought the cycle would continue?
+[17:32] It failed.
+[17:35] So, you'll have to forgive me for for being objective in this way. I could be wrong. Like, I absolutely could be wrong. I don't want to imply that that
+[17:44] this cycle has to follow the prior cycles, but to pretend like it's different this time because of some
+[17:51] narrative on Wall Street would be the same mistake that people fell for last cycle and the cycle before that. So, I
+[17:59] think it's important to remain objective and to say, you know what, obviously things could evolve differently, but at
+[18:06] this point, we don't really have enough evidence to suggest that that's the case.
+[18:11] One of the weaker times for Bitcoin in midterm years is going into the summer months. That's one of the weaker times.
+[18:19] If you look at stable coin dominance, stable coin dominance is doing what it tends to do in midterm years. And almost exactly what it does in midterm years.
+[18:29] If you look at USDT dominance plus USDC dominance, what you'll see is that it just had a weekly close below the 21week
+[18:38] EMA, but then it's rallied back up. Now, is that different or is it exactly how
+[18:46] it played out in 2022 where it would get closes just below the bull market support band? give people a false sense
+[18:55] of security that the cycle would continue only before the 4-year cycle ultimately prevailed. Anyways,
+[19:03] so when I looked at the data in its entirety, I still see plenty of evidence for why the four-year cycle will likely prevail.
+[19:16] If you ask me to basically play devil's advocate and find reasons for why it won't, I could,
+[19:25] right? I'm not I'm not saying there's absolutely nothing that would suggest it. But even in that case, I would still
+[19:32] argue there would be a very likely chance that Bitcoin would still at least return back down to 60K sometime later
+[19:39] this year and then sort of confirm it as support kind of like how it did in 2018.
+[19:44] So the argument would be that you know what if it plays out like 2018 but yet you just don't get the crash at the end of the year. In that case it still held
+[19:52] 6K for months. And if you think it's different because we haven't revisited 60K again we visited 6K in February of
+[20:01] 2018. We didn't revisit it until the end of June.
+[20:06] So February is not even June yet. So again, I still think there's time that has to play out before we can really expect a durable bull market by Bitcoin.
+[20:17] That doesn't mean you have to sit on your hands and do nothing. There's bull markets elsewhere. Obviously, the stock market continues to do well. International funds continue to do well.
+[20:25] The manufacturing sector does well.
+[20:28] Metals, some of them have still been doing well. Energy stocks still doing well. Right? Just because Bitcoin is in one of these patterns doesn't mean you
+[20:36] have to get very emotional about every counter trend rally. You can just recognize that, hey, there's other parts of the of the markets that can make some
+[20:44] sense. And by having exposure to that, then it it makes dealing with these counter trend rallies somewhat bearable and it doesn't feel like you're just
+[20:52] missing out on everything because because of this. So, my guess is that
+[20:58] the four-year cycle remains intact because at this point, I just don't feel like I have enough evidence to suggest
+[21:06] that it won't. And yes, I might have to continue to to, you know, deal with with people that that are are dunking on me
+[21:14] because of of rallies. But I even said at the beginning of this year and even late last year that there would be several counter trend rallies by
+[21:23] Bitcoin, but there was a fool's errand trying to time them. Even the current one, if you think about it, a lot of
+[21:30] people thought the bounce would have happened at around 75K, but instead Bitcoin sold off all the way down to 60K
+[21:38] before bouncing. So perhaps some of the resistance we're seeing in here is is from the people that bought at 75K back
+[21:47] in January thinking that that would be support.
+[21:52] Now if you look at the ROI after the cycle peak, we're holding up a little bit better this cycle than in prior cycles, but we
+[22:02] are still drifting downward, right? Like it it it generally is not that different. In fact, if you look at this
+[22:09] drop compared to say the one from 2014, it's not that different. In fact, as measured from the high at this point in
+[22:18] 2014, not as measured from the high, as measured from the yearly open, because there was a big drop in late 2013, but as measured from the yearly open, Bitcoin back then was down was at 0.54.
+[22:28] We're currently at 62. It's not really that different. And if this lines up, then the next low could be around the
+[22:37] October time frame, maybe a local low in June, uh, and then another low in October. So, we'll just
+[22:45] have to wait and see. You know, I know everyone's kind of yelling at each other on Twitter about what's going to actually happen. But the point is is the
+[22:51] evidence is there. There's still enough evidence to suggest that the four-year cycle is not dead. And if we look back
+[22:59] on this cycle in in a few years, could we really say it was different in the sense of when Bitcoin topped? Because it
+[23:07] topped when it always does at the end of the post-h having year. And if it bottoms when it always does at the end
+[23:15] of the midterm year, then we'll look back and be like, "All right, people just spend all of that midterm year fading the four-year cycle, but it ended
+[23:23] up working out anyways." Now, it raises another question. Will the 4-year cycle last forever? Probably not. Okay, it
+[23:32] will probably break at some point and then it might start working again, you know, after that. At some point, the
+[23:39] four-year cycle will likely break, but my point is this. You're probably going to do better in the markets assuming it
+[23:47] doesn't break and being right all those times. anyone who assumed it was right at the end of 2025
+[23:55] did themselves a favor, you know, and I think the people that are the most outspoken about it being broken are the
+[24:04] ones that faded it back in late 2025 and were calling for much higher prices. So, that's not entirely true, but I think a
+[24:12] majority of the people that are are completely unopen to the bare market continuing were the same ones that told you it
+[24:20] wouldn't happen in the first place. So, let's see how it plays out for the rest of this year. If it plays out, how it historically has, then it means there
+[24:28] likely will be another drop by Bitcoin um as we go into the summer months, potentially finding a low sometime in
+[24:35] the fourth quarter. My guess is October, but it doesn't have to be. That would be my guess. And we will see. If you look
+[24:42] at the data, there's still plenty of data that suggests the four-year cycle is intact. And I think a lot of the people that are saying it's not intact are kind of ignoring what's actually
+[24:51] happened. Bitcoin topped when it always tops.
+[24:56] Why Why are we over complicating it when all the data would suggest, maybe not all of it, but most of it would still suggest that the bare market could in
+[25:04] fact continue? So, I believe the four-year cycle is still alive and that saying it is dead is actually
+[25:13] ignoring a majority of the data. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and again, check out the sale on into the cryptoverse premium at
+[25:21] into the cryptoverse.com. We do have the direct access option as well if you guys would like that. But also check out benjaminc.com.
+[25:28] We've been putting out a lot of reports over there. We're going to be putting out some more soon, so make sure you check that out. Links in the description below. Thank you guys for tuning in. And I will see you next time. Bye.

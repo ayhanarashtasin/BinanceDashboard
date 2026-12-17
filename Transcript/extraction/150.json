@@ -1,0 +1,101 @@
+{
+ "id": 150,
+ "file": "150_2026-01-18_9s2OO9U6oBY_Bitcoin_Bull_Market_Support_Band.txt",
+ "title": "Bitcoin Bull Market Support Band",
+ "date": "2026-01-18",
+ "duration": "6:54",
+ "url": "https://www.youtube.com/watch?v=9s2OO9U6oBY",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen notes Bitcoin rallied to the 21-week EMA of the Bull Market Support Band, the 2026 rally he predicted, but expects this counter-trend move to form a macro lower high (unless BTC reclaims ~$110K) followed by a test of ~$73-74K support. Because the top formed on apathy and midterm years tend to be bearish, he expects slightly lower lows and highs into summer and a possible move to the 200-week MA (~$64K by summer) if the 100-week MA fails.",
+ "key_takeaways": [
+  "Odds favor rejection at the Bull Market Support Band and a macro lower high, possibly after a rally to the 50-week MA.",
+  "Downside targets: ~$73-74K support, then the 200-week MA (~$64K by summer) if the 100-week MA fails.",
+  "Weekly RSI has made lower highs since March 2024; he expects no expansion to durable new highs in 2026."
+ ],
+ "items": [
+  {
+   "name": "Bull Market Support Band (20W SMA + 21W EMA)",
+   "type": "indicator",
+   "what_it_is": "A band formed by the 20-week SMA and 21-week EMA; support in bull markets and resistance in bear markets.",
+   "how_used_here": "BTC rallied essentially to the 21-week EMA this week, the 2026 rally to the band he predicted in Q4. Similar rallies in 2018, 2019 and 2022 mostly failed (2019 briefly broke above), so odds favor heading back down.",
+   "evidence": "[0:35] how Bitcoin would rally to the bull market support band in 2026,"
+  },
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's year-to-date return in the current midterm year compared with prior midterm years (2014, 2018, 2022) and their average.",
+   "how_used_here": "2026 YTD ROI is doing better than 2022, 2018 and 2014 and better than the average of prior midterm years, though he notes midterm years in general tend to be bearish.",
+   "evidence": "[1:51] year-to- date ROI of Bitcoin in 2026 and then compare it to say like 2022"
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "How far Bitcoin has fallen from its cycle peak over time, compared across cycles.",
+   "how_used_here": "Measured by ROI from the peak, Bitcoin is doing better this cycle than the last several as a function of time; he prefers comparing it to 2019's slightly lower lows and highs.",
+   "evidence": "[2:08] if you look at the ROI from the peak, you can see"
+  },
+  {
+   "name": "Apathy Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Cowen's distinction between tops driven by retail euphoria and tops formed amid apathy, which decline through lack of interest rather than panic.",
+   "how_used_here": "BTC topped on apathy: no retail panic selling, just a lack of interest. As in 2019, no retail FOMO at the top doesn't prevent a bear market; he doesn't expect an expansion to durable new highs this year.",
+   "evidence": "[1:33] when you top on apathy you're not having like retail panic selling"
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where Bitcoin previously found buyers or sellers, used as downside targets or levels to reclaim.",
+   "how_used_here": "With slightly lower lows and highs into summer, BTC will likely test support around $73-74K in coming months. If buyers can't reclaim prior levels near $110K, a macro lower high and lower prices into summer look likely.",
+   "evidence": "[2:33] Bitcoin does eventually end up testing uh this support level down here at around 73"
+  },
+  {
+   "name": "50-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average of Bitcoin's last 50 weekly closes; a key trend level that bear-market rallies often retest.",
+   "how_used_here": "The open question is whether BTC rallies up to the 50-week MA before testing support; it did in 2022 and 2018 but didn't quite make it in 2014.",
+   "evidence": "[2:57] a lot of times Bitcoin does rally up to the 50WE moving average"
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Counter-trend rallies inside a bear market that end in a lower high before prices fall again.",
+   "how_used_here": "After roughly three-month drops, counter-trend rallies often last a month or two; he expects this one to form a macro lower high, then a drop to prior support with a bounce there, without knowing when it ends.",
+   "evidence": "[3:19] Bitcoin will form a macro lower high."
+  },
+  {
+   "name": "Consecutive Red Monthly Candles",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's month-by-month returns, here used to study what follows a streak of consecutive red (negative) months.",
+   "how_used_here": "BTC just had three red months in a row and the current month is green. After similar streaks, 2021 had two green months and 2019 one before more red; streaks often exhaust sellers and bring new buyers briefly.",
+   "evidence": "[3:45] you'll see that we just had three red months in a row"
+  },
+  {
+   "name": "Bear Market MA Cascade (50W to 100W to 200W)",
+   "type": "framework",
+   "what_it_is": "Cowen's observation that in bear markets Bitcoin loses the 50-week MA, then the 100-week, and then reaches the 200-week.",
+   "how_used_here": "Seen in 2014, 2018 and 2022 (2022 went below the 200W). BTC has already lost the 50W and is trying to hold the 100W; if that fails, watch for a move into the 200-week MA, often in midterm years.",
+   "evidence": "[4:26] So you first uh go to the 50, then the 100, then the two,"
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average of Bitcoin's last 200 weekly closes; a long-term support Bitcoin often revisits in midterm years.",
+   "how_used_here": "The good news is it is still trending higher; by summertime it will probably be around $64K and keep climbing, which would be the target if the 100-week MA fails.",
+   "evidence": "[4:58] 200E moving average by the summertime will probably be around 64K or or so."
+  },
+  {
+   "name": "RSI (Relative Strength Index)",
+   "type": "indicator",
+   "what_it_is": "A momentum oscillator (0-100) measuring the strength of recent price moves.",
+   "how_used_here": "Bitcoin's weekly RSI has made lower highs since March 2024, and the recent move may just be back-testing the level where the RSI broke down, as seen in prior bear markets.",
+   "evidence": "[5:53] the RSI on Bitcoin, it's already just been putting in lower highs since March"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model that US midterm years tend to be bearish for Bitcoin, with lower highs and a test of long-term support.",
+   "how_used_here": "Midterm years in general tend to be bearish (though 2026 need not follow prior ones exactly); he expects slightly lower lows and highs into the summer months and no durable new highs this year.",
+   "evidence": "[1:41] because midterm years in general tend to be bearish"
+  }
+ ]
+}

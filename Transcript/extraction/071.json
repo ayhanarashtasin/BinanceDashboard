@@ -1,0 +1,87 @@
+{
+ "id": 71,
+ "file": "071_2026-07-14_rWfLRMiyQVY_Inflation_and_Bitcoin.txt",
+ "title": "Inflation and Bitcoin",
+ "date": "2026-07-14",
+ "duration": "7:56",
+ "url": "https://www.youtube.com/watch?v=rWfLRMiyQVY",
+ "speaker": "Benjamin Cowen",
+ "summary": "The latest CPI report came in cooler than expected (headline 3.5% vs ~3.8-3.9% consensus and 4.2% prior; core 2.6%), led by housing and transportation, and Bitcoin rallied, matching Cowen's 2018-based playbook of a mid-July CPI dip followed by a further rally into late July or mid-August. He still expects Bitcoin, squeezed between the 200-week MA and the Bear Market Resistance Band, to resolve (likely down) between August and Q4 with a late-year cycle low, and flags rising oil as an inflation risk.",
+ "key_takeaways": [
+  "Headline CPI 3.5% (prior 4.2%, consensus 3.8-3.9%) and core 2.6% (forecast 2.8-2.9%, prior 2.9%); housing and transportation drove the decline.",
+  "BTC is up ~10% in July, in line with midterm-year seasonality (2022 +20%, 2018 ~+40%); the rally may revisit the Bear Market Resistance Band before an August-Q4 resolution.",
+  "Watch oil's bounce: a sustained move higher would make the inflation problem worse."
+ ],
+ "items": [
+  {
+   "name": "CPI Inflation",
+   "type": "macro",
+   "what_it_is": "The Consumer Price Index measure of US inflation, released monthly.",
+   "how_used_here": "Headline CPI came in at 3.5% versus 4.2% last month and a 3.8-3.9% consensus. As he predicted, the cooler print fueled Bitcoin's rally, though he says the move matches 2018 seasonality without needing a narrative.",
+   "evidence": "[1:31] where the headline inflation came in at, it came in at 3.5."
+  },
+  {
+   "name": "Core CPI Inflation",
+   "type": "macro",
+   "what_it_is": "CPI excluding volatile food and energy prices, a gauge of underlying inflation.",
+   "how_used_here": "Core inflation came in at 2.6% versus a 2.8-2.9% forecast and 2.9% last month; the core chart is still generally trending down.",
+   "evidence": "[1:43] core inflation came in at 2.6 and the"
+  },
+  {
+   "name": "CPI Inflation by Category (Contribution)",
+   "type": "macro",
+   "what_it_is": "Year-over-year inflation and its weighted contribution broken down by CPI component (housing, food, transportation, etc.).",
+   "how_used_here": "Housing (about two-thirds of the weighting) dropped substantially; transportation's contribution fell from 1.5 to 1.0; food, apparel, medical care and other goods also fell, while recreation rose.",
+   "evidence": "[4:54] things that contribute a lot to CPI like housing dropped considerably."
+  },
+  {
+   "name": "Oil",
+   "type": "macro",
+   "what_it_is": "Crude oil prices, a major driver of headline inflation.",
+   "how_used_here": "Oil is starting to bounce, possibly just a back-test. Higher oil would worsen inflation; a common pattern is down, back up, down again, then a run if the low is in.",
+   "evidence": "[5:44] you are starting to see oil get a little bit of a bounce here."
+  },
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's historical monthly returns during US midterm-election years, used as a seasonal guide.",
+   "how_used_here": "BTC is already up ~10% in July 2026, versus +20% in July 2022 and almost +40% in July 2018, so the current strength is what Bitcoin normally does in midterm years.",
+   "evidence": "[2:17] the last couple of midterm years, I mean, Bitcoin's up 10% this this July already."
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's seasonal roadmap for Bitcoin in US midterm years, alternating brief windows of strength and longer windows of weakness.",
+   "how_used_here": "His call played out: low in late June/early July, a rally, a sell-off into mid-July CPI, then a larger rally possibly into late July or mid-August. In 2018 the next window of weakness began late July/early August.",
+   "evidence": "[0:42] we would then rally and then sell off into mid July around the CPI report"
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA / 21-week EMA band acting as overhead resistance when Bitcoin is in a bear market.",
+   "how_used_here": "BTC was rejected at the band in May, as in 2018 when repeated rejections squeezed price and forced a direction. The current smaller rally could revisit the band before a resolution between August and Q4.",
+   "evidence": "[3:24] come back up to the bare market resistance band and come back down"
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 200 weeks; a long-term cycle support level for Bitcoin.",
+   "how_used_here": "BTC is squeezed between the 200-week MA and the Bear Market Resistance Band, which will force it to choose a direction; a breakdown would fit market cycle theory and a late-year low.",
+   "evidence": "[3:09] Bitcoin is getting squeezed between the 200WE moving average and the"
+  },
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "The sequence of swing highs and lows that defines a market's trend.",
+   "how_used_here": "BTC swept its February low exactly when it did in 2018 (late June/early July). As in 2018, the larger counter-trend rally came in spring (April) and a smaller one is now underway in July.",
+   "evidence": "[6:45] Bitcoin swept the low exactly when it swept the low in in 2018."
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year market cycle, with bear markets bottoming late in the US midterm year.",
+   "how_used_here": "Bear markets are not down-only, just as bull markets are not up-only; counter-trend rallies are normal. A breakdown later in 2026 would fit market cycle theory, with a low late in the year.",
+   "evidence": "[6:37] the bare markets are not just down only just like the bull markets"
+  }
+ ]
+}

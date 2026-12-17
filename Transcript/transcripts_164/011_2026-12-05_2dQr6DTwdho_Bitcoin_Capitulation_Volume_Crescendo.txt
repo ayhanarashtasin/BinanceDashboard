@@ -1,0 +1,110 @@
+# #11 | Bitcoin Capitulation Volume Crescendo
+Date: 2026-12-05
+Duration: 12:35
+URL: https://www.youtube.com/watch?v=2dQr6DTwdho
+Transcript Source: show_transcript
+Segments: 97 | Words: 2110
+Crypto/TA/On-Chain Indicators (5): Realized Price / Cost Basis; Terminal Price / Balanced Price; Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; ITC Risk Metric / Risk Levels (0–1 Scale); RSI / MACD / Fibonacci / Heikin-Ashi / Pi Cycle / Volume
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (1): ITC Whale Watching Dashboard
+
+--- TRANSCRIPT ---
+[0:01] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and the volume crescendo. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and by popular demand, we are going to let that Black Friday coupon extend for just a couple more
+[0:20] days. Um, so make sure you check that out. Links in the description below.
+[0:25] Just use the coupon code Black Friday to get 50% off your first invoice. I want to talk about something we talked about all year. What have I told you guys from
+[0:32] day one? That both euphoric tops and apathetic tops lead to a bottom on high volume.
+[0:43] That's what they lead to.
+[0:46] There's some people that think that, you know, because you have an apathetic top that you don't have to have a high volume bottom. But even in the one case
+[0:55] of an apathetic top, we still had a high volume crescendo bottom.
+[1:03] The entire year I've said, "Look guys, the issue that we're having for all these lows is that they're not really
+[1:10] being accompanied by whale activity and high volume. We just haven't seen it."
+[1:17] And normally that's what you look for to start to get a feel for if the low is close or not. But look through history.
+[1:27] Look at 2018. You see how at the top there was a lot of volume and then there just wasn't a ton of volume throughout a lot of the bare market, right?
+[1:34] Especially once you got into the summer, like when you're in the dog days of the summer, there just relatively low volume. And then you go until you hit a
+[1:41] wall in volume and that is around the low. The the volume wall back then was about maybe 2 to 3 weeks before the
+[1:49] actual bottom, but the bottom wasn't that much lower. So that's one example.
+[1:54] In 2022, you can see the same thing, right? We went sideways until this massive volume here. You had it in May,
+[2:03] but then you had it even more in uh June and then a larger one in November. But you can see that in both cases in Q4
+[2:12] of the midterm year there was a capitulation low on high volume.
+[2:20] And then you look at 2014 because we don't really have it on this exchange but you go to a different exchange. Um
+[2:27] you can see it uh if I can let's see. So we got Bitcoin USD and let's go here.
+[2:37] I guess this exchange isn't isn't um as popular anymore, but you can see back when it was, you see how the uh
+[2:46] capitulation low here in early 2015, it it finalized on a high volume week. So,
+[2:55] when we're talking about, you know, the lows, in order to be convinced, in order
+[3:01] to be more convinced of an actual low, you want there to be a lot of volume
+[3:08] that's accompanying the low. You can see that this volume candle, which is still two days away from being over, is
+[3:16] already exceeding what we saw back in February. You see that? It's already exceeded it. And we still have two more
+[3:24] days before we even get the weekly close. So that's what you're looking for, right? You're seeing it. And then you want to look for confluence.
+[3:36] Um, and that doesn't mean that you can't go lower, right? I mean, we we've talked a lot about where the low could actually be, but you want to look for confluence.
+[3:43] And one of those is in the video I posted not too long ago which showed um
+[3:50] uh whale activity, right? The whale watching dashboard. And when I talked about this yesterday, the whale activity
+[3:57] score was 6. And I said, you really in order to be more optimistic about an incoming four-year cycle low, you want
+[4:05] to see the whale activity score head up to 0.9 because all major lows by Bitcoin occurred around a whale activity score
+[4:14] of 0.9. And you can see that the whale activity score has extended to 7. Right
+[4:20] now it's at 718. So, I'm not going to go through every single one, but you can see in 2018 when the whale activity
+[4:29] score hit 0.9, it was within, you know, just about a week or so of the 4-year
+[4:36] cycle low. You see that? Only about a week or so away from it. So, when you're looking at it now, and we're looking at
+[4:44] basically every single day, we're seeing continued capitulation. Watch the volume. Watch the whale activity score.
+[4:52] And as if if they're in confluence with each other, then it's a there's a much higher likelihood that that is that does
+[5:00] end up being the four-year cycle low or at least within the ballpark of it, right? Like in 2018, for example, when
+[5:07] it hit 0.9, like if you bought Bitcoin when it hit 0.9 on the whale activity score, you would have bought Bitcoin at
+[5:14] around 3,400 and then Bitcoin bottomed at 3,100. So, like it went a little bit lower, but no
+[5:23] one in 2018 that bought at 3,400 instead of 3100 was complaining just a few months later, right? Like, it doesn't really matter and you can't really catch
+[5:30] the bottom anyways, typically. So, I I I think that what you're seeing now is what we've talked about all year. We
+[5:38] also talked about it in 2022 as well, that when the low occurs, it usually occurs on high volume. Whether it's from
+[5:46] an apathetic top or a euphoric top, it doesn't matter. The capitulation low happens when everyone is panicking and
+[5:53] everyone's panicking, right? So, we're within the window, right? We're within the window. We don't know exactly where
+[6:01] the low is going to be, but in time, we're within weeks, if not days, right?
+[6:09] It's it's like days to weeks. It's not I don't think it's that much further out in time, but it's just it's impossible
+[6:16] to like call the low exactly. You can look at a lot of the indicators, right?
+[6:20] Like if you look at the onchain risk, it's now below 0.1 and historical market cycle lows occur below 0.1, right?
+[6:28] That's where they occur. So that's one thing to look at. You can see that with the exception of 2022, a lot of the
+[6:35] onchain risk lows were actually closer to zero than 0.1. But 2022 shows you in a different example where it actually bought under like 007 or so. We're
+[6:44] currently at 0.08. We're also off the low a little bit. So there's just a lot of confluence. It it all seems like everything's lining up that we've talked
+[6:52] about this year. The dollar, you know, is rallying to, you know, to like the 105 106 level, which is where, by the
+[7:00] way, the 2018 the 2018 low or sorry, the 2022 low for Bitcoin occurred here. What if the 2026 low just occurs right there on the Dixie?
+[7:12] I mean, I guess it occurred actually after it started to go down slightly, so that's not entirely true, but it occurred like right after kind of hitting that trend line. So, to me, it
+[7:21] it seems like everything is sort of aligning.
+[7:25] We're getting the capitulation on high volume. The dollar is rallying up. The stock market and the NASDAQ, they're correcting just like they did in 2018.
+[7:34] And that correction is also helping to fuel Bitcoin's move to the downside. And you have the perfect narrative to to
+[7:41] convince bulls to sell their Bitcoin, right? And that's the AI threat. Um,
+[7:49] it's just the perfect storm really. And we talked about this a lot. We talked about there being a dislocation event in Q4 of 2026 that would allow for a 4-year
+[7:58] cycle low to form. And because I wasn't sure, right? I wasn't previously sure if we could call a 4-year cycle low, like
+[8:07] around Q4 or early Q1. But given what I'm seeing, given the fact that we've gone below the realized price, we're getting really close to the balance
+[8:16] price. We already went to 41K. I mean, the balance price isn't that much further below that. Given the fact that it's happening on high volume, given the fact that the whale activity score is
+[8:24] spiking, I think that the low we are going into will likely be a 4-year cycle
+[8:31] low. And for me, that means my plan would be to go into 2027, dare I say,
+[8:41] as a bull. Okay? And we're going to be talking about that a lot over the coming weeks. It's been a difficult year.
+[8:49] Whether you've been a bear or a bull, it has, right? If you've been a bull, it's been hard. But if you've been a bear, it's been hard because a lot of times it felt like you were wrong.
+[8:58] But the thing about thing about being a bear is that being a bear is it feels
+[9:07] good when you're right. The hard part is pivoting, right? It's really hard. And
+[9:14] I'm going to make a video about only that. So just know that you know mentally whatever the low ends up being
+[9:22] like mentally you need to start in my opinion I could be wrong right I think it makes sense mentally to start
+[9:30] preparing yourself to get out of the bare market mindset okay again absolutely Bitcoin could go lower
+[9:38] right like I wouldn't be shocked at all to see it go into the 30 to 40k range I already said it seems like it's tracking silver and silver bottomed at like 38 or
+[9:47] something. So, don't be surprised if that happens. But mentally, mentally
+[9:55] start allowing yourself the room to pivot because the biggest mistake I have
+[10:02] made in prior in in in a prior bare market was not being able to do that,
+[10:09] right? spending too much time dunking on the bulls and then I just missed I I
+[10:17] missed the opportunity, right? As much as I would have liked, right? I mean, I bought, didn't buy as much as I could have because I was just so focused on
+[10:26] being right, right? I was so focused on it. But there's a difference between being right and making money in a year.
+[10:34] It's not going to matter, right? More than likely, it's just not going to matter. So, just take that with you.
+[10:41] We're seeing we're seeing what we want to see. We can see the onchain indicators resetting
+[10:48] aware they could reset even lower as they normally do. But mentally, this is not the time
+[10:57] to get bearish for the first time, right?
+[11:01] Like if you've been a bear for the last year, 14 months, this is the time in my opinion to start
+[11:10] thinking about, okay, how can I how can I be a bull again? Okay, so I'm going to start thinking about that and we'll see
+[11:18] what Bitcoin has in store for us, at least for the rest of the weekend, and see how this volume candle uh finalizes.
+[11:24] But again, if you guys like the content, subscribe, give the video a thumbs up.
+[11:27] You can still use that coupon code Black Friday at checkout to get 50% off your first invoice. Um, but again, we're only extending it uh very very briefly just
+[11:35] because we actually ended it and we had a lot of support requests about it. So, we're just going to extend it a little bit longer given how much volatility there is right now in the cryptoverse.
+[11:44] And I know a lot of people are interested in what's going to happen and we're going to be here like I'm going to be here probably too much. uh but I hope
+[11:52] I hope that when we look back on this period in about let's call it four to six months we can appreciate you know
+[12:01] how vital of a time it was and how important of a time it was in the cryptoverse and my guess is we'll be looking at this period um
+[12:10] you know in a in a in a year or two and and sort of reminiscing about about the time that we all thought that AI was
+[12:18] going to kill the cryptoverse. It is it is a compelling narrative, but I'm going to be the the optimist, dare I say, and
+[12:26] and and say that I I I think Bitcoin will survive long term. So, that'll wrap it up. Thank you guys for being here, and I'll see you next time. Bye. Bye.

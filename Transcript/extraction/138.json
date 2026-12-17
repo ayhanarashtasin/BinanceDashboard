@@ -1,0 +1,87 @@
+{
+ "id": 138,
+ "file": "138_2026-02-15_1E2cJu2ZjEs_Bitcoin_Bear_Market_Resistance_Band.txt",
+ "title": "Bitcoin Bear Market Resistance Band",
+ "date": "2026-02-15",
+ "duration": "13:07",
+ "url": "https://www.youtube.com/watch?v=1E2cJu2ZjEs",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen argues Bitcoin remains in a midterm-year bear market after the Bull Market Support Band flipped to resistance when BTC tagged it at ~$97-98K, with 2026 year-to-date returns tracking the average of prior midterm years. He expects a possible rally into early March, weakness into April-May, an eventual rejection at the Bear Market Resistance Band, and keeps October as his base case for the low (possibly as early as May).",
+ "key_takeaways": [
+  "Still a bear market: he expects BTC to revisit the Bear Market Resistance Band (20W SMA / 21W EMA) later in 2026 and be rejected.",
+  "Short term: a possible local top in early March after a February low, then weakness into April-May; another wick down could tag the 200-week MA.",
+  "Cycle-low base case is October, though a bottom as early as May is possible; he dismisses M2 as a guide for Bitcoin."
+ ],
+ "items": [
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The Bull Market Support Band (20-week SMA plus 21-week EMA) renamed when it acts as overhead resistance in a bear/midterm year.",
+   "how_used_here": "Flipped to resistance when BTC tagged it at ~$97-98K. Expects BTC to revisit it this year and get rejected; it only becomes support again if held late in the year into the pre-halving year.",
+   "evidence": "[3:10] Because in midterm years, Bitcoin tends to find resistance at this band."
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average of the last 200 weekly closing prices; a long-term cycle support level for Bitcoin.",
+   "how_used_here": "If BTC puts in another wick down that sweeps the prior wick (as in the 2022 analog), it would roughly hit the 200-week moving average, from where a counter-trend rally might start.",
+   "evidence": "[5:29] then it would essentially correspond to the 200week moving average."
+  },
+  {
+   "name": "Weekly / Monthly Candle Close",
+   "type": "indicator",
+   "what_it_is": "Where a weekly or monthly candle settles; used to judge whether breakdowns or breakouts through key levels actually hold.",
+   "how_used_here": "Weekly candles resemble the 2022 breakdown: a long wick below prior support, then two weeks of slow bleed. It is more bearish now because the weekly close never got back above the broken level.",
+   "evidence": "[4:15] We didn't get the weekly close even back above the"
+  },
+  {
+   "name": "Monthly / Quarterly Seasonality",
+   "type": "indicator",
+   "what_it_is": "Recurring calendar tendencies in Bitcoin's price, such as which months typically mark local highs or lows.",
+   "how_used_here": "BTC often sets a February low followed by a local top in the first week of March; he thinks BTC could fade, rally a little into early March, then sell off into April-May.",
+   "evidence": "[4:57] Bitcoin often finds a local top in that first week of March"
+  },
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's year-to-date return path in prior US midterm years (2014, 2018, 2022), averaged with a one-standard-deviation band, used as a template.",
+   "how_used_here": "2026 YTD returns track the average of prior midterm years and sit well within one standard deviation: an initial rally then a dump, BTC around these levels by mid-February, and another major weakness window in April-May.",
+   "evidence": "[8:46] look at 2026 compared to the average of prior midterm years,"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model that US midterm years are typically Bitcoin bear-market years, with rallies rejected at resistance and the cycle low usually late in the year.",
+   "how_used_here": "Says it still remains a bear market. October is his base case for the bottom, though a low as early as May is possible; he will reassess in May using market structure and liquidity.",
+   "evidence": "[10:37] Bitcoin bottoms earlier in the year. I've said that October is my base case"
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Sharp counter-trend rallies inside a bear market that look like recoveries but fade back to lower prices.",
+   "how_used_here": "Expects at least one strong counter-trend rally deeper into the midterm year, as last cycle after the band rejection; says trying to time and trade them is 'a fool's errand' since no one knows when they occur.",
+   "evidence": "[5:44] midterm year is honestly a fool's errand because no one knows when"
+  },
+  {
+   "name": "Avoid Trading Counter-Trend Rallies",
+   "type": "strategy",
+   "what_it_is": "Not trying to trade bounces inside a bear market; instead accept the downtrend and put capital where better opportunities exist.",
+   "how_used_here": "His stated objective is not to time counter-trend rallies in a contraction phase but to recognize crypto is in a bear market and that better opportunities exist elsewhere ('there's always a bull market somewhere').",
+   "evidence": "[6:09] the industry is in a bare market and that there's better opportunities elsewhere."
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "How far Bitcoin's price sits below its prior cycle peak, expressed as a percentage.",
+   "how_used_here": "The initial ~50% drawdown from the highs was 'the easy part' of this bear market to call; deeper into the midterm year it gets harder because counter-trend rallies are likely.",
+   "evidence": "[7:11] bare market was just calling the 50% draw down."
+  },
+  {
+   "name": "M2 Money Supply / Global Liquidity",
+   "type": "macro",
+   "what_it_is": "The broad money supply (cash, deposits and near-money); often cited by crypto commentators as a driver of Bitcoin prices.",
+   "how_used_here": "He rejects it as a guide: people watching M2 are 'looking at the wrong things'; it has never been the thing to look at and gives false hope near bull-market ends and early in bear markets.",
+   "evidence": "[11:12] M2 has never been the thing to look at"
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+# #163 | Inflation Drops to 2.7% | Bitcoin, Altcoins, Stocks
+Date: 2025-12-20
+Duration: 29:14
+URL: https://www.youtube.com/watch?v=w1dJjaF1g9g
+Transcript Source: show_transcript
+Segments: 224 | Words: 5562
+Crypto/TA/On-Chain Indicators (3): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bitcoin / Stablecoin / USDT Dominance; RSI / MACD / Fibonacci / Heikin-Ashi / Pi Cycle / Volume
+Macro/Liquidity Indicators (3): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the macroverse.
+[0:04] Today we're going to talk about the most recent CPI report. We're going to discuss how it has dropped to 2.7% and
+[0:11] expectations that we might have based on further rate cuts and of course how it affects markets like Bitcoin. If you guys like the content, make sure you
+[0:19] subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:28] Link is in the description below. Again, that sale is ending by the end of the year, and we do have a more direct
+[0:35] access tier as well. Let's go ahead and jump in. So, the inflation rate has actually dropped down to 2.7%.
+[0:44] And expectations for it were actually to go up, I believe, to 3.1%
+[0:51] uh or something like that. Yeah, consensus was actually 3.1%.
+[0:56] and we actually came in well below that at 2.7.
+[1:00] So inflation actually surprised a lot to the downside. Now what's interesting is how inflation is coming down while the
+[1:09] unemployment rate is going up. And you could argue that while there could be instances where both the unemployment
+[1:18] rate and inflation are going up, we've seen that some over the last two years.
+[1:22] If the unemployment rate is going to continue to go up, it might be difficult for inflation to really durably go
+[1:30] higher. I'm not saying there can't be some effects from tariffs and whatnot, but I I do believe it would be hard for inflation to durably go higher if the unemployment rate continues to trend up.
+[1:41] So, one of the things that I mentioned, I think the last couple of Fed meetings was that it seemed somewhat justifiable
+[1:50] to cut 50 basis points, right? It seemed like maybe they should get a little bit ahead, but they chose not to do that.
+[1:56] Now, again, it's easy to be an armchair economist and criticize the Fed. A lot of people, I would say 80% of people on crypto Twitter would have been cutting
+[2:04] rates in 2022, even while inflation was was going crazy. So let's, you know, let's back off a little bit from the
+[2:11] whole armchair economist um uh view. But it is interesting to see inflation drop
+[2:18] down to 2.7 and simultaneously we are seeing the unemployment rate continue to go up. In fact, you know, if
+[2:27] you look if you look at the unemployment rate here, you'll see that it I mean it kind of looks like it's starting to acceler accelerate a little bit. Layoffs haven't really picked up a lot just yet.
+[2:39] Um, I think hiring is down, job openings are really, really low, but layoffs haven't really picked up, and that's sort of verifiable through initial
+[2:47] claims. But this is obviously a problem and arguably is one of the reasons why Bitcoin has started to struggle. One of
+[2:55] the things I do want to caution a lot of people too is if you wait for a recession to be confirmed
+[3:02] to sort of make adjustments to your portfolio by that point the low is likely already in. Okay. So I do want
+[3:10] people to remember that and even with the stock market it almost always I believe tops out or bottoms out well
+[3:17] before the unemployment rate does. So, I do think that inflation dropping to 2.7
+[3:24] is kind of a big surprise uh for the markets.
+[3:29] And what it looks like to me, I mean, it looks like the the the market is actually still expecting not to have a
+[3:37] rate cut in January, right? So despite the fact that inflation came in really low and the unemployment rate came in
+[3:44] kind of high, there's still an expectation that there isn't going to be a rate cut in January, which yeah, in
+[3:53] January, which to me seems a little surprising, right? I mean, it seems a little surprising, but
+[4:01] I guess with Powell, he doesn't want to get too aggressive with rate cuts and risk inflation coming back before his
+[4:08] tenure as chair of the Federal Reserve is over, but I do think that there's
+[4:15] more than a 22% chance of a rate cut in January. Again, I'm not saying it has to happen, and you know, if you're only in crypto, it probably feels like we
+[4:23] desperately need it. But the reality is that the stock market is trading near all-time highs, right? And unfortunately, you know, the Fed's not
+[4:31] going to come save crypto. They'll come to the rescue of the stock market whenever it drops. And one of the things we've seen before as well is if you look
+[4:38] at the valuation of Bitcoin against the S&P 500, we also had these like rate
+[4:44] cuts in um in 2019 as well. And one of the things you'll notice is that while we were getting those rate cuts,
+[4:52] Bitcoin's valuation against the S&P was actually falling, right? Kind of like it has been now. And what's interesting is when you value Bitcoin against the S&P,
+[5:01] it's already taken out the low from uh from April, right? Like that that kind of shows you just how weak the market
+[5:08] has been uh for for the cryptocurrency, you know, for crypto uh the cryptocurrency asset class and of course Bitcoin as well. And what you'll notice
+[5:16] is that back then, Bitcoin continued to drop against the S&P 500. And then it started to started to go back up uh once
+[5:24] we got sort of at the end of those rate cuts. And then of course we had the pandemic induced recession and then they cut rates to zero. And then of course everything went crazy. Um but it it took
+[5:34] some time to get to that point. We've looked a lot at at a potential path for Bitcoin by comparing it to not the bare
+[5:42] markets of 2022, 2018, and 2014, but making this comparison right here as well. And I think that has value. But with regards to inflation, you know, it is coming in at 2.7%.
+[5:54] At this point, you know, it is uh it's not the biggest concern for the market, right? I think the labor market is going
+[6:02] to be a bit bit more of a concern. And so why don't we go look at at what's causing inflation to be at 2.7 anyways?
+[6:08] Like I mean to some degree um if if the unemployment rate continues to go up, like why wouldn't we expect it to really aggressively drop? If you look at prior
+[6:18] recessions, if you look at prior downturns, you can see that inflation really fell off a cliff uh during those times. Even even during periods where
+[6:26] you only had like a 20% draw down in the stock market, you still saw inflation fall off a cliff. So, I I wonder if
+[6:33] that's something to start thinking about, especially with the unemployment rate continuing to go up. Now, let's break it down by category. So, if you look at categories, here's just headline
+[6:42] inflation. Now, if you look at food and beverages, that's actually been falling recently, right? It's been dropping back down. It
+[6:50] hit a high of 3.12% uh in 2025 and then it's been dropping ever since. Housing actually continues to drop. I guess it didn't drop on the
+[6:58] recent report, but we actually got like multiple reports recently. So, I mean, it has dropped since September and that
+[7:06] continues to drop. And remember, housing inflation contributes like 2/3 of the overall inflation right now. So, anytime it's dropping, you would also generally
+[7:15] expect headline inflation to drop as well, unless the other categories are just doing something completely uh unpredictable and going up, which they haven't been doing. If you look at apparel, that's still really low. 0766%.
+[7:27] Transportation is sometimes deflationary, but recently it actually has been slightly positive at 1.5%.
+[7:33] Medical care continues to drop back down. Hit a local high of 3.51 few months ago. Now it's down to 2.89.
+[7:40] Recreation also, you're seeing some big drops from 3% a couple of months ago to basically half that now. I think
+[7:47] education and communication, yeah, this one had a big increase, but we have seen like kind of big moves up before. It
+[7:55] seems somewhat cyclical to be completely honest, right? Like if you look at if you look at this big move up, it was in November. If you look at say 2022, you
+[8:03] can see there's also a big move up in November um as well. So I I don't know if if this is just some type of cyclical
+[8:11] move or or what, but that does seem kind of like a a a weird a weird surge right there. And also other goods and services has uh continued to kind of stay steady.
+[8:24] So overall when you look at all of it you know the inflation rate has has started to drop back down. Now we could
+[8:30] also look at inflation rate not just in the United States or sorry this is inflation expectations but
+[8:38] internationally. Okay. So here we have it in the United States. This is what it looks like in New Zealand. I've always
+[8:46] wanted to go to New Zealand but I've never actually been there. Uh it's actually been trending up recently.
+[8:49] Right. So New Zealand inflation has actually been trending up. Germany still somewhat steady.
+[8:56] Australia has actually been going up recently, right? It it hit a low of 2.1
+[9:03] and then now it's at 3.8. So, some of these areas have been going up. Japan's is at 2.9. Obviously, the Bank of Japan just raised rates recently. France
+[9:12] continues to drop. Singapore starting to go up a little bit. India, I mean, honestly, it's pretty low right now, 7%.
+[9:20] Uh the Euro area in general still somewhat flat. Uh we're not going to go through all these. United Arab Emirates actually saw a recent spike back up to
+[9:28] 2.88. This has been kind of all over the place over the last few years. Uh and then let's look at China as well. It's been relatively flat. I mean for for
+[9:37] actually quite a long period of time. So I'll also check Canada. Canada and the UK. Might as well just click on all of
+[9:45] them just so you guys can see them in case you live in those areas. Here's South Korea and here's Mexico and here is Brazil.
+[9:53] So the inflation report not the best in the sense of like it's good that it's
+[10:00] dropping. What I I'm not sure about is the rate at which it's dropping because we don't want to go into a sort of a panic scenario where it starts dropping
+[10:09] and then it feels like the Fed is just incredibly late to the party and they need to actually start cutting rates more aggressively. I guess it makes
+[10:17] sense to defer to the market, but I don't fully I don't fully understand, you know, why not cut to three and a
+[10:26] half. One of the reasons is because if you look at the Fed funds rate, which is this purple line right here, but if we overlay um the two-year yield, let's
+[10:36] let's look at the two-year yield with the Fed funds rate. One of the things and actually we're going to we're going to move this the same scale. Um,
+[10:46] a lot of times the Fed chases the 2-year yield, but in this case, the market is saying it's going to still stay just above it, kind of like it did back over
+[10:54] here going into 2025, and then eventually it came down. I don't know. I mean, I I I think if the stock market does get a correction in early 2026, then the Fed might be inclined to cut.
+[11:04] If you look at the S&P devaluation divided by M2, this is actually an area over a decade ago over two decades ago
+[11:13] where we got that correction by the S&P from this exact area. And notice I mean I know it's a little hand wavy, but we also had that 20% drop as well at at
+[11:22] essentially nearly I don't know if I drew that exactly horizontally, but you can see this this level right here. This 20% drop also corresponded to that 20%
+[11:29] drop. In fact, if you look at the S&P 500 and you just simply take like a bar pattern
+[11:36] from 1996 through kind of that that major top, it almost lines up perfectly, right? Like
+[11:43] even even this like 20% drop that we had. And so if this continues to play out, then you might expect some type of pullback into early 2026 and then maybe
+[11:53] a little bit more renewed interest later on in in 2026. Um the last time that Trump was in office, we had sort of an
+[12:01] early correction in 2018 and then another correction in late 2018. So this would actually be the same, right? Like if you had an early correction in 2026
+[12:10] and then maybe another correction like later on in 2026, that's actually what happened last time that that Trump was
+[12:17] president. And if you look at in sort of the midterm year, right? Like if you go back and look at 2018, you'll see that the stock market sort of surged into it
+[12:25] and then had a drop, surged again, and then had another drop, right? Um so do do keep that in mind because, you know,
+[12:33] I mean, history is not going to repeat itself exactly, but it does sometimes have a way of of rhyming. Um, one chart
+[12:40] that I I've talked about a little bit before that I just want to put on your radar again is the we're going to go through this systematically, but it's first we're going to look at the S&P 500
+[12:49] divided by the unemployment rate squared. The reason why I square it is just because I I well, first of all, I think the chart makes more sense when
+[12:56] you look at it this way. Um, but also as the unemployment rate continues to go up, I I feel like it needs to be punished more. Like it's not a linear
+[13:04] effect. I feel like that nonlinear phase where the unemployment rates start to really go up, it really can affect markets. And what's interesting is when you look at the S&P divided by the
+[13:12] unemployment rate squared, these lows that we've talked about before have actually lined up with those lows in the
+[13:19] S&P 500. Right? So, every time this chart has kind of gotten down to these levels, that has ended up being a major
+[13:27] low in the stock market. anytime the S&P 500 divided by the unemployment rate squared. Um, and when I say that, I'm
+[13:34] saying like in parenthesis, right? So, you have S P X
+[13:43] divided by the unemployment rate and then we're squaring that, right? We're squaring that. Um, and then what I will
+[13:52] do is then we'll multiply it by two things, right? We're going to multiply it by the inflation rate. You might
+[14:00] wonder why I do this. Well, the market hasn't done anything in a while. So, what else are we going to do? Let's make up random equations. Multiply by the inflation rate and also multiply it by
+[14:10] interest rates. And so, when you do all that, you kind of get an interesting chart.
+[14:15] So, uh let's go take a look. When you do it, you actually get a really interesting chart. And we've talked about this before multiple times. Um, so we're going to times this by interest
+[14:24] rates and also time it by times by the inflation rate as well. And as you can see, when you look at a chart like this,
+[14:32] there's this kind of this like line near zero. And you can see all of the major bubbles in the past, right? Like in in
+[14:40] um 1974 and 1980 and then like 1989 and and 2000 and 2007 and then of course
+[14:47] 2019 2020 before that crash. And you can see like like the bubble that formed, right? But I will caution you like that
+[14:55] doesn't mean that you have to have like a massive crash. Like it doesn't mean you won't, but you know there's times where this was relatively elevated like
+[15:04] in 1990 and we only got a 20% drop in the stock market. And we had that back in in February, March, and April, right?
+[15:10] Like we've already had that before. Um also in 1980s, you know, we did have a bare market, but it was only like a 20 to 25% bare market. like it wasn't all
+[15:18] that bad. Obviously, the.com era was pretty brutal. Um, but you could argue that at least so far the soft landing
+[15:28] narrative remains intact. It doesn't mean it will forever remain intact, but what you can see that has, you know, that Powell and the Federal Reserve has
+[15:35] accomplished is they've been unwinding this thing without a massive recession.
+[15:41] Again, we absolutely could be going into one, but normally when these things unwind, you know, the recession is
+[15:49] almost immediate. So, I think when you look at this, like you can kind of see they've been trying to unwind this thing. I mean, I'm obviously they're not
+[15:56] looking at this chart. they're not concerned about this chart. But when I look at this chart, it just tells me a lot about like what's going on in the
+[16:03] markets and and kind of how all this liquidity that was shoved into the markets back in 2021, uh, 2020 and 2021,
+[16:11] 2022, um, just how hard it is to kind of get everything back out and to normalize things. So, again, I I want to caution
+[16:20] you because there's there's times when you overlay the S&P 500 onto this chart. Let me show you what I mean.
+[16:27] There's plenty of times where by the time this thing gets back to zero, by the time it gets down to the center line, like the recession's already behind us, right? Like that's what
+[16:34] happened in 1990. So I I don't want you to think that like there's only one way out of it and it's a massive recession.
+[16:40] Um there's, you know, in in 1982, obviously that also corresponded to a low, but it was it was it was a
+[16:48] relatively tame drop, like 20 25% maybe a little bit more. The bigger drop occurred, you know, in 2001, right?
+[16:56] 20201 where we came from these levels and and the market just simply outright crashed as it went back down to the lows. And then of course there's the
+[17:05] financial crisis which kind of bounced around for a while and then eventually it led into that that final crash at which point we found a major low and
+[17:13] then we bottomed off of it and then went back up. I mean 2020 is a great example of going down there and then immediately the money printers come back on. So, my
+[17:21] guess is that, you know, if the stock market were to get some type of a correction here in 2026, uh it would likely bring this thing back
+[17:29] down. It would then likely induce lower rates and money printing, um which would then eventually lead into, you know, the
+[17:37] next the next phase. But right now, if if like the last few years have felt so different to you than prior cycles, it's
+[17:45] because like we've been in this for the last few years where basically the blue chips of all the asset classes do well and everything else for the most part
+[17:53] just keeps on bleeding, right? So altcoins bleed to Bitcoin, most metals bleed to gold, a lot of stocks bleed to the magnificent 7, right? The reason why
+[18:01] is because when you're in times of uncertainty, people want to put their money in something they think will survive a downturn in the economy,
+[18:08] right? I think most people here probably are very confident that Apple would survive and that Microsoft and that Google would survive an economic
+[18:17] downturn. I think in crypto, I'm very confident, I could be wrong, but I'm very confident that Bitcoin would
+[18:24] survive it. Obviously, there would be lower prices, but I'm confident that Bitcoin would survive it. You can't really say the same thing about a lot of altcoins. So essentially what's happened
+[18:33] over the last few years if you is you've had all these influencers kind of screaming for alt season non-stop. But in reality what what's happening is that
+[18:42] while they keep screaming for it, the altcoins just keep on bleeding. And the reason they keep on bleeding is because people aren't willing to take on that risk of the altcoin market under the
+[18:50] current macroeconomic conditions. That doesn't mean that it won't eventually change and it doesn't mean there won't be eventually an alt season. But the reality is that a lot of people would
+[18:58] have been far better off not believing in the alt season narrative. I want you to think for a moment if you ignored every alt season call for the last three
+[19:07] years. Would you or would you not be better off? Right? If you just stuck to Bitcoin, gold, and stocks, or silver,
+[19:14] and uranium plating, I might have those, too. But let's just say if you just stuck to Bitcoin, gold, and stocks, you probably would have been far better off
+[19:22] than buying all this alt season narrative stuff, right? And the hard part about it is when I talk about it,
+[19:30] it makes me it turns me into the bad guy. And then the guys who just keep calling for it every year just keep kicking the can down the road and
+[19:37] saying, "Oh, you know, in 2022 they said it would be in 2023, and then in 2023 they say it'll be in 2024, and then in 2024 they say all seasons in 2025." And
+[19:46] now that it hasn't happened in 2025, guess what they're saying? They're saying, "Oh, it'll happen in 2026." The problem is that yes, like some alts
+[19:55] might rally to new all-time highs, but this narrative of alt season has gotten people into a lot of trouble to the
+[20:01] point where they require an alt season just to maybe break even at this point, right?
+[20:10] Just to maybe break even. The time for higher risk investments, the time for higher risk investments is when we're
+[20:19] already down here, right? when we're down at these levels because what that means when you're at these levels is it means the bubble's coming and the higher
+[20:27] risk stuff's going to outperform for a while. But when you're up at these levels, right, you're it's never really been a great idea to call for like
+[20:35] essentially the equivalent of penny stocks to outperform the blue chips.
+[20:39] When you're elevated, when you're at elevated levels, the blue chips outperform. And I've been trying to say this for years and years and years and
+[20:46] yet I still see like the snide comments from people about, you know, that that they're so calling for all. It's like, okay, well fine, but if the altcoin has
+[20:55] to go up 500% just for you to break even, that's not really a win, right?
+[21:00] Like in the markets, timing is everything. And and I say this with sincerity, not because I'm better, but
+[21:08] because I made those mistakes. Like I've made those mistakes before. And I made that mistake in the last cycle where I
+[21:14] bought altcoins uh back over here and then I bought them down here and then I bought them up here. And then by the
+[21:22] time 2020 by the time we got to the end of 2020 and early 2021, I remember looking at the chart and being like, you
+[21:30] know what, if I had just bought Bitcoin, I would have been better off, right?
+[21:33] Right? I would have been better off if I just bought Bitcoin and then traded Bitcoin for altcoins in the parabolic
+[21:40] rally to the higher risk levels. But when you don't have a parabolic rally to the higher risk levels and you get more something like 2019, which is what's
+[21:48] happening now, right? There is no there's not an all season, right? That's not what happens. You don't get the all season. So the best thing to do in that
+[21:56] situation if you want to hold crypto is just to stick with Bitcoin. And if you get a rally to these high levels, like
+[22:03] if Bitcoin goes euphoric at any point in the next few years, then you start to call for alt season. But it is very,
+[22:11] it's always very premature for people to call for alt season when Bitcoin's not even in a parabolic rally. And when it's not even sending all the signals of the
+[22:19] top, you know, of these top indicators that people have created of actually being in. The problem is because we didn't go to a euphoria area, right? And
+[22:26] if you look at the monthly RSI, the problem is that if you don't go up here, then there's no alt season,
+[22:36] right? If you don't go up here, there's no alt season. If you just do what we did in 2019, you can see that it's more of a maxi bull market, not an altcoin
+[22:44] bull market. So that is what people I think really need to understand with these markets is that when things are
+[22:52] you know when when things are elevated and the Fed is trying to bring things back down they're trying to bring uh inflation back down they also want to
+[22:59] loosen up the labor market as they said the thing to be in during those times they're not the micro caps they're not the altcoins they're the blue chips of
+[23:08] every asset class that you're interested in now maybe now is the time I'm finally
+[23:15] convincing people. But I will say total two minus USDT divided by Bitcoin. If it follows last cycle, right? If it follows
+[23:23] last cycle, we should see, you know, we should potentially see some more lows in the coming, you know, several months,
+[23:30] maybe even as early as this month where it maybe comes back down and then goes back up. I'm not sure exactly how it's going to play out, but I do want people
+[23:37] to recognize that, hey, like the way I learned this was going through it in 2019, a Bitcoin maxi bull market.
+[23:47] It topped just before QT ended, right? QT ended and then Bitcoin topped
+[23:54] right beforehand and then it bled into uh lower rates and then it bled until the money printers really came back on.
+[24:00] And this time has proved to be no different, right? the four-year cycle can still be intact and it just be a different reason for it this time. We topped on apathy rather than euphoria.
+[24:12] So for Bitcoin right now, I think there's still going to be some macro headwinds for a couple more weeks. We probably will get some renewed interest
+[24:21] in early 2026. If the stock market starts to fall in early 2026, then Bitcoin will likely bottom before the stock market. or if the stock market
+[24:29] starts to fall before 2026, Bitcoin will likely bottom first because it's a little bit more closely tied to liquidity. I wonder if maybe we just
+[24:36] need to sweep this low before Bitcoin gets that gets that bounce. That's kind of what happened in the 2019 move is it got the bounce after sweeping the low.
+[24:44] We've also seen stocks like Nvidia have sort of a low, right? And then they sweep it a little bit later and then it gets a rally. Google did something very similar. I don't know that Bitcoin's
+[24:52] going to go to a new all-time high like those stocks, but you might at least get a counter trend rally. Unfortunately, not everything has uh seen that exact type of move, but it is something to
+[25:00] keep in mind. So, you know, sort of summarize with inflation dropping from 3 31 down or I guess 3.02 down to
+[25:10] 2.71, it does show you that perhaps the markets are starting to worry a little bit more about the unemployment rate.
+[25:18] Like that seems like it's a little bit more concerning right now. Note that in the past when the unemployment rate was
+[25:25] going up in like 2023 and in 2024, if you overlay uh Bitcoin, one of the
+[25:33] things you'll notice is that, you know, during those times like where unemployment rate was going up, that's kind of when Bitcoin faded, right? And and you can see that as was well over
+[25:41] here in 2023 as as the unemployment rate went up, maybe I should apply like a moving average, like a three-month moving average. But as the unemployment rate went up, that's where Bitcoin kind
+[25:48] of stalled out again in 2023. And then in 2024, the same thing as the unemployment rate went up, Bitcoin stalled out. Now the unemployment rate's going up again. It makes sense. Bitcoin
+[25:56] stalling out once again. So this all makes sense when you take a step back.
+[26:02] What I would really caution people though from is if you've been following people that just keep on screaming alt season despite the fact that it hasn't
+[26:10] happened and despite the fact that like it continues not to happen. I I just want to caution you against that because a lot of people have truly lost a lot of money like believing in this alt season.
+[26:22] I'm not saying it can't ever happen.
+[26:24] There probably will be one at some point in the future. But you don't want to base your entire investing career around
+[26:32] something like that. Imagine if you just stood around and instead of buying like an index fund, you just kept buying penny stocks constantly, right? Like
+[26:41] it's the same type of thing. Like imagine if you bought penny stocks non-stop and instead you did not buy the S&P 500. Now, I'm not saying everything
+[26:48] that Russell is a penny stock, but if you look at the Russell 2000 divided by the S&P 500, what do you notice? It's just been in a macro downtrend since 2013. Will it eventually change?
+[27:00] Probably. But when it changed last cycle, we were basically at the end of a very macro bull market. So, it's one of those
+[27:08] things where by the time the lower cap stuff starts outperforming the higher cap stuff, it's for the wrong reasons, right? Like, it's because the higher cap
+[27:16] stuff starts going into a massive bare market and the lower market cap stuff already went through a bare market. So they just end up kind of going sideways
+[27:23] while the larger cap stuff falls off. So when you look at a chart like this, it really goes to show you why investing in
+[27:31] things like the blue chips make a lot more sense than these higher risk investments. That's at least my view on the matter. I'm not saying you can't make money in higher risk investments.
+[27:42] I'm just saying, you know, there's a time and a place for all that stuff. and and 2022 through 2025
+[27:49] had no business ever calling for an all season, right? No business for it. And and we've talked about that many times.
+[27:56] And one of the best charts to visualize that is just total three minus divided by Bitcoin. And just kind of noticing
+[28:04] that like no alt season ever occurred from levels way up here, which people have been calling for it from, right?
+[28:10] They've always occurred from lower levels. And and I think that's what a lot of people kind of missed out on this cycle. So, you know, hopefully they the
+[28:18] people that bought this stuff will get bailed out at some point. Um and and the markets will, you know, for those assets
+[28:24] will go up again. But you can at least see why I preached Bitcoin dominance this entire cycle, right? Like this was the reason. And and hopefully some
+[28:33] people were able to avoid the pain that I felt back in 2018 and 2019 when I should have just been buying Bitcoin and only Bitcoin. Like I bought Bitcoin back
+[28:41] then, but I I also bought altcoins and and they just kept on bleeding to Bitcoin. And then basically I got lucky
+[28:49] because the Fed bailed me out and the altcoins rallied up a lot. Probably going to happen at some point, but I don't think it's going to happen under POW. That's the thing. I don't think
+[28:57] it's going to happen under POW, and I think people need to be aware of that.
+[29:00] If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and again, check out the sale on into the cryptoverse premium at into the cryptoverse.com. The sale
+[29:08] will end at the end of the year. Make sure you check it out. Lock in the lower rate. I'll see you guys next time.

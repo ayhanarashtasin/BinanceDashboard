@@ -1,0 +1,94 @@
+{
+ "id": 131,
+ "file": "131_2026-03-04_i3WIoS9Echo_Bitcoin_We_Really_Do_Live_in_a_Simulation.txt",
+ "title": "Bitcoin: We Really Do Live in a Simulation",
+ "date": "2026-03-04",
+ "duration": "17:58",
+ "url": "https://www.youtube.com/watch?v=i3WIoS9Echo",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen notes BTC again did what it always does in midterm years, a February low and an early-March rally, landing ~15% below the ~$87.5K yearly open exactly as the midterm average implies and closely tracking 2014, 2018 and 2022 (even the geopolitical analog: Russia-Ukraine then, US-Iran now). He expects the rally to form a lower high (resistance ~$74K; little upside beyond the bull market support band in the $80Ks) and lower lows later, after lows at $80K and $60K, with ~$40K possibly the bottom.",
+ "key_takeaways": [
+  "The average midterm year is 15-16% below the yearly open on March 4; with the open at ~$87.5K, BTC rallied to exactly that level.",
+  "Expects rejection in March and a lower high; ~$74K is resistance and he does not expect much above the bull market support band (80s).",
+  "Lows so far $80K then $60K; a next low near $40K might be the bottom. Macro headwinds remain: no lower rates and no aggressive money printing yet."
+ ],
+ "items": [
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, compared with the average of prior midterm years and a one-standard-deviation band.",
+   "how_used_here": "BTC had been trading below the midterm average; it normally upticks in March after a February low. On March 4 the average is 15-16% below the yearly open (~$87.5K), exactly where BTC went; 2026 closely tracks 2014 and 2018.",
+   "evidence": "[12:47] Bitcoin is about 15 to 16% below the yearly open on March 4th."
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year halving-linked pattern: a top in Q4 of the post-halving year, then a bear market.",
+   "how_used_here": "BTC topped in Q4 of every post-halving year (2013, 2017, 2021, 2025), which made being a bear in late 2025 relatively easy because the cycle position was known.",
+   "evidence": "[2:07] that's always when Bitcoin tops Q4 of every post having year."
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template for Bitcoin in US midterm years: a bear market with recurring seasonal lows, early-March rallies and later lower lows.",
+   "how_used_here": "Typically two February lows, a first-week-of-March rally to a lower high, then a lower low: 2014 (lows Feb 14/25, +20% on Mar 3, low in April), 2018 (Feb 6 low, Mar 5 top), 2022 (late Jan/Feb lows, Mar 2 high).",
+   "evidence": "[6:04] early March of the midterm year tends to be a good week, at least initially."
+  },
+  {
+   "name": "2022 Cycle Analog",
+   "type": "framework",
+   "what_it_is": "Comparison of the current bear market with 2022's path to anticipate timing of highs and lows.",
+   "how_used_here": "Late 2021 was also a non-euphoric top (the euphoric one was April 2021). Its second, higher February low came with Russia-Ukraine, as 2026's came with US-Iran; then a Mar 2 high, swept ~7% by month-end, and lower into April-June.",
+   "evidence": "[7:02] similarities actually between the 2022 bare market and the 2026 bare market."
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Bear-market counter-trend rallies, often sharp, that lure sellers back in before the next drop.",
+   "how_used_here": "Bear markets fool bulls and bears: Nov sellers at $80K watched a bounce to $98K, then a drop to $60K. Big rallies (2014 $400 to $670, 2018 from $5,800) did not end bears; 7% up days, like today, are normal.",
+   "evidence": "[9:16] some of the most sort of face ripping rallies occur in bare markets."
+  },
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "Reading the trend from the sequence of swing highs and lows; lower highs and lower lows define a bear market.",
+   "how_used_here": "Lower highs and lower lows are forming in a downward channel: first low $80K, then $60K. If the next is ~$40K that might be the bottom, since many indicators would have triggered by then.",
+   "evidence": "[17:05] the price labels, this was 80, this was 60. If the next one's 40,"
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where buying or selling has repeatedly appeared and that traders watch for breaks.",
+   "how_used_here": "He flagged ~$74K as one potential resistance level for this rally, though BTC can go above it; he does not try to pinpoint the exact top.",
+   "evidence": "[10:42] mentioned 74 as one potential resistance level."
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA and 21-week EMA (Bull Market Support Band) acting as overhead resistance once price is below it.",
+   "how_used_here": "Line in the sand: no rally much above it (now in the $80Ks); reaching it is the best case. In May 2022 it sat ~$35K, but BTC only met it near $20K; the next tag may come in the $60-70Ks.",
+   "evidence": "[10:50] not really expecting it to go much above the bull market support band."
+  },
+  {
+   "name": "Narrative Follows Price",
+   "type": "framework",
+   "what_it_is": "Cowen's view that news narratives are attached to price moves after the fact rather than driving them.",
+   "how_used_here": "He predicted a hot ISM would be credited for the rally; later a bad labor print may be blamed for the drop. The earlier 'Jane Street' narrative was already forgotten, and this one will be too.",
+   "evidence": "[16:07] everyone's going to forget about this narrative."
+  },
+  {
+   "name": "Fed Funds Rate / FOMC Decisions",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's policy interest rate.",
+   "how_used_here": "Macro headwinds for Bitcoin remain intact because rates are still not heading lower.",
+   "evidence": "[16:32] we're still not looking at lower rates."
+  },
+  {
+   "name": "Fed Balance Sheet / QT / QE",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's balance sheet; quantitative tightening (QT) shrinks it and quantitative easing (QE, money printing) expands it.",
+   "how_used_here": "QT has ended but the money printers have not turned back on aggressively, so headwinds persist and a more durable low is more likely later this year.",
+   "evidence": "[16:42] While QT ended, you're not really seeing the money printers turn back on aggressively yet."
+  }
+ ]
+}

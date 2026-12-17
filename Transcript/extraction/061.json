@@ -1,0 +1,143 @@
+{
+ "id": 61,
+ "file": "061_2026-08-12_6V6rlIV2Zek_Bitcoin_The_Next_60_Days.txt",
+ "title": "Bitcoin: The Next 60 Days",
+ "date": "2026-08-12",
+ "duration": "21:29",
+ "url": "https://www.youtube.com/watch?v=6V6rlIV2Zek",
+ "speaker": "Benjamin Cowen",
+ "summary": "With Bitcoin around $63K, Cowen argues the next 60 days (mid-August to mid-October) are crucial because the historically weakest midterm-year months line up with ROI-from-the-low timing that points to a cycle low around mid-to-late October. His base case remains a roughly one-year 'October to October' bear market, but if BTC holds $60K sideways like 2018 the low could slip to November.",
+ "key_takeaways": [
+  "Midterm-year averages (August -10-11%, September -8%) would take BTC to ~$56K and then the low $50Ks; a break below $60K would line the charts up.",
+  "Cycle-low window: late September to mid-December, with ~50% odds on October; 52-54-week bears point to the weeks of Oct 5-19, a 59-week bear to the week of Nov 23.",
+  "He is watching for MVRV Z-Score below 0 and on-chain risk below 0.1 to confirm the reset, and will pivot if the market gives a reason."
+ ],
+ "items": [
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's historical monthly returns during US midterm-election years, used as a seasonal guide.",
+   "how_used_here": "2022 and 2018 were red in May-June, green in July, red in August-September; 2026 matches so far. Since 2010 midterm Augusts average -10-11% and Septembers -8%, implying ~$56K then the low $50Ks.",
+   "evidence": "[3:13] on average Bitcoin drops about 10 to 11% in"
+  },
+  {
+   "name": "Monthly / Quarterly Seasonality",
+   "type": "indicator",
+   "what_it_is": "Average Bitcoin return by calendar month across years, showing which months tend to be weak or strong.",
+   "how_used_here": "Across all years August and September average red; since 2019 June, August and September are red. Mid-August to mid-October is a weak window; seasonality works about 70% of the time.",
+   "evidence": "[1:43] I would say seasonality works maybe about 70% of the"
+  },
+  {
+   "name": "ROI After Cycle Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return measured from each cycle's low, plotted by day count so the timing of tops and bottoms can be compared.",
+   "how_used_here": "Tops came on days ~1,050, 1,059 and 1,068 (about 9 days earlier each cycle); prior lows came on days 1,432 and 1,436. Today is day 1,360, so day ~1,420 in 60 days lines up with mid-to-late October.",
+   "evidence": "[4:40] two cycles ago we bottomed out on day 1432."
+  },
+  {
+   "name": "Time from Cycle Top / Bottom",
+   "type": "indicator",
+   "what_it_is": "Counting weeks from the cycle top to estimate bear-market length versus prior bears.",
+   "how_used_here": "Prior bears lasted 54, 52, 59 and 37 weeks (the 37-week one shortened by pandemic price-based capitulation). From this top, 52 weeks = week of Oct 5, 54 = Oct 19, 59 = Nov 23.",
+   "evidence": "[13:24] last bare market 54 weeks, bare market before that 52 weeks."
+  },
+  {
+   "name": "Cycle Low Timing Drift (Lows ~1 Month Earlier Each Cycle)",
+   "type": "framework",
+   "what_it_is": "Observation that Bitcoin's cycle lows arrive about one calendar month earlier each cycle, with tops and lows in the same month a year apart.",
+   "how_used_here": "Lows came in January (2015), December (2018) and November (2022), so October is a candidate (~50% odds versus all other months combined). Nov-to-Nov and Dec-to-Dec top-to-low suggests an October-to-October cycle.",
+   "evidence": "[11:34] every cycle the low was occurring about one month sooner"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model that US midterm years are Bitcoin bear-market years, with the cycle low usually late in the year.",
+   "how_used_here": "Base case is a ~one-year bear, October to October. The main window is late September to mid-December; if BTC chops sideways at $60K like 2018, the low could slip to November.",
+   "evidence": "[20:40] October to October makes the most amount of sense to me."
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year pattern of halving-linked bull runs followed by roughly one-year bear markets.",
+   "how_used_here": "Based on the four-year cycle low, he thinks the bottom most likely occurs between late September and mid-December; January, August or July are possible but less likely.",
+   "evidence": "[18:57] the low for Bitcoin based on the four-year cycle low, the odds are"
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, overlaid across years to compare cycle paths.",
+   "how_used_here": "2026 overlays 2018 as a less volatile version with aligned lows. If that holds, the drop might not come until November, since in 2018 BTC went sideways for months before the floor fell out.",
+   "evidence": "[6:52] 2026 is kind of like a less volatile version of 2018"
+  },
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "The sequence of swing highs and lows that defines a market's trend.",
+   "how_used_here": "2026 mirrors 2018, just 10x higher: a February low, a higher low in late March/early April, then a summer sweep of the low, with BTC holding $60K as it held $6K in 2018.",
+   "evidence": "[5:54] you have a low in February at 6,000, a higher low in late March"
+  },
+  {
+   "name": "Apathetic Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Distinguishes cycle tops driven by retail euphoria (with altcoin rotation) from quieter tops with little retail participation.",
+   "how_used_here": "2017 topped on euphoria with rotation into altcoins; 2025 topped on apathy with no rotation and less retail panic buying, so 2026 looks like a less volatile 2018.",
+   "evidence": "[6:35] you might have had that rotation into higher risk assets into all cocoins."
+  },
+  {
+   "name": "Social Risk",
+   "type": "indicator",
+   "what_it_is": "ITC metric (0-1 scale) based on social interest in Bitcoin; low values mean little public attention.",
+   "how_used_here": "Social interest is nowhere near end-2017 levels. Social risk is ~0.2 now, as in August and October 2018, versus ~0.5 in August 2022, so this bear resembles 2018 more than 2022.",
+   "evidence": "[7:18] right now social risk is about 0.2"
+  },
+  {
+   "name": "Presidential-Cycle Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return path measured from each US presidential inauguration day, compared across terms.",
+   "how_used_here": "Under Trump's second term BTC sits at the same price relative to inauguration day as in 2022 under Biden; in 2022 it took a couple more months before the breakdown and then recovery.",
+   "evidence": "[15:23] presidential returns as measured from inauguration day would also"
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA / 21-week EMA band acting as overhead resistance in a bear market.",
+   "how_used_here": "In July 2018 BTC rallied ~50% up to the band; in July 2026 it rallied only ~16% and did not reach it, suggesting volatility is dying off faster and the cycle may play out sooner than 2018.",
+   "evidence": "[18:18] we actually rallied all the way back up to the bare market resistance band."
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where buying or selling has repeatedly concentrated; breaks often trigger larger moves.",
+   "how_used_here": "$60K is the key level: if August-September are weak and BTC breaks below $60K, an October low is likely; if BTC holds $60K begrudgingly, the timing may need to be more flexible.",
+   "evidence": "[17:56] If August and September end up being weak and we go below 60K,"
+  },
+  {
+   "name": "Recession Risk",
+   "type": "macro",
+   "what_it_is": "The likelihood of an economic contraction, which can drive markets below normal cycle lows.",
+   "how_used_here": "BTC can go below its four-year cycle low only with a global recession or scare: the August 2015 low came with a recession scare and a struggling S&P 500, and the 2020 pandemic low followed the December 2018 low.",
+   "evidence": "[10:26] need some type of like global recession to cause it."
+  },
+  {
+   "name": "MVRV Z-Score",
+   "type": "indicator",
+   "what_it_is": "An on-chain valuation metric comparing market value to realized value, normalized by volatility; below zero marks deep undervaluation.",
+   "how_used_here": "A key test for the coming weeks is whether it resets below zero, as it tends to in midterm years.",
+   "evidence": "[19:39] Do the onchain indicators get reset, right? Does the MVRVZ score reset"
+  },
+  {
+   "name": "On-Chain Risk",
+   "type": "indicator",
+   "what_it_is": "ITC composite of MVRV Z-Score, Puell Multiple, MVRV, transaction fees, terminal price, miner-cap-to-thermocap and market-cap-to-thermocap ratios.",
+   "how_used_here": "He wants to see whether it resets below 0.1, as it normally does near the end of midterm years.",
+   "evidence": "[19:53] the onchain risk that we have that incorporates not only the MBRVZ score"
+  },
+  {
+   "name": "Dollar-Cost Averaging (DCA)",
+   "type": "strategy",
+   "what_it_is": "Buying a fixed amount at regular intervals instead of trying to time a single entry.",
+   "how_used_here": "Rather than waiting to time an October low, he says DCAing in the second half of the midterm year is less stressful and avoids having to catch the exact bottom.",
+   "evidence": "[12:36] DCA in the second half of the midterm year is just simply the way"
+  }
+ ]
+}

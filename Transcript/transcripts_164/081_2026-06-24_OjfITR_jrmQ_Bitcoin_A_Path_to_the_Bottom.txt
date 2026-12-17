@@ -1,0 +1,653 @@
+# #81 | Bitcoin: A Path to the Bottom
+Date: 2026-06-24
+Duration: 23:19
+URL: https://www.youtube.com/watch?v=OjfITR_jrmQ
+Transcript Source: cc_timedtext_json3
+Segments: 640 | Words: 3958
+Crypto/TA/On-Chain Indicators (5): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Social Risk / Social Interest; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature; Cycle ROI / YTD ROI / Presidential & Seasonal Return Curves
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone, and thanks for jumping
+[0:02] back into the cryptoverse.
+[0:04] Today, we're going to talk about
+[0:06] Bitcoin, and we're going to be
+[0:08] discussing
+[0:10] the path to
+[0:13] a market cycle bottom for Bitcoin. If
+[0:17] you guys like the content, make sure you
+[0:18] subscribe to the channel, give the video
+[0:20] a thumbs up,
+[0:21] and I'd like to announce that we are
+[0:24] going to have the first ITC inaugural
+[0:27] conference in November
+[0:31] in Miami.
+[0:32] So, it's the ITC conference. This is the
+[0:35] first one, investing through the cycles,
+[0:38] uh
+[0:39] because we want to focus on on more than
+[0:41] just crypto, right? And and this is what
+[0:43] I've talked about for years, and
+[0:46] hopefully this conference can bring
+[0:48] together a lot of like-minded people who
+[0:52] want more rational analysis that's not
+[0:55] based on hype. Not to say that it's
+[0:58] always correct, right? Everyone gets
+[1:00] things wrong, but to say, "Look, we're
+[1:03] going to try to compile
+[1:05] people together who can look at these
+[1:07] markets in a in a rational in a non-hype
+[1:11] way, talk about assets that provide
+[1:14] value
+[1:16] to the world,
+[1:17] and not focus on
+[1:21] frothy stuff, okay? So,
+[1:25] that is the focus of the conference.
+[1:26] It'll be in Miami. The main conference
+[1:29] day is November 21st.
+[1:32] Uh it'll, you know, it kind of spans
+[1:34] that weekend, November 20th through the
+[1:36] 22nd. There's going to be, you know,
+[1:38] maybe some events on on either end, um
+[1:41] depending on the tickets uh the the
+[1:43] thing on the ticket that you get, but uh
+[1:45] that's the time frame. So, check it out.
+[1:47] You can go find a link to this in the
+[1:49] description below or the pinned comment,
+[1:52] um and just scroll down, and and you can
+[1:54] read about it. And we're we're actually
+[1:56] compiling a a speak the speaker list
+[1:59] right now. So, uh we'll continue to work
+[2:01] on that. And uh those are the that's the
+[2:04] plan. That's the plan. I hope this is
+[2:07] going to be a a great conference and and
+[2:09] that it's the first of many. I know this
+[2:11] year isn't like the best year cuz price
+[2:13] action for for Bitcoin
+[2:16] really kind of sucks.
+[2:18] But, one of the reasons I'm doing it in
+[2:20] November is because I think the market
+[2:23] cycle bottom for Bitcoin will likely be
+[2:25] around that time. I could see it
+[2:27] occurring before November, right? Like I
+[2:29] mean, yes, it could occur after. I'm not
+[2:31] going to pretend like it can't, but
+[2:34] I've said many times that a a likely
+[2:37] market cycle low for Bitcoin could occur
+[2:40] in October.
+[2:42] So, what I want to do in this video is
+[2:44] just talk about a potential path
+[2:47] to get to a market cycle bottom. Before
+[2:50] we do that, I I want us to think for a
+[2:52] minute. Is what is happening now for
+[2:56] Bitcoin, is it very different than what
+[2:59] you see going on
+[3:01] in prior midterm years?
+[3:04] Not really. If you look at the
+[3:07] year-to-date ROI of Bitcoin in 2026 and
+[3:11] compare that to 2022 or 2018 or 2014,
+[3:16] you can see it's actually kind of in the
+[3:18] middle of these three. Like two are
+[3:20] lower, one is higher. But, when you take
+[3:22] the average, and you guys know that you
+[3:25] know, taking the average kind of gives
+[3:26] you it doesn't give you the path, it
+[3:29] just gives you a path to help guide
+[3:33] expectations, okay?
+[3:35] That's all it does. So, we're looking at
+[3:37] at
+[3:38] a midterm year, the current midterm
+[3:40] year, and looking at the average of
+[3:42] prior midterm years and overlaying one
+[3:44] standard standard deviation on top of
+[3:45] that average. So, what's interesting is
+[3:49] at this point in the cycle, Bitcoin is
+[3:53] normally down around 45%
+[3:57] from the yearly open.
+[3:58] We're currently only down about what?
+[4:03] 31%
+[4:04] from the yearly open or so. Like you can
+[4:07] see it's
+[4:08] 0.69 0.689 is where we currently are.
+[4:11] Normally we're at 0.554.
+[4:13] So, look at yearly candles and and you
+[4:16] can really quickly see this. If you look
+[4:19] at yearly candles, you can see that this
+[4:21] year, again, Bitcoin is down about 30%
+[4:26] or so from the yearly open.
+[4:28] On average, Bitcoin is down about 45% at
+[4:32] this point in the midterm years, which
+[4:34] would actually put Bitcoin a lot closer
+[4:35] to 50K and maybe even slightly below.
+[4:37] So, as of right now, Bitcoin is
+[4:40] outperforming
+[4:42] the average. All right?
+[4:44] Now, when we think about how Bitcoin
+[4:48] bottoms out, right? Like in what is the
+[4:50] path to get there? We know and we guys,
+[4:53] we cannot time it perfectly and this is
+[4:55] why I said it at the end of last year, I
+[4:58] said, "Look, don't even try to time the
+[5:00] counter trend rallies. Everything that I
+[5:02] do on here for the bear market counter
+[5:04] trend is just an academic exercise. I
+[5:06] haven't traded any of these rallies and
+[5:09] and the reason is because I've I've
+[5:10] tried to do it in the past and didn't
+[5:13] really have a lot of luck with it,
+[5:14] right? Like in 2022, I I timed this
+[5:18] rally pretty well, but then this one
+[5:22] I missed. Right? Like I it was a little
+[5:25] early on the rally and so it's so hard
+[5:28] to know, right? Like it is impossible to
+[5:30] know exactly when those counter trend
+[5:33] rallies can start and end. And what I
+[5:35] would say though is generally speaking,
+[5:38] you get your first drop at the end of
+[5:41] the post having year. That's your first
+[5:43] initial drop. That's when the bear
+[5:45] market starts, but like no one believes
+[5:48] it. Okay? That's where it starts. No one
+[5:50] believes it.
+[5:51] And you can see you had a big drop
+[5:54] that that sort of found a low at the
+[5:55] very beginning of the midterm year. I
+[5:56] mean, this was you you had another drop
+[5:59] earlier on. So, I guess maybe I should
+[6:00] point to this first one first, right?
+[6:02] So, you first had and I know that
+[6:03] doesn't look like much, but look, that
+[6:05] was about a 50% drop. Which when you
+[6:07] compare to these other ones, you can see
+[6:09] you also get about 50% drops on that
+[6:11] initial drop, maybe a little bit less,
+[6:12] somewhere between like 35%
+[6:14] That's your initial drop. You get your
+[6:16] first low at the end of the post-halving
+[6:17] year. Your second low ends up being
+[6:20] around February of the midterm year. You
+[6:23] have February 2018, February 2022. You
+[6:26] also have February 2014. So, February, I
+[6:30] don't know what it is, but Bitcoin is
+[6:31] allergic to the beginning of February It
+[6:34] just does not like the beginning of
+[6:35] February in midterm years.
+[6:38] From there, you set lower highs that are
+[6:43] near the bull market support band.
+[6:46] Sometimes it also corresponds with the
+[6:48] 200-day moving average, right? Like if
+[6:51] you flip this over to the daily time
+[6:53] frame,
+[6:55] you'll see that often times these
+[6:56] rallies will sort of top out at that
+[6:59] 200-day moving average in the bear
+[7:02] market years.
+[7:03] And and you can see that this time has
+[7:05] actually been no different.
+[7:08] The reason why this time feels different
+[7:10] to everyone is because there was no
+[7:12] final rotation into higher risk assets
+[7:15] at the end of Bitcoin's bull market.
+[7:17] But,
+[7:19] if we took our understanding
+[7:22] of the business cycle dynamics in 2019
+[7:24] and 2020 and applied that
+[7:27] to this top, then it all makes perfect
+[7:30] sense, right? So, what I'm asking you to
+[7:32] do is to to think about this year as a
+[7:37] typical midterm year.
+[7:40] But, the reason there was no rotation
+[7:42] into alts is because it's more like the
+[7:45] 2019 top.
+[7:49] And we know why. Like, why do we say
+[7:51] it's more like the 2019 top? There was
+[7:53] no rotation into altcoins, number one.
+[7:55] Okay? So, that's that's the easiest
+[7:57] thing is to say, "Look, when Bitcoin
+[7:59] topped in June of 2019,
+[8:02] altcoins got annihilated after that for
+[8:04] several months. There was no alt season.
+[8:07] All right, that's one that's the first
+[8:08] thing.
+[8:09] The second thing is that in 2019, the
+[8:13] Fed cut three times.
+[8:15] Just like they cut three times in 2025.
+[8:19] The third thing is when you look at the
+[8:22] balance sheet of the Federal Reserve,
+[8:24] Bitcoin topped in June of 2019, two
+[8:28] months for quantitative tightening ended
+[8:29] in August. And in this cycle, Bitcoin
+[8:32] topped in October, two months for
+[8:34] quantitative tightening ended in
+[8:37] December.
+[8:38] What do you notice that happened back
+[8:39] then? Bitcoin bled out, just like it's
+[8:43] doing now, even while the balance sheet
+[8:45] of the Fed went up.
+[8:47] You see that?
+[8:49] So, where is Bitcoin now?
+[8:52] Bitcoin is in a difficult position
+[8:55] because realistically, in order for
+[8:57] Bitcoin to really start moving up, we
+[9:00] need looser monetary policy.
+[9:03] I don't necessarily believe that, and
+[9:05] I'll get to that in a second, but just
+[9:06] bear with me for a moment.
+[9:08] The one narrative, in order for Bitcoin
+[9:10] to really move up, we need looser
+[9:11] monetary policy.
+[9:13] Right?
+[9:14] And lower interest rates and and QE and
+[9:16] and and all that stuff's probably going
+[9:18] to come eventually, but that's what we
+[9:19] need.
+[9:22] But we're not getting that. Yeah, the
+[9:23] balance sheet's going up, but so what?
+[9:24] It did back then, too. It just wasn't
+[9:26] fast enough. Once they really went up,
+[9:28] that's where things changed. The problem
+[9:31] is that it didn't really go up until the
+[9:32] stock market started to correct. So,
+[9:34] then we have to think about, all right,
+[9:35] well, when would the stock market
+[9:37] correct? Because likely Bitcoin won't
+[9:39] have a big correction, or sorry, it
+[9:42] won't have a major market cycle bottom
+[9:44] until after the stock market corrects.
+[9:47] So, here's the thing about the stock
+[9:48] market, okay? And and this is where it
+[9:51] all makes sense, it all comes together,
+[9:53] all right?
+[9:56] Every midterm year since Bitcoin has
+[9:58] been around, there's been two main
+[10:00] corrections in the midterm year in
+[10:02] stocks.
+[10:03] You get your first correction at the
+[10:05] beginning of the year.
+[10:08] You see that?
+[10:10] 2022, 2018,
+[10:13] 2014.
+[10:15] 10 to 20% drops.
+[10:17] But then, you get another correction at
+[10:20] the end of the midterm year.
+[10:22] 10%, 20%,
+[10:25] 20%.
+[10:27] Notice,
+[10:29] right? This is This is very key This is
+[10:30] very key here. Every time Bitcoin found
+[10:34] its market cycle bottom,
+[10:37] it occurred not in the first correction
+[10:40] by the stock market at the beginning of
+[10:41] the midterm year, but the second
+[10:43] correction.
+[10:45] You see that? So, look at this.
+[10:48] Bitcoin bottomed out here near the end
+[10:50] of 2014, early 2015, and it was at It
+[10:52] was after the second midterm year
+[10:54] correction at the end of the year. When
+[10:56] you look at 2018, Bitcoin bottomed out
+[10:59] after the second correction, kind of in
+[11:01] that second correction. And then last
+[11:02] midterm year, Bitcoin bottomed out again
+[11:05] in that last correction by the stock
+[11:07] market in the midterm year.
+[11:09] So,
+[11:11] when we talk about, you know, like, when
+[11:13] can Bitcoin bottom,
+[11:15] it all makes sense if you if you think
+[11:16] about it through the narrative of
+[11:17] monetary policy because
+[11:20] what would cause the Fed to potentially
+[11:23] pivot some on their hawkish monetary
+[11:26] policy stance?
+[11:28] Which I know they're not necessarily
+[11:29] saying it, but the markets just don't
+[11:31] believe them. When you look at market
+[11:32] expectations, we might be getting rate
+[11:34] on a rate hike
+[11:36] as early as September.
+[11:38] Maybe even sooner, but I I doubt it'll
+[11:40] happen in July, but who knows.
+[11:43] So, when you think about that,
+[11:45] it makes sense that there's these
+[11:46] headwinds for Bitcoin.
+[11:48] But, if there were a correction
+[11:52] in stocks in the second half of the
+[11:54] year,
+[11:57] some of those rate hike expectations
+[11:58] might go away, or maybe you would start
+[12:00] to see looser monetary policy get priced
+[12:02] in, which would probably be a tailwind
+[12:04] for crypto. Now, at the end of the day,
+[12:06] I don't really think you need a macro
+[12:07] narrative to support it. I mean, Bitcoin
+[12:09] just has been following the 4-year cycle
+[12:10] for for its entire existence, and I hope
+[12:13] that it continues to do so. But, that is
+[12:15] the one that you could you could say.
+[12:18] The other view,
+[12:19] and this is why
+[12:21] and I'll be I'll be clear about this.
+[12:23] Sometimes I'll provide the narrative, I
+[12:25] don't think you need one. And the reason
+[12:26] I don't think you need one is because
+[12:29] let's suppose
+[12:31] a worse outcome happens, where we do get
+[12:33] a lot of rate hikes.
+[12:36] All that means is the economy's not
+[12:39] falling apart, right? I mean, if they're
+[12:41] hiking rates, it just means the
+[12:42] economy's not falling apart. And if the
+[12:45] economy is not falling apart when
+[12:47] they're hiking rates, and Bitcoin
+[12:49] bottoms out in Q4, we're going to be
+[12:51] looking around and being like, "Well,
+[12:52] what's going on? If the economy's not
+[12:54] falling apart, and we're getting rate
+[12:56] hikes,
+[12:57] then maybe Bitcoin's mispriced at that
+[12:59] point."
+[13:01] So, that is my view on how this will
+[13:04] likely play out for Bitcoin. So, let's
+[13:06] talk about the path, because the path, I
+[13:08] mean, admittedly, it's so hard to get
+[13:11] right, and and you guys have seen me
+[13:13] through the years try to time some of
+[13:16] these countertrend rallies, and of
+[13:17] course, this time I've basically just
+[13:19] said, "All right, it's all an academic
+[13:20] exercise. I don't know exactly when the
+[13:22] countertrend rallies are going to occur,
+[13:23] but I would expect Bitcoin to find a low
+[13:26] in Q4.
+[13:29] Be that as it may, there will likely be
+[13:32] one
+[13:33] final kick, final counter trend rally
+[13:36] before the market cycle bottom is in.
+[13:39] Now, let me show you.
+[13:42] So, you look at 2018. You had the
+[13:44] February low.
+[13:46] You had the June low.
+[13:49] You had the Q4 low.
+[13:51] Look at 2022. You had the February low.
+[13:53] You had the June low.
+[13:55] You had the Q4 low.
+[13:58] 20
+[13:59] 14, you had the February low.
+[14:01] You didn't really have a June low. Um it
+[14:04] ended up being
+[14:05] an October low.
+[14:07] And then you also had a low in
+[14:09] January.
+[14:12] You see that?
+[14:14] So,
+[14:15] for me,
+[14:18] my guess,
+[14:21] on the way it normally plays out,
+[14:23] is Bitcoin stays weak.
+[14:26] Usually in the late June, sometimes that
+[14:29] weakness will persist into early July.
+[14:32] So, what normally happens is Bitcoin
+[14:35] sets a low
+[14:36] at the beginning of the summer.
+[14:38] And then we'll get a counter trend rally
+[14:41] kind of in the back half of the summer.
+[14:44] And then that'll set up the final drop
+[14:46] into the bottom in the fourth quarter of
+[14:48] the year. That is what normally happens
+[14:52] for Bitcoin.
+[14:54] The difficult thing about talking about
+[14:57] this stuff, and I've been talking about
+[14:58] it for like eight months now. The
+[15:00] difficult thing is that every time we
+[15:01] have a counter trend rally, you know,
+[15:03] the general consensus that I see online
+[15:05] is like, "Well, if you, you know, if
+[15:06] you're listening to Ben, then you're
+[15:08] waiting till October." Guys, I'm not
+[15:09] saying you have to wait till October to
+[15:10] buy. I'm just saying this is when
+[15:12] there's a good chance you will have a a
+[15:14] final low in the market. And I don't I'm
+[15:16] not saying it has to be October. I would
+[15:18] say it will be around October. If you
+[15:20] made me guess the month, I would guess
+[15:22] October, but that doesn't mean that it
+[15:24] has to be then, okay?
+[15:26] If Bitcoin were to get a big
+[15:28] capitulation tomorrow
+[15:30] and drop to like 40k or something, do
+[15:33] you think I'm going to sit here and and
+[15:35] keep screaming October?
+[15:37] No. I would pivot, just like any good
+[15:39] investor should.
+[15:42] But if Bitcoin continues to follow
+[15:45] the average of prime mid term years
+[15:48] then I'm just going to assume the status
+[15:49] quo remains unchanged. Let me show you
+[15:50] an example of something that would make
+[15:51] me pivot.
+[15:52] You know how if we look at the 2019
+[15:54] comparison, you see that big
+[15:55] capitulation we had thanks to the
+[15:56] pandemic. I'm not calling for a pandemic
+[15:58] crash, I want to be clear.
+[16:00] But
+[16:01] look at the look at this chart.
+[16:04] Compare the orange line, which is the
+[16:05] current bear market, to the blue one.
+[16:06] That's 2019 going into 2020. If you were
+[16:09] to get a big capitulation like that,
+[16:11] where you just kind of front run the
+[16:13] rest of the bear market
+[16:15] that's when you pivot, right? You don't
+[16:17] You don't just marry a date in time and
+[16:20] say, "Oh, no, it has to be now." You say
+[16:23] "I'm willing to pivot
+[16:25] if the charts allow me to."
+[16:28] That's my thought process here.
+[16:31] Okay?
+[16:32] So
+[16:34] what I think's happening is that Bitcoin
+[16:37] is getting squeezed here between its
+[16:39] bear market resistance band and the
+[16:41] 200-week moving average.
+[16:43] It's what I think's happening.
+[16:45] And so, the path
+[16:47] to the market cycle bottom will likely
+[16:49] entail
+[16:50] a low
+[16:52] in the very beginning of the summer
+[16:54] a bounce
+[16:56] and then a final drop into Q4.
+[16:58] And then from that low in Q4
+[17:01] assuming everything else in the
+[17:03] macroeconomy is holding up fine
+[17:06] then that is where I would assume the
+[17:08] market cycle bottom would be.
+[17:10] And that is my assumption.
+[17:13] And so
+[17:14] I know it sucks right now. I know this
+[17:16] is like it's miserable for a lot of
+[17:18] people. I hope that the analysis we've
+[17:21] done on this channel is at least to a
+[17:23] small amount to a small extent helps
+[17:25] prepare you for this because
+[17:27] you know, this was always the most
+[17:28] likely outcome this year.
+[17:31] And
+[17:33] my hope is that by November
+[17:35] when we're doing this conference
+[17:38] things will look a little bit better.
+[17:40] Okay? That's my hope.
+[17:42] So
+[17:44] again, check it out. Go ahead and get
+[17:45] your tickets. We have the early bird
+[17:46] pricing right now. So make sure you guys
+[17:48] check that out and get the lower rate if
+[17:50] you want to.
+[17:51] And this is my first conference. So, you
+[17:53] know, it's not like I've done this a
+[17:55] thousand times before. This is my first
+[17:57] one. And
+[17:59] we're going to we're going to do the
+[18:00] best we can at it and I hope we can, you
+[18:02] know, just bring together a lot of
+[18:04] like-minded people to talk about these
+[18:05] markets and and to hear people out. You
+[18:08] know, like I don't want things to be an
+[18:10] echo chamber. I provide my opinions,
+[18:13] sometimes right, sometimes wrong. And
+[18:15] we'll try to bring another people, too,
+[18:17] to provide their opinions
+[18:19] that we think can provide a
+[18:22] non-hyped view of the market, more of
+[18:24] like a rational outlook.
+[18:26] And and to say, "Look, these are other
+[18:28] opinions." And then we take those
+[18:29] opinions and we we kind of compile them
+[18:32] in our minds together
+[18:34] and figure out, all right, what is what
+[18:36] is the most likely outcome here?
+[18:38] So
+[18:39] that is the goal of the conference. I
+[18:40] hope to see a lot of you guys there.
+[18:42] I've met a lot of people at at prior
+[18:43] conferences before. I've spoken a lot at
+[18:45] other conferences.
+[18:47] Uh but this one I'd like to
+[18:49] to just run ourselves and and and
+[18:51] just try to have some good discussions.
+[18:52] So, I hope to see a lot of you guys
+[18:53] there.
+[18:54] Uh the path to the lows for Bitcoin
+[18:58] I think involves a low in the early
+[19:00] summer, a bounce, and then a final drop
+[19:02] in the Q4.
+[19:04] I want to say one thing about altcoins,
+[19:06] okay? Because I know, despite my best
+[19:09] efforts over the last five or six years,
+[19:10] I know a lot of people still hold a lot
+[19:12] of alt coins and I've I've tried to tell
+[19:13] you, you know, in a lot of ways, like
+[19:15] look, these things are are a lot of them
+[19:17] are going to bleed out and go
+[19:18] asymptotically to zero against Bitcoin.
+[19:20] But,
+[19:21] the path for alts
+[19:24] is is could be quite different than for
+[19:27] Bitcoin, okay? So, when I talk about
+[19:29] this analysis, like I'm not talking
+[19:30] about alt coins.
+[19:31] As I said, I'm not talking about your
+[19:32] alt.
+[19:35] For alts, you know, it it it's a
+[19:38] completely different thing.
+[19:40] In 2018, you know, Bitcoin found a low
+[19:43] in June.
+[19:45] But, what's interesting for the altcoin
+[19:47] market
+[19:48] is that the altcoin market did not find
+[19:50] a low in June.
+[19:51] You know, I mean, it just it just bled
+[19:53] out, right? It did not find that low.
+[19:55] So,
+[19:56] and I'm not saying that has to happen.
+[19:58] Obviously, alt coins have been getting
+[19:59] annihilated for a long time, but
+[20:02] I just want to draw your attention to
+[20:03] that and to say, look, like if you're if
+[20:06] you're counting on future Bitcoin
+[20:07] rallies to bail you out of altcoin
+[20:09] positions, just recognize that that's
+[20:11] not necessarily the best assumption,
+[20:14] especially when you look at the social
+[20:16] interest right now in crypto and see
+[20:17] that it's relatively low. Like if you
+[20:19] look at um YouTube views of various
+[20:22] crypto YouTube channels, including my
+[20:24] own, what you'll see is that interest in
+[20:27] in these channels is completely dried
+[20:28] up. I mean, compared to where it was
+[20:30] several years ago. Like in 2021, these
+[20:32] channels were averaging around 3 to 4
+[20:34] million views a day.
+[20:36] Now, it's literally 300 Like you're
+[20:39] talking about an order of magnitude
+[20:41] less. So, if you're sitting there
+[20:42] wondering like why alt coins keep
+[20:44] bleeding, it's because people keep
+[20:46] leaving. That's the reason. Why do
+[20:48] people keep leaving? Well, there's
+[20:49] probably a number of reasons. Number
+[20:51] one, they're tired of all the of all the
+[20:53] garbage, right? They're tired of being
+[20:54] scammed by meme coins and rug pulls and
+[20:57] they're just tired of the grift. They
+[20:59] want to see
+[21:01] a real investment thesis. They're tired
+[21:04] of just all these alt coins that get
+[21:06] shilled by a lot of influencers that
+[21:08] were paid to shill them.
+[21:10] That's not an investment. That's just
+[21:11] gambling. And if you're trying to
+[21:13] attract investors, you're not going to
+[21:15] do that if the space rewards
+[21:19] toxic shilling of garbage. You're just
+[21:22] not. You know, you're going to you're
+[21:24] going to we're going to reap what we sow
+[21:26] in in that sense. So,
+[21:29] the industry should focus on lifting up
+[21:33] those that don't do that.
+[21:35] The industry should reward companies in
+[21:39] the crypto space that are actually
+[21:41] building something that has value and
+[21:44] it's not just, you know, random, you
+[21:47] know,
+[21:49] it's not just like moon stuff, like moon
+[21:52] boy predictions, like oh, like it's not
+[21:54] a circular economy. It's not any of that
+[21:57] stuff.
+[21:58] That is what the industry should reward.
+[22:00] If you're curious why all the developers
+[22:02] left crypto, it's because all the
+[22:03] developers that were in crypto
+[22:05] left because their skills were no longer
+[22:08] cared about. Because in the last cycle,
+[22:10] people mostly cared about meme coins.
+[22:14] So,
+[22:15] the phase that we're going through right
+[22:16] now for Bitcoin is not unfamiliar. If
+[22:20] you lived through the 2019 bear market
+[22:22] going into 2020, it's the exact same
+[22:24] thing in terms of no rotation in alts.
+[22:27] The Fed cut interest rates back then,
+[22:28] too.
+[22:30] Quantitative tightening ended.
+[22:32] And everything changed once we had the
+[22:34] crisis. So, we actually have we have we
+[22:36] either get the crisis that accelerates
+[22:39] things or we don't get the crisis and it
+[22:42] continues to play out like the average
+[22:44] of prior midterm years where we put in
+[22:46] slightly lower lows and slightly lower
+[22:47] highs.
+[22:49] We get our countertrend rally
+[22:51] uh in in the summer at some point and
+[22:54] and then that sets up the final low
+[22:57] going into the fourth quarter of the
+[22:59] year. That is my guess as to how this is
+[23:01] going to play out.
+[23:03] Let's see, right? Let's see if it if it
+[23:05] plays out like that. I hope to see a lot
+[23:07] of you guys at the conference. Thank you
+[23:08] guys for tuning in. Subscribe. Give the
+[23:09] video a thumbs up and I will put a link
+[23:11] to the conference down in the
+[23:12] description below and the pinned comment
+[23:14] if any of you guys are interested in
+[23:16] attending. I'll see you guys next time.
+[23:17] Bye.

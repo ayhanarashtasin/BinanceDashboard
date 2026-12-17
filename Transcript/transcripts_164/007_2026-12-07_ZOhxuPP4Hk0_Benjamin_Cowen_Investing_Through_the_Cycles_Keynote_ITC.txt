@@ -1,0 +1,344 @@
+# #7 | Benjamin Cowen: Investing Through the Cycles Keynote - ITC Conference 2026 (AI, Bitcoin, Macro)
+Date: 2026-12-07
+Duration: 42:42
+URL: https://www.youtube.com/watch?v=ZOhxuPP4Hk0
+Transcript Source: show_transcript
+Segments: 331 | Words: 7845
+Crypto/TA/On-Chain Indicators (7): Puell Multiple & Thermocap Ratios; Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; ITC Risk Metric / Risk Levels (0–1 Scale); Bitcoin / Stablecoin / USDT Dominance; Social Risk / Social Interest; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature; BTC Valuation Ratios (BTC/Gold, ETH/BTC, Volatility)
+Macro/Liquidity Indicators (3): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (1): Risk Management / Profit-Taking / Hedging / Portfolio Allocation
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] So today we have the first speaker. He doesn't need any introduction. He is the most wellrespected chart scribbler,
+[0:08] Benjamin Cowan. It's truly an honor to be doing this event with you. Please everyone welcome Benjamin Cowan.
+[0:15] [applause]
+[0:19] [applause]
+[0:25] Thank you everyone. First thing investing through the cycle. So, welcome to Miami. Um, I know many of you guys, I've actually sw sp spoken to a lot of
+[0:33] you. This is your first time in the States. So, welcome. Uh, if you're already in the States, and if you've been to a lot of these conferences before, you're actually very familiar
+[0:41] with Miami. It's been a a place where we've often seen uh a lot of the the prior crypto conferences that we've that many of us have already been to. So,
+[0:50] let's just go ahead and talk about the markets. And I just want to say my sincere thanks to all of you guys because it would not be possible without
+[0:58] you, right? I can sit up there on YouTube and talk about the most boring things in the world, which is what I like to do. But it's because you guys
+[1:07] are are are there to to to listen to what I have to say. It's made all this possible. So, I really do appreciate uh each and every one of you for being
+[1:14] here. So what I want to talk about today is is somewhat of a dilemma. But by the
+[1:23] end of this talk, I hope that I've convinced you that it's not really a dilemma at all. It's not a paradox at all, even though it might seem like it
+[1:32] is. The first thing, the money supply is currently at an all-time high. 23 and a half trillion. Well, this makes sense,
+[1:41] right? Governments around the world, they're going to print money. This is the US money supply. US M2. And a lot of times when you hear people talk about liquidity and and money printing, they
+[1:49] they obviously talk about M2. It's one of the reasons why, you know, a lot of times people are bullish on Bitcoin because they're saying, "Well, the money supply is going to go up." And they're
+[1:57] right. Right. Like generally speaking, they're never going to stop printing money. Therefore, if you if the denominator is losing value, then the
+[2:07] underlying asset generally goes up, right? Like that makes sense. So, we have the money supply at an all-time high. We have the S&P, which when I made
+[2:17] this presentation was basically at an all-time high. It was at like 7,600 when I made the presentation. A lot has happened in like the last week, uh, a
+[2:26] lot. And the NASDAQ was actually down 5% yesterday. So, this has been a pretty, you know, it's it's changed a lot.
+[2:33] Bitcoin when I made it was at 63,000. I think now it's around 59 or 60. Uh, we just put in a new low yesterday and it's
+[2:41] below its cycle peak. So, let's think about that for a moment. The money supply is at an all-time high. The stock
+[2:47] market as of last month was at an all-time high. This makes sense, right?
+[2:54] We're going to print money. Prices are going to go up. But yet, Bitcoin, the most, as many of us understand it,
+[3:02] the most liquidity sensitive asset on the planet, is down 50%. From the all-time high,
+[3:10] right? The high was 126. We're currently around 60. So, how can this be? Either
+[3:17] the relationship between money and markets is broken or it was never the straight line that many of us imagined
+[3:26] it many of us imagined it to be. And by the end of the presentation, I think I will have been able to convince you that it's the latter. And what's actually
+[3:33] happening right now is not a paradox at all. It was always the most likely outcome for this year. And we need to think about what that means going
+[3:41] forward. So markets move in cycles. They do not move in straight lines. And I say this a lot. You know, extrapolation can
+[3:50] often feel like analysis, right? We we see something that's gone up for a couple of years or say, you know what, Bitcoin went up in 2024, went up in
+[3:58] 2025, therefore it'll go up in 2026. The problem is that extrapolation is the
+[4:05] most convincing at extremes, right? Like that's where it's the most convincing because when an asset's going up, it feels like it can never go down. And
+[4:13] when an asset's going down, like today, it often feels like it can never go up.
+[4:18] And that's when you kind of start to get, you know, at the highs, we talk about how Bitcoin's going to a million next year. And at the lows, we're all
+[4:26] talking about how it's going to zero, right? But it's at those extremes where markets tend to revert. And and it's
+[4:34] where it's most convincing. So, I want to I I want to say a few words about my background because I think some of you guys know this, but how did I get here
+[4:42] today? I do not have a background in finance at all. I do not have a background in economics. So, why am I
+[4:50] here? Well, my background is in mathematics and physics and major in mathematics, minor in physics, and then
+[4:58] I went to grad school and I did a master's and then a PhD in nuclear engineering. And then after that I did a
+[5:05] posttock at Sandia National Labs in high energy density physics. So how did I get
+[5:12] here? Well I was looking I was really interested in investing and I realized I made so many mistakes as an investor and
+[5:21] I thought okay there's some method to the madness. There's some cyclical behavior going on and I think I can help
+[5:29] explain what I what I think's going on what I I at least perceive to be going on. The other thing that you'll notice is I I really push back on narratives,
+[5:36] right? You've probably heard me say that a mill a million times, right?
+[5:39] Narratives follow price, not the other way around. When Bitcoin is crashing, we can come up with a thousand reasons for why it's crashing, right? It's not hard.
+[5:49] You can say, "Oh, well, the Fed is hawkish. You know, there's a war in the Middle East." You can say all sorts of things. But the reality is is when the
+[5:57] markets are going up, the the bad news just doesn't matter. No one cares about it. If you think about it, in the bull market, there was no shortage of bad
+[6:05] news. Markets just didn't care. And in the bare market, there's often b a bullish news, but yet the markets just
+[6:12] don't care. And the reason why I believe this is because when I was in grad school, one of the things we were taught
+[6:19] over and over and over again is let the data speak for itself. Do not go into something saying that this is what has to happen and I'm going to go find the
+[6:28] data to support it. Because you can do that, right? If you if you think an asset is going to a certain price, it's not hard to like justify why it's going
+[6:36] to happen. This entire year in 2026, if I wanted to have made the bull case for Bitcoin, it wouldn't have been difficult to do, right? Like I could have come up
+[6:45] with plenty of reasons for why, but that's why I'm saying let the data speak for itself. And when you take it all together, you can hopefully reach a
+[6:53] consensus in in ideally what's going to happen. So markets move in cycles, not lines. We overshoot to the upside with
+[7:02] euphoria and then to the downside we often overshoot into despair. And this is what makes timing the market so
+[7:09] difficult. And this is actually what's going on with Bitcoin right now, right?
+[7:13] We're watching Bitcoin drop and no one really knows where the bottom is, right?
+[7:18] We all have an idea of where it might be. But the reality is no one in this room and especially me knows where the
+[7:26] bottom is going to be. We don't actually know. We're just doing the best we can and we're trying to figure out what is the most likely scenario. Okay. So, with
+[7:35] that said, this talk is not going to just be about Bitcoin, right? This conference is about investing through the cycles. We're going to talk about
+[7:42] Bitcoin a lot, especially at the end of the presentation, but we need to have the tools to better understand why
+[7:50] Bitcoin is behaving the way it currently is. So, there's a lot of different things that affect markets, a lot of different things. I'm going to primarily
+[7:57] talk to you guys today about four of them. We have technology, which are productivity waves that change
+[8:05] fundamentally what an economy can do. We have monetary policy, which is the lever that central banks from around the world pull to adjust interest rates, right?
+[8:16] And so, if you think about it, when when the Fed funds rate or wherever, it doesn't have to just be the Fed. I mean, I know a lot of people here and it seems
+[8:24] like more than half of you are not even from the United States. So, whatever central bank, right, they raise interest rates to theoretically slow things down.
+[8:33] And if they raise interest rates above this theoretical abstract concept called the neutral rate, then the economy theoretically slows down. And if they
+[8:41] bring interest rates below the neutral rate, then the economy theoretically starts to to heat up again. So, monetary policy is important. We also have
+[8:50] liquidity. Liquidity is the quantity of money flowing through the system. And assets like Bitcoin are very sensitive
+[8:59] to liquidity. And then finally, the thing that has troubled all of us at one point or another is human behavior,
+[9:07] right? Human behavior and and the repetition of human behavior from one cycle to another. So, we'll talk about
+[9:14] Bitcoin throughout the presentation some as a barometer.
+[9:19] As a barometer. Now, I want you to imagine every asset that you own, whether it be Bitcoin, whether it be the stock market, uh, with the NASDAQ,
+[9:28] whether you own bonds, whatever you own, they're all, imagine them to be boats.
+[9:34] Okay? Imagine every asset you own is a boat. These four forces are the tide.
+[9:40] And this presentation is not about picking boats, which is like stockpicking. It's more about understanding what the tide is going to
+[9:49] do. Because when the tide goes out, everyone's stuck in the mud, right? And we don't want to be stuck in the mud.
+[9:55] So, it's 9:00 a.m. on a Saturday, and I don't imagine many of you guys want to talk about monetary policy. So, I'm
+[10:02] going to try to keep this part short, but it is really important in understanding what's going on in the markets and especially with Bitcoin. In
+[10:11] 2022, central banks from around the world embarked on one of the fastest rate hiking cycles in history
+[10:19] and then they felt like they went a little too far and so we started to get rate cuts. But I want you to think about something for a moment and think about
+[10:26] it how it would relate to Bitcoin at the end of 2025.
+[10:31] We had just had rate cuts and the market was pricing in more rate cuts for 2026, right? We all remember that it was, you
+[10:40] know, the things looked really bad. We were like, "All right, we're going to get more rate cuts. The Fed funds rates too high." But then what happened? We
+[10:47] didn't get any rate cuts in 2026. So, think about that for Bitcoin because a lot of people are like, "Well, Bitcoin's doing something that doesn't make
+[10:54] sense." But if Bitcoin is dependent on monetary policy and liquidity, what it did this year actually makes a lot of
+[11:00] sense. It topped when monetary policy was about as loose as it was going to get in the short term. And it started
+[11:08] dropping before these rate hikes occurred.
+[11:14] If you're like me, I'm actually a lot of people say, you know, I have a sort of a reputation the last year or so with Bitcoin about being a bear, but if you
+[11:22] know me, I'm actually really bullish on Bitcoin long term. But we have to un we have to respect that sometimes the
+[11:30] assets that we like the most will go down, right? That's not that's common sense, right? We all know it deep down,
+[11:37] but when it's late September, I'm really glad I did not throw this conference in September. when it's late September and Bitcoin's trading at 87K, like it's hard
+[11:45] because you're like, well, I I am bullish on it, but some of this doesn't quite make sense. So, we went from
+[11:51] pricing in rate cuts to getting rate hikes. But now, what if the opposite is
+[11:59] starting to happen because we are going into 2027 and the markets are pricing in rate hikes, right? And you think about
+[12:08] Bitcoin, it often bottoms around Q4 of midterm years. Sometimes it can go a little bit into the pre-h having year.
+[12:15] We saw that happen once before, but it's not an exact science, right? Like there's there's got to be a little wiggle room on this stuff. This is why I
+[12:22] would encourage people not to be too gung-ho about, you know, calling the bottom or anything like that. Uh someone said this yesterday and they're absolutely right. You're not going to
+[12:29] get a medal, right, for buying the bottom, right? No one's going to It's just going to come and go and that's it.
+[12:35] So what you're seeing happening right now makes a lot of sense. And again, I have said this before, at the end of 2018, we had the same thing happen. We
+[12:43] had rate hikes priced in for 2019. We got zero rate hikes in 2019. One of the reasons why is because of the exact same
+[12:52] thing that's happening now. The markets are dropping. One way you price out rate hikes is you get a correction in risk assets. The wealth effect takes hold.
+[13:01] People because they don't feel as rich, they spend less. that tends to bring market that tends to force the Fed to
+[13:09] not be quite as as hawkish. So it was actually at the December FOMC meeting in 2018 that was that was around the time that Bitcoin bottomed because they
+[13:17] released their SCP. They're pricing in two rate hikes and it was like peak hawkishness. So Bitcoin topped
+[13:25] at peak doubbishness, right? Where people were thinking more rate more rate cuts and then it it maybe will bottom out around peak hawkishness. So, think
+[13:33] about what the Fed does, though. Now, if you're an economist, you're going to argue probably this is a reflexive relationship, and I'm not going to try to convince you that you're wrong
+[13:42] because I I understand where you're coming from. But in some ways, the Fed just simply follows the 2-year yield.
+[13:47] That's all they do. The orange line is the is the 2-year yield. The blue line is the Fed funds rate. The market is essentially telling the Fed what to do.
+[13:56] And if you notice this year, we think about why did the long end of the yield curve go up so much this year, which is often a drag on risk assets like Bitcoin. Why did the long end go up?
+[14:06] Perhaps the long went up because the 2-year yield went up and the Federal Reserve was not willing to follow it because the 2-year yield started moving
+[14:15] up back in February, March. Now, I often treat the 2-year yield as an approximation of the neutral rate. It's not really the neutral rate, but I I sort of treat as an approximation. So
+[14:24] when yields are going up and they're telling you they're going to get inflation under control, but they're not actually willing to raise rates, what happens? The only thing that can happen,
+[14:32] the long end goes up. It does the work the Fed's not willing to do. So what's happening now makes a lot of sense for Bitcoin, right? The long went up. That weighs heavily on long duration assets.
+[14:45] [cough]
+[14:49] This is a chart that I made several years ago and it actually goes against what a lot of us might think is
+[14:56] happening. A lot of people say that liquidity is really loose. There's a lot of indicators that I could look at and I could make that same argument, but I
+[15:04] created a liquidity risk metric a few years ago and it's based on a number of things. It's based on the dollar, right?
+[15:11] Like the Dixie. It's based on global net liquidity. It's based on funding stress proxies like credit spreads. It's based
+[15:18] on a lot of different things. And one of the things you'll notice is that you have the blue line which is the S&P 500
+[15:26] and then the orange line is this liquidity risk metric. So the higher it is, the tighter financial conditions
+[15:33] are. The lower it is, the looser they are. Now look at where it last bottomed in before the pandemic like all the way back 2008 2009.
+[15:44] That's when Bitcoin was born, right?
+[15:46] When financial conditions were really, really loose. They were coming to rescue the economy.
+[15:53] And the only time in history that Bitcoin has really underperformed other markets, there's two times, the last 5
+[16:00] years and 2018 to 2020. What do those two periods have in common? Financial
+[16:08] conditions were actually tight when measured this way, right? when you look at global net liquidity among other things. And so what's happening right
+[16:15] now with Bitcoin might seem a little strange like well I could have just bought the S&P in 2021 and I would have outperformed especially if you adjust for like the dividends that are paid
+[16:24] out. And I've seen some people say well if Bitcoin can't even you know outperform the S&P or if it can only go to a marginally higher high then it's
+[16:32] not worth ever investing in. But I would push back on that significantly. I want you to think about what the stock market
+[16:38] has done in the ' 40s, in the 70s, in the 2000s.
+[16:44] You didn't get great returns in all those decades. Did that mean it was not worth buying the S&P? No. Right?
+[16:51] Sometimes conditions are hard. There were some people talking uh yesterday about a lost decade, right? I've often
+[16:59] been of the opinion that lost decades don't like you don't ever know you're in a lost decade until it's almost behind you, right? Bitcoin's at the same price
+[17:07] it was at five years ago, right? Five or six years ago. You could already argue we're six years into something like that, right? So, I wouldn't get too, you
+[17:15] know, I wouldn't go down that rabbit hole too much because oftentimes lost decades occur without you actually
+[17:22] realizing they're happening. So equities are running ahead of the tide in in a
+[17:29] sense. The orange line here is something called global net liquidity. This is the summation of central bank balance
+[17:37] sheets. We're also subtracting out the Treasury Jer account and the reverse repo. And what you'll notice is that in 2021, the last time Bitcoin was durably
+[17:46] outperforming things, net liquidity was at 30 trillion.
+[17:51] Today it's at 25 trillion. So if you need to if you want a narrative to justify why Bitcoin is underperforming, to me, this is the only narrative that
+[17:59] you need. Liquidity is nowhere near as loose as it was in 2021. And the the only other time in history that Bitcoin
+[18:08] went through this, if you look 2018 to 2020, you'll see a ve a smaller version of what's going on right now. And what
+[18:16] finally ended it? What finally ended that underperformance?
+[18:21] It was a stock market dropping which led to a policy response by the Federal Reserve. Who's to say we're not going
+[18:30] into that now, right? Who's to say that what's happening right now in the markets is somewhat of a crisis? I mean, I don't
+[18:38] know if we're really full in full-blown crisis territory yet, but the NASDAQ dropped 5% yesterday, right? So, that's going to turn some heads.
+[18:44] [clears throat] Who's to say that we aren't going to experience something similar?
+[18:48] as we get closer to the end of the year and and we go into next year, you know, with with assets like Bitcoin, I know sometimes things can seem somewhat
+[18:56] bleak, but it is an important reminder that conditions can change very very quickly, right? And when they do, it
+[19:05] does not make sense to hold on to the prior narratives. And I've said this many times, it's okay to be a bear in a bare market, and it's okay to be a bull
+[19:13] in a bull market. It's not okay to be a bear in a bull market, right? It's not okay. And so when you do go into a bull
+[19:21] market, one of the hardest things to do as an investor if you've been bearish is mentally changing your mentality about
+[19:30] things because it can be very easy to just get in the groove of always assuming it's going to go down, right?
+[19:34] It's easy. But what's hard is pivoting that view. And historically the time to pivot that view is, you know, Q4 of
+[19:42] midterm years going into Q1 of of the following year. So that's it for monetary policy. Technology is the next
+[19:51] major thing that is also influencing Bitcoin. I know it might not seem like it always and it might feel like, you know, Bitcoin's getting left behind, but
+[20:00] with AI, AI has completely changed the market cycle, right? AI affects business cycles. Productivity waves happen all
+[20:08] the like all the time throughout history. This time is actually really similar to historical analoges. AI capital spending just with these five
+[20:16] companies, Amazon, Alphabet, Microsoft Meta, and Oracle was at over 800 billion on track to do over 800 billion in 2026 alone. This is more than double what it was in 2025.
+[20:26] This can extend the investment cycle, right? This is completely normal. And what I've seen a lot of people say is that, well, the S&P is only being held up by a few names.
+[20:37] You're right.
+[20:39] This is how most bull markets are, right? Throughout all these major technological buildouts in history, this is what normally happens. So, if you look, I don't know what it is today
+[20:48] because the markets are 10 15% lower than where they were like two weeks ago when I put this together, but Microsoft,
+[20:56] Nvidia, Amazon, Meta, Alphabet, and Tesla make up about third. the top and Apple, the top seven make up about 35% of the index.
+[21:04] The other 65% it's a mixed bag. Some things are doing well like energy stocks have done really well this year. A lot of stocks are
+[21:12] trading near 52- week lows, not 52- week highs. So, when we say the market is at
+[21:18] a record, what market did you know when the S&P was crashing a few weeks ago, the S&P equal weight was putting in new highs?
+[21:29] Right? Why is that? It's because the the the other companies that are more dependent on interest rates and monetary
+[21:36] policy, they've been struggling for years. Why have they been struggling?
+[21:40] Because AI, all this capital build out at capital expenditure, it's making it inflationary. These are inflationary forces in the short term. In the short
+[21:49] term, AI is inflationary. Long-term AI of my opinion is going to be disinflationary, right? As it leads to
+[21:56] increased productivity. But in the short term when you have productivity changes it can be inflationary. So when markets
+[22:03] drop when the major market indices drop that can often not necessarily be bad for the things that have been hammered
+[22:10] for the last 5 years because when they drop it perhaps means that looser monetary policy can come and then things that are more interest rate sensitive can do better. This is a really
+[22:18] interesting chart. I don't know if I've ever showed this chart on my YouTube channel. Um, but it is it's the S&P divid or it's the S&P equal weight
+[22:27] divided by the S&P. Okay, the vertical line here, the blue line is the S&P, right? But the the other line is is that
+[22:35] that ratio, the vertical line, that's where Chat GPT launched. Ever since Chat GPT launched, the equal weight index has
+[22:44] been bleeding to the market cap weight index.
+[22:47] This makes complete sense. And I've been saying this for a while. Think about all these major productivity waves we've had. We had the railroads in the 1800s,
+[22:56] right? We had radio in the 1920s. We had internet and fiber in the 1990s and 2000s. And we have AI and data centers
+[23:04] today. In the 1920s, we had RCA. That was like the Nvidia of its day. What do you notice about all four of these technologies?
+[23:13] Well, let's say the three, let's not include AI yet. What do you notice about the other three? The technology won, right? The technology won in every
+[23:20] single case. It did not ever make sense to be a doomer on the technology, right? The technology won out in the end.
+[23:28] Sometimes we build out a little too quickly, which can often happen and then we can come back down.
+[23:36] The leaders can overshoot, right? The leaders can overshoot. But if you think about it, AI while while AI is software,
+[23:44] the buildout from AI is not because AI requires chips, chips require data
+[23:50] centers, data centers require power, which means you have to expand the energy grid, which can then filter into
+[23:58] the real economy. One of the things you'll notice throughout a lot of the business cycles is that the the leaders, the financial leadership that really got
+[24:06] the bull market going can often top before many other markets do. For instance, in 2000, the S&P topped in
+[24:15] March. Energy didn't top until May of 2001. In 2007, the S&P topped in October.
+[24:25] The energy markets didn't top until May of 2008. So, you probably heard me say this year a lot that I was bullish on energy. The reason I was bullish on
+[24:32] energy is because normally energy does well well after the stock market tops and the stock market just kept going up, right?
+[24:41] So, it's hard to be bearish on energy when energy is likely going to benefit from the buildout that we see.
+[24:48] So, you have two very different endings, right? If AI delivers, you have the productivity payoff,
+[24:54] increased productivity, higher earnings, right? And a world potentially where we can
+[25:02] stomach higher interest rates in for a while. If it disappoints, yes, you could have an air pocket. This is what happened with the buildout of the internet. And returns could disappoint.
+[25:13] AI leaders could repric and you could have a deflationary air pocket. The interesting thing about that though is if it disappoints,
+[25:22] and no one knows the answer to this question, by the way. I mean, I'm not gonna pretend to have a crystal ball in this, but if it disappoints, while it might be negative for assets like
+[25:30] Bitcoin going into it, Bitcoin would likely benefit the most from the policy response that would occur with this
+[25:39] happening. And I've said this before, by the time recessions are announced, if they whenever they happen, and we people have been talking about recessions forever, right? And we've been talking about recession since 2022.
+[25:48] By the time they're announced, markets are usually bottomed before they're announced, right? So, you don't wait for a recession and be like, okay, if anything, the announcement of a
+[25:57] recession would maybe actually be bullish for Bitcoin because then it means liquidity is going to get a lot looser. And so, this is an important,
+[26:05] you know, it's an important consideration. So, AI changes the cycle, right? on this side of the cycle inflation or AI is inflationary because
+[26:14] there's more capital demand there's an investment boom but the same technology that is inflationary today that has put
+[26:22] pressure on higher duration assets like Bitcoin tomorrow and I don't mean I mean metaphorically tomorrow somewhere time
+[26:29] in the future tomorrow the same technology that is inflationary today could be deflationary or disinflationary
+[26:36] in the future because if you think about it what does AI do it can lead to increase productivity. It's going to likely lower labor demand.
+[26:46] Now, I'm not a doomer in the sense that I think all jobs are going away. I actually generally think technological revolutions, they lead to some job
+[26:53] destruction, but what else do they lead to? A lot of new jobs that none of us can imagine, right? Imagine in the
+[27:00] 2000s, imagine telling someone that, you know, you're going to have internet influencers.
+[27:06] What is that? Right? Imagine in the 70s or 80s telling people that you'd be able to work in Microsoft Excel and and do
+[27:14] these were not jobs people could have imagined and some jobs were taken out but then it led to a fleet of completely new jobs that none of us ever imagined.
+[27:22] And so I think that AI could actually be in that in that same boat. So while it will lead to less labor demand, it could put downward pressure on wage inflation.
+[27:33] Right? downward pressure on wage inflation, which is a disinflationary um sort of feedback loop. And it also could just simply lead to a more
+[27:42] efficient economy. So, I'm not going to spend a lot of time on this. Bonds are not boring. They're gravity. And so when you think about how it relates to assets
+[27:49] like Bitcoin, every future dollar of Meta's earnings in 2032, Bitcoin's future imagined value or
+[27:58] the rent here in Miami for a home, it's all discounted to a rate anchored by the 10-year yield. So when the 10-year yield
+[28:07] goes up like it did this year, that's not great for Bitcoin. if yields are topping, right? If the long end is topping for a
+[28:16] while, which I kind of I kind of think it is, like I kind of think we're we're near that time where we might start to see the long end come back down, then that could fundamentally change things.
+[28:25] So, recession risk, we have, I don't know, like 20 different metrics. Recession risk is still relatively low right now.
+[28:32] That doesn't mean you can't go into a recession, but as of right now, we haven't seen that feedback loop, right? And the feedback loop that I'm
+[28:41] talking about is companies lay workers off.
+[28:44] Once we reach a critical level, those workers then lead to less demand in the overall economy which lead to lower earnings for those companies which then
+[28:52] lead to more layoffs. We have not entered that feedback loop. As of now, normally that feed feedback loop doesn't occur until after markets drop. So every
+[29:00] time there's a market drop, people call for a recession, but then you know we've seen it we've seen ourselves bounce out of it out out of it many many times. So, you know, no
+[29:08] one really knows exactly when the recession is going to occur. They do tend to occur at the end of business cycles and they change things, right?
+[29:15] They they change things. Some companies don't survive, right? They don't, but over the long haul,
+[29:23] they make economies better, right? The filth, the the froth gets taken out and it allows the the society to be more productive. So, we got low unemployment.
+[29:34] It's a late cycle look, right? like it's not at all clear, but the unemployment rate's been relatively steady for a long time now. So, I would argue if you were to say, where are we in the business
+[29:43] cycle? I would say, yeah, like it's probably a late business cycle, but late business cycles can run long, right? In the '9s, it ran for four or five years.
+[29:52] So, what is a late business cycle?
+[29:54] You've probably heard me say it many times. A late business cycle can often be characterized by low recession risk, right? Low unemployment levels, but
+[30:03] inflation is above target, right? So the Fed is is they kind of have to remain hawkish.
+[30:09] Breth is really narrow. Do you guys know that what I showed you earlier with the technology waves AI or AI.com
+[30:17] um the railroads and and radio? In all those cases, we we had the same thing, right? Breth was really narrow, but it can stay like
+[30:26] that for a long time. Breth being narrow is not a bearish indicator in and of itself, right? It's not because breadth has been narrow for a long time. So, I'd
+[30:34] say it's a late business cycle, but they it can run long and they can last for a long time because when you get interest rate
+[30:41] hikes, which is what we're getting right now, think about it. Do they raise rates when the economy is doing poorly or when it's
+[30:50] doing okay? This was the bare case I made for Bitcoin. I was like, "Look, guys, in Q4, we're likely going to see rate hikes.
+[30:58] It's going to be uncomfortable, right?
+[31:00] It might lead to the repricing of assets and and kind of a growth scare, but fundamentally rate hikes are not bearish. You raise rates when the
+[31:09] economy is strong. You lower rates when the economy is weak. So rate hikes in of themselves are not bearish. And I've
+[31:18] sort of drawn this analog before. In 97, 1997, after a rate cutting cycle, they held rates constant for a while. They did an adjustment. They had to raise rates. There was a drop in the markets.
+[31:28] And then we continue to go on for for for several years after that. So what could end it? Right. Well, if the Fed were to overtighten, I mean, I would argue right now the Fed is still below
+[31:36] the two-year yield. So, well, I don't know where the two-year yield is today after the markets have dropped, but they're still above that. An outside shock could theoretically do something
+[31:44] about it. Uh, but you can't live your life constantly worrying about random geopolitical events or things that you just simply can't predict, right? Credit
+[31:53] spreads are sort of an indicator. And you can see that the C CCC and lower has sort of shot up a little, but if you look at
+[32:01] high yield and investment grade, they're still relatively low. And normally they start trending up well before you get into those final stages. And then the
+[32:09] last headwind for for risk assets like Bitcoin for this year has been the dollar, right? The Dixie has been trending up. And what I'm showing here
+[32:17] is the the path of the Dixie during Trump's first term compared to the second term. It's basically doing the same thing. So we've got same forces but
+[32:27] different sensitivities. We got fixed income, low sensitivity. We got equities, moderate sensitivity.
+[32:32] Commodities like gold, higher sensitivity. Obviously, gold is completely repriced this year. And then you have digital assets. And by the way,
+[32:42] commodities like gold tend to bottom first, right? Right. So, that was one of the reasons why I wasn't really able to
+[32:49] to with a clear conscience flip bullish because I'm like, well, I mean, if you look at prior cycles, and I'm not just talking about 2018 and 2022, you can see the same thing happened in 2007, 2008.
+[33:00] Commodities tend to bottom first and then risk assets do. So, why are we all here today? Well, we want to invest,
+[33:08] right? We're all investors. And the reason we're investors is because we know the dollar has to lose value,
+[33:16] right? Wherever you're from, whatever current fiat currency you use, we know that it has to lose value. So, if we know that it has to lose value, we know
+[33:23] that if we hold everything in dollars for too long, what's going to happen?
+[33:27] Our purchasing power also goes to zero, right? So, that's why we invest. That's why we're here. We don't just want to sit in cash for 10 years. I mean, there are times where cash is king, right?
+[33:36] often times midterm years it's not a bad idea to hold some cash but holding cash for 20 years isn't going to do you any favors right so this is what's known as
+[33:45] fiscal dominance like a lot of people have talked about this over the years and you know we've got what 40 trillion in in annualized debt we got 1 trillion
+[33:54] interest on that debt and the federal share of deficit of the GDP is over 6% during quote unquote good times what are
+[34:02] they going to do during bad times so when you change the valuation of markets to not be in fiat currencies,
+[34:12] the record fades. Right? If you look at the S&P divided by gold, I think we had some people yesterday talking about that. Um, if you look at the S&P
+[34:20] ratio against gold, you can see that actually throughout the entire AI boom, gold has actually not really
+[34:29] underperformed the S&P, right? Like I mean, it's actually done a little bit better. Again, this is not accounting for, you know, for for for dividend payouts and anything like that, but when
+[34:37] you compare what we're seeing now to the dot era, back then the ratio of the S&P to gold was like 5 and a half. Today, it's closer to like one and a half to
+[34:45] two. So, it's not really the same. It's not really the same market. Now, a lot of people say that gold and Bitcoin are in the same family, right? And I've
+[34:53] always disagreed with this, right? I've always disagreed this. I would say they have very different temperaments. Okay?
+[35:00] Gold is more of the hedge leg. It's scarce in a sense. I mean, it's not I'm not going to get into the whole gold versus Bitcoin debate right now, but both are scarce in some ways, right?
+[35:11] They're they're both considered, you know, safe havens in some ways, but gold tends to do better during riskoff environments, and it also is a hedge
+[35:20] against real yields falling. Bitcoin tends to do well when when liquidity
+[35:27] conditions are are, you know, very loose and we are in a risk-on environment, right? When the markets are generally trending up. So, I would argue they're
+[35:36] they're actually very different. Now, now that we've sort of gone through a lot of these tools, let's talk about Bitcoin. The peaks are losing steam, right? These are the diminishing returns
+[35:44] we've talked about for years. The peaks are losing steam, but in general, the floor is rising. So, I would argue what's happening is that we are
+[35:53] converging to the long-term fair value. But the way in which to get there is very volatile, right? And think about it. If you've
+[36:01] been holding Bitcoin for the last 10, 20, or maybe not 20 years because that didn't exist back then, but say 10 years or so. Think about the volatility. A lot
+[36:08] of people are like, "Well, I wish I bought Bitcoin in 2009 or 2010." Who would have actually held Bitcoin throughout all of this, right? A lot of us probably would have sold many, many
+[36:17] times along the way. And then you kind of learn as you go, you know, how the markets work. The peaks are losing steam, but the floor keeps rising. And I
+[36:25] actually am a believer that diminishing returns will eventually fail. That might sound surprising because I've talked about it
+[36:32] forever, but if diminishing returns hold up forever, then that's not good for Bitcoin, right?
+[36:39] That that's not good because it just eventually means that there's no gains to be had. What often happens, and we actually saw this with gold like a
+[36:46] decade or two ago, is that you'll see underperformance for a while and then there'll be some type of catch-up trade
+[36:53] later on. So, while diminishing returns is still intact today and could very well stay intact in the next cycle as well, it's not something to bet on long
+[37:02] term in my opinion. And if you look at Bitcoin from the peak, it's actually holding up better than it normally does at this point in the cycle. So it might
+[37:11] feel bad that Bitcoin you where it's trading. This is kind of normal for Bitcoin. In fact, if you look at the price draw down, we're down about 50%.
+[37:22] Prior cycle draw downs 75 to 85%.
+[37:27] So where Bitcoin is today is not anomalous. In fact, I would argue that what's happening over the last this
+[37:35] weekend was always the most likely outcome. Right? This was always the most likely outcome. And in fact, it is this outcome
+[37:42] that is likely could be a tailwind for next year. Even though it feels bad now, it could be a tailwind for next year.
+[37:50] And we also have Bitcoin dominance. I could talk about three hours just on Bitcoin dominance alone. But this thing has been going up for years. And with
+[37:57] tighter monetary policy, the expectation, I think, is that it continues to go up, which I know can be difficult
+[38:04] uh if you hold a lot of altcoins. But at the end of the day, if Bitcoin didn't exist, the altcoin market wouldn't be
+[38:12] here, right? That's the reality. And if you told me in 2040 that Bitcoin is trading at a million dollars, I have a
+[38:19] video, one of the first videos on my channel was sort of the path to a million dollars and I think I say it by 2041. If you said that by 2040 Bitcoin's a million dollars, that doesn't mean
+[38:28] that any altcoin that exists today necessarily has to be successful. But if I knew that some of the everyone's
+[38:35] favorite altcoins today were doing well in 2040, then I know that Bitcoin survived, right? And this is why Bitcoin
+[38:44] is the best asset in the asset class because long-term everything bleeds to it, right? Everything. It's not just altcoins,
+[38:52] exchange companies, right? Uh miners, they all eventually bleed to Bitcoin.
+[38:58] And I I think this is important and this is why Bitcoin dominance is one of the major talking points that I I discuss constantly. The one way in which the
+[39:06] cycle was different is that we did not have a speculative rotation into altcoins. That's the only way it was different and it's because we
+[39:15] didn't have that final euphoric peak. So you can see that it was different. It's not like we're going insane thinking
+[39:23] like it was the same. Exactly. Bitcoin topped when it always tops. But there was something different about this
+[39:29] cycle. But we've seen this before. We saw the same thing in 2019 and 2020. The only difference is that what we're going
+[39:37] through right now is a is a larger version of it. It's the business cycle is taking place over multiple four-year
+[39:45] cycles like two four-ear cycles as it's taking place just over a smaller time frame. So when you look at the risk of Bitcoin and actually it's a lot lower
+[39:53] than this now this was made two weeks ago it's it's like 0.15 or something or 0.14 when you look at this the onchain risk
+[40:02] which is combined of like the MVRBZ score the PO multiple minor cap to thermocap ratio market cap to thermocap ratio the supply and profit and loss
+[40:09] amongst other things it tells the story that about every 3 to four years the
+[40:16] onchain risk resets it's not a bad Right? Longterm, it's a good thing and it's a good cleanse of the market. And if you look at social interest, I feel
+[40:25] like everyone left in the crypto industry is probably here today, right?
+[40:28] There's like dozens of us left at this point. There's not a lot of interest.
+[40:31] There's not a lot of interest. And so when you combine price, onchain,
+[40:37] and social risk, there's a summary risk metric. This is made up of like 40 different indicators. And what it shows you is that about every four years or
+[40:46] so, this risk metric resets below 0.2, which is where we are now. We can go lower, right? But this is where it
+[40:53] resets and then everything changes, right? The markets tend to revert. So the four-year cycle is just a map of emotion. It's it's this time is
+[41:02] different and we constantly over complicate it and want to make it more complicated than it has to be. And yes, it will eventually fail, right? It will eventually fail. But more money in my
+[41:11] more money in my opinion will be loss betting on it to fail than betting on that it just continues.
+[41:18] So it's a different narrative, same same cycle, right? In 2013, Bitcoin will change money. 2017, ICO boom, 2021, the
+[41:25] institutions are coming, right? 2025, it was the ETFs and the reserves, the bare markets, Mount Gox. 2018, the protocol
+[41:33] wars. In 2022, it was FTX. 2026, I left it as a narrative. I I left it unknown because this was I made this a couple weeks ago. We didn't know, right? But it
+[41:42] always happens regardless. You don't need a narrative. So now it's legible.
+[41:45] Now it all makes sense, right? Yes, we can have record money supply. Yes, we can have record equities. Bitcoin can still drop during those periods. That
+[41:53] doesn't mean it's a reason to give up on Bitcoin. When you understand how this all works together, what's happening with Bitcoin actually makes perfect sense. So, I would say read the tide, not the boat. Diversify sensitivities.
+[42:04] Going out and buying 10 different altcoins is not diversification, right?
+[42:07] It's all the same trade. Run a process you can hold under stress and position for the cycle, right? Position for the cycle. And the last thing I'd say is,
+[42:16] you know, you need a compass, not a crystal ball. I don't have a crystal ball or anything like that. I don't I don't
+[42:23] know exactly what's going to happen, but we can position for it based on the most likely outcomes. So, without further ado, thank you, Miami. Thanks for having me here. It's a pleasure to be here.
+[42:33] [applause]
+[42:40] [applause]

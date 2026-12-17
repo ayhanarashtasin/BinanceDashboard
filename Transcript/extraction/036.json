@@ -1,0 +1,129 @@
+{
+ "id": 36,
+ "file": "036_2026-10-22_KZ1Jro92t48_Bitcoin_Bull_Market_Support_Band.txt",
+ "title": "Bitcoin Bull Market Support Band",
+ "date": "2026-10-22",
+ "duration": "10:31",
+ "url": "https://www.youtube.com/watch?v=KZ1Jro92t48",
+ "speaker": "Benjamin Cowen",
+ "summary": "With Bitcoin back below $82K after slipping under $83K, Cowen says a daily close below the 50-day SMA would signal a retest of the bull market support band (21-week EMA, low-to-mid $70Ks), which the Nasdaq, ETH, TOTAL2/TOTAL3 and MicroStrategy have already tested. He weighs whether this apathetic-top bear market will be short or drawn-out with fakeouts, and expects any Q4 midterm-year weakness to come from falling stocks.",
+ "key_takeaways": [
+  "A daily close below the 50-day SMA is the first sign BTC heads to the 21-week EMA / BMSB in the low-to-mid $70Ks.",
+  "BTC already had one weekly close below $83K; another one shifts the burden of proof to the bulls, and below the BMSB the target is the range lows / mid-September low.",
+  "Using the 21st-of-the-month pattern, the next local high falls between Oct 21 and Nov 3 (midterms); a Q4 drop would be driven by stocks."
+ ],
+ "items": [
+  {
+   "name": "Bull Market Support Band (20W SMA + 21W EMA)",
+   "type": "indicator",
+   "what_it_is": "Band formed by the 20-week simple and 21-week exponential moving averages; acts as support in bull markets and resistance in bear markets.",
+   "how_used_here": "BTC hasn't tested it in about 9 weeks while most other markets already have; losing $83K makes the BMSB (low-to-mid $70Ks) the next stop.",
+   "evidence": "[1:34] the bull market support band is because Bitcoin does occasionally visit it."
+  },
+  {
+   "name": "21-Week EMA",
+   "type": "indicator",
+   "what_it_is": "Exponential moving average of the last 21 weekly closes; one edge of the Bull Market Support Band.",
+   "how_used_here": "His downside target: a daily close below the 50-day would signal BTC heading back to the 21-week EMA. ETH, TOTAL2 and TOTAL3 have already tested theirs.",
+   "evidence": "[8:22] close below the 50-day would be your first sign that the 21week EMA is in"
+  },
+  {
+   "name": "50-Day SMA",
+   "type": "indicator",
+   "what_it_is": "Average of the last 50 daily closing prices; a short-term trend line used as support or resistance.",
+   "how_used_here": "BTC bounced off the 50-day but is struggling again, back below $82K. He calls a daily close below it the first sign that a 21-week EMA retest is in play.",
+   "evidence": "[0:53] bounce off the 50-day moving average, but it has now struggled once again."
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where buying or selling has repeatedly appeared, used to judge whether the market is bullish or bearish.",
+   "how_used_here": "Staying below $83K shifts the burden of proof onto the bulls; below the BMSB means a retest of the range lows, likely sweeping the mid-September low. He admits being wrong about the move above the May high.",
+   "evidence": "[6:50] if if we're losing 83K here, then the next obvious stop is just the"
+  },
+  {
+   "name": "Weekly / Monthly Candle Close",
+   "type": "indicator",
+   "what_it_is": "The closing price of a weekly or monthly candle, used to confirm whether a level has truly been lost or reclaimed.",
+   "how_used_here": "BTC already had one weekly close below $83K; another one, whether at $81K or $75-76K, would shift the burden of proof to the bulls and make the breakout look like a fakeout.",
+   "evidence": "[8:31] have to necessarily wait for a weekly close below 83K. We already had one."
+  },
+  {
+   "name": "Intra-Month Timing Pattern (Mid-Month Lows / 21st Highs)",
+   "type": "indicator",
+   "what_it_is": "A date-based timing observation: recent Bitcoin local highs formed around the 21st of the month or shortly after.",
+   "how_used_here": "July 21, August 21 and September 21 were local highs (August's true high came September 3). By that pattern the next high falls between Oct 21 and Nov 3, the midterms.",
+   "evidence": "[1:07] September 21st and August 21st ended up being local highs."
+  },
+  {
+   "name": "Bitcoin Dominance",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's share of total crypto market capitalization; rising dominance means altcoins are underperforming Bitcoin.",
+   "how_used_here": "Dominance has risen and he expects it to keep rising as monetary policy tightens, with riskier altcoins bleeding to lower-risk Bitcoin, as they have for years.",
+   "evidence": "[3:10] Bitcoin dominance will likely go up because we're going back to tighter monetary policy."
+  },
+  {
+   "name": "TOTAL / TOTAL2 / TOTAL3 Market Cap",
+   "type": "indicator",
+   "what_it_is": "Total crypto market cap (TOTAL), excluding Bitcoin (TOTAL2), and excluding Bitcoin and Ethereum (TOTAL3).",
+   "how_used_here": "TOTAL2 and TOTAL3 have already tested their 21-week EMA; TOTAL has not only because it includes Bitcoin, which has held up better.",
+   "evidence": "[2:23] Total 2 which tested the 21week EMA. The only reason total has not"
+  },
+  {
+   "name": "Ethereum Price (ETH/USD)",
+   "type": "indicator",
+   "what_it_is": "Ether's price in US dollars; the second-largest crypto asset.",
+   "how_used_here": "ETH has already tested its 21-week EMA, one of several markets that pulled back to the bull market support band before Bitcoin.",
+   "evidence": "[2:08] And then you have Ethereum which"
+  },
+  {
+   "name": "MicroStrategy (MSTR) Stock",
+   "type": "macro",
+   "what_it_is": "Share price of MicroStrategy (Strategy), a listed company that holds Bitcoin as its main treasury asset.",
+   "how_used_here": "MSTR has already tested its bull market support band, another sign that almost everything except Bitcoin has done so.",
+   "evidence": "[2:47] Strategy also already tested it."
+  },
+  {
+   "name": "Nasdaq",
+   "type": "macro",
+   "what_it_is": "US technology-heavy stock index; a gauge of risk appetite that Bitcoin often trades alongside.",
+   "how_used_here": "The Nasdaq is already at its bull market support band, one reason he would not be surprised to see Bitcoin test its own BMSB in the coming weeks.",
+   "evidence": "[1:52] we already have the NASDAQ at the bull market support band, right?"
+  },
+  {
+   "name": "S&P 500",
+   "type": "macro",
+   "what_it_is": "Index of 500 large US companies; the main benchmark for the US stock market.",
+   "how_used_here": "The S&P is approaching its BMSB. BTC is struggling because stocks are down; if stocks keep dropping after the midterms, Bitcoin could go lower.",
+   "evidence": "[7:40] why Bitcoin is struggling today is because the stock market is down."
+  },
+  {
+   "name": "Dow Jones Industrial Average",
+   "type": "macro",
+   "what_it_is": "Price-weighted index of 30 large US blue-chip stocks.",
+   "how_used_here": "The Dow is above its bull market support band but has already dipped below it, another market that tested the band before Bitcoin.",
+   "evidence": "[2:08] is above it but already went below it, right?"
+  },
+  {
+   "name": "Apathetic Top Bear Market Types",
+   "type": "framework",
+   "what_it_is": "Model that a cycle top without euphoria can lead to either a short, shallow bear market or a long one full of fake breakouts.",
+   "how_used_here": "Short case: the 2019 bear market lasted 9 months. Drawn-out case: too little capitulation selling leaves fakeouts above bullish-looking levels, as in 2015 and 2022. He is weighing which applies now.",
+   "evidence": "[4:47] apathetic tops is that they can lead to two different types of bare"
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "A rally or breakout above a key level during a bear trend that fails and traps late buyers.",
+   "how_used_here": "Another weekly close below $83K would make the recent breakout hard to see as anything but a fakeout; 2015 and 2022 had similar fake breakouts.",
+   "evidence": "[8:45] how do you convince how do you convince people that's not just a fake out"
+  },
+  {
+   "name": "Q4 Seasonal Weakness",
+   "type": "framework",
+   "what_it_is": "The tendency for Bitcoin to weaken in the fourth quarter of US midterm-election years, typically alongside stock-market declines.",
+   "how_used_here": "A Q4 correction would come from stocks falling and dragging BTC, not a Bitcoin-specific problem (2022 had FTX). Possible path: BTC dips to the BMSB, bounces into the Nov 3 midterms, then retests lower.",
+   "evidence": "[7:57] drops in Q4 of midterm years is not necessarily because something's necessarily wrong with Bitcoin."
+  }
+ ]
+}

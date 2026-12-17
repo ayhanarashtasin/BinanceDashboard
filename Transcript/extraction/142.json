@@ -1,0 +1,115 @@
+{
+ "id": 142,
+ "file": "142_2026-02-07_mUEsVBXxmUc_Bitcoin_We_are_Living_in_a_Simulation.txt",
+ "title": "Bitcoin: We are Living in a Simulation",
+ "date": "2026-02-07",
+ "duration": "25:49",
+ "url": "https://www.youtube.com/watch?v=mUEsVBXxmUc",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen notes Bitcoin's bounce off ~$60K (now ~$71K) came as the Fear & Greed Index hit 9, closely mirroring February 2018 (index 8, low ~$6K, one-tenth of today's price), which makes the cycle feel like 'a simulation'. His base case is that BTC is still in a bear market: strength into early March, rejection at the Bear Market Resistance Band (the 0.382 fib is only ~$85K), then a sell-off into April-May, with October the most likely low and May possible.",
+ "key_takeaways": [
+  "Base case: strength into early March, then a sell-off into April-May; a rally to the 0.382 fib would only reach ~$85K, and a 100% rally is 'highly doubtful'.",
+  "The bear market resistance band (20W SMA / 21W EMA) stays resistance until proven otherwise; optimism about a break makes more sense later in the year.",
+  "Bear markets after three-year bull runs last about a year, so October is the likeliest low (May possible); trade short-term moves only with small amounts."
+ ],
+ "items": [
+  {
+   "name": "Fear & Greed Index",
+   "type": "indicator",
+   "what_it_is": "A 0-100 sentiment gauge of crypto market fear versus greed; its data begins in February 2018.",
+   "how_used_here": "Hit 9 on February 6, 2026 (12 on the wick day) versus 8 on February 6, 2018. In 2018 February was the lowest reading of the whole bear despite a further 50% drop, so it's not reliable alone.",
+   "evidence": "[1:07] the fear and greed index was nine on February 6th."
+  },
+  {
+   "name": "Drawdown from All-Time High",
+   "type": "indicator",
+   "what_it_is": "How far Bitcoin's price has fallen from its cycle peak, expressed as a percentage, here also compared by speed.",
+   "how_used_here": "This cycle BTC fell ~52-53% in ~17 weeks versus 70% in 8 weeks in 2018, reflecting the apathy top. A 70% drop now would mean ~$37-38K; the 2019 bear bottomed ~50-55% down.",
+   "evidence": "[2:33] Bitcoin had dropped about 52 to 53%."
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where Bitcoin previously found buyers or sellers, used to frame where price may hold or stall.",
+   "how_used_here": "The ~$60K low is 10x 2018's (and 2019's) ~$6K and roughly 100x 2014's ~$600 support; 2022's was ~$30K. Failed dip-buy levels (~$85K, $80K, $75K) will likely become resistance on the way back up.",
+   "evidence": "[1:57] happened to be right around $6,000, which is just onetenth of the price that"
+  },
+  {
+   "name": "Prior-Cycle Analogs (2014 / 2018 / 2022)",
+   "type": "framework",
+   "what_it_is": "Comparing the current price path with the same phase of earlier bear markets, which Cowen says repeat like 'a simulation'.",
+   "how_used_here": "In 2014, 2018 and 2022 a few-week counter-trend rally into March led to a lower low; 2018's April low was higher, with the lower low in summer. A 2018-style 100% rally is 'highly doubtful'.",
+   "evidence": "[9:42] Bitcoin had a counter trend rally that lasted a few weeks kind of into March"
+  },
+  {
+   "name": "Monthly / Quarterly Seasonality",
+   "type": "indicator",
+   "what_it_is": "Recurring calendar tendencies in Bitcoin's price, such as months that typically bring local highs or lows.",
+   "how_used_here": "In midterm years BTC often rallies into March and meets resistance there (March 2014, 2018, 2022); the 2014 rally was smallest, 2018's sharpest (off a 70% drop).",
+   "evidence": "[4:57] midterm year will find resistance in the month of March."
+  },
+  {
+   "name": "Fibonacci Retracement / Extension",
+   "type": "indicator",
+   "what_it_is": "Ratios (such as 0.382) applied to a prior move to estimate how far a rebound may retrace.",
+   "how_used_here": "Measured from the top to the low, 2018's rally reached the 0.382 retracement; the same this cycle would only be ~$85K, a rally commensurate with the drop rather than 100%.",
+   "evidence": "[6:45] 382 would only be about 85K, right?"
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The former Bull Market Support Band (20-week SMA and 21-week EMA) acting as overhead resistance in a bear market.",
+   "how_used_here": "Rallies were rejected at the 20W MA in 2014, 2018 and 2022, with occasional fake-outs. The last bounce wicked to the 21W EMA and was rejected; it likely stays resistance, a break being likelier later this year.",
+   "evidence": "[10:01] the bare market resistance band is essentially a resistance band"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model that US midterm years are choppy Bitcoin bear-market years, with spring weakness and a cycle low later in the year.",
+   "how_used_here": "Base case: strength into early March, sell-off into April-May. October-low path: rally by March, drop into April (maybe a 2018-style higher low), lower low later. May-low path: no rally to the band, then sudden capitulation.",
+   "evidence": "[22:28] Who knows? My base case strength into early March, sell off into April, May."
+  },
+  {
+   "name": "Time from Cycle Top / Bottom",
+   "type": "indicator",
+   "what_it_is": "Measuring how long Bitcoin bear markets last from the cycle top to estimate when the bottom may come.",
+   "how_used_here": "After roughly three-year bull markets, Bitcoin bear markets have lasted about a year, which is why October is his most likely low; a May low is possible, and would make it hard to stay super bearish.",
+   "evidence": "[17:37] the bare markets last about a year. And that that's why I've said October makes"
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year rhythm, with tops in Q4 of the post-halving year followed by a bear market.",
+   "how_used_here": "Tops have landed in Q4 of the post-halving year four cycles in a row; he argues that is evidence the news doesn't drive tops and Bitcoin follows a cyclical pattern, so the bear may also play out as usual.",
+   "evidence": "[15:05] the top's going to be in Q4 of the post having year"
+  },
+  {
+   "name": "ROI After Cycle Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return measured from each cycle's bear-market low, overlaid across cycles to compare timing.",
+   "how_used_here": "Measured by ROI from the low, the last three cycle tops occurred within one or two weeks of each other, which he says is no coincidence and not news-driven.",
+   "evidence": "[16:09] all the tops basically occurred at the exact same time in the cycle"
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Counter-trend rallies within a bear market that make it feel like a bull market before prices fall again.",
+   "how_used_here": "Bear markets 'make fools of both bulls and bears': the market spends more time rising (e.g., two months up, three weeks down). Relief rallies help 'delay the inevitable'; after long wicks down, small rallies to the band can fail.",
+   "evidence": "[19:52] a lot of times the market spends actually more time going up than"
+  },
+  {
+   "name": "Avoid Leverage / Risk Management",
+   "type": "strategy",
+   "what_it_is": "Limiting position size and exposure so short-term volatility cannot cause outsized losses.",
+   "how_used_here": "Not financial advice: if you trade short-term moves, use only small amounts. The main focus is to survive the midterm year, which chops up both bulls and bears, including bears who trade every counter-trend rally.",
+   "evidence": "[23:09] but I would personally only use small amounts,"
+  },
+  {
+   "name": "Short-Term Price as Random Walk",
+   "type": "framework",
+   "what_it_is": "The view that short-term price moves behave like geometric Brownian motion, a random walk that cannot be reliably predicted.",
+   "how_used_here": "He stresses no one knows the short-term direction and his views are not a crystal ball, so short-term trading should be approached cautiously.",
+   "evidence": "[22:52] short-term price action is akin to geometric bounty in motion."
+  }
+ ]
+}

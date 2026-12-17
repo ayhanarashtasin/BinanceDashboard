@@ -1,0 +1,66 @@
+{
+ "id": 135,
+ "file": "135_2026-02-26_fV6NzO02KH4_Bitcoin_Midterm_Year_Returns.txt",
+ "title": "Bitcoin: Midterm Year Returns",
+ "date": "2026-02-26",
+ "duration": "12:56",
+ "url": "https://www.youtube.com/watch?v=fV6NzO02KH4",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen shows that in midterm years (2014, 2018, 2022) Bitcoin made February lows (2026 had lows on Feb 6 and Feb 24) and then a local top around March 2-5 before bleeding into April and May. With BTC on day 57 versus an average local top on day 62, he expects the current rally (perhaps to ~$74K, former April 2025 support) to be a lower high, not a durable move to new all-time highs.",
+ "key_takeaways": [
+  "Average midterm year: low around day 55-56, local top around day 62 (about 5 days away), then a bleed into April-May.",
+  "The average midterm year is only ~15% below the yearly open (~$87K) by early March, i.e. ~$74K; $74K (April 2025 support) may act as resistance.",
+  "Do not chase rallies or narratives; midterm-year rallies usually make lower highs that lead to lower lows."
+ ],
+ "items": [
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template for Bitcoin in US midterm years: a bear market with recurring seasonal lows and counter-trend rallies.",
+   "how_used_here": "February lows (2014: Feb 10/25; 2018: Feb 6; 2022: Feb 24; 2026: Feb 6/24) were followed by local highs on March 3 (2014), 5 (2018) and 2 (2022), then declines. Recovery for trapped holders rarely comes in midterm years.",
+   "evidence": "[2:31] early March tends to be a pivot point after a February low."
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, compared with the average of prior midterm years and a one-standard-deviation band.",
+   "how_used_here": "Average low around day 55-56, local top on day 62; BTC is on day 57. 2026 tracks within one standard deviation. By early March the average midterm year sits ~15% below the yearly open (~$87K), about $74K.",
+   "evidence": "[10:47] day 57 and on average, Bitcoin finds that local top on day 62."
+  },
+  {
+   "name": "Weekly / Monthly Candle Close",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's price candles on the weekly timeframe, used to see where local tops and bottoms formed.",
+   "how_used_here": "Weekly candles show a lot of red in February and then an early-March candle that marks the local top in 2014, 2018 and 2022 (a wick in 2022), before price bleeds out into April.",
+   "evidence": "[7:54] identify that early March candle, right? You'll have a lot of red in February"
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where buying or selling has repeatedly appeared; former support often becomes resistance.",
+   "how_used_here": "BTC could go back above $70K or to $75K, but ~$74K, the April 2025 support level, may now act as resistance; a rejection there in the low-to-mid $70Ks by early March would fit the pattern.",
+   "evidence": "[9:54] 74K level might provide resistance because that was the support level back in 2025"
+  },
+  {
+   "name": "Relief Rally / Bull Trap",
+   "type": "framework",
+   "what_it_is": "Bear markets produce counter-trend rallies that draw buyers back in before the downtrend resumes.",
+   "how_used_here": "He expected a short-term rally from the late-February low, but likely not a rally to a durable new all-time high; such rallies tend to produce lower highs that lead to lower lows later in the year.",
+   "evidence": "[9:01] it's likely not a rally to a durable new all-time high."
+  },
+  {
+   "name": "Avoid Timing Counter-Trend Rallies",
+   "type": "strategy",
+   "what_it_is": "Not treating every bear-market bounce as the start of a new bull market, and setting expectations by the midterm-year pattern instead.",
+   "how_used_here": "People who pivoted bearish late last year are not down 50% and can stay flexible; those still holding from $110-120K chase every rally and lose money. He uses the YTD ROI chart to stay realistic.",
+   "evidence": "[11:22] how people get sucked in and then end up losing a lot of their money"
+  },
+  {
+   "name": "Narrative Follows Price",
+   "type": "framework",
+   "what_it_is": "Cowen's view that news narratives are attached to price moves after the fact rather than driving them.",
+   "how_used_here": "Crypto Twitter has a narrative for the current rally, but the same February-low, early-March-rally move has happened many times; nobody will care about the narrative in a month.",
+   "evidence": "[5:00] the news cycle just simply doesn't matter"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": 48,
+ "file": "048_2026-09-21_RD1IMRMH6JU_Bitcoin_Breaks_the_May_High_I_Was_Wrong.txt",
+ "title": "Bitcoin Breaks the May High (I Was Wrong)",
+ "date": "2026-09-21",
+ "duration": "3:00",
+ "url": "https://www.youtube.com/watch?v=RD1IMRMH6JU",
+ "speaker": "Benjamin Cowen",
+ "summary": "In a short three-minute video Cowen admits he was wrong that Bitcoin could not take out the May high: BTC accepted above the 50-week moving average and extended to about $85,815. His biggest regret is that his plan to buy below 0.3 risk in July only had about five days to work.",
+ "key_takeaways": [
+  "BTC broke the May high, rallied above the 50-week moving average and reached about $85,815 (almost $86k).",
+  "His 2026 plan was to buy below 0.3 risk in July; that window lasted only about 5 days, so take more advantage of such opportunities when they arise.",
+  "He says analysts who called the move correctly deserve viewers' attention more than him right now."
+ ],
+ "items": [
+  {"name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where buying or selling has repeatedly stopped the market, such as a prior major high acting as resistance.",
+   "how_used_here": "He had argued BTC could not take out the May high; it clearly has, so he admits he was wrong without excuses.",
+   "evidence": "[0:11] I was wrong about Bitcoin not being able to take out the May high."},
+  {"name": "50-Week SMA",
+   "type": "indicator",
+   "what_it_is": "Average of Bitcoin's weekly closing prices over the last 50 weeks, a medium-term trend line.",
+   "how_used_here": "BTC has 'accepted' above the 50-week moving average after rallying through it, and extended to almost $86,000 (about $85,815).",
+   "evidence": "[0:58] the 50WE. It is now extended that up to almost 86,000."},
+  {"name": "ITC Risk Metric (Summary Risk)",
+   "type": "indicator",
+   "what_it_is": "Into The Cryptoverse 0-1 risk score for Bitcoin; low values mark historically attractive accumulation zones, high values overheated ones.",
+   "how_used_here": "BTC did drop below 0.3 risk in July, his buy threshold for this year, but only for about 5 days.",
+   "evidence": "[1:21] start buying in July below.3 risk"},
+  {"name": "Dynamic DCA (Risk-Based DCA)",
+   "type": "strategy",
+   "what_it_is": "Dollar-cost averaging only, or more heavily, when a risk metric is low, scaling purchases to valuation.",
+   "how_used_here": "His 2026 strategy was to start buying below 0.3 risk in July. Because that lasted only about 5 days, his lesson is to take more advantage of such opportunities when they appear.",
+   "evidence": "[1:31] show you when the opportunities arise to take more advantage of them."}
+ ]
+}

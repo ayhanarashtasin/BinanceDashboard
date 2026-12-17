@@ -1,0 +1,37 @@
+{
+ "id": 92,
+ "file": "092_2026-06-06_gkDqbvMnMHI_Bitcoin_Enters_the_3rd_Stage_of_the_Bear_Market.txt",
+ "title": "Bitcoin Enters the 3rd Stage of the Bear Market",
+ "date": "2026-06-06",
+ "duration": "13:25",
+ "url": "https://www.youtube.com/watch?v=gkDqbvMnMHI",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen lays out a three-stage, investor-psychology model of bear markets and argues that Bitcoin's June 2026 break below the February low (around $60K) moved the market into stage three, the final stage, which he expects to run from June to about October 2026. He thinks the bear market ends once nearly everyone believes in it.",
+ "key_takeaways": [
+  "Stage 1 ran from October 2025 to February 2026, stage 2 from February to June 2026, and stage 3 runs from June to about October 2026, each lasting roughly 4 months.",
+  "He expects a June low; a sweep to about $57-58K would be acceptable if support then holds and forms a short-term higher low for a July rally.",
+  "His Twitter polls are about 60-65% bearish; only a 75-80% one-sided reading usually marks the crowd being wrong."
+ ],
+ "items": [
+  {"name": "Bear Market Stages",
+   "type": "framework",
+   "what_it_is": "His three-stage psychology model of bear markets: first few believe it is one, then about half, then the majority; it ends once everyone believes.",
+   "how_used_here": "Stage 1 ran October 2025-February 2026, stage 2 February-June 2026 (ended by the new low), and stage 3 runs June-October 2026, about four months each. Bulls finally turning bearish is one of the best signals.",
+   "evidence": "[0:36] there's basically three stages to the bare market."},
+  {"name": "Twitter Sentiment Polls",
+   "type": "indicator",
+   "what_it_is": "Audience polls asking where Bitcoin heads next, used as a contrarian gauge only when opinion becomes extremely one-sided.",
+   "how_used_here": "A 60/40 or even 70/30 majority is often right; at 75-80% the majority usually gets it wrong and the trend turns. His latest poll is only about 60-65% bearish, not yet extreme.",
+   "evidence": "[7:24] When you start getting numbers like 75 to 80% of people believing in a certain"},
+  {"name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "Reading the trend from the sequence of swing highs and lows; lower highs and lower lows define a downtrend.",
+   "how_used_here": "Many only accept a bear market once a lower low follows a lower high: the November low broke in February, and the February low broke in June. He wants a short-term higher low before a July rally.",
+   "evidence": "[2:23] Until you get sort of this lower low after a lower high,"},
+  {"name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where prior lows or highs make buyers or sellers likely to step in.",
+   "how_used_here": "2018 found support near $5,700-5,800 as a sweep of the February low, while 2014 made deeper lower lows (about 15% then 18%). A sweep to $57-58K would be fine if support then holds.",
+   "evidence": "[10:02] In 2018, we found support at around 5,800 5700,"}
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": 59,
+ "file": "059_2026-08-16_OXUeLGbMKyU_Bitcoin_The_Winds_of_Winter.txt",
+ "title": "Bitcoin: The Winds of Winter",
+ "date": "2026-08-16",
+ "duration": "16:15",
+ "url": "https://www.youtube.com/watch?v=OXUeLGbMKyU",
+ "speaker": "Benjamin Cowen",
+ "summary": "With Bitcoin stuck around $62-63K, social risk falling and volatility at extreme lows while squeezed between the 200-week MA and the Bear Market Resistance Band, Cowen expects volatility to return within weeks, most likely as a breakdown (e.g. below $60K) that ushers in the cycle bottom. He sees the bear in roughly month 10 of a typical ~12-month bear, after which the four-year cycle should turn from headwind to tailwind.",
+ "key_takeaways": [
+  "60-day volatility is 1.47% and 30-day 1.16%; volatility usually expands after the summer low, likely to the downside, and the cycle bottom then follows almost immediately.",
+  "A break below $60K (like losing $6K in 2018) would likely lead straight to the market-cycle bottom; ROI from the bottom is at day 1,362 versus ~60-80 more days in the last two cycles.",
+  "No durable reclaim of the Bear Market Resistance Band is expected until the pre-halving year; he expects stocks to correct no earlier than mid-to-late September."
+ ],
+ "items": [
+  {
+   "name": "Volatility",
+   "type": "indicator",
+   "what_it_is": "How much Bitcoin's price swings over a lookback window (here 30, 60 and 180 days); low readings tend to precede large moves.",
+   "how_used_here": "60-day volatility is 1.47% (rarely lower), 30-day 1.16%, and 180-day has fallen off a cliff. Volatility compresses after the summer low and should pick up a lot within weeks, likely breaking down.",
+   "evidence": "[3:40] volatility is getting incredibly low. 60-day volatility is at 1.47%"
+  },
+  {
+   "name": "Social Risk",
+   "type": "indicator",
+   "what_it_is": "ITC metric (0-1 scale) built from social-media attention to crypto; low values mean public interest and euphoria are depressed.",
+   "how_used_here": "Social risk keeps trending down and is about 0.2; the last time it was 0.2 in August of a midterm year was 2018, not 2022.",
+   "evidence": "[4:45] the last time the social risk was 02 in August of a midterm year"
+  },
+  {
+   "name": "Social Interest (YouTube Views / Google Trends / App Rank)",
+   "type": "indicator",
+   "what_it_is": "Measures of public attention to crypto, such as views on crypto YouTube channels.",
+   "how_used_here": "Social interest and views to crypto YouTube channels in general keep trending down, adding to the 'dead' winter feel typical of this part of a midterm year.",
+   "evidence": "[4:37] cryptoverse like views to crypto YouTube channels in general again trending down"
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 200 weeks; a long-term cycle support level for Bitcoin.",
+   "how_used_here": "BTC is squeezed between the 200-week MA and the Bear Market Resistance Band; as the two converge they will force a breakout decision, and he expects a break down in line with prior cycles.",
+   "evidence": "[6:57] the bare market resistance band and the 200week moving average are coming together"
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA / 21-week EMA band acting as overhead resistance in a bear market (the Bull Market Support Band from above).",
+   "how_used_here": "Durable breaks usually only come in the pre-halving year: 2015, April 2019, January 2023. He expects BTC to get through it after a few more months and turn it back into the Bull Market Support Band.",
+   "evidence": "[15:17] normally it doesn't happen in any durable fashion until the preh havinging year"
+  },
+  {
+   "name": "On-Chain Risk",
+   "type": "indicator",
+   "what_it_is": "ITC composite risk score built from on-chain valuation metrics; lower values indicate on-chain valuations are reset.",
+   "how_used_here": "On-chain risk has been slowly declining; one more drop like May-June or January-February would likely fully reset the on-chain indicators, making lower prices much harder to justify.",
+   "evidence": "[7:21] you can see the onchain ind onchain risk has been slowly going down"
+  },
+  {
+   "name": "ROI After Cycle Bottom",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's return measured from each cycle's low, plotted by day count so cycles can be compared side by side.",
+   "how_used_here": "The current cycle is on day 1,362 from the prior bottom; the last two cycles only lasted about 60-80 more days from this point before the next bottom formed.",
+   "evidence": "[9:38] We're now on day 1362 and the last two only lasted,"
+  },
+  {
+   "name": "Time from Cycle Top / Bottom",
+   "type": "indicator",
+   "what_it_is": "Counting months since the cycle top to estimate where the bear market stands versus prior bear-market lengths.",
+   "how_used_here": "BTC is in month 10 of likely a 12-month bear market; some bears run 13-14 months and some are shorter (about 9 months).",
+   "evidence": "[8:35] of likely a 12 month bare market."
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where buying or selling has repeatedly concentrated; breaks of them often trigger larger moves.",
+   "how_used_here": "BTC at $62-63K; a break below $60K would echo 2018, when BTC held $6K for a while and losing it led to the cycle bottom within weeks.",
+   "evidence": "[9:10] Once we broke it, it immediately led to the market cycle bottom."
+  },
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "The sequence of swing highs and lows that defines whether a market is trending up or down.",
+   "how_used_here": "2026 is still tracking 2018 almost perfectly: a low in February, a lower high in May and a lower low in the summer.",
+   "evidence": "[4:54] we're still tracking the 2018 market structure almost"
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year pattern: a top about every four years and a bottom often near the end of the midterm year.",
+   "how_used_here": "Investor psychology drives a top roughly every four years and a bottom near the end of the midterm year; within a couple of months the cycle headwind should become a tailwind.",
+   "evidence": "[8:17] cycle headwind within just a couple of months or so will likely become a tailwind"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model that US midterm years are Bitcoin bear-market years: a summer low, compressed volatility, then a final break into a late-year bottom.",
+   "how_used_here": "The back half of a midterm summer always feels complacent; then some event (Fed, stock correction, hacks) wakes the market up and the cycle bottom follows almost immediately - 'if you blink, you miss it.'",
+   "evidence": "[5:47] in the back half of the summer of midterm years. And then something happens."
+  },
+  {
+   "name": "S&P 500",
+   "type": "macro",
+   "what_it_is": "The US large-cap stock index, used as a gauge of broader risk appetite.",
+   "how_used_here": "The S&P is printing new highs while BTC goes nowhere; this also happened in 2014 and 2018 (3 of 4 BTC bears). He expects a stock correction no earlier than mid-to-late September, with BTC usually weakening first.",
+   "evidence": "[14:37] a stock market bare market for Bitcoin to be in a bare market."
+  },
+  {
+   "name": "Holding Index Funds Alongside Crypto",
+   "type": "strategy",
+   "what_it_is": "Keeping broad stock index funds as a core portfolio holding next to crypto.",
+   "how_used_here": "Index funds generally trend higher and let him 'breathe' while Bitcoin goes through bear markets (not financial advice).",
+   "evidence": "[2:08] great part of my portfolio because they do generally trend higher."
+  },
+  {
+   "name": "Dollar-Cost Averaging (DCA)",
+   "type": "strategy",
+   "what_it_is": "Buying a fixed amount at regular intervals instead of trying to time a single entry.",
+   "how_used_here": "Because the capitulation bottom is brief, DCAing is better; he started buying in the summer of prior bear years and the market still went lower, but a year or so later the exact entry hardly mattered.",
+   "evidence": "[11:28] one of the reasons why like DCAing often is just better"
+  },
+  {
+   "name": "Fed Funds Rate / FOMC Decisions",
+   "type": "macro",
+   "what_it_is": "The Federal Reserve's policy interest rate and its rate decisions.",
+   "how_used_here": "Named as a possible trigger: the Fed finally deciding to raise rates could spook markets and get blamed for BTC breaking below $60K.",
+   "evidence": "[8:54] maybe it's the Fed just finally deciding to raise rates and and it spooks people."
+  },
+  {
+   "name": "M2 Money Supply / Global Liquidity",
+   "type": "macro",
+   "what_it_is": "The amount of money and credit available in the financial system; tighter liquidity tends to hurt the riskiest assets first.",
+   "how_used_here": "Liquidity has been tight, and because Bitcoin and crypto sit further up the risk curve than most assets, they are the ones falling.",
+   "evidence": "[13:40] Liquidity has been tight and Bitcoin and crypto"
+  },
+  {
+   "name": "Into The Cryptoverse (ITC) Platform",
+   "type": "tool",
+   "what_it_is": "Cowen's subscription website of crypto, macro and market charts and risk metrics.",
+   "how_used_here": "He uses the site's social risk metric, Bitcoin volatility chart (30/60/180-day), on-chain risk and ROI-from-bottom charts in this analysis.",
+   "evidence": "[1:07] our social risk metric that you can follow along on the website"
+  }
+ ]
+}

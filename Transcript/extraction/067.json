@@ -1,0 +1,73 @@
+{
+ "id": 67,
+ "file": "067_2026-07-26_lfYYC7qxDQ8_Bitcoin_Bear_Market_Resistance_Band.txt",
+ "title": "Bitcoin: Bear Market Resistance Band",
+ "date": "2026-07-26",
+ "duration": "8:59",
+ "url": "https://www.youtube.com/watch?v=lfYYC7qxDQ8",
+ "speaker": "Benjamin Cowen",
+ "summary": "Bitcoin is trading around $64-65K after the typical July midterm-year rally, and 2026 keeps tracking 2018's market structure. Cowen expects BTC to be rejected near the Bear Market Resistance Band, fall back in August-September, and reset on-chain indicators in Q4, since a durable break above the band historically only comes the following year.",
+ "key_takeaways": [
+  "BTC traded between ~$63.7K and ~$67K this week; he expects the Bear Market Resistance Band to reject price, as in 2018.",
+  "August and September were red in 2014, 2018 and 2022; Q4 is when on-chain indicators historically reset.",
+  "Even if the bottom is in, fear of a final Q4 drop would likely keep BTC from going much higher this year."
+ ],
+ "items": [
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA / 21-week EMA band acting as overhead resistance in a bear market.",
+   "how_used_here": "He expects rejection around the band, then a drop in August-September. Durable breaks came only the following year: January (last cycle), March (the cycle before) and June/October 2015.",
+   "evidence": "[6:24] the bare market span is going to be a very formidable opponent"
+  },
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's historical monthly returns during US midterm-election years.",
+   "how_used_here": "July is typically a rally month: +20% in 2022, almost +40% in 2018, about +10% so far in 2026. But August and September were red in 2022, 2018 and 2014.",
+   "evidence": "[1:36] In 2018, up almost 40%. So far, we're up about 10."
+  },
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "The sequence of swing highs and lows that defines a market's trend.",
+   "how_used_here": "2018 is the best structural comparison (2019 fits liquidity and flows better): a February low, a higher low in late March/early April, a late June/early July sweep, then a rally to the band by late July/early August.",
+   "evidence": "[1:59] the best comparison in terms of market structure"
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, overlaid across years.",
+   "how_used_here": "Overlaying 2026 on 2018, the lows line up and even the counter-trend rally lines up in time; in 2018 that rally lasted into July before price came back down.",
+   "evidence": "[3:05] the year-to-ate ROI of Bitcoin in 2026 and compare it to 2018"
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's model of midterm-year Bitcoin behavior: summer rally into resistance, weakness in August-September, on-chain reset and cycle bottom in Q4.",
+   "how_used_here": "Expects rejection in late July/early August, a fall, maybe another bounce, then a decision on a final drop. Even if the bottom is in, fear of a Q4 drop should cap upside this year.",
+   "evidence": "[3:52] historically it's Q4 where you kind of reset all the onchain indicators, right?"
+  },
+  {
+   "name": "Apathetic Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Distinguishes cycle tops driven by retail euphoria and altcoin rotation from quiet tops with little retail participation.",
+   "how_used_here": "The structure matches 2018; only the top differs. BTC topped on apathy at ~$126K, and to feel like 2018 it would have needed ~$200K and a euphoric alt season with retail inflows.",
+   "evidence": "[4:26] it would have required Bitcoin to go up to like 200K"
+  },
+  {
+   "name": "Social Interest (YouTube Views / Google Trends / App Rank)",
+   "type": "indicator",
+   "what_it_is": "Measures of public attention to crypto, here views on crypto YouTube channels.",
+   "how_used_here": "YouTube views across crypto channels are dwindling, showing retail is still leaving; he attributes this to fatigue with altcoin grift and rug pulls.",
+   "evidence": "[5:01] something as simple as, you know, YouTube views to these various crypto"
+  },
+  {
+   "name": "Favor Profitable Projects over Altcoin Hype",
+   "type": "strategy",
+   "what_it_is": "Prioritizing assets that actually generate profit over speculative tokens built on future promises.",
+   "how_used_here": "As retail tires of altcoin promises and rug pulls, he argues looking at things that actually make a profit is a good place to start.",
+   "evidence": "[6:15] looking at things that are actually making a profit would be a good place"
+  }
+ ]
+}

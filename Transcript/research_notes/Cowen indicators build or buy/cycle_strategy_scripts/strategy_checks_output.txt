@@ -1,0 +1,47 @@
+== A. Causal price-risk (open approximation) at cycle extremes
+  top 2013-12-04         price-risk 0.944
+  low 2015-01-14         price-risk 0.000
+  top 2017-12-16         price-risk 1.000
+  low 2018-12-15         price-risk 0.000
+  top 2021-11-08         price-risk 0.564
+  low 2022-11-09         price-risk 0.020
+  top 2025-10-06         price-risk 0.478
+  low-so-far 2026-12-05  price-risk 0.087
+  latest                 price-risk 0.108
+  max price-risk 2013-2014: 1.000 on 2013-04-09
+  max price-risk 2017-2018: 1.000 on 2017-12-16
+  max price-risk 2021-2022: 0.910 on 2021-02-21
+  max price-risk 2024-2026: 0.709 on 2024-03-13
+
+== B. Weekly DCA over each half-year: average cost vs price 12 and 24 months after the window ends
+  midterm      H1: 2014 avg $587 -> +12m -55%, +24m +9%; 2018 avg $8712 -> +12m +24%, +24m +5%; 2022 avg $35228 -> +12m -13%, +24m +73%; 2026 avg $72843 -> +12m n/a, +24m n/a
+  midterm      H2: 2014 avg $425 -> +12m +1%, +24m +126%; 2018 avg $5620 -> +12m +28%, +24m +413%; 2022 avg $19407 -> +12m +118%, +24m +377%; 2026 avg $68211 -> +12m n/a, +24m n/a
+  pre-halving  H1: 2015 avg $243 -> +12m +163%, +24m +945%; 2019 avg $4788 -> +12m +92%, +24m +651%; 2023 avg $24716 -> +12m +146%, +24m +338%
+  pre-halving  H2: 2015 avg $286 -> +12m +236%, +24m +4431%; 2019 avg $9025 -> +12m +220%, +24m +422%; 2023 avg $31222 -> +12m +196%, +24m +183%
+  halving      H1: 2012 avg $5 -> +12m +1595%, +24m +12005%; 2016 avg $443 -> +12m +453%, +24m +1338%; 2020 avg $8301 -> +12m +322%, +24m +133%; 2024 avg $57784 -> +12m +85%, +24m +1%
+  halving      H2: 2012 avg $10 -> +12m +6862%, +24m +2960%; 2016 avg $668 -> +12m +1985%, +24m +452%; 2020 avg $12631 -> +12m +267%, +24m +31%; 2024 avg $69327 -> +12m +26%, +24m n/a
+  post-halving H1: 2013 avg $39 -> +12m +1550%, +24m +582%; 2017 avg $1259 -> +12m +407%, +24m +761%; 2021 avg $43408 -> +12m -55%, +24m -30%; 2025 avg $95402 -> +12m -39%, +24m n/a
+  post-halving H2: 2013 avg $150 -> +12m +114%, +24m +187%; 2017 avg $4570 -> +12m -19%, +24m +57%; 2021 avg $46518 -> +12m -64%, +24m -9%; 2025 avg $105549 -> +12m n/a, +24m n/a
+
+== C. Cycle-timed exit: sell all BTC on 1 Oct of post-halving year, rebuy with weekly DCA Jul-Dec of midterm year
+  2013: sell 1 Oct $128 -> rebuy avg $425 => BTC x0.30 ; selling weekly over Q4 avg $496 => BTC x1.17 
+  2017: sell 1 Oct $4382 -> rebuy avg $5620 => BTC x0.78 ; selling weekly over Q4 avg $9376 => BTC x1.67 
+  2021: sell 1 Oct $48078 -> rebuy avg $19407 => BTC x2.48 ; selling weekly over Q4 avg $54852 => BTC x2.83 
+  2025: sell 1 Oct $118393 -> rebuy avg $68211 => BTC x1.74 ; selling weekly over Q4 avg $100343 => BTC x1.47 (rebuy window incomplete, to 2026-12-16)
+
+== D. 'Buy after confirmed low': first close >= 1.25x the running minimum since the cycle top
+  top 2013-12-04: signal 2013-12-09 at $896 (+25% off $704 low of 2013-12-07) -> FALSE (lower low later: $176, -80% below signal)
+  top 2013-12-04: signal 2013-12-19 at $686 (+25% off $526 low of 2013-12-18) -> FALSE (lower low later: $176, -74% below signal)
+  top 2013-12-04: signal 2014-04-14 at $461 (+25% off $367 low of 2014-04-10) -> FALSE (lower low later: $176, -62% below signal)
+  top 2013-12-04: signal 2014-11-12 at $423 (+25% off $323 low of 2014-10-05) -> FALSE (lower low later: $176, -58% below signal)
+  top 2013-12-04: signal 2015-01-21 at $228 (+25% off $176 low of 2015-01-14) -> held (no lower low within 2y)
+  top 2017-12-16: signal 2018-01-05 at $16997 (+25% off $12949 low of 2017-12-30) -> FALSE (lower low later: $3185, -81% below signal)
+  top 2017-12-16: signal 2018-02-09 at $8660 (+25% off $6850 low of 2018-02-05) -> FALSE (lower low later: $3185, -63% below signal)
+  top 2017-12-16: signal 2018-04-15 at $8342 (+25% off $6610 low of 2018-04-06) -> FALSE (lower low later: $3185, -62% below signal)
+  top 2017-12-16: signal 2018-07-18 at $7376 (+25% off $5859 low of 2018-06-28) -> FALSE (lower low later: $3185, -57% below signal)
+  top 2017-12-16: signal 2018-12-20 at $4068 (+25% off $3185 low of 2018-12-15) -> held (no lower low within 2y)
+  top 2021-11-08: signal 2022-02-07 at $43889 (+25% off $34996 low of 2022-01-22) -> FALSE (lower low later: $15758, -64% below signal)
+  top 2021-11-08: signal 2022-07-28 at $23839 (+25% off $19014 low of 2022-06-18) -> FALSE (lower low later: $15758, -34% below signal)
+  top 2021-11-08: signal 2023-01-13 at $19869 (+25% off $15758 low of 2022-11-09) -> held (no lower low within 2y)
+  top 2025-10-06: signal 2026-05-04 at $79826 (+25% off $63495 low of 2026-02-05) -> FALSE (lower low later: $42835, -46% below signal)
+  top 2025-10-06: signal 2026-08-21 at $78359 (+25% off $58525 low of 2026-06-30) -> FALSE (lower low later: $42835, -45% below signal)

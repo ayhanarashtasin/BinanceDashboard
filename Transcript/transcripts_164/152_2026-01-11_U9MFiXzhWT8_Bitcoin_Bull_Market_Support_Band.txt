@@ -1,0 +1,101 @@
+# #152 | Bitcoin: Bull Market Support Band
+Date: 2026-01-11
+Duration: 10:57
+URL: https://www.youtube.com/watch?v=U9MFiXzhWT8
+Transcript Source: show_transcript
+Segments: 88 | Words: 1836
+Crypto/TA/On-Chain Indicators (3): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Bitcoin / Stablecoin / USDT Dominance
+Macro/Liquidity Indicators (1): Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:01] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:05] Today we're going to talk about Bitcoin and we're going to provide an update to the bull market support band. If you guys like the content, make sure you
+[0:13] subscribe to the channel, give the video a thumbs up and check out into the cryptoverse premium at into the cryptoverse.com.
+[0:22] Also, for inquiries, you can always reach out at benjaminc.com.
+[0:28] Let's go ahead and jump in. So, Bitcoin is still below its bull market support
+[0:34] band. And to be completely honest, and I' I've done this in prior midterm years as well, I don't typically like to make
+[0:43] the titles of the video say this, uh, but a lot of times in midterm years, it
+[0:52] makes sense to go into the midterm year sort of treating the bull market support band not as a support band, but as a
+[1:00] resistance band. So instead of calling it the bull market support band, like mentally I'm more so thinking of it as
+[1:08] like a a bare market resistance band, right? Like so in order for the bare market to
+[1:16] be over at some point this year, hopefully you would want to see Bitcoin break through it. And usually it doesn't
+[1:24] happen on the first attempt. Not in a durable fashion, if that makes sense.
+[1:29] Now, you'll notice there are certainly some similarities between what's going on right now and what went on in 2022
+[1:37] where Bitcoin essentially, you know, set a slightly higher high. It then came down to the bull market support band,
+[1:46] consolidated, went lower, but did not go below this prior low and then sort of stairstepped up to the bull market
+[1:54] support band, went slightly above it before collapsing into the summer.
+[2:00] So, if you look at it like this this cycle, you can kind of see the same thing, right? Like it moved up slightly higher high, dropped to the bull market
+[2:06] support band down here, and it's trying to stair step its way up to the bull market support band. At which point if
+[2:14] it does, you know, I mean, are the super cycle guys right? Maybe. But seems more likely
+[2:22] that it would probably at least come down and sweep the lows from April of 2025.
+[2:30] Now, I got to be honest, right?
+[2:36] I don't think we're here. Like, that's not where I think we are. I think that price action may play out in a similar but diminished way.
+[2:48] The reason why I don't think the current price action is reflective of what
+[2:55] happened in 2022 is for the same reasons I've already told you guys about 7,036 times over the last 3 months, right?
+[3:05] since October, since Bitcoin topped in early to mid October. And the reason is
+[3:12] that we topped on apathy, not euphoria.
+[3:19] Now topping on apathy is actually sort of a sign of a sort of a later cycle
+[3:25] environment where only the blue chips lead for a while and then everything else is lagging and then everything else
+[3:33] kind of collapses down after the blue chips lose lose that steam. We've actually seen this happen in crypto before. It just happened on a much more
+[3:42] compressed time frame. And this is what I've been trying to communicate to people over the last several years. The same thing played out in 2019, right?
+[3:51] Like we had this bull market. It was basically a Bitcoin only bull market.
+[3:55] Yes, some altcoins pumped. I'm not talking about your altcoin. So, get off my back, right? I'm not talking about your alt. But in 2019, some alts rallied, but mostly it was just Bitcoin.
+[4:05] And back then, we saw Bitcoin dominance go up, right? We saw Bitcoin dominance go up throughout that rally. And then when the top was in, there was no
+[4:14] rotation into altcoins. Like you keep seeing people talk about this like al this rotation into alts after the Bitcoin bull market is over, but like
+[4:23] that didn't happen this cycle. And the reason it didn't happen was for the same reason it didn't happen in 2019. Who was there to buy the altcoins, right? Like no one was there to buy the altcoins.
+[4:33] You can look at at the social interests and see like there are dozens of us left. Now, maybe this video will get a
+[4:40] lot of views, but relatively speaking, there are dozens of us left.
+[4:46] What I mean by that is if you go look at viewers to various crypto YouTube
+[4:54] channels, and let's apply a 30-day simple moving average to this chart.
+[5:00] Right now, all of these crypto channels, including my own, we're averaging around 600,000 viewers.
+[5:08] 600,000 views a day.
+[5:11] That sounds like a lot. But when you look at 2021, they were averaging 3 million a day.
+[5:19] Five times more than what they're averaging now. But Bitcoin is higher now than it was back then. But altcoins are
+[5:27] much, much lower in many cases, especially when you value them on other things besides US dollars. If you value them against Bitcoin, they're lower. If
+[5:35] you value them against metals, they're lower. If you value them against stocks, I don't and they're getting kind of low.
+[5:39] I don't know if they're lower, but they are pretty low. Depends on which altcoins you're looking at. I'm not talking about you at all. So, you can
+[5:47] see that we topped on apathy. We also topped on apathy in 2019.
+[5:53] And you can see viewership just slowly dropped down and then it all came roaring back after an initial drop. I
+[6:02] don't think we're at the point yet where it comes roaring back. That's the issue.
+[6:06] I'm not saying it won't happen. I'm just saying I don't think we're there yet.
+[6:12] So, when I look at the chart for Bitcoin and we sort of like try to decipher, is this a bare market? Is it not a bare
+[6:20] market? Well, for me, 2019, like that was a bare market.
+[6:27] It was.
+[6:32] So where I think we are with with respect to history is not here, it's here.
+[6:43] That's where I think we are with respect to history. So the outcome ends up being
+[6:50] the same, right? It leads to an eventual rejection off the bull market support band, right?
+[6:57] That's what it leads to. But this one was a lot less of a decline after the rejection compared to this one. So if
+[7:06] you look at 2019, the drop from the 20week moving average to the low was about 30 a little over
+[7:15] 30%. But in 2022, let's just take it from the 20we, not even where it closed out up there, just from the 20week when
+[7:22] it got there to the next low, it was a 60% drop. So qualitatively
+[7:30] it should I think it'll play out the same way as 2022, but quantitatively I think it'll be more similar to 2019. And the reason for that is because we topped
+[7:38] on apathy. There's just not the same amount of retail investors here that are going to go panic sell on a lower low.
+[7:44] There's so many people here that are just in it for the long haul. They'll go down with the ship if they have to, you know, and when you don't have retail
+[7:52] panic selling, it it probably just means that lower highs will be met with slightly lower lows for a while and that
+[8:00] you don't get a much larger drop unless you get a recession or something crazy, which is what happened back then, but it was accelerated because of the pandemic.
+[8:10] I don't think we can look at something like this and say, "Hey, this has to play out this cycle." I'm not saying it won't, but the mechanics of that are probably not going to repeat themselves.
+[8:18] Could you have AI replacing jobs and the unemployment rate start to go up a lot very quickly if layoffs pick up?
+[8:24] Absolutely. But it's not going to jump to 15% overnight. So, I think the argument is that like right now we're
+[8:31] more similar to 2019
+[8:38] than 2022. even though it might play out. They they both ultimately got rejected and then went to a lower low.
+[8:46] It's just how low was the next lower low. Now again, if you look at this bare market, potential bare market, again, I
+[8:54] don't mean to disrespect the super cycle, guys, but if you look at the ROI from the highs, you can see that we're
+[9:01] already not as low as the prior bare markets. Now, if you look at it compared to 2019, we're also outperforming, but
+[9:07] it looks a lot more similar. looks a lot more similar.
+[9:12] So, you know, will Bitcoin make it to the bull market support band at some point in the coming weeks? Probably. In 2019, it actually went it got pretty
+[9:21] close and then it came down and swept this low and then went up. So, you know, there there always exists a scenario where it like gets close but doesn't
+[9:28] quite touch it. Comes down and then goes up and then goes down like that. That's kind of what happened in 2019. I can't tell you what's going to happen in the short term, right? I'm not going to sit
+[9:36] here and pretend like I have any idea what's going to happen in the short term. As I've said, short-term price action is more akin to geometric brownie in motion or a random walk. You can't
+[9:44] hope to predict it, and there's no sense in trying to, but I'm just showing you kind of how it played out in that 2019
+[9:52] move, which is what I feel like the current environment is the most similar to. It's more of a late cycle
+[9:59] environment after the blue chip the blue chip has led and people are waiting for a rotation and then that rotation just
+[10:06] isn't happening the way that a lot of people thought but again that same thing happened in 2019.
+[10:12] Now eventually everything changed but it wasn't until the money printers came back on. The money printers did not come back on in in a in a crazy way and the
+[10:21] rates didn't go lower much lower until there was a reason to do so. and we just haven't been given that reason yet.
+[10:29] Doesn't mean we won't be given that reason. I just don't think that reason has yet arrived as of January of 2026.
+[10:36] We're going to go ahead and wrap it up there. If you guys like the content, again, make sure you subscribe to the channel, give the video a thumbs up, and do check out the new website, bjamincowan.com, if you want to reach
+[10:45] out, if you have any inquiries, um if you want to collaborate or have me have me talk somewhere, make sure you guys check out there. Uh check that website out. And um I'll see you guys next time.
+[10:56] Bye.

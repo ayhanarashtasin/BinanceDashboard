@@ -1,0 +1,61 @@
+# #136 | Bitcoin: Dubious Speculation
+Date: 2026-02-23
+Duration: 6:17
+URL: https://www.youtube.com/watch?v=6hszLDlcrxg
+Transcript Source: show_transcript
+Segments: 48 | Words: 1190
+Crypto/TA/On-Chain Indicators (5): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Realized Price / Cost Basis; Terminal Price / Balanced Price; Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (2): TradingView (Charts / Regression Rainbow / Indicators); Telegram Alerts Channel
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin dubious speculation. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up,
+[0:12] and also check out into the cryptoverse premium at into the cryptoverse.com.
+[0:17] You have just about a week longer if you want to use that ITC50 code at checkout to get 50% off your first month. So, make sure you do that before the end of
+[0:26] the month. Let's go through some dubious speculation, shall we? So, Bitcoin has
+[0:32] sold off into early February. It is now looking like it's selling off into late February. This is actually a common
+[0:40] thing we've seen before. Now, we don't always get the second selloff into late February, but it does tend to happen.
+[0:46] But the thing that has historically happened in midterm years, whether there's a sell-off into late February or not, is oftentimes there's a little bit
+[0:54] of a surge going into the first week of March. Now, we're not quite there yet, but we will be there within a week or so. Okay? So, let's go back and look at
+[1:03] a lot of the times where Bitcoin's been weak in February in the midterm year. So if you look at 2014, you'll see that Bitcoin was weak into early February and
+[1:12] then it had a slow bleed down into late February. There is a green candle the first week of March and then another
+[1:20] sell-off into April. Okay, so week into February, a little bit of strength in early March and then another sell-off.
+[1:27] Now, what you'll notice is that the first week of March where it marked a local top. Now look at 2018. Now, in 2018, February also marked a local low.
+[1:38] We did not have as much weakness in late February, but you will notice, in fact, that the first week of March marked a local top, and then we came back down
+[1:46] into April. Now, continuing on into 2022, you'll notice something similar, not exactly the same, but a little some similarities. weakness into February.
+[1:56] You had this local top wick in early March, another sell-off back down, a slight move back up, and then a sell off
+[2:04] into April and May. Okay? And and also going into into June. So, this is a fairly common pattern for Bitcoin to
+[2:12] show. In fact, if you look at the year-to-ate ROI of Bitcoin in midterm years, so we're looking at the art the
+[2:21] the year-to- date ROI of Bitcoin in midterm years, and we're going to add on the standard deviation of 2014, 2018,
+[2:29] and 2022 and then compare it to 2026. You can see that a lot of times Bitcoin remains weak
+[2:36] into late February, finds a little bit of strength into March, and then sells off again into April and May. Now, there's a lot of people that continue to
+[2:44] think that because we didn't have a blowoff top euphoria phase that the the bare market has to be different and that it it won't eventually play out the same
+[2:52] way. While that may be true, I do still think there's merit to believe that this way of visualizing the bare market isn't
+[3:01] necessarily wrong. Now, it's possible that Bitcoin bottoms out before the end of the year, right? I don't want to imply that it can't, but it's just that
+[3:09] February has not often marked the actual low. Right? If if we were in May and Bitcoin were trading another 30 to 50%
+[3:18] lower, then maybe it's worthwhile of a discussion as to whether that is the low. But when Bitcoin's trading only 50%
+[3:25] down and we're only in February, it's not impossible. Especially if you just take that 2019 comparison at face value
+[3:32] where it found support at around 6 to 7K and you can just say, well, maybe this is a 10x that move. But even back then, it still didn't lead to an all-time
+[3:40] high. We we eventually went lower. Now, that was due to a recession. But the the problem is that it still eventually went
+[3:48] lower. And it it kind of shows you how we have we always have that date with Destiny. anytime Bitcoin goes below the 50we moving average. Right? So
+[3:55] historically the way it works is Bitcoin first goes below the 50 then below the 100 then to the two. The 50 the 100 the
+[4:03] two. Even in 2019 it was the 50 the 100 the two
+[4:11] 2022 50 100 50 100 even below the two. And then now you can see it's been playing out again
+[4:18] right go below the 50 go to the 100 and now we find ourselves near that 200.
+[4:22] week moving average. So, it's all playing out in a very familiar pattern and and maybe Bitcoin will wick down there. Maybe it'll go below it and then it'll get a counter trend rally. But
+[4:30] even then, it's still probably not the actual low for this bare market. It probably won't be. One of the things to remember is that historically when you
+[4:39] look at where Bitcoin has ultimately bottomed out, um if you look at the terminal price chart, you can see we
+[4:47] have the realized price and balance price on this chart. And historically, Bitcoin bottoms when it goes below both of those values, both below the realized
+[4:54] price and below the balance price. And while it has gotten close, it still hasn't technically gone below those two price levels. So again, if we were to see that play out, then maybe we could
+[5:03] be a little bit more confident in the bare market being over. But with it being only February, with it being that we haven't even hit the 200 week, we
+[5:11] haven't hit the realized price, we haven't hit the balance price, we haven't seen the supply and profit and loss even cross yet, it just seems
+[5:19] likely that hey, yeah, we might have a little bit of a counter trend move into March, but it's probably not representative of the low for the bare
+[5:26] market. Now, that'll likely come a little bit later, potentially as early as May. reasonable expectation could also be October based on the cyclical
+[5:36] nature of Bitcoin and how often it tends to find lows approximately every four years. So those are my thoughts about
+[5:44] Bitcoin and and how I see this thing playing out. Again, if you guys want to join ITC Premium, make sure you use the code ITC50 at checkout. We have three
+[5:53] videos a week, including an AMA. We also have a Telegram alerts channel, Trading View Indicators, as well as many other things. And if you want direct access,
+[6:01] that was a tier we launched just a few weeks ago. Make sure you guys check that out. We only have a couple more spots available for that just because it's a
+[6:08] lot more time inensive. Um, but again, if you guys like the content, subscribe, give the video a thumbs up, and I'll see you guys next time. Bye.

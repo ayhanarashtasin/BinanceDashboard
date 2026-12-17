@@ -1,0 +1,137 @@
+# #8 | Bitcoin Dynamic DCA
+Date: 2026-12-07
+Duration: 15:59
+URL: https://www.youtube.com/watch?v=wts_fE_rfDU
+Transcript Source: show_transcript
+Segments: 124 | Words: 2940
+Crypto/TA/On-Chain Indicators (2): ITC Risk Metric / Risk Levels (0–1 Scale); Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (1): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet)
+Actionable Strategies (2): Dynamic DCA / Risk-Weighted DCA; DCA / Accumulation Strategy
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin dynamic DCA. If you guys like the content, make sure you subscribe to the
+[0:12] channel, give the video a thumbs up, and you can still use the coupon code Black Friday at checkout to get 50% off your first invoice. That's going to be
+[0:20] wrapping up momentarily. Let's go ahead and jump in. So, dynamic DCA is something I spoke about a long time ago.
+[0:30] the, you know, I found a video here that was from six years ago, so published
+[0:36] September 6 of 2020. But what I basically talked about, and I I think I actually talked about it before this as well, like probably in 2019
+[0:45] or earlier 2020, is as you go down the risk levels, theoretically,
+[0:53] I would want to buy more, right? So back then I actually bought up to 0.5 risk as
+[0:59] you can see in the video right here where if if Bitcoin were between say 04
+[1:07] and 0.5 I would buy X amount of Bitcoin meaning let's say X is $100. Okay. So
+[1:17] then every week on Monday I would I would buy Bitcoin
+[1:23] and it would be X amount if we were between 04 and.5 risk.
+[1:31] If we were between 3 and 04 then I would buy 2x. So if X was say $100 then
+[1:40] between.3 and point4 I would then buy $200.
+[1:45] then between 0.2 and three $300 a week, right? As long as we're in that range and then so on and so forth.
+[1:52] So the idea was that if if Bitcoin is kind of trending at some higher risk levels, like let's say it's between 04
+[2:01] and 0.5, like you know, I didn't just want to sit there on my hands and do nothing, but I also didn't want to like bet the family farm on it either.
+[2:08] you I I would put in a smaller amount, but whenever we would have these big crashes like we had in March 2020,
+[2:15] that was when I would uh you know, go in heavier. And I I'm sure I talked about it before September of 2020 because I remember during the during the pandemic
+[2:23] crash talking about dynamic DCA at the time. Um so what's interesting about it though is I mean it can be hard to
+[2:31] figure out like what your X is. Uh is it $100? Is it $20? Is it more? Right? It just depends on your own your own
+[2:39] circumstance. But basically, the idea was to figure out a way to allow myself
+[2:48] to, you know, go more into the market the further we went down. Meaning at at some of the higher risk levels like
+[2:55] point 4 and.5, I would I would just put a little bit in, but I would still have cash to then put more in if we went further down.
+[3:05] Now, this what I ended up doing is I ended up creating like a gray region
+[3:12] between 0.5 and 6 because what happened is like it I don't want to like buy Bitcoin between 04 and.5 and then sell
+[3:19] it if it goes to 0.5 to 6 because then there's times where you're just like buying it and selling it every other day, you know, like if the price just
+[3:27] keeps kind of going above and below. I don't really want to do that. So, we talked about, you know, you could have a gray region or something like that where
+[3:34] maybe, you know, maybe you're doing something else. I'm not sure if I talked about it in this video. I think I did.
+[3:38] Here it is. Right. So, this was the idea, right? You could buy below 04 risk. This is what I was you talking about, not financial advice, of course.
+[3:46] Um, have a gray region where I don't do anything like between 04 and point 6 and then above 6, I sell. That way, you
+[3:55] know, it allows me to accumulate at the low risk levels, right? It allows me to accumulate and then if we go above
+[4:02] it, I do nothing. And then if we get into this band, I sell a little and then it can't and then it comes back down. Do
+[4:09] you see what I'm saying? And and so that was that was ultimately what happened back then. Now, this was published in September of 2020 and you know, Bitcoin
+[4:17] risk was between 04 and 0.5. Now if you go to the actual risk metric
+[4:25] right if you look at the historical risk levels it's the same as back then right so essentially that video was published
+[4:34] around September so like right around here so then shortly after I made that video Bitcoin then rallied on up to the
+[4:42] 0.9 to1 risk level now if you if you watch my videos in 2021 I publicly announced multiple times that I had sold
+[4:50] 87% of my Bitcoin by the time like at around uh kind of in those higher peaks going up to around 58K.
+[5:01] So what happened back then was like as the risk level got higher and higher, you know, as it went to N2
+[5:09] risk, I was essentially sitting out of like most of my Bitcoin position, which kind of felt weird at the time because
+[5:18] everyone was calling for 300K. I mean, I'm sure you guys remember that a lot of people were calling for 100K and then like, no, we're going to go way above 100K. We're going to go to 300K. So, I
+[5:25] kind of felt like an idiot at first, especially after getting out mostly at around 58K
+[5:33] and then watching it then go to like 61K and then 64K. But then by the summer, you know, I I felt fine about it again and I I wasn't that concerned about it.
+[5:42] But in the short term, you know, it was kind of difficult. But the point was was like when I was accumulating Bitcoin
+[5:49] um you know at these lower levels over here throughout 2019 and 2020 like I didn't know if we were ever going to go
+[5:56] to the higher wristbands again. I wanted us to right and I was like I was like I want to be positioned in case we do but I didn't know. And then right after I
+[6:05] you know right after I made that video like a few months later like half a year later we were already trading in the in
+[6:12] the 0.91 risk. So the point was was, you know, I just want to accumulate at low risk levels and I want to live my life,
+[6:20] right? That's the point that I think a lot of people miss is that we're so glued to the screen and every single day and every single news headline. I'm
+[6:29] like, I stop trading the headlines, come up with a plan, stick to it, and hope it
+[6:37] works out, right? That's what I did back then. And it did work out. Now, that doesn't mean it's going to work out this time. Maybe quantum or sorry, maybe AI does pose a risk that I'm overlooking.
+[6:48] But the point is if I don't care about the news cycle, all I care about are the risk levels, right? That's all I all I
+[6:56] care about. And when Bitcoin comes down to lower risk levels, then the idea is that I DCA in at those lower risk
+[7:04] levels. So then the point is just figuring out like what risk level to DCA in from. Do you buy up to 0.5 risk? Do you buy up to point4 risk 32?
+[7:14] What is it? And then where do you sell?
+[7:16] Do you sell starting at 6 at 7? There's benefits to both. And I remember back then in 20 uh in 2020 saying, look, if
+[7:26] we go back up to 6.7, I'll probably sell like onetenth of my Bitcoin because who knows what if it's a 2019 style rally.
+[7:33] Now, we ended up going way above that, right? So, I I only sold a little bit at that lower risk level. I sold a majority of it at at much higher. But I remember
+[7:42] that rally occurred and everyone's like, "Well, why would you sell because we're going to go so much higher and then we did and I, you know, of course people
+[7:49] were upset." But then by the summer it it, you know, it wasn't as big of a deal, especially getting out more so near the highs. But then that rally just
+[7:58] happened again, right? like the 2019 style rally just happened again because if you look at the risk levels for
+[8:06] Bitcoin this cycle it was more of a 2019 style rally. That's why at the end of
+[8:13] 2025 I said look guys the time for us to have a euphoric rally has come and gone and it's just not going to happen. like
+[8:20] we've we've simply run out of time. And that was when I switched more to a timebased uh view of selling because we we just
+[8:28] kind of ran out of time. And the same thing happened in 2019. We didn't really run out of time in terms of the four-year cycle back then, but we more so ran out of time in the sense that
+[8:35] like monetary policy had changed. We were getting rate cuts. And I know this might sound counterintuitive, but oftentimes Bitcoin can rally until the
+[8:43] first rate cut and then it starts to drop after the rate cut arrives. And that's essentially, you know, what happened back then. I'm not saying that
+[8:51] always happens, but that was essentially what happened back then. There's a change in monetary policy and then Bitcoin sold off. And then you can see back over here, right? The same thing
+[8:58] happened in uh December of 2025, the Fed ended QT and Bitcoin topped two months before, just like 2019 where Fed ended
+[9:06] QT uh I believe in August and Bitcoin topped in late June. So that's the reason why, like I say, it's
+[9:14] hard to know how high up through the wristbands you're going to go. You know, we know no one really ever knows. We don't know if we're going to top at 6
+[9:21] risk 7 or if we're going to have the euphoric rally all the way to the top.
+[9:26] We don't know ahead of time. But that's why having a plan makes a lot of sense.
+[9:30] So this is what I use, right? And and you can see right now we're at.3 risk.
+[9:34] So we're getting pretty low, right? Like we're getting pretty low. um last cycle, you know, we obviously went
+[9:42] lower. That doesn't mean that, you know, it has to go that low. Perhaps it's trending higher as well. But the point
+[9:48] is is like I don't want to live my life in the way that I'm constantly trying to time the bottom, like constantly trying
+[9:57] to, you know, I'm so fearful that I'm going to miss it. No, I'd rather look to see what the risk is. If it's below my
+[10:05] threshold for buying, then I buy. If it's above it, then I I go play chess or
+[10:13] I I go play tennis or disc golf or I go, you know, take my kids to their to their sporting events, right? I do other
+[10:21] things than obsess about whether it's going to be at the risk level that I want or not. So,
+[10:29] that is is what I do. navigate Bitcoin, right, is to is to try to use the risk
+[10:38] levels to identify, right, where I want to get in and and
+[10:45] when we drop like we are now, especially at the end of a midterm year, for me, that obviously makes sense to DCA. That
+[10:53] doesn't mean that, you know, that's going to make sense for everyone. And if we go lower, then I would probably
+[10:59] increase the weight of the buys. But it's hard to know ahead of time exactly how low you're going to go. No one
+[11:07] knows. And obviously the most common question in the cryptoverse is is the low end. But I've been hearing that like all year. And the reality is is like
+[11:15] everyone who called the low up until December 5th before December 5th, they were all wrong. And so many of them were so confident that the low was
+[11:23] in. So hopefully people kind of are aware at this point that just because someone confidently caused a low doesn't
+[11:31] mean it's in. I mean, think about how many people were so confident that Bitcoin had bottomed multiple times.
+[11:38] There were people that were confident it bottomed in late 2025. They're like, "Oh, the bare market's over." I'm like, "The bare market just begun. What are you talking about?" So
+[11:47] having a plan and sticking to it makes a lot more sense to me rather than trying to time the bottom just like trying to
+[11:55] time the top is impossible. But if you have a plan then it makes a lot more sense. So in this case you know if you are buying below 0.5 risk you know
+[12:04] you've probably been buying since you know the the bare market first got underway. Obviously I'm not doing that right like I started buying at at lower
+[12:13] risk levels. If you buy below point4 risk, then you bought into the February low and then the summer low. Um, if you buy below.3 risk, you would have bought
+[12:20] a little bit at 50, you know, 57 58K and then you probably already picked up more. If you don't buy until 02 or 0.1 risk, you know, it's risky. You don't
+[12:29] know if you're going to go that low in 2022. We did not go below 0.1 risk. So, it's just hard to know each time exactly
+[12:36] how low you're going to go. But that's the reason why it makes sense in my opinion to just have a plan. Stick to it.
+[12:44] Live your life, right? Live your life.
+[12:46] And if there's ever a euphoric rally, there you go. There's always a risk with every investment, right? There's no there's no such thing as a free lunch.
+[12:56] There's no price that any asset can go to, at which point you can say, especially if it's a risk asset, at which point you can say it's risk- free.
+[13:05] No matter how low anything goes, there's still a risk it could go lower. So, it's about having a plan and sticking to it rather than obsessing about like where's the bottom because it's so hard to know.
+[13:15] And to give you an example, you know, I mean, Bitcoin right now is trading at 47K.
+[13:21] In 2018, in 2018, Bitcoin when it broke down from
+[13:28] uh from 6,000, right? It broke down from $6,000. We had so many lows along the way, right? We had a low at 5200. We had
+[13:38] a low at 4,000. We had a low at 35 3,400. We had a low at 3200. And then
+[13:45] the final low was at 3100. During the drop, Bitcoin had uh a a 9% rally,
+[13:55] a 15% rally, a 27% rally,
+[14:03] and then a 13% rally. And none of those were the low. And then we finally got the low in the pandemic drop.
+[14:13] It was just straight down.
+[14:16] and then the low is in. Right? So, you can't know ahead of time like which one it's going to be. Like whi is it going to be like this or is it going to be
+[14:25] like this? You can't know. That's why I'm saying having a plan to navigate it no matter what makes a
+[14:32] lot more sense. And in the pandemic drop, when we dropped all the way down here, we basically dropped to like 0.1 risk because of, you know, the the
+[14:40] assumption is that the the the fair value of Bitcoin goes up as time goes on. And so, you know, buying Bitcoin at
+[14:47] 3,800 in March 2020 arguably was a better deal than buying it at at 3,100
+[14:54] in December 2018, right? Like, it was relative to the quote unquote fair value. Uh, it was a lot lower by March
+[15:04] of 2020 than it was back over here. So, but that's the point is that like you never really know when these capitulations are going to occur and you never really know if it's going to be
+[15:12] something more like this where it kind of zigzags its way down. But the point is is like having a plan and sticking to it helps navigating it a lot better than
+[15:22] obsessing over where the bottom is every single day. So that's what I do. Um but of course like everyone is is free to do
+[15:30] whatever they want to do. It's not like I don't have a crystal ball. I'm going to be wrong about a lot of things, but this is just what I do to navigate Bitcoin. So if you guys like the
+[15:39] content, make sure you subscribe to the channel. Give the video a thumbs up. You can still use the coupon code black Friday at checkout to get 50% off your first invoice. And you're going to start
+[15:46] seeing now a lot of the ITC conference videos come up. And I would just encourage you to to listen to those and just hear different opinions about where
+[15:54] the markets may go. So, we'll wrap it up. Thank you guys for being here and I'll see you next time. Bye.

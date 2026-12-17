@@ -1,0 +1,75 @@
+# #89 | Bitcoin: A Beautiful Chart
+Date: 2026-06-09
+Duration: 8:04
+URL: https://www.youtube.com/watch?v=vxnpP3EOl-8
+Transcript Source: show_transcript
+Segments: 62 | Words: 1408
+Crypto/TA/On-Chain Indicators (1): Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (2): DCA / Accumulation Strategy; Risk Management / Profit-Taking / Hedging / Portfolio Allocation
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:01] Hey everyone and thanks for jumping back into the cryptoverse. Today we're going to talk about Bitcoin.
+[0:08] A beautiful chart. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on into the
+[0:16] cryptoverse premium at into the cryptoverse.com.
+[0:20] Link is in the description below. And again, we are ending that sale uh very, very soon. Let's go ahead and jump in.
+[0:26] So, this has got to be one of the most
+[0:31] aesthetically pleasing charts that exist in the cryptoverse. One of the most, if
+[0:39] not the most aesthetically pleasing chart. There is a lot to be understood by looking at this chart.
+[0:48] The top line here is the percentage of supply in profit. So, in a bull market,
+[0:55] it will go up to 100%. Right? So, when Bitcoin is pushing in new all-time highs, then 100% of the supply is in
+[1:03] profit. What you'll notice is that when Bitcoin is in a bull market and it hits 100%, it tends to stay in a bull market for a while, right? It doesn't just hit
+[1:11] it once and then stop. It tends to stay there. And that's why momentum is an important indicator. It's an important
+[1:18] technical to follow. I don't believe in a lot of forms of TA like heads and shoulders, knees and toes, right? That that stuff doesn't really mean a whole lot to me.
+[1:29] But momentum means a lot. And a lot of times all-time highs lead to all-time highs. And so when Bitcoin does go to all-time highs, it then continues to
+[1:37] likely put in all-time highs for a while. And you can see that very clearly. But the reverse is also true.
+[1:43] when Bitcoin kind of goes into these bare markets, it can, you know, it can go longer than a lot of people think.
+[1:51] And if you if we kind of hide the the pl the supply and profit chart and you look at this chart, you can see where it it
+[2:01] historically goes to. So we are at a point now where they have crossed and so
+[2:09] because they have crossed we should now be open-minded to a market cycle low forming. And what I said at the
+[2:17] beginning of this year is basically ignore Bitcoin for the first half of the year because likely all rallies will be faded and they they likely will just
+[2:25] simply be counter trend rallies that lead to lower highs before another lower low comes. But we looked at this chart and we made a very clear assessment. We
+[2:33] said that until these lines cross, there's no reason to call for market cycle bottoms. Doesn't matter how euphoric the rallies get to the upside,
+[2:41] no reason to call for it. Because as you can see in every cycle, the market cycle bottom did not occur until after the
+[2:50] supply of Bitcoin and profit or loss crossed. It did not occur until after they crossed.
+[2:57] You can see in 2011 they crossed in September 28th. The market cycle low occurred um on the daily time frame. It
+[3:05] didn't occur till like the very end of that year. So a few months later in 2014 they crossed in September and then the
+[3:13] market cycle low was in January. So about 3 to four months later. In 2018
+[3:20] they crossed in November and then the market cycle low was about a month later in December. And in 2022, you can see
+[3:28] they first crossed in June or sorry, yeah, they first crossed in June, which is kind of where we are right now. Uh
+[3:35] only briefly, and then they crossed again in September and then the the market cycle low was in November. So, we have now seen them cross. And you know,
+[3:44] usually when they cross, the low's not immediately in like that's never happened before. I'm not saying it can't, but it's never happened before.
+[3:51] Usually the month though, usually the low occurs within about one to three to like one to four months. Okay. So that
+[4:00] could be anywhere between say like now and July, August, September, October, who knew, right? So I would say
+[4:09] somewhere in that ballpark is going to be the market cycle bottom. It's usually not right when they cross. And if we do see it uncross for a while, it would
+[4:17] likely be like what it did in 2022 where then they probably cross again as we get in sort of that September, like August, September time frame. But again, is this
+[4:27] cadence not remarkable? Think about how many narratives have existed justify certain price action both to the upside
+[4:35] and the downside. And then you look at this chart and you're just like, you know what? None of it matters, right?
+[4:41] None of the narratives matter. This chart tells you everything you need to know for the most part. I mean, could it break at some point?
+[4:50] Yeah.
+[4:52] But look at it, you know, look at it. It is It's remarkable, right? It really is.
+[4:59] And some of the times like you know the argument is if all you ever did was DCA Bitcoin when these things flipped and
+[5:08] just DCA for 3 to 4 months then you could go enjoy the three years that came after that as we go back into the bull market. So I would be looking for that.
+[5:18] Now I'm sure someone's going to ask about it. So you know could we argue that there's sort of like a trend line heading down here and maybe we're closer
+[5:27] than we think? I think if you connect the dots, you can see we already broke through it. Also over here, it ended up going higher. So, I would I would just
+[5:34] say like look at the range that it's gone up to. Um, and you know, last cycle it went all the way up to around supply
+[5:44] and loss was around 55%. Currently, it's around 51. Okay. Cycle before that it went to 60.
+[5:55] cycle before that it went to 64 and you know the one in 2011 went all the way up to around 54.
+[6:08] So I wouldn't get too greedy here. You know, usually the right strategy is to start dcaing Bitcoin
+[6:14] after the June low and and just being aware that, okay, the market might wreck you in Q4, but as long as you're okay
+[6:21] getting wrecked uh by the market, which you should be if you're in crypto, uh then it's not really that big of a deal.
+[6:27] I mean, you know, I bought Bitcoin over here in the summer of 2022 and then I got wrecked and and then it didn't matter, right? and I bought Bitcoin in
+[6:35] the summer of 2018 and I got wrecked and and then it just didn't matter. So that's kind of the argument is is you
+[6:44] know usually buying Bitcoin kind of after the June low and then just sort of establishing a a cadence to your DCA
+[6:51] tends to work out the best rather than than stressing out too much about about what's going to happen. But again, you know, just looking at this chart, it's
+[6:59] hard not to look at it and just be kind of mesmerized by it because, you know, the cycles are so clear, like the
+[7:06] four-year cycle is just so obvious and clear that it it's baffling to me just how many people fade it because it's
+[7:14] just such an easy thing, you know? Like, and I'm not saying it'll go on forever.
+[7:19] I'm not suggesting that. But it's one of those things where why fade it, you know? Why? Why fade it when it just
+[7:26] continues to work out? Um, so my guess is we'll likely spend, you know, some time with these metrics crossed over
+[7:35] each other like they are right now, but probably only a few months and and then once we get out into say 2027, 2028,
+[7:42] hopefully we'll see uh the cycle continue. And my guess is the biggest critics of the 4-year cycle this year
+[7:50] will become the biggest cheerleaders of it later this year. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up,
+[7:57] check out the sale on Into the Cryptoverse Premium at into the cryptoverse.com, and I will see you guys next time. Bye.

@@ -1,0 +1,74 @@
+# #64 | Bitcoin: A Decision Will be Forced
+Date: 2026-08-03
+Duration: 7:53
+URL: https://www.youtube.com/watch?v=WRftdLFrepU
+Transcript Source: show_transcript
+Segments: 61 | Words: 1618
+Crypto/TA/On-Chain Indicators (4): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; MVRV / MVRV Z-Score; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (1): DCA / Accumulation Strategy
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and how a decision will eventually be forced. If you guys like the content, make sure you subscribe to the channel,
+[0:12] give the video a thumbs up, and check out the sale on into the cryptoverse premium at into the cryptoverse.com. As always, uh we got a lot of people
+[0:21] signing up for the conference, so it's great to see. I'm looking forward to seeing you guys there. Uh make sure you check it out if you have not gotten your ticket yet. the ITC conference investing
+[0:28] through the cycles in Miami November 20th through the 22nd. Link is in the description below or the pinned comment.
+[0:35] Bitcoin is currently trading at around 635.
+[0:38] And as you can see, in about 9 seconds, we're going to get an update to both the bare market resistance band and the 200E moving average. So, let's awkwardly just
+[0:46] wait. 3 2 1 and zero. So, now we have a new candle. The bare market resistance
+[0:53] band is currently at around 69K. The 200E moving average is around 63.7K.
+[1:00] Now I think we technically did we close above it last week. So last week the 200 week was at 63.5.
+[1:07] So 63,551 and Bitcoin closed at 63,500. So a little bit below it, but you know pretty
+[1:16] pretty much near it. But the argument of the video is is this is going to be a very short video. Um you know we have a newborn in the house. I'm not sleeping a
+[1:24] whole lot right now. So, we got to make this one short and sweet. You got two things happening, right? You have the bare market resistance band kind of
+[1:32] coming down. You got the 200E moving average coming up and you're going to have a decision,
+[1:39] right, that that is going to have to be made before the end of the year in my opinion, right? and and and probably within the next couple of months because
+[1:47] there's only so much longer that the bare market resistance band can go down and the 200E moving average can go up before a decision has to be made.
+[1:58] Are we going to break above the bare market resistance band or are we going to break below the 200E moving average?
+[2:04] Now, in order for a lot of the onchain indicators to reset, it would imply going a little bit lower, right? Like if
+[2:12] you look at historically and a lot of people get upset when I talk about this stuff and I can't for the life of me figure out why. Like I you know these
+[2:19] are just onchain indicators that everyone could look at. You know it's not like you don't have access to the
+[2:26] same uh to the same things. I mean you can look up what the MVRV score is and you can see how it tends to bottom out below zero and it is not there yet. It's
+[2:35] pretty close. I'm not suggesting that you can't DCA Bitcoin. normally DC seeing in the second half of mid-term years is the right long-term strategy,
+[2:43] but without sort of another move lower a little bit later in the year, it would still leave some of the
+[2:51] onchain indicators not fully reset. Now, if you look at 2022, Bitcoin got below the 200E moving average, worked its way back up, had a
+[3:00] red week just like we had right there, and then had a green week and and that green week occurred early August. and
+[3:07] then you had a larger drop down. Now, if you look at 2018, the drop occurred basically right when
+[3:15] you got into August. So, I can't begin to tell you, you know, exactly what week it's going to occur before Bitcoin likely heads back down below 60K. Like,
+[3:24] I don't know exactly what week it's going to occur. But, I would also say this, there's no guarantee that you make it back up to these levels. I know it
+[3:32] looks like it's obvious and like I would say, "All right, yeah, that would make sense." But in 2022, we didn't make it to the bare market resistance band before getting the August correction,
+[3:40] right? We got close, but we didn't actually hit the bare market resistance band again until October. And by the time we hit it, it was actually a lot
+[3:47] lower than the price of Bitcoin was trading in August because the bare market resistance band continued to come down. So, I'm not here to promise you
+[3:56] any short-term price action. Again, as I've said before, short-term price action is akin to geometric bounty in motion. It's a random walk. You cannot
+[4:03] hope to predict it. What I am saying is that these two levels are going to force Bitcoin to make a decision and once the
+[4:12] decision is made, volatility is going to pick up a lot. The way it historically has worked is, you know, volatility like dies off in the summer and then you get
+[4:21] a drop and then it kind of resets everything and then you go up. You can see it happened in 2022, it happened in 2018 and and then it happened again in
+[4:29] like, you know, in 2014. And so you could argue that volatility has just kind of died out. And when you look at
+[4:35] the year-to- date ROI of Bitcoin in 2026 and compare it to the average of prior midterm years and overlay one standard
+[4:44] deviation to that average, we're basically tracking the average, just slightly elevated. And you can see that we're kind of starting to enter the window of weakness. There's still, you
+[4:53] know, maybe like a latent week. there's still like a potentially a week left where Bitcoin could show some strength if it wants to, but I would say by mid
+[5:01] to late August, you would really start to expect that window of weakness to kind of open back up. We've been in a window of strength for the month of
+[5:09] July. And the reason we said we're likely going to see a month of a window of strength in July is because oftentimes July midterm years, look at
+[5:17] July 2022 up 20%. July 2018 up almost 40%. this July up 7%. A lot of times
+[5:25] July is green for Bitcoin and this time proved no different. The problem is every prior midterm year was red for August. Negative 15% in 2022, negative
+[5:34] 15% in 2018, negative 18% in 2014, even in 2010, negative 5%. So, you know, if
+[5:42] Bitcoin were to drop just say 10% or so over the course of the month, that basically puts it at a slightly new low,
+[5:50] you know, and I I'm not saying it has to go that low right now, but and maybe it goes up first before it comes down, but the point is is like this is how it's
+[5:57] normally played out. And there's a lot of people, as always, um I think they meet, you know, probably twice a week on Twitter. Uh they have a mental
+[6:06] gymnastics class where they go through how if everyone's predicting something to happen then it won't happen. But then all this stuff just keeps on happening
+[6:13] anyways. Like I can't tell you how many times they've said this like oh it won't it won't find a low in February. Just because it does that all the time doesn't mean it will or it won't top in
+[6:22] Q4 because everyone's expecting the four-ear cycle to play out. Therefore it won't. And then it did anyways. And then the whole sell in May and go away,
+[6:29] right? Which we talked about. Normally May is a local top in midterm years.
+[6:34] Sometimes it occurs a little bit sooner, but oftentimes May can be a local top, April, May time frame. And it did it once again. So you can go meet with the
+[6:43] Mental Gymnastics Club and maybe they'll be right. Like I don't know. But I mean, the point is is this stuff just keeps on playing out the same way it always plays
+[6:52] out. And I got too many other things going on in my life to care too much about, you know, if I'm going to get the right week. Exactly. Um, so those are my
+[7:02] views, right? Those are my views. We'll see how it plays out. Uh, you guys know my thoughts. If you guys like the content, make sure you subscribe, give the video a thumbs up, and again, hope
+[7:10] to see you at the ITC conference. We placed it near the end of November. The reason it's near the end of November, I was wanting to do it late enough in the year where either the market cycle
+[7:18] bottom is in or it's really close to being in. And I think by the end of November, it's either going to be in or really, really close to being in. I'd love to see you guys there. Check it
+[7:26] out. We're even going to have an ITC party. Um, now that's open uh to the all the tiers. Now, as as people continue to
+[7:33] to sign up, I you know, we might be uh limited on room. Um, we're not limited yet on the room. We have a big enough
+[7:41] space to still have people, but as people continue to sign up, I'm not really sure what that's going to look like, but I would encourage you guys to go check out the page, check out the speakers. Thank you guys for tuning in.
+[7:51] Subscribe, and I'll see you next time. Bye.

@@ -1,0 +1,129 @@
+{
+ "id": 127,
+ "file": "127_2026-03-16_W_YasiLxgJ4_Bitcoin_Dubious_Speculation.txt",
+ "title": "Bitcoin: Dubious Speculation",
+ "date": "2026-03-16",
+ "duration": "15:27",
+ "url": "https://www.youtube.com/watch?v=W_YasiLxgJ4",
+ "speaker": "Benjamin Cowen",
+ "summary": "With BTC around $74K, Cowen says 2026 is still following the midterm-year script (February low, March rally, YTD ROI within one standard deviation of the average) and expects the March rally to form a macro lower high below the bear market resistance band (~$82-83K), followed by weakness into summer. Some indicators (low RSI) look bullish, but classic bottom signals (price below realized/balanced price, MVRV Z-Score below zero) have not occurred.",
+ "key_takeaways": [
+  "Bear market resistance band at ~$82-83K; BTC could reach $80K or slightly above without breaking the lower-high structure.",
+  "Current downtrend is ~17 weeks old vs 24 weeks in 2019; he expects it to last longer, in proportion to the long prior uptrend.",
+  "He copes with midterm years by investing in other markets: BTC is down 13% vs S&P 500, 34% vs energy, 27% vs gold and 25% vs silver this year."
+ ],
+ "items": [
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's template that US midterm years are bearish for Bitcoin, with recurring timing of lows and rallies.",
+   "how_used_here": "February lows in 2014, 2018, 2022 and 2026 led to March highs that became macro lower highs. As in 2022 (Russia-Ukraine), the higher low came with a geopolitical conflict (US-Iran); 2022 then swept the early-March high and fell into April-May.",
+   "evidence": "[1:19] most likely outcome for Bitcoin in midterm years is to find a low in February"
+  },
+  {
+   "name": "Year-to-Date ROI",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's percentage return since January 1, overlaid on the historical midterm-year average.",
+   "how_used_here": "2026 is still well within one standard deviation of the average midterm-year path, so things are tracking as they normally do.",
+   "evidence": "[1:55] we are still well within one standard deviation of"
+  },
+  {
+   "name": "RSI (Relative Strength Index)",
+   "type": "indicator",
+   "what_it_is": "Momentum oscillator (0-100) showing how overbought or oversold price is.",
+   "how_used_here": "One of the indicators more confident that the low is in: RSI is very low and has been for a while on multiple timeframes.",
+   "evidence": "[2:44] it's really low and it has been for a while on multiple time frames."
+  },
+  {
+   "name": "Realized Price",
+   "type": "indicator",
+   "what_it_is": "The average price at which all bitcoins last moved on-chain, i.e. the network's aggregate cost basis.",
+   "how_used_here": "In bear markets BTC normally drops below realized price; it has not yet, so bottom signals still leave something to be desired.",
+   "evidence": "[3:02] below the realized price and the balance price in bare markets."
+  },
+  {
+   "name": "Balanced Price",
+   "type": "indicator",
+   "what_it_is": "On-chain valuation model (shown on the terminal price chart) that has historically marked deep bear-market bottoms.",
+   "how_used_here": "BTC normally falls below balanced price in bear markets and has not done so yet.",
+   "evidence": "[2:53] the balance price. Well, we have to go to the terminal price to find that."
+  },
+  {
+   "name": "MVRV Z-Score",
+   "type": "indicator",
+   "what_it_is": "On-chain valuation measure comparing market value to realized value, standardized; below zero marks deep undervaluation.",
+   "how_used_here": "In midterm years it typically drops below zero; right now it is bouncing at the same level it bounced at in 2019.",
+   "evidence": "[3:27] right now, it's actually bouncing at that same spot it bounced at in 2019."
+  },
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA / 21-week EMA band acting as overhead resistance when price is below it in a bear market.",
+   "how_used_here": "Currently ~$82-83K. BTC is not expected to hold above it durably in a bear market; a close above (as in 2022) would likely not be sustained. A rally to the band followed by a drop is possible.",
+   "evidence": "[4:42] the bare market resistance band is currently at around 82 to $83,000"
+  },
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "Reading trend from the sequence of highs and lows; bear markets print a series of lower highs.",
+   "how_used_here": "BTC still respects its lower-high structure and could reach $80K or slightly above without breaking it. 2019-20 had five or six lower highs (even the breakout was a fakeout); this bear has not reached three yet.",
+   "evidence": "[5:04] very much respecting this lower high structure."
+  },
+  {
+   "name": "Trendlines / Chart Patterns",
+   "type": "indicator",
+   "what_it_is": "Drawn lines and recurring shapes such as bear flags used to frame price action.",
+   "how_used_here": "Current price action looks like a bear flag, which he agrees with, but at the end of a bear market a bear flag can break upward, as it did at the end of the last one.",
+   "evidence": "[5:34] at the end of the bare market, the bare flag can break"
+  },
+  {
+   "name": "Time from Cycle Top / Bottom",
+   "type": "indicator",
+   "what_it_is": "Measuring how long a downtrend or uptrend has lasted and comparing it to past cycles.",
+   "how_used_here": "In 2019 the downturn lasted ~24 weeks (~6 months); the current low came after ~17 weeks. As 2019's up and down legs had similar lengths, he expects this downtrend to last longer, matching the long prior uptrend.",
+   "evidence": "[7:42] the current low is actually about 17 weeks not 24 weeks."
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year cycle of a post-halving-year Q4 top followed by a bear market.",
+   "how_used_here": "Despite mental gymnastics that this cycle was different, BTC topped in Q4 as usual and found a February low as usual, so he does not fade a March lower high.",
+   "evidence": "[11:58] Bitcoin still topped when it always does."
+  },
+  {
+   "name": "Invest in Other Markets During Midterm Years (Opportunity Cost)",
+   "type": "strategy",
+   "what_it_is": "Keeping some Bitcoin but allocating to assets in their own uptrends instead of sitting all in cash during Bitcoin's weak midterm year.",
+   "how_used_here": "He holds some BTC but deals with FOMO by investing in other markets; cash beats crypto in midterm years but is not necessarily better than other assets, so consider opportunity cost.",
+   "evidence": "[13:43] ways that I get through midterm years is by investing in other markets"
+  },
+  {
+   "name": "BTC vs S&P 500 / Nasdaq",
+   "type": "indicator",
+   "what_it_is": "Bitcoin divided by the S&P 500, showing relative performance versus stocks.",
+   "how_used_here": "BTC is down 13% against stocks this year.",
+   "evidence": "[14:06] Bitcoin's down 13% against stocks, right?"
+  },
+  {
+   "name": "BTC/Gold Ratio",
+   "type": "indicator",
+   "what_it_is": "Bitcoin priced in gold.",
+   "how_used_here": "BTC is down 27% against gold this year.",
+   "evidence": "[14:14] If you look at Bitcoin against gold, Bitcoin's down 27% against gold."
+  },
+  {
+   "name": "Energy Stocks",
+   "type": "macro",
+   "what_it_is": "Equities of oil, gas and energy companies.",
+   "how_used_here": "BTC is down 34% against energy this year, one of the assets he was more optimistic on coming into 2026.",
+   "evidence": "[14:06] If you look at Bitcoin against energy, it's"
+  },
+  {
+   "name": "Silver",
+   "type": "macro",
+   "what_it_is": "Precious metal price.",
+   "how_used_here": "BTC is down 25% against silver this year.",
+   "evidence": "[14:22] against silver, Bitcoin is down 25% against silver."
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+# #105 | Bitcoin: Dubious Speculation
+Date: 2026-05-14
+Duration: 24:16
+URL: https://www.youtube.com/watch?v=zKHgKnv51r0
+Transcript Source: show_transcript
+Segments: 186 | Words: 4466
+Crypto/TA/On-Chain Indicators (5): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Bitcoin / Stablecoin / USDT Dominance; RSI / MACD / Fibonacci / Heikin-Ashi / Pi Cycle / Volume; BTC Valuation Ratios (BTC/Gold, ETH/BTC, Volatility)
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (1): Fibonacci Retracement Tool
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin dubious speculation. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up,
+[0:12] and also check out the sale on into the cryptoverse premium at intothecryptoverse.com.
+[0:19] Bitcoin is still pushing up against its 200 day moving average. And one of the things that we've previously pointed out
+[0:27] are obviously similarities to prior bare markets, but there have been two bare markets where Bitcoin did get above the
+[0:36] 200 day moving average for a brief period of time. I think it was about a month um in in both cases. So, we'll
+[0:44] take a look at those. But the first thing I want to do is talk about sort of the structure of of the bare market and
+[0:52] how when you have these lows in February of midterm years, February 2026,
+[1:00] right? January, February of 2022, February of 2018, and then February of 2014, you will have these longlasting
+[1:10] counter trend rallies that can last for several months. The one in 2014 lasted all the way into June. In 2018,
+[1:19] you can see that we did not put in a lower low until almost July after a counter trend rally that kind of stalled
+[1:26] out in May. And then last time was sort of the shortest counter trend rally as it topped out in March. So when you look
+[1:34] at just the 200 day moving average, you can see often times that Bitcoin will stall out around the 200 day moving
+[1:42] average in midterm years. You can see that it happened in 2018, 2022, and that's where we currently are in 2026.
+[1:50] But I I don't want to have tunnel vision and assume that it can't fall when we have seen it fall before. I remember in 2014 it fell and we went above the 200
+[1:59] day moving average as you can see and once we got really above it in June, we stayed above it for about a month or so
+[2:07] before coming back down. And then we also got above it in 2019 a couple of times. And we've made plenty of comparisons uh to the current bare
+[2:16] market to the one that actually played out in 2019. This slow begrudging move higher before you ended
+[2:24] up getting a a recession. And one of the reasons we compare to 2019 is because when Bitcoin topped in June of 2019, it topped about two months before
+[2:32] quantitative tightening ended. Bitcoin topped in June. QT ended in August. In this cycle, Bitcoin topped two months before QT ended. Bitcoin topped in
+[2:41] October. QT ended in December. And what happened in 2019 after the top is Bitcoin had about a a 52 to 53% drop.
+[2:51] Very similar to what we just had, right?
+[2:52] About a 52 to 53% drop as measured from the high before you started to get that counter
+[3:00] trend rally. And and last cycle from 2022, you can see also about a 52% drop before that counter trend rally back up
+[3:08] to the 200 day moving average. So, look, there's certainly a chance that Bitcoin stalls out at the 200 day moving average, but we have seen it go above it in the past, and I'm not going to just sit here and pretend like it can't
+[3:16] happen. So, in this video, we'll talk about what happens if it does get past it. Like, what does that actually look like? And
+[3:24] what would the timing of that be? Well, if you look, and this is really dubious.
+[3:28] If you look on the daily time frame, there's been a pattern that seems to be repeating every couple of weeks or so, where in week one of the pattern, you go up in the beginning part of the week.
+[3:40] You form a top, go down Thursday, Friday, and then sort of wick back up and then you go down Monday, Tuesday, Wednesday, right? So, it's up Monday,
+[3:48] Tuesday, Wednesday, kind of stall out through the weekend, and then down Monday, Tuesday, Wednesday, and then you go up,
+[3:55] take it out, and then you're kind of right back to where you started. And then the pattern repeats itself, right?
+[4:00] You go up Monday through Wednesday, stall out through the weekend, come back up, sweep the high, back down, and then
+[4:07] back up. So, this pattern, right? So, if you think about like this being your Let me do numbers instead. 1
+[4:15] 2 3 and four.
+[4:21] So you see the pattern, right? 1 2 3 and four. And then of course this being again um you you get your move up and you go up to five. And then the pattern
+[4:29] repeats, right? One, two, three, four, and now we're sort of
+[4:36] approaching that that five mark. And once you get to that five mark, then Bitcoin has to decide if it's going to break out or if it then just stalls out.
+[4:44] Okay, so in this case, in this case, Bitcoin is really close to breaking through the 200 day moving average. You can see it
+[4:52] actually looks like it just it actually hasn't even technically tagged the 200 day moving average yet, but we know it went past it in 2019. We know it went past it in 2014. And when you look at
+[5:00] Bitcoin on the monthly and you look at like monthly hyenashi candles, the things that one of the things that 2019
+[5:08] and 2014 had in common were the monthly hyenashi candles briefly turned green.
+[5:14] You can see in 2014 and in 2019. In 2018 and 2022, they did not turn green in the
+[5:23] middle of the bare market, right? They they just stayed red throughout the entire bare market. So, if this were to close green, it does start to draw more
+[5:30] resemblances to what we saw back in 2019 and in 2014. There was something else I was looking at. I I would say that so the 200 day moving average is certainly
+[5:38] a resistance level. Uh if we get through it, what would be kind of the next stopping point? Well, if you look at all
+[5:47] the prior bare markets, let's suppose you didn't know where the low was, okay, in prior bare markets, because you
+[5:55] didn't, right? Right? I mean, and let's just go through each one. So, we're going to start with 2014.
+[6:01] Imagine you thought the low was February.
+[6:06] Okay. When you look at this fib retracement tool, where did the rally stall out at? Where where did the rally stall out at? It started out as it
+[6:16] retraced back to this 382. Maybe a little bit below it, but it almost reached it. If you take the April low,
+[6:23] right? But if you go to the April low, where did that rally stall out in terms of this fib retracement? It stalled out again at the 382. You see that? And
+[6:32] sometimes we wicked above it. It's not like it was a perfect match, but we we did sometimes go above it. So you can see how when you're in these bare
+[6:39] markets, when you use that low as sort of the low to measure the fib retracement tool from, you'll find that Bitcoin rallied up to the 382. If you
+[6:48] look at 2018 and you and you thought that February was the low, you took this fib retracement tool and you look to see
+[6:57] where Bitcoin rallied after hitting this level.
+[7:01] You can see it also went up to the 382, wicked above it slightly, but that's ultimately where Bitcoin stalled out.
+[7:09] We're going to skip 2019 and then we're going to come back to it. uh in 2022 when Bitcoin had this big drop into January, late January, early February.
+[7:18] This technically was late January. You can see that Bitcoin rallied up and then stalled out around the 382. So a lot of
+[7:26] the rallies stall out at the 382. The interesting thing though is that in a lot of these prior rallies that corresponded to the 200 day moving
+[7:34] average, right? So it corresponded to the 200 day moving average in March 2022. it corresponded to the 200 day moving average. Um, well, I guess it
+[7:42] didn't in in 2018 because we had barely even gone below the 200 day moving average. The 200 day moving average provided resistance later on in May, which is where we are right now, but the
+[7:50] counter trend rally happened a lot quicker, right? It it topped by March and then we came back down. This time, we haven't done that, right? We're we're
+[7:58] still over here in like the sort of the the May time frame. Still resistance at the 200 day moving average, but that 382
+[8:05] had already triggered. And then in 2014 you can see that we hit that 382 in June
+[8:13] of 2014. So then it sort of raises the qu and and by the way back then we we hit the 382 in June and we were uh just above the 200 day moving average right?
+[8:23] So we just went above it for a brief period of time uh in June and and then we and then we stalled out. So let's
+[8:31] look at it today like where is Bitcoin with respect to this today?
+[8:36] So let's take a look. So as measured from the high, if you take the fib retracement tool and you go here, you
+[8:43] bring it down, you can see that Bitcoin is struggling to get through the 200 day moving average. If it does get through
+[8:52] like 2014, that 382 might come into play, which is right around 85, right?
+[9:00] It's right around 85K.
+[9:02] So again, in 2014, it did get through and then it found resistance at that 382 level
+[9:10] approximately, right? Like give or take a few percent. It's not an exact science. I could be wrong, right? Maybe we're not in a bare market, but it's not
+[9:18] my base case. And one of the things I have to do is try to remain level-headed because on one hand, it looks like a
+[9:25] bare market to me. On the other hand, you know, you have people screaming at you constantly day in and day out that you're wrong and and you know, you're
+[9:33] you're missing out on this major bull market. But I always look back and I'm like, well, is it doing anything different than it previously did? Some of the times we sell out at the 200 day.
+[9:43] Sometimes we go slightly above it and then we find resistance at the 382. Where it gets a little tricky is 2019.
+[9:49] And and one of the reasons for that 2019 comparison, as I've mentioned previously, is if you if you just overlay it, the QT ending bare market chart, the 2019 rally to the current
+[9:58] one, like it it does track relatively well. And in this case, if it were to continue to track, you know, that you could still see the rally extend. But
+[10:06] what's interesting is when we got the retracement back, then
+[10:15] we rallied close to the 382 to the 200 day. We got close, we we hit the 200 day, came back
+[10:22] down to the 0 236. And if you guys remember, this was what we talked about how we went back down to the bull market support band, right? So, I told you guys
+[10:31] a few weeks ago, I was like, "Look, if we're going to go above the 200 day moving average, we'll probably back test the 21week EMA first, and you you can see that we have, right? We we went up
+[10:40] to the 200 day moving average, we came back down to the 21week EMA, and now we're back up." And this pattern was a pattern we had seen play out not only in
+[10:48] 2019, right? Right? If you look at 2019, what you'll see is we went up to the 200 day moving average, got rejected, came back down to the 21 we came and then went
+[10:57] through. We gave we went to the 382, but then we went all the way back up to the 0.5. So, we actually even extended it beyond the 382.
+[11:09] So, if we're here, if we're here, right, then
+[11:17] that took another two weeks or so, right? It would get you to the beginning of June essentially, um, which is
+[11:25] essentially where Bitcoin started out at in 2014, right? It rallied into the the
+[11:32] very beginning of June. and and June has an importance in terms of it. It is often a a turnaround point for the
+[11:39] markets regardless what way the market is going. So sometimes if the market goes up into June, it marks a high like
+[11:46] in 2014 and in 2019, but if the market is going down into
+[11:53] June, it tends to mark a low like in 2018 and in 2022. So it it's kind of like
+[12:01] Bitcoin dominance in the sense that you guys know how every September Bitcoin dominance typically will adjust course.
+[12:08] So if Bitcoin dominance is going up into September, it then usually starts to go down on the other side of it. If it's going down into September, Bitcoin
+[12:16] dominance then usually goes up on the other side of it. So this is one of those things where because Bitcoin is
+[12:23] still rallying and it's already miday, it becomes increasingly difficult for a low to form in June if Bitcoin doesn't
+[12:31] start going down soon. And so if it doesn't start going down soon, then I think you you sort of defer to the idea of it going up into that month, that
+[12:40] marking the high and then you roll over because and I know this it maybe it sounds like cope if you've been bullish and I I can I can understand that. I
+[12:48] empathize with that. But when when you had this move in 2014, you know, Bitcoin had that rally into June and then the
+[12:57] next major low occurred in October, which is when I would think a a potential market cycle low for Bitcoin
+[13:04] could be. Um, and yes, technically it went lower in April, but you have to remember that despite it going lower in
+[13:11] April, it only was lower for like a couple of days, more or less after the February low, Bitcoin generally trended up into June and then down into October.
+[13:22] So, I I don't want to lose sight of that. Um, but I also don't want to sit here and say that like I know I'm right
+[13:30] because I don't. I mean this is my expectation is that in bare markets you have a couple of very convincing counter
+[13:37] trend rallies. Uh we had we had two in 2022 right we had the one over here early in the year and then we had one
+[13:46] later in the year and in 2018 we had one really early in the year. We had this one right here and they were all relatively convincing but they didn't
+[13:54] really yield anything. Even in 2019, you could argue we had a couple of very convincing counter trend rallies that eventually led to lower prices. So, it's hard to get on the bull bandwagon.
+[14:05] Um, as as easy as it might seem, you know, like if you're like looking at the chart like, well, it's going up and to the right. Why can't it continue to do that?
+[14:14] The other thing, too, is if you if you just kind of connect the dots on this channel here, you can see that by about early June, it would correspond to
+[14:22] around 85K. I'm not saying it would take that long to get there, but um just something to consider. So, I think for
+[14:28] me, like unfortunately, I stay in the bear camp. And I've said for a long time, you could easily see Bitcoin back
+[14:36] at 80K, could go even higher. I mean, in 2019, it basically rallied all the way back up to the prior high before it
+[14:45] stalled out, right? I mean, imagine how crazy that would get if we went all the way back up into the '9s. I don't know where it's going to stall out. I want to be clear. I'm not I don't have a crystal
+[14:54] ball. What I am saying and I think most people can understand like can appreciate the view is that it it would
+[15:02] seem to me like the most likely outcome is that it will likely go down into Q4.
+[15:08] Just like Bitcoin went up into Q4 of 2025, it'll likely go down into Q4 of
+[15:14] 2026. It is very difficult to time the exact shift in momentum. In 2018, it
+[15:21] occurred in May. In 2014, it occurred in in June. And you know, I don't know exactly when it's going to occur this
+[15:29] time, but I would guess that it'll play out in a similar fashion. Now, some people say, well, what would be the catalyst for it? Like, why why does it
+[15:38] have to go down? Well, it doesn't have to, but one of the things that caused it to go down in 2018, you had an initial correction by Bitcoin, but then you had
+[15:45] a correction later in the year, too, even after Bitcoin rallied up. By the way, for those that are a fan of the 10x analysis, and if you're not familiar
+[15:54] with what I mean by the 10x uh analysis, it's basically just that like what's happening now is just essentially 10x
+[16:01] from what it did back in 2018 and also in 2019. how Bitcoin found support at 6K and in 2019 also 6K and then this time
+[16:11] it was 60K and back in 2018 after finding support at 6K Bitcoin actually rallied all the way back up to
+[16:19] almost 10K and then in 2019 it did rally up to 10K. So I'm not here to tell you
+[16:25] that Bitcoin, you know, it can't ever go up when you have these these rallies.
+[16:31] Obviously it can't. It's just that I've live I mean I lived through both 2018 and 2019 and I got drawn into those rallies as
+[16:39] well and then I ultimately saw them fade. So, so what would be the narrative, you know, regardless of whether the price tops out, whether it's
+[16:46] the 200 day moving average, whether it's 85k, whether it's even in the '90s, right? What would be the narrative for
+[16:53] it to actually go back down? Well, my guess is that the narrative would be related to the stock market and and kind
+[17:02] of how the stock market played out in 2018. So, in 2018, in the midterm year, uh, Trump was president. We had a
+[17:09] correction early in the year and then we had a correction later in the year and it was the correction later in the year
+[17:15] which led to Bitcoin continuing its bare market.
+[17:20] So you had two corrections, one early in the year, one late in the year. Now what I think is happening with the S&P is
+[17:29] it's it's lagging Bitcoin in the sense of like Bitcoin is showing you what it's going to do maybe one or two years early. Look at what the S&P did. First
+[17:38] of all, actually look what Bitcoin did last year. Bitcoin had a correction first early in the year and then late in
+[17:45] the year. You see that first one early, second one late. When Bitcoin found support
+[17:53] in late March, early April of 2025, it was slightly above the prior low or sorry, the prior high, slightly above
+[18:01] it. Now look at the S&P 500. Where did it just find support in late March, early April?
+[18:09] Slightly above the prior high. Kind of the same thing. Now, back then after Bitcoin rallied,
+[18:18] right after Bitcoin rallied off of that low off the low here, it rallied from early April
+[18:26] into May into late May, brief correction and then a little bit higher and then it topped in October and came down into Q4.
+[18:38] Um, and so you had you had sort of those two corrections. you had one early in the year and one late in the year and and
+[18:45] the same thing occurred with the S&P 500 in in 2018. You had a correction early in the year and a correction late in the
+[18:52] year. Um, and it was the second correction by the stock market that then kind of took Bitcoin down arguably.
+[18:59] So, and by the way, I mean, I I don't know exactly where the S&P is going to find a high for the year. Uh, it still is is generally tracking some of the
+[19:06] correlations we've we've talked about previously. um and how if it were to follow Bitcoin last year, then it would
+[19:13] find a low after the 10% drop. Remember, we said to expect this 10% drop. We could have a rally after that to
+[19:21] all-time highs. It didn't have to be an all-time high, but it was. And then in order for it to be a top, it has to take place over a long period of time. It
+[19:29] can't it's not an event that takes place in a single day. It's an event that takes place over a long period of time, exactly how Bitcoin did, right? And if
+[19:37] you think about how Bitcoin played out last year, you had the highs, you had a big drop, you rallied up to slightly
+[19:44] higher highs, I think from that high,
+[19:51] Bitcoin rallied about another 16% after that first high. So I don't I don't know exactly where the S&P is uh from its prior high.
+[20:01] Yeah, it's only about 7% above it. So, I mean, you can see that that Bitcoin potentially has already given the blueprint. It's just a year ahead in terms of some of the price action. And
+[20:09] you could argue the reason why Bitcoin has been bleeding to the stock market is because it's more sensitive to monetary policy and and potential tighter monetary policy than the stock market.
+[20:18] And that's why it's bleeding to stocks for the last 6 months. is because as we've essentially priced out all the
+[20:25] rate cuts in 2026 and now started to price in potentially some rate hikes in 2027, you're seeing the riskier assets.
+[20:35] You're seeing the crypto market struggle a lot more. Yeah. I mean, I know it's been going up recently, but for the most part, for the last 6 months, it has
+[20:42] struggled, whereas the S&P hasn't struggled nearly as much. And if you look at the valuation of Bitcoin
+[20:50] against the stock market, what you'll notice is that it's it's basically testing its own bull market support band. And this is something that that
+[20:59] Bitcoin has done several times in prior bare markets. Right now, in 2019, it did get past it and then and then the
+[21:08] recession hit. Right? So, those are my views on the market. I mean, I honestly like I mean, I'm I'm pretty tired these days because again,
+[21:16] as I said, we have we have the newborn and I know people are are are calling me out and whatnot and that's fine. This is their time in the sun and I you know, it
+[21:23] certainly makes sense to let them have it. But from a from sort of a a larger market perspective, it's hard to get on the bull train when
+[21:33] you can see countless example after example of example, 2014, 2018, 2022,
+[21:40] also even 2019 where every single rally failed and eventually we went lower and
+[21:47] in 2019 we even went above 10K, right? I mean, imagine how crazy it would get. We went above 100K. So for me, the midterm
+[21:55] year for Bitcoin is the year to invest elsewhere, except for maybe by the end
+[22:03] of the year. If Bitcoin is trading at at sort of a a more what looks to be like a more durable bottom that every indicator is kind of triggered that, hey, this
+[22:11] could be the bottom, it makes sense to be invested elsewhere to me. That doesn't mean I don't own Bitcoin. I still do own some, not nearly as much as I did in the bull market. And what I
+[22:20] mean by this is if if you look at the valuation of of say Bitcoin against say the S&P 500, right? Like I
+[22:27] own index funds. I haven't sold any of my index funds. Even though I do think we're in a late business cycle environment, I'd like to see more evidence of of a more durable top.
+[22:36] Bitcoin is down 14 to 15% against the stock market this year. It is down 13 to 14% against gold.
+[22:46] It is down about 27 to 28% against energy. And the list goes on and on and on. Even silver, even though silver had
+[22:54] a big correction. Bitcoin is down 20 to 21% against silver. So going into this year, if you went in with the mindset
+[23:02] of, hey, I'm going to fade Bitcoin and I'm going to focus on the assets that normally do well in mid-term years, you're actually doing better, right? And
+[23:09] I I I mean, I know people are just going to scream at that, but you are, right?
+[23:13] You are. It's it's easy to get drawn in to count downturn rallies because they can last for so long, but then you still
+[23:21] look at it and you're like, well, you know, technically it was still better to be in the stock market and the energy market and even in manufacturing and in gold and in silver. It was better to be
+[23:28] in all those things than to be in Bitcoin this year. In the middle of a counter trend rally, we're near even near the end of it. It can feel like
+[23:35] that is called into question. But historically, something happens in the back half of the year that that then
+[23:43] historically has led to Bitcoin going lower. So those are my thoughts. Again, this is not something that we can rush.
+[23:52] If Bitcoin goes past the 200 day moving average, then I think you look towards 85K. If it gets rejected at the 200 day moving average, then it just makes it a
+[23:59] lot simpler. But this market has is is everything but but simple. We're going to go ahead and wrap it up there. If you guys like the content, make sure you
+[24:07] subscribe to the channel, give the video a thumbs up, and check out the sale on Into the Cryptoverse Premium at into the cryptoverse.com. I'll see you guys next time. Bye.

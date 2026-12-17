@@ -1,0 +1,75 @@
+# #71 | Inflation and Bitcoin
+Date: 2026-07-14
+Duration: 7:56
+URL: https://www.youtube.com/watch?v=rWfLRMiyQVY
+Transcript Source: show_transcript
+Segments: 62 | Words: 1514
+Crypto/TA/On-Chain Indicators (2): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the macroverse.
+[0:04] Today we're going to talk about the most recent inflation report and talk about the ramifications for Bitcoin. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and check out the sale on Into the Cryptoverse Premium at into the cryptoverse.com.
+[0:19] And as a reminder, I look forward to seeing you guys at the first ITC conference in Miami, uh, November 20th through the 22nd. Links in the
+[0:28] description below. We just got the recent inflation report. And I don't know if you guys remember, but a few
+[0:35] weeks ago, we talked about how what would likely happen for Bitcoin is that we would find a low late June or early
+[0:42] July. we would then rally and then sell off into mid July around the CPI report, but that the CPI report would likely
+[0:51] come in a lot cooler than expected and then that would sort of fuel the rally a little bit longer, maybe into like late
+[0:58] July, even as late as like early to mid August. And one of the things we talked about with that is that you don't actually need a narrative for it. Like
+[1:06] you can see that's exactly how it played out in 2018. We set a low in in late June, early July. We got a little bit of
+[1:13] a rally, sold off into mid July, got a larger rally, and then gave it all back in August and going into September. So, I it's a pattern we have seen before
+[1:23] and I know that that's sort of the narrative being assigned, but look, we've seen this before. You know, we've seen essentially the same thing. And so,
+[1:31] when you look at where the headline inflation came in at, it came in at 3.5.
+[1:36] Last month, it was 4.2. Consensus was like 3.8 or 3.9. So
+[1:43] here we are coming in below expectations and the market likes it. Now core inflation came in at 2.6 and the
+[1:52] forecast was higher, right? 2.8 2.9 and last month it was 2.9. So we've seen inflation come back down uh a little
+[2:01] bit. Bitcoin in the short term is is clearly liking that. But remember from a seasonality perspective, this is what
+[2:08] usually happens. It it really is. Um, if you were to go look at at monthly returns for Bitcoin, right, monthly
+[2:17] returns for Bitcoin the last couple of midterm years, I mean, Bitcoin's up 10% this this July already. 2022, it went up
+[2:25] 20%. 20 2018 it went up almost 40%. So, what you're seeing right now with Bitcoin is still what it normally does.
+[2:35] And the argument is that look, we saw we saw this play out before like we saw how in 2018 Bitcoin set a February low and
+[2:44] then swept the low in late June, early July just like it did in 2026 and then the the rejection over here was in May off the bare market resistance band. So
+[2:53] it's all the same thing. And my guess is that like last in 2018 as Bitcoin kind of kept going back up, it just kept getting rejected by the bare market
+[3:02] resistance band, it squeezed and then forced a direction. This time we're doing the same thing like we're we're basically squeezing here and then it's
+[3:09] going to force Bitcoin to decide all right which way is it actually going to break and so Bitcoin is getting squeezed between the 200WE moving average and the
+[3:16] bare market resistance band. So if you were to kind of extend these out, what I would what I would guess would happen would Bitcoin, you know, could maybe
+[3:24] come back up to the bare market resistance band and come back down and then you get your resolution uh like between the August to, you know, sort of
+[3:32] Q4 time frame in line with what we saw in prior cycles. Now, if you look at the inflation rate year-over-year, I mean, you can see that is a nice pullback,
+[3:40] right, by inflation. That is a nice drop. Um, it's a very welcome drop. A lot of people are are very tired from uh
+[3:48] price increases. Obviously, I am. I know a lot of other people are as well. If you look at the core inflation chart, you can see that it's still been
+[3:56] generally dropping. So, that's good to see. But what I'd like to take a look at is the inflation rate year-over-year per
+[4:03] category. Okay. So, when we look at category, we can figure out like where where is this drop coming from again?
+[4:10] But they're all they're weighted differently. So, here's headline inflation. You can see it's come back down. Look at food and beverage, right?
+[4:17] So, if you look at food and beverage, that dropped, not a lot, but it dropped a little. If you look at at housing,
+[4:25] that had a pretty substantial drop. And remember, housing accounts for like twothirds of it when weighted, I believe. Uh, if you look at apparel,
+[4:32] that also dropped. Transportation dropped, but honestly, pretty positive.
+[4:37] Uh, and and that's been one of the things that has been highly negative uh at at different points during this business cycle. Uh if you look at medical care that also dropped,
+[4:45] recreation actually went up. Education and communication was negative. Other goods and services also dropped. So a lot of things dropped. And the the
+[4:54] things that contribute a lot to CPI like housing dropped considerably. And if you look at the inflation rate year-over-year contribution per
+[5:03] category, because remember they're weighted differently, you can see what I'm talking about, right? If you look at headline inflation now, if you look at food and beverage, you know, food and
+[5:12] beverage going down impacted it. But look at housing. You see how housing had had a had a much lar had had a fairly
+[5:20] substantial impact on on the inflation rate.
+[5:24] Uh transportation also had a big had a big effect. Right?
+[5:29] Last month 1.5 uh for that contribution. This month it was only one. And that was because it while it was inflationary, it wasn't as
+[5:37] inflationary. So the stars have aligned for the inflation report. Uh Bitcoin has certainly liked it in the short term.
+[5:44] Core inflation looks fine as well. I guess the one thing to consider though is down the line you are starting to see oil get a little bit of a bounce here.
+[5:52] Now maybe it's just back testing.
+[5:54] Hopefully it is. I don't I don't necessarily want oil to go to go too much higher um because that would I mean again it would just make the inflation
+[6:02] problem worse. But this is, you know, this is something to watch. And and a lot of times when you get these patterns like this, oil will come down, go back
+[6:10] up, and then come back down. And if the low is in, then then it'll run after that. So I would I would watch for for something like that to play out uh in
+[6:19] the coming weeks. That's a very common pattern uh that you'll see in in a lot of different markets. But I think for now, Bitcoin is still kind of tracking what it normally does in midterm years.
+[6:30] and and despite all the mental gymnastics uh from from the crowds, the July rally happened anyways, you know,
+[6:37] and and it's important to recognize that fouryear cycles do not I mean the bare markets are not just down only just like the bull markets are not just up only.
+[6:45] You have a bare market, you have counter trend rallies. Bitcoin swept the low exactly when it swept the low in in 2018.
+[6:55] And in 2018, the next window of weakness did not really occur until we got into August, late July, early August. In
+[7:04] fact, in 2018, Bitcoin had this nice little rally in April, kind of like what we just got a couple of months ago, and
+[7:12] then it had another smaller rally in in sort of July. So, I I would argue that's where Bitcoin is right now, right? Like, we had the larger rally earlier, right?
+[7:22] We already had the the the the larger rally that occurred. Now, we're probably in a smaller one that could very well again take us to the bare market
+[7:29] resistance band and lead us to that ultimate decision as to which way this thing is going to break. Again, if it breaks down, it would be in line with
+[7:37] market cycle theory and then you would have a low late in the year which would then align to the normal market cycle bottom. If you guys like the content, make sure you subscribe to the channel,
+[7:45] give the video a thumbs up, and again, check out the first ITC conference coming to you in Miami in late November.
+[7:52] Links in the description below. Thank you guys for tuning in and I'll see you next time.

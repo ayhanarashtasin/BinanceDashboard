@@ -1,0 +1,95 @@
+# #147 | Why is Bitcoin Dropping?
+Date: 2026-01-29
+Duration: 10:19
+URL: https://www.youtube.com/watch?v=pxFxcr11dMI
+Transcript Source: show_transcript
+Segments: 82 | Words: 2000
+Crypto/TA/On-Chain Indicators (2): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); RSI / MACD / Fibonacci / Heikin-Ashi / Pi Cycle / Volume
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (2): Time-Based vs. Price-Based Capitulation & Bottom Timing; 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (1): TradingView (Charts / Regression Rainbow / Indicators)
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and discuss why the price is dropping and why I think it will likely continue to drop. If you guys like the content,
+[0:12] make sure you subscribe to the channel, give the video a thumbs up, and also check out into the cryptoverse premium at intothecryptoverse.com
+[0:20] at into the cryptoverse into the cryptoverse premium. We have three videos a week dedicated uh for those premium members. We also have the website that you guys see me using all
+[0:28] the time. uh this website right here uh tons of charts not only for crypto but for macro metals stocks as well. But
+[0:35] before we get into this video about why the price is dropping. If you are not as much of a video person when like trying
+[0:43] to understand what's going on, we do have a report that you can review for free and it explains what I think is happening in the crypto markets right
+[0:50] now. To get that report, you just need to go to uh benjamincan.com, then go to reports, then click on get
+[0:59] report under crypto macro risk memo. We also published one in a couple of them in 2020, but if you want to get the one
+[1:05] in 2026, you can do that. Get report and there's sort of a summary right here.
+[1:11] But if you want to uh input your email address, you can get the PDF sent directly to your email address. If you
+[1:19] don't want to give me your email, that's fine. You can just scroll down and you can read the report, right? We published it on January 15th when Bitcoin was
+[1:26] around 97K. Um, but I do think Bitcoin is in fact in a bare market. And in this case, I want to break down all the nuances because there's a ton of
+[1:35] different indicators and a lot of different ways that people view the market. And so, like, what are people missing? Like, why are some people still
+[1:41] so bullish on it and calling for an a a super cycle and other people are bearish on it? Why am I bearish on it? The
+[1:48] reason why I'm bearish on it, reason number one, is because this cycle
+[1:55] length, cycle five, lasted right in between the length of the last two cycles. The current length of this cycle when it peaked at October 2026, sorry,
+[2:04] October 2025, day 1,62, the day before, the cycle before that,59 days. Cycle for that
+[2:10] 1,068 days. So in terms of cycle length, the length of this cycle, the last cycle was literally basically the same length
+[2:18] as the last two cycles. So that is reason number one for why Bitcoin's price is dropping. It's because simply the cycle is over and in instead of
+[2:26] being in a bull market, we have transitioned into a bare market after the cycle top. This purple line following the other bare market years.
+[2:34] And every single bare market that Bitcoin has had, all the one-year bare markets basically started in Q4 of the
+[2:42] post having year or post election year if you're not familiar with that jargon.
+[2:47] So, if you go look at all of these tops, you have Q4 of 2013, you have uh Q4 of
+[2:54] 2017, you have Q4 of 2021, and then you have Q4 of 2025. So the reason Bitcoin is
+[3:03] dropping arguably is just because this is when it always drops. It always tops out in the fourth quarter of the of the post election year. And why should this
+[3:10] time be any different? A lot of people assumed that this time would be different because their altcoins had not yet rallied. But that is not a valid
+[3:19] reason, right? Bitcoin if if altcoins did not rally when Bitcoin did, that is not Bitcoin's fault. And it's also not a reason the bull market has to continue.
+[3:29] So the reason the price is dropping is just frankly we are in a bare market and frankly this is always when Bitcoin is in bare markets. Where people are
+[3:38] getting hung up on this idea is that there's a lot of different indicators that never actually triggered this cycle. If you look at say like the pi
+[3:45] cycle top, it did not trigger this cycle. It didn't even come close to triggering this cycle. But guess what? It also did not trigger in 2019 either.
+[3:54] And you guys know we've talked about that comparison so much. so so much. We have talked about that comparison. We have made this comparison over and over
+[4:03] and over again. And the reason is because Bitcoin did not top on euphoria like metals are about to do. It's
+[4:10] they're topping on apathy. And when you top on apathy, you get a slower gradual decline for a while because you don't
+[4:17] have all the retail that FOMOed in at the top. You just have people selling based on timebased capitulation, not because they're they're sick of seeing
+[4:24] the price down 70% or something. So in this case, how do we make the comparison to 2019? How do we do that when it
+[4:32] topped in the fourth quarter of the year? If it topped in the fourth quarter of the post having year, shouldn't we just compare it to all the other times?
+[4:40] No. It's one great comparison, but it's not the only comparison. We have to look at the top in 2019. Why do we have to
+[4:48] look at the top in 2019? I'm glad you asked. It's because 2019 is the only time in history where Bitcoin topped on
+[4:56] apathy rather than euphoria. And when it topped in 2019 on apathy, there was also there was also no rotation into
+[5:03] altcoins. If you look at Bitcoin and you overlay total assets held by the Federal Reserve, one of the things you'll notice
+[5:10] is that la back then Bitcoin also topped a couple of months before the balance sheet of the Fed started to expand, just like this time. So there's similarities
+[5:19] between the normal end of the four-year cycle and the end of post having years, but there's also similarities in the in the term in through the lens of monetary policy where there was no rotation to
+[5:27] altcoins. There's so many people out there that keep saying the cycle has to go on just simply because we didn't have euphoria and because the altcoins they
+[5:36] shield to their audience didn't rally like they thought they were going to.
+[5:39] Guess what? They also didn't rally in 2019 either. And we're in that slow steady steady decline just like we were back then. It's basically the exact same
+[5:47] thing. It's just that the steady decline that we had back over here in 2019 is similar to this one, right? So, so
+[5:56] the decline ends up occurring at the same time that most bare that most bare markets occur starting Q4 the post having year and then going through the
+[6:05] midterm year. So, I'm saying that this downturn here is similar to the downturn we had back over there. And when you
+[6:12] compare that that through that bare market lens and you look at the 2019 bare market compared to the current one, they look pretty similar, right? Like
+[6:20] they just slightly lower lows and slightly lower highs.
+[6:25] So when I look at the price of Bitcoin and I see it doing what it always does, right? It it rallies, it puts in a lower
+[6:34] high and then it drops even more. Also remember every few years Bitcoin likes to check in with its 200E moving average.
+[6:41] every few years. So that's probably what's going to happen again is my guess. Now you might say, "Well, hold on a second, Ben. The stock market has been
+[6:48] going up. So why can't Bitcoin?" Well, in 2019, the stock market continued going up even after Bitcoin stalled out.
+[6:55] You could argue that when you're in a risk-on environment and you have excess liquidity, crypto does really, really well.
+[7:04] But when you're in a risk on environment without excess liquidity, crypto starts to drop even though the S&P can go
+[7:12] higher. I actually added, we have a new uh chart here on the website which I've talked about before via Trading View, but it's the central bank's balance
+[7:20] sheet. Actually, you can just look at global net liquidity.
+[7:23] This is basically the net global net liquidity represents worldwide net liquidity defined as the the balance sheet of the
+[7:31] Fed, Japan, China, the UK, the ECB, and then subtracting out the reversal repro and the TGA. When you do that, you you get this orange line. Everyone's talking about M2, they should be looking at
+[7:40] this. I think about how many people keep telling you that Bitcoin has to follow some lagged version of M2. I told you guys a year ago that was not a good
+[7:47] idea. Bitcoin always tops before M2 tops. What you should be looking at is global net liquidity, which is the balance sheet of the central banks. And
+[7:55] you can see that in 2019 when Bitcoin started to fade and stocks continued to go up, guess what? We were doing the same thing that we're doing right now after a long drop by net liquidity.
+[8:06] We're in that same zone where stocks are still doing well. Crypto's dropping. My guess, crypto continues to drop. And you
+[8:13] can see it's almost the exact same setup. How do we get out of it? Stocks have to show weakness for liquidity to truly come back in the way that people
+[8:21] want. Until that happens, Bitcoin's likely going to keep bleeding against the stock market. A lot of people think that there's going to be some massive
+[8:28] rotation from metals into crypto whenever metals top. Unfortunately, that's probably not going to happen in the short term. Anytime gold drops, a
+[8:36] lot of times when we see gold dropping like 1%, Bitcoin's down 6%.
+[8:41] So, it doesn't make sense to go sit in crypto waiting for metals to drop because if metals drop, crypto likely gets hit harder. That is all why Bitcoin
+[8:50] is in fact dropping, right? Bitcoin arguably is in a bare market. It is likely been in a bare market since October. Most bare markets last about
+[8:59] one year. The other thing to consider is that last cycle it took Micro Strategy approximately 98 weeks to bottom. 98
+[9:07] weeks from the high that it had in February of 2021.
+[9:11] Guess what? 98 weeks after that top would put us in October of 2026. The reason why that's interesting, Bitcoin
+[9:19] topped in October of 2025. And the last few bare markets have been exactly one year. This was November 2024 or sorry,
+[9:26] November 2021 to November 2022. This was December 2017 to December 2018. What if this just simply is October 2025 to October 2026? That is what I think.
+[9:38] That's the reason why the price of Bitcoin is dropping. Again, if you prefer a more wellthoughtout version where I'm not just rambling on
+[9:46] YouTube and you actually want to read about it, go to the website, bingjamincow.com. You can read it on the website. I don't really think it is as nice to read it on here. I think it
+[9:55] makes sense to just get the PDF emailed directly to you. And then in the future when we have more memos that we want to publish out to the public, you can get it sent directly to your inbox. So make
+[10:03] sure you guys check that out. Links in the description below. Uh bingjamin.com.
+[10:06] And if you want to sign up for Into the Cryptoverse Premium, where we talk about this stuff even in more detail, make sure you do that. into the cryptoverse.com. Link is in the
+[10:14] description below. Thank you guys for tuning in. Subscribe and I'll see you next time. and bite.

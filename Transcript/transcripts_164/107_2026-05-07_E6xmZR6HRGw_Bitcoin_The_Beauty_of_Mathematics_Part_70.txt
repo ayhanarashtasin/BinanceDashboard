@@ -1,0 +1,48 @@
+# #107 | Bitcoin: The Beauty of Mathematics (Part 70)
+Date: 2026-05-07
+Duration: 4:31
+URL: https://www.youtube.com/watch?v=E6xmZR6HRGw
+Transcript Source: show_transcript
+Segments: 35 | Words: 837
+Crypto/TA/On-Chain Indicators (1): Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin, the beauty of mathematics part 70. If you guys like the content, make sure you subscribe to the channel, give the video
+[0:13] a thumbs up, and also check out the sale on into the cryptoverse premium at intothecryptoverse.com.
+[0:20] Let's go ahead and jump in. So, this is coming a little bit later in the month than I normally do it. I normally do it around the first, so it's a little little bit delayed.
+[0:30] Right now, the current valuation of the cryptocurrency asset class is around 2.7 trillion, which is still fairly below
+[0:38] where that quote unquote fair value logarithmic aggression trend line is.
+[0:43] And unfortunately, it is likely to stay that way for the rest of 2026. We might see that change next year or the year
+[0:52] after. But this is sort of the cycle where there wasn't a euphoric rally.
+[0:57] Now, when you look at this chart going all the way back to 2010, what you'll see is that in the euphoric rallies, that's where Bitcoin and the entire
+[1:05] asset class durably go over valued. You can see it was in 2011, and in 2013,
+[1:12] 2017, somewhat in 2021, but it also didn't quite make it all the way up to the extremes up here. And if
+[1:21] you think about it, it kind of makes sense because in 2021, that was the first year that Bitcoin really started to have to worry a lot about the macro
+[1:30] data, right? That was when we were starting to see inflation and and and labor market concerns pop up, which hadn't really been a concern in the past
+[1:38] with the exception of the blip that we saw in CO in the pandemic. And so it topped out
+[1:47] somewhat euphoric back in 2021. I mean, it was, but not quite as euphoric as maybe what we saw in some of the other
+[1:53] peaks. But then when it came back down, monetary policy higher for longer, all
+[2:01] the all the different macro concerns, it basically just led to a bull market where Bitcoin topped on apathy rather than euphoria. And you can see there
+[2:09] wasn't really a durable move to the overvaluation territory. And this is also similar to what we saw back in
+[2:17] 2019, right? Where it went overvalued, but not by a lot, right? Not not really that much. Um, and ultimately we just
+[2:25] kind of came back down, spent some time being undervalued for a while, and then eventually we got to that overvaluation
+[2:32] regime. So, I wonder if that's the way this ultimately plays out is that we just spend the rest of 2026
+[2:40] in this undervaluation regime and then perhaps next year we could hopefully start to see this
+[2:48] change. Um, but right now I don't really see it changing. That doesn't mean you can't have rallies. I mean, we we're in a rally right now, but what's crazy is
+[2:56] if you think about the current rally that crypto is in, the total market cap on this chart hasn't really done anything, right? like it it it hasn't
+[3:02] really moved a whole lot. And that might seem kind of crazy, especially considering that Bitcoin is trading over
+[3:09] 80,000 now. But if you look at the valuation of Bitcoin against essentially every other asset class this year, it's actually down, right? Like Bitcoin's down against the stock market, like the S&P 500. It's down against the NASDAQ.
+[3:20] It's down against gold. Um it's down against energy, right? It's down against most things. And so while it is up, it's
+[3:28] basically just back up to where it was a couple of months ago, whereas most everything else um you know is is still very much positive in terms of the
+[3:36] year-to- date ROI. So I would expect this to stay undervalued for the rest of the year and then perhaps in the next
+[3:45] cycle we'll see it go back up. Now if you take the percent difference between the total cryptocurrency market cap and the fair value logger in that regression trend line, you get a chart that looks
+[3:54] like this. And you can see it's been a while since we've been this, you know, sort of this undervalued, but it has happened. We saw it in 2015. We also saw
+[4:03] it in in 2010, 2011. You know, I think we'll just kind of grind out at some of these levels down here. And then hopefully we'll get one of these other
+[4:11] peaks off in a in a future cycle. But those are my thoughts. I mean, I know the total cryptocurrency market cap right now is only at around 2.7
+[4:18] trillion. Look, eventually I think it will go to 10 trillion, plus or minus a few trillion. And as we go to sleep at night, we cannot help but wonder what's a few trillion dollars among friends.
+[4:28] Thank you guys tuning in and I'll see you next time. Bye.

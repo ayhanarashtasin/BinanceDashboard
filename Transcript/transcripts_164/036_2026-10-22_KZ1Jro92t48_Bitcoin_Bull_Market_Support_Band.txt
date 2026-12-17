@@ -1,0 +1,94 @@
+# #36 | Bitcoin Bull Market Support Band
+Date: 2026-10-22
+Duration: 10:31
+URL: https://www.youtube.com/watch?v=KZ1Jro92t48
+Transcript Source: show_transcript
+Segments: 81 | Words: 1901
+Crypto/TA/On-Chain Indicators (4): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Bull Market Support / Bear Market Resistance Bands; Bitcoin / Stablecoin / USDT Dominance; RSI / MACD / Fibonacci / Heikin-Ashi / Pi Cycle / Volume
+Macro/Liquidity Indicators (0): None
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (0): None
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and we're going to provide an update to the bull market support band. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:21] As a reminder, we have the upcoming investing through the cycles conference taking place uh in just under a month.
+[0:28] Ticket prices will be going up in about a week. So, make sure you guys go ahead and get your ticket if you would like to come. We've got a lot of great speakers coming. I think it'll be a good time.
+[0:36] Uh, and hopefully we can hear different opinions on on where markets are going to head. So, as it stands right now,
+[0:44] Bitcoin is back below $82,000. You can see that it's it had a bounce off the 50-day moving average, right? It had a
+[0:53] bounce off the 50-day moving average, but it has now struggled once again. And you I talked about this a little bit yesterday that you know to be a little
+[1:00] weary of the 21st because if you look at some of these prior moves July 21st um
+[1:07] September 21st and August 21st ended up being local highs. In August though we did put in a higher high a few days
+[1:15] later and then we ultimately found the actual high on September 3rd. So if these moves are any indication then the
+[1:22] next high for Bitcoin will either be yesterday through November 3rd which happens to be the midterms if history is any indication right now.
+[1:34] The reason why I'm making a video on the bull market support band is because Bitcoin does occasionally visit it. And
+[1:43] it's been a while since we we checked in with it. And I can't know for sure if it's about to happen or not, but it's been it's been about 9 weeks. The only
+[1:52] reason I'm pointing it out is because we already have the NASDAQ at the bull market support band, right? We have the
+[2:01] S&P approaching it, right? It's approaching it. The Dow Jones
+[2:08] is above it but already went below it, right? And then you have Ethereum which
+[2:15] already tested the 21week EMA. You have Total 3 which tested the 21week EA. You have
+[2:23] Total 2 which tested the 21week EMA. The only reason total has not is because it includes Bitcoin.
+[2:31] And what's interesting is is, you know, the the bull market support ban,
+[2:39] it it always seems like this thing that people like, you know, you stop caring about after a while, but Bitcoin always has a way of, you know, kind of reminding you that it's there. Micro
+[2:47] Strategy also already tested it. So, what you'll notice is that everything's already
+[2:54] tested it, but Bitcoin for the most part, right? Most things have already tested it. And that is a testament to
+[3:02] some degree to the strength that Bitcoin has shown recently. And it's one of the reasons why Bitcoin dominance has gone up and why I continue to think that
+[3:10] Bitcoin dominance will likely go up because we're going back to tighter monetary policy. So it would make sense for riskier assets to bleed to lower
+[3:20] risk assets within the industry. This is why altcoins are bleeding to Bitcoin.
+[3:24] And you can see that they've, you know, they've really been bleeding to Bitcoin for years. Okay. So, in this case for
+[3:32] Bitcoin, I think that we have to be open-minded here to a retest of that. Now,
+[3:43] obviously, I'm biased because and and and you know, I know some people say, "You should stop apologizing for it. You should stop
+[3:51] saying it." But listen, I mean, I I keep getting so many negative comments like every single day. Like I need people to know that like yes, I realize I was wrong about the move above the May high.
+[4:00] I realize it. I don't know what else to say about it. Um it makes it hard to even have an opinion because any opinion I express is like, well, you know, it's
+[4:09] wrong. It probably is. Um but anyways, I would I would just keep it in the back of your mind because we've already seen, you know, other markets test the bull
+[4:17] market support band. So I wouldn't be that surprised to see that happen here in the coming weeks. um as as you know if everything else can test it. Just
+[4:26] makes me wonder how long until Bitcoin also ends up uh testing testing that level. So watch for that here especially
+[4:34] with Bitcoin sort of falling back below 83K.
+[4:37] um it it makes it a little you know the burden of proof has been on the the bears but if if we stay below 83k it
+[4:47] starts to shift back and and one of the things about apathetic tops is that they can lead to two different types of bare
+[4:56] markets and and that's what we're kind of wrestling with right now is one bare market is where you have sort of like a a shallower draw down right that's
+[5:04] shorter in length And don't take my word for it, okay? Go to your favorite AI chatbot and ask it
+[5:13] what what bare markets typically follow apathetic tops because a lot of people get mad at me just for expressing like
+[5:20] what has historically happened when you could just go verify it yourself, right?
+[5:24] And then instead of getting mad at me, you can go get mad at the data. Yes, it is true that you can have shorter bare
+[5:31] markets following apathetic tops. The 2019 bare market lasted 9 months. You can also have more drawn out bare
+[5:40] markets that last longer than people think that are riddled with fake outs above levels that look like they're
+[5:48] bullish, right? And the reason for that, the reason why they can have they're
+[5:54] more prone to have fake outs is because because it was an apathetic top. you
+[6:01] didn't have the selling pressure to really like wipe everyone out to then start the next bull market. You go down,
+[6:08] but you don't necessarily go down enough for the bull market to get back into full force, back into full swing. And so
+[6:16] then it becomes more difficult. Then you end up having all of these sort of like these fake breakouts, right? We've had them before. You can see we had one in
+[6:24] 2022. You can also see we had one in in 2015. Now, you might say, well, 2022 wasn't a wasn't that euphoric top.
+[6:32] 20 April was a euphoric top, but by by 20 late 2021, a lot of people had left
+[6:40] already. Like people were already leaving. And so that that might be one counterpoint is that a lot of people had already left at the time and then you ended up getting getting that fake out.
+[6:50] So, I would I would say that, you know, if if we're losing 83K here, then the next obvious stop is just the
+[6:59] bull market support band, right? And and that's going to be like the low to mid70s.
+[7:04] Below that, you're just simply looking at a retest of the range lows.
+[7:09] It's tough market. You know, every single day, we just kind of keep we see the markets just kind of flip back and forth from one day to another. So it it
+[7:17] makes it like really really hard to to sort of with full conviction express an
+[7:25] opinion um because of how many how many things are kind of going against each other. The technical analysis part of it
+[7:33] is bullish. Right? The macro environment for stocks and energy prices is bearish.
+[7:40] Right? So this is arguably the re one of the reasons why Bitcoin is struggling today is because the stock market is down. And I told you guys before that if
+[7:48] there is a Q4 correction, it's not because of a Bitcoin thing. It's because the stock market drops and takes Bitcoin with it. That's how normally Bitcoin
+[7:57] drops in Q4 of midterm years is not necessarily because something's necessarily wrong with Bitcoin. Although you could argue that in in 2022 it was
+[8:05] FTX, but a lot of times it's because the stock market drops. And when the stock market drops that can take Bitcoin with it, even though you could have argued
+[8:13] that a lot of the froth in the industry was already taken out in the first half of the year. So it is a difficult market. I would watch the 50-day.
+[8:22] That'll be your first sign. A close below the 50-day would be your first sign that the 21week EMA is in is in play. Okay? So watch that. You don't
+[8:31] have to necessarily wait for a weekly close below 83K. We already had one. I would say if you get another one then
+[8:38] regardless of whether it closes whether it closes at like 81K or whether it closes at 75 or 76K the burden of proof
+[8:45] has been shifted back to the the bulls at that point because then how do you convince how do you convince people that's not just a fake out, right? Then
+[8:54] you're going to have to go back to the bull market support band and then try to try to hold support there. and maybe it holds support, but if the stock market
+[9:01] were to continue to drop after the midterms, then that's where you could see Bitcoin potentially go lower, right?
+[9:08] Like if if if Bitcoin were to it were to were to drop into the bull market support band and then bounce into the midterms
+[9:17] then following the midterms there might be another test down here as to and then we'll see how far you know how deep the stock market ends up dropping if this is
+[9:25] going to simply continue because it's the stock market as I've said is always really really tricky and and it takes place over over long periods of time and
+[9:34] it's hard right I mean it just it's just really hard to to know when you're going to see these deeper drops draw downs.
+[9:38] But as I said, this is what one would look like. This is how it would start at least. Doesn't mean it's going to finish that way, but this is at least how it
+[9:45] would start. So, let's keep an eye here on Bitcoin on the daily close. I think the daily close below the 50-day would be your first sign that you're likely
+[9:54] heading back to the 21week EMA. And if that's the case, uh then um you know,
+[10:02] we deal with the fake out and and then what the what the repercussions of that are. Uh, so I would say it's more of an if then below the 50-day you're looking
+[10:10] at the 21week EMA and um before any type of of strong balance which would probably just correspond to Bitcoin
+[10:17] sweeping the low from from midepptember, right? Anyways, we'll wrap it up there.
+[10:23] Thank you guys for tuning in. Make sure you subscribe, give the video a thumbs up again, get your ticket to the upcoming ITC conference and I will see you guys next time. Bye.

@@ -1,0 +1,145 @@
+# #2 | Bitcoin: Dubious Speculation
+Date: 2026-12-15
+Duration: 17:32
+URL: https://www.youtube.com/watch?v=kPUa6jnTyts
+Transcript Source: show_transcript
+Segments: 132 | Words: 3036
+Crypto/TA/On-Chain Indicators (7): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Realized Price / Cost Basis; Terminal Price / Balanced Price; Whale Activity Score / Coin Days Destroyed / Fee Risk / Supply in Profit / RHODL; ITC Risk Metric / Risk Levels (0–1 Scale); Bitcoin / Stablecoin / USDT Dominance; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (1): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet)
+Actionable Strategies (1): DCA / Accumulation Strategy
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:01] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin dubious speculation. If you guys like the content, make sure you subscribe to
+[0:12] the channel, give the video a thumbs up, and also check out into the cryptoverse premium at into the cryptoverse.com.
+[0:19] Let's go ahead and jump in. Bitcoin's currently trading at around $47,000.
+[0:25] It is still trading below the realized price. If you're unfamiliar with what the realized price is, it is just the
+[0:32] average price at which every Bitcoin last moved on chain. Now, while there's this
+[0:39] typical idea that people have that we won't trade below the realized price because of various reasons, you can in fact see that this time was not
+[0:48] different and Bitcoin even rallied back up to near the realized price and got rejected. Now, if you go back through
+[0:57] history, you'll see that getting below the realized price normally entails us staying there for a while. In 2018, we
+[1:06] dropped below the realized price in November. We did not reclaim it until April of the following year. If you look
+[1:13] at 2022, we dropped below it in June and then we briefly reclaimed it in the late summer, but then spent from essentially
+[1:22] August until January below the realized price with the exception of just a few days. If you continue on and you look at
+[1:30] how it played out in 2014, you can see we went below the realized price very briefly in October uh and then early
+[1:39] November and then we went more durably below it not until December or of the midterm year or January of the preh
+[1:46] having year and we did not durably reclaim the realized price until October of 2015. So in that case it actually
+[1:53] took closer to 9 or 10 months before we reclaimed it. The one time where we went below the realized price without spending much time there was in 2020.
+[2:04] And I'm not saying that you should completely ignore this example because in a lot of ways the top that Bitcoin
+[2:11] just had does resemble what happened in 2019 and 2020. And I know that might sound weird, but not from a narrative
+[2:19] perspective. Like put the narrative aside for a minute because at the end of the day, the narratives are useless. We don't need a narrative. you don't need to know like what's going on in the news
+[2:28] to to necessarily be able to understand what's going on in the market. But the reason why I draw your attention to it is because I if you just kind of tune
+[2:37] out the noise, you just look at the line here, you'll see that Bitcoin had a higher high and then sold off, right? So
+[2:45] you see these like lower lows uh and then Bitcoin sort of took out a prior high and then went down. Now, the reason
+[2:53] why you can't necessarily assume that it's a V-shaped recovery, uh, is because back then we did have a policy response
+[3:01] that allowed for outperformance of higher risk assets and that was accompanied by a drop in the stock
+[3:07] market. However, we are starting to see that again. If you look, if you look at the stock market, like if you look at
+[3:15] the S&P 500, it is dropping. It's not down as much as it was back then. The
+[3:22] S&P dropped like 30% over a really short period of time, right? 35%. The S&P
+[3:30] right now as it stands is only down about 10%. So it it's not the same caliber of drop, but if it were to turn
+[3:38] into that, then Bitcoin might end up spending not as much time below the realized price. And it all just depends
+[3:46] on on the the length of time at which this stuff plays out. Because what I think's happening is I think that what's
+[3:53] happening now is a longer version of what happened in 2019 2020. Let me show you what I mean. If you look at the time
+[4:02] from the top to the bottom back then from the from the higher high from the fake out high to the actual low it was
+[4:10] about 1 month. Well, this time we've already gone about 2 and 1/2 months and we still don't actually know if the low
+[4:18] is in this capitulation that Bitcoin had did occur on high volume. Right? Okay.
+[4:24] So, if we were to go look at some of the different crypto exchanges and if you were to overlay volume onto
+[4:33] the chart, you can see that there is a lot of volume there, right? Like there's a lot of volume on that capitulation just like there was a lot of volume on
+[4:41] the capitulation in 2022 and in 2018.
+[4:46] But what you'll notice is that in both 2018 and 2022, the capitula the the the candle the weekly candle that had all that volume wasn't actually the bottom.
+[4:59] That doesn't mean the bottom can't be in, but what it shows you is that the capitulation wicks are things that you watch typically to be on the lookout for
+[5:08] a bottom. But in 2022 on that capitulation wick or that capitulation candle, Bitcoin went down to about 15.5K
+[5:18] and then it actually bottomed 2 weeks later just below that. In 2018, there was this big capitulation candle.
+[5:28] Bitcoin bottomed about 3 weeks later. So the capitulation low took Bitcoin to around 3,400 3456. The actual low was
+[5:37] around 3128. So back then the low that occurred was about 10% below the low
+[5:45] that occurred on the high volume uh weekly candle. So but these are the things that you look for right I mean
+[5:53] these are these are certainly the things that you look for and in 2020 the high volume candle did mark the bottom. So when I think about like what is the most
+[6:02] likely outcome here, I have to look at the stock market as well, looking at at what the NASDAQ has been doing. And to
+[6:09] me, the NASDAQ and the S&P, they're following what they did in 2018 very closely.
+[6:17] If you look at the year-to- date ROI of the S&P 500 in 2026 compared to 2018,
+[6:27] you will see that it is almost a carbon copy of it. recently. If you change that to the NASDAQ, remember the NASDAQ
+[6:34] actually dropped about 20%. If you change it to the NASDAQ, you'll see that the NASDAQ also mir mirrors 2018 a lot.
+[6:43] You might wonder why does it mirror 2018? Like why does it why does it not mirror other years like say 2022 or 2014?
+[6:54] I think one of the main reasons is because, you know, there are a lot of similarities between 2018 and 2026.
+[7:00] Trump's the president. They're both midterm years. In 2018, there was a trade war going on with China and
+[7:09] tariffs. Now, there's the same thing, but with the world, the entire world from the United States. Um, back then in 2018, we had a hawkish Fed. We have a
+[7:17] hawkish Fed today. and we had a hawkish Fed despite the fact that there was a drop in the stock market at the end of 2018. In the December summary of
+[7:25] economic projections, the Fed projected two rate hikes for 2019 and in the December SCP at the last FOMC meeting,
+[7:32] the Fed projected two rate hikes for 2027. So, there's actually a lot of similarities going on. In some ways, you
+[7:39] could argue that 2026 has been a worse version of 2018 because we also have the Iran war and inflation is a bit stickier
+[7:48] than it was back then. If you go look at at what inflation was doing in 2018,
+[7:55] especially if you look at like near the near the end of 2018, you'll see that inflation was around
+[8:03] so that in July it was around 3%. But it was actually coming back down and by the time we got into December inflation was
+[8:12] was back at around 2%. Right? So it it topped at around three and it was actually back at around 2% by the
+[8:19] December meeting. Um today inflation is headline is actually at closer to 3.7%.
+[8:27] So it's not exactly the same setup. In some ways, 2026 is a worse version of 2018
+[8:35] because it's like we have everything that we had in 2018 except worse this time and inflation's higher. So, when I
+[8:43] think about, you know, Bitcoin, I do think one of the main risks for Bitcoin just continues to be a stock market that
+[8:53] stays bearish through the end of the year. I I think that is one of the big risks here because as I said all year, one of the main things that takes
+[9:00] Bitcoin down in Q4 of the midterm years is a correction in the stock market.
+[9:05] Now, I know people will say it's not because of that. It's because of AI risks and everything else, but the reality is is every midterm year we talk
+[9:14] about how there'll be a drop in Q4. A lot of people say it's not going to happen, and then when it does happen, the typical response is, well, no one
+[9:21] could have predicted this because it's not like they knew this was going to happen. It's not like they knew there was a narrative. No one over here is
+[9:29] claiming we knew what the narrative was going to be. In fact, what we claimed was that we don't know what the narrative will be to accompany the drop
+[9:36] of Bitcoin in Q4. What we claimed was that we don't know what the narrative is going to be, but I can assure you there will be one. So, this is a common
+[9:45] occurrence with investing is, you know, there's there's windows of weakness that occur and you can call for those windows of weakness. people won't like it and
+[9:55] then when it happens they attach a narrative to justify why it it ended up happening and why the people calling for
+[10:02] it were actually not correct because they didn't talk about the narrative to accompany it. If you trade the markets
+[10:10] based on narratives, you're going to lose money, more than likely. I mean, by the time you read the headlines, markets have priced that in long ago. That's why
+[10:18] often times Bitcoin bottoms when it just seems so bleak and it tops when it just seems so euphoric because by the time
+[10:27] everyone's reading those headlines, Bitcoin price sit in long ago. So when you look, by the way, at at what Bitcoin
+[10:34] has done this year, you know, if you look at say 2026 compared to the average the last three midterm years, what
+[10:43] you'll notice is that it is within the realm of kind of like what those prior
+[10:49] midterm years did. And if Bitcoin were to show weakness through the end of the year, it's not impossible for us to end
+[10:57] up closing the year somewhere somewhere within these uh uh standard one standard deviation bands, right? This is entirely plausible and and something to consider.
+[11:08] So I I think that what's happening with Bitcoin is is still par for the course.
+[11:16] If you look at the onchain risk, it's currently 0.09. 09. You can see that prior cycles with the exception of 2020
+[11:24] and the drop in in 20 or sorry with the exception of 2022 uh prior cycles onchain risk actually went lower than
+[11:31] where it has gone so far in 2020. You can see it went down here to around 0.1 but we're not looking at the intraday
+[11:39] wick that Bitcoin had all the way down to around 3,800. So it would not be that uncommon for Bitcoin's onchain risk to
+[11:46] go deeper into the 0 to.1 range. I think the time frame for that to happen would likely be about over the next month or
+[11:53] so. It's hard to know exactly when. I'm just looking at prior lows in Bitcoin, like prior four-ear cycle lows, and we
+[12:00] have three. We have one that occurred in January.
+[12:06] So, we have January of 2015, December of 2018, and then November of 2022. So, the
+[12:14] prior four-year year cycle lows have occurred between November and January.
+[12:20] And I don't know exactly when this one's going to occur. There could be a low after a four-year cycle low. This was
+[12:28] this happened in 2015 where you kind of retested the low in Q3 of the preh having year. In 2020, we retested the
+[12:37] low with a recession. In the last cycle, we never retested the low. Okay? So,
+[12:44] when when you think about, you know, a four-year cycle low, what it tells you is the most likely time that Bitcoin
+[12:53] would bottom without a recession. But recessions are so hard to predict um you know, as to as to like when they're
+[13:02] actually going to happen that it's often more prudent for me as an investor not to try to constantly predict them, right? I I I understand that they can
+[13:11] happen. Uh and I know that markets can go down further than people think they can a lot of times and there are some
+[13:20] onchain risk metrics that have not yet triggered yet. And I I'm not going to promise one way or another if they are.
+[13:25] I think it made sense to be deterministic about Bitcoin going below the realized price. Uh there are other onchain metrics that are a lot more bearish. for instance, the balance
+[13:34] price, but and if we go below the balance price, normally the low is right around that time and and we might not even go below it. Uh, you know, we're
+[13:42] actually trending towards not going below it. So, I don't want people to assume that it has to happen, but you can see that historical lows have
+[13:49] occurred sometime around the balance price. And, you know, we we've gotten pretty close to it already. It's always
+[13:56] possible to go lower, especially if the capitulation ends up playing out like it did the last couple of midterm years. In my opinion, I know what I find works for
+[14:05] me is just the DCA strategy whenever Bitcoin is below the.3 risk level. Um, that's what I've elected sort of go with
+[14:12] this time. And I know people have talked about like different altcoins and whatnot, but I think the hard hard part about altcoins is that if you look at
+[14:20] Ethereum, which is essentially what I think is like the index for the altcoin market, it is getting weekly closes below a multi-year support level. So,
+[14:29] it's unless this is a fake out, like Bitcoin had a fake out to the upside.
+[14:33] Unless it's a fake out, it's hard not to just say, you know what, the most likely direction for this, especially for the next, say, few weeks going into the end
+[14:40] of the year, is more than likely just a slow drift down. Now, if if Ethereum were to reclaim this, then I could I
+[14:48] could quickly pivot on that view. But this is just if you listen to what the chart is telling you, it's showing you that Ethereum has broken multi-year
+[14:56] support levels. And that's one of the reasons why I think Bitcoin uh dominance should in fact continue to go higher.
+[15:03] The Federal Reserve is poised to raise interest rates again. They're also poised to raise rates going into 2019 as well. I don't know if they're going to.
+[15:11] I'd say there's a higher likelihood they raise rates in, you know, now than they did back then in 2019 just simply because inflation is higher. But as I
+[15:20] said earlier, if the stock market were to sell off aggressively into the end of the year, then these probabilities can
+[15:27] change. I know some people talk about like the Santa Claus rally and that stuff, but if you look at what the S&P
+[15:35] did in at the end of 2018, there was no Santa Claus rally, right? like starting the week of December 10th, the S&P, you
+[15:44] know, I mean, it essentially ended up dropping like 14 15% before the end of the year and then ended up bottoming out at the 200E moving average. And in 2022,
+[15:53] we bottomed out at the 200E moving average. The S&P right now is currently sitting around 7,000. The 200E moving average is another 17% down. So, I'm not
+[16:02] I'm not saying we have to go that low, but it it does show you like why the risk is there for Bitcoin that if these markets play out in the way they have in
+[16:11] prior midterm years, that is the headwind for assets like Bitcoin. And that's the reason why when they go below the realized price, they can actually
+[16:18] stay there for a while is because other risk assets are dropping, other major indices are dropping and and it just
+[16:25] creating a a riskoff environment. I've also mentioned all year that the dollar would likely be heading to the 106 to
+[16:33] 107 level and you can see that it is now almost there. So the dollar is almost at that 106 to 107 level. You can come to
+[16:42] that number by sort of just connecting the dots here. You could have also come to that number by looking at the presidential
+[16:50] uh term return path in for the Dixie in uh 2018 compared to 2026
+[16:59] and just seeing that it's basically following almost what it did almost exactly what it did during Trump's first term. In fact, it's literally at where it basically near where it found a local
+[17:07] top back then. It did go a little bit higher uh over the next year, but not much higher. So, I think the markets are are kind of repeating what they have
+[17:16] always done. Um, I hope these videos have been useful to you guys this year this year. Thank you guys for being here. Make sure you subscribe to the channel. Give the video a thumbs up.
+[17:25] Again, check out ITC Premium at intothecryptoverse.com. And I will see you guys next time.

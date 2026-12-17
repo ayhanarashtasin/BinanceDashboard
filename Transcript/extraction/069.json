@@ -1,0 +1,73 @@
+{
+ "id": 69,
+ "file": "069_2026-07-23_UIv9IQ4uXEA_Bitcoin_Social_Interest_Dozens_of_us_Left.txt",
+ "title": "Bitcoin Social Interest: Dozens of us Left",
+ "date": "2026-07-23",
+ "duration": "7:38",
+ "url": "https://www.youtube.com/watch?v=UIv9IQ4uXEA",
+ "speaker": "Benjamin Cowen",
+ "summary": "With Bitcoin around $64K amid widespread apathy, Cowen shows social risk at ~0.25 (like 2018 and half of July 2022) and every social gauge - YouTube views and subscribers, X followers, Google Trends, Wikipedia views - far below 2021, which explains falling altcoin breadth, rising Bitcoin dominance excluding stablecoins and the absence of an altcoin rotation. Both social interest and market structure match 2018, and he expects social interest to bottom within the next 6-12 months.",
+ "key_takeaways": [
+  "Social risk is ~0.25 versus ~0.5 in July 2022 and ~0.25 in 2018; structure also matches 2018 (support at $60K vs $6K).",
+  "Crypto YouTube views are ~358K/day versus 3-4M at the peak, new subscribers ~285/day versus 50-60K/day in 2021, and X analyst followers 4-5K/day versus 100K+/day.",
+  "With so few participants there could be no altcoin rotation; he hopes social interest bottoms late 2026 or early 2027."
+ ],
+ "items": [
+  {
+   "name": "Social Risk",
+   "type": "indicator",
+   "what_it_is": "ITC 0-1 metric built from Google Trends, Coinbase app rank, crypto YouTube views/subscribers and X followers of analysts, exchanges and layer 1s.",
+   "how_used_here": "Social risk is about 0.25, near 2018's ~0.25 and half July 2022's ~0.5. He expects it to keep falling before turning up, ideally bottoming late this year or early next, within 6-12 months.",
+   "evidence": "[1:03] social interest, you can see it was about 0.25."
+  },
+  {
+   "name": "Social Interest (YouTube Views / Google Trends / App Rank)",
+   "type": "indicator",
+   "what_it_is": "Measures of public attention to crypto such as YouTube views and subscriber growth on crypto channels and Google search interest.",
+   "how_used_here": "Crypto YouTube channels average ~358,000 views a day versus 3-4 million at the peak, an order-of-magnitude drop over five years; new subscribers are ~285 a day versus 50-60K in 2021; Google Trends never got going this cycle.",
+   "evidence": "[2:30] And today, they're only averaging around 358,000"
+  },
+  {
+   "name": "X (Twitter) Follower Growth",
+   "type": "indicator",
+   "what_it_is": "Daily new followers to crypto analysts and layer-1 blockchain accounts on X, a cross-platform check on public interest.",
+   "how_used_here": "Analysts gain ~4-5K new followers a day versus over 100K a day in 2021 (about 1/20th); layer-1 accounts gain ~8-9K a day versus over 100K at the 2021 peak (under 10%).",
+   "evidence": "[4:57] they're averaging around 4 to 5,000 new followers a day"
+  },
+  {
+   "name": "Crypto Asset-Weighted Sentiment",
+   "type": "indicator",
+   "what_it_is": "A sentiment gauge that weights crypto social-media sentiment by asset.",
+   "how_used_here": "Asset-weighted sentiment for crypto has been generally trending down since 2021.",
+   "evidence": "[6:01] crypto asset weighted sentiment, it's been generally trending down since 2021."
+  },
+  {
+   "name": "Wikipedia Page Views",
+   "type": "indicator",
+   "what_it_is": "Views of Bitcoin-related Wikipedia pages, a proxy for newcomers researching Bitcoin.",
+   "how_used_here": "Page views spiked in 2017 and 2021 but did not this cycle, another sign of a major difference from the last two cycles.",
+   "evidence": "[6:10] you can also look at Wikipedia page views"
+  },
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "The sequence of swing highs and lows that defines a market's trend.",
+   "how_used_here": "2026 matches 2018: support at $60K versus $6K, a February low swept in late June/early July, higher lows in late March/early April and lower highs in May; he treats this as the path until proven otherwise.",
+   "evidence": "[1:26] Finding support at 60k in 2026, finding support at 6K in"
+  },
+  {
+   "name": "Advance/Decline Index (Top 100 Cryptocurrencies)",
+   "type": "indicator",
+   "what_it_is": "Breadth gauge tracking how many of the top 100 cryptocurrencies are advancing versus declining over time.",
+   "how_used_here": "Falling since 2021 alongside social interest: only a few altcoins lifted the altcoin market cap, many never made new highs, and many now trade below their 2022 lows.",
+   "evidence": "[2:52] advanced decline index of the top 100 cryptocurrencies that's also been going down"
+  },
+  {
+   "name": "Bitcoin Dominance (excl. Stablecoins)",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's share of total crypto market cap after removing stablecoins.",
+   "how_used_here": "Including stablecoins dominance looks like it is dropping, but excluding them it remains elevated and generally trending higher, because few new people are in the space: 'How can you have a rotation in the alts if no one's here?'",
+   "evidence": "[3:47] when you exclude stables dominance you know dominance has still been generally trending higher"
+  }
+ ]
+}

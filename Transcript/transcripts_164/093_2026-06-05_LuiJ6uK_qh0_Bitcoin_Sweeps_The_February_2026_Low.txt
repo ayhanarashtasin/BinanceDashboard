@@ -1,0 +1,176 @@
+# #93 | Bitcoin Sweeps The February 2026 Low
+Date: 2026-06-05
+Duration: 21:53
+URL: https://www.youtube.com/watch?v=LuiJ6uK_qh0
+Transcript Source: show_transcript
+Segments: 163 | Words: 3337
+Crypto/TA/On-Chain Indicators (5): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Realized Price / Cost Basis; Terminal Price / Balanced Price; Social Risk / Social Interest; Logarithmic Regression / Power Law / Price Quantiles / Tail Curvature
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Labor Market (Unemployment Rate / Payrolls) & Business Cycle (ISM / PMI)
+Actionable Strategies (2): DCA / Accumulation Strategy; Risk Management / Profit-Taking / Hedging / Portfolio Allocation
+Cycle/Playbook Frameworks (2): Time-Based vs. Price-Based Capitulation & Bottom Timing; 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and how it has now swept the low from February of 2026. If you guys like the
+[0:14] content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:24] Let's go ahead and jump in. So, we've talked about this for a while and I I'll go through, you know, my thoughts, but
+[0:32] one of the ideas is that often times it can take four or five months for Bitcoin
+[0:39] to set new lows in bare markets. And because they can take that long, it can often feel like the bare market is over,
+[0:48] even when it's not. And if you look at probably one of the best comparisons that we have, February of 2018, Bitcoin
+[0:57] set a low and then the next low wasn't set for about 19 weeks. And that occurred in June. And then you look at
+[1:06] this cycle, we set a low in February, and then we set another low, a lower low 17 weeks later, again in June. And so
+[1:16] there are there continue to be similarities, right? You have February lows in both 2018 and 2026.
+[1:26] You then have higher lows in late March, early April. You then go up to the 200 day moving average. Right? We can switch this over to the daily.
+[1:38] We then go up to the 200 day moving average in both cases.
+[1:45] And then from there, Bitcoin goes and puts in a new low in June. Now, this was
+[1:53] what I said was sort of my base case coming into this month that we would likely go below the February low. And I
+[2:02] think one of the reasons for thinking that was just thinking that a lot of times in these bare markets, people think it's different and and it's
+[2:10] usually not. And by setting a new low, it it basically just means that, you know, the bare market was really never
+[2:17] over. And and it sort of it it sort of redeems everyone who was not willing to start bulling
+[2:26] again. It's not like it's rocket science here. I was just sort of recognizing that, hey, Bitcoin normally gets these
+[2:33] rallies up to the 200 day moving average in bare markets and and that you should expect Bitcoin to to get rejected from
+[2:41] it. Of course, when it happens, people blame Sailor. People blame a lot of a lot of different things. Most most importantly, they don't ever blame
+[2:49] themselves uh for for misreading the market. But this is how Bitcoin has normally played out in midterm years. In
+[2:56] fact, I know it feels different, but when you look at the year-to- date ROI of Bitcoin compared to the average of
+[3:05] prior midterm years, we're literally exact basically right at that average.
+[3:10] On average, at this point in midterm years, Bitcoin is down about 31%.
+[3:18] Right now, Bitcoin is down about 31 32% about 32%. So, this is a pretty normal
+[3:25] midterm year for Bitcoin. The reason it feels different is because since Bitcoin topped on apathy rather than euphoria,
+[3:34] the big drop at the end of last year wasn't nearly as much because it was an apathetic top. So,
+[3:43] this drop was only about a 35% in the at the end of last year. And if you compare that to say a euphoric top
+[3:50] like 2017, it was a 70% drop. Now, had Bitcoin gone to a euphoric zone, it
+[3:59] would have been closer to maybe like 200K. And if Bitcoin had gone to 200K and then dropped to 60K, it would have
+[4:08] been a lot more similar to 2018. But because we didn't get that final euphoric rally, there was no rotation into alts. You could argue we didn't get
+[4:16] the euphoric rally because of monetary policy and how strict and how tight it's been. Therefore, there was no rotation into altcoins. And so, it feels
+[4:24] different because that final rotation never came. But really, it feels a lot like 2019.
+[4:34] Because as I've said, there are a lot of similarities between 2026 and 2018, but
+[4:41] there also are similarities between 2026 and 2019 and and going into 2020. And one of the some of those main
+[4:50] similarities include the fact that there was no rotation after Bitcoin topped.
+[4:55] Bitcoin also topped on apathy rather than euphoria. And Bitcoin topped in both cases two months before
+[5:02] quantitative tightening ended. In 2019, Bitcoin topped in June. QT ended in August. In 2025, Bitcoin topped in
+[5:10] October. QT ended in December. If you look at the terminal price for Bitcoin,
+[5:17] what you'll notice is that both in 2019 and in 2025, Bitcoin did not reach the
+[5:24] terminal price. Again, it's because it topped on apathy. When you look at the crypto or when you look at the social
+[5:33] risk or sorry, that's the trady one. If you look at the social risk, what you'll see again is that retail
+[5:42] never really showed up this cycle. You know, they they also didn't really show up in 2019 either. They didn't really show up this cycle as well. And so those similarities continue to remain intact.
+[5:53] So then the question is where do we go from here? Right? Where do we go from here?
+[5:58] It's a difficult question to ask to a large extent because when you're in the middle of a capitulation, it's so
+[6:06] hard to know, you know, where where the low is. Like no one knows. Um we can guess, but but the truth is is that no
+[6:14] one knows. And we're sort of at a crossroads right now. And if I had to
+[6:20] guess, what'll likely happen is not either of the two examples that I'm
+[6:27] going to give you, but probably something somewhere in between. Okay, so there's two things we have to reconcile.
+[6:37] Is this 2018 or is it 2019?
+[6:43] I have news for you. This may come as a surprise.
+[6:49] It's 2026. Okay. So, what we can do is take elements from 2018 and 2019 to better understand what is going on.
+[7:03] Okay? Take elements from both.
+[7:08] In 2018, Bitcoin found support at 6K approximately plus or minus, you know, a
+[7:16] couple thousand or so in February and in June.
+[7:21] In 2026, so far we have found support at 60K in February, but it's too early in June to know if this will be support or not.
+[7:32] It's too early to know. It could be. I'm not against that being support, but it's simply too early to know.
+[7:40] In 2019, Bitcoin also found support at around 6K.
+[7:46] But what's really interesting about 2019 is that if you compare the current bare market to the 2019 postappathetic top
+[7:54] bare market, you get a chart that looks like this.
+[8:00] And so when you look at a chart like this, you can see there are a lot of similarities.
+[8:06] And so what happened in 2019 going into 2020 is we had a crisis with the pandemic. Bitcoin had a massive capitulation.
+[8:15] It then justified much looser monetary policy and then everything changed. Okay.
+[8:24] Visually this looks kind of similar, right? It looks kind of similar, but it also looks similar to the average of prior midterm years as well. It does.
+[8:36] And if you look um let me just reload this. If you look at Bitcoin in 2026 compared to 2018, you
+[8:45] can see the lows occur at the same time in February, higher low in late March, early April, a top in May, and then you bleed out into June. it structurally
+[8:54] it's it's kind of playing out the same way, right? It's playing out the same way. But then you look at 2019 and you're like, well, it looks very similar to that as well. So which is it, right?
+[9:08] Which is it?
+[9:10] My guess is that it's not either. My guess is it's somewhere in between where
+[9:18] maybe we drop but not as much as as 2020 because I do think there's a good chance
+[9:27] that the four-year cycle low will occur later this year. And if Bitcoin were to
+[9:34] simply nuke down a lot further, then I would probably pivot my view and say
+[9:41] that the low could occur earlier in the year. If Bitcoin finds support at 60K, then it still opens up that idea of it
+[9:50] of it playing out later on. And and and then I I still think that could make some sense. If Bitcoin drifts below 60K
+[9:58] for, you know, a couple of weeks or so, I could see it then slightly deviating from 2018, but then probably not getting
+[10:05] quite as bad as it did get in the pandemic, right? I mean, it just it seems like maybe it it doesn't have to get quite that bad.
+[10:14] So, that's where I am. I will say this, though, no one knows what's going to happen in the market. I I certainly
+[10:21] don't. And it's better to react to what the market is giving us rather than to tell everyone, you know, what has to
+[10:28] happen because the reality is again, no one actually knows. My best guess is
+[10:34] that Bitcoin sets a low in June and then has a counter trend rally and then has
+[10:42] another low in October. I would argue that there is a high likelihood that the October low would be lower than the June
+[10:51] low. However, if there is a massive capitulation in June, then the October
+[10:59] low could actually be a higher low. But at the current prices, I think it would
+[11:05] be more likely to be a lower low. Let me show you an example. Okay, with the stock market, we can learn a lot from the stock market. You know,
+[11:14] stop saying that we only have a few data points for Bitcoin in the four year cycle. It's not true. We have plenty of data points for the four cycle in other markets if people are willing to look at
+[11:22] other markets. But there are examples in history where Bitcoin or sorry where the
+[11:29] stock market might actually bottom in June like in June of 1962
+[11:37] and then the October low was a higher low. So and this was a midterm year, right?
+[11:46] And then in the next cycle, the stock market just bottomed in October. And in 1974, we bottomed in October. In 1970,
+[11:55] we had a local low, the low in May. And then higher low as higher lows as we got
+[12:02] into July and August. And then by October, we were much higher. But that low was a sweep of the prior low, right?
+[12:12] It was a sweep of the prior low. So, I think the things to the the sort of the the most likely paths to consider right
+[12:20] now for Bitcoin are one where it just simply plays out like 2018. We find a
+[12:28] low at plus or like 60K around that level and if we do then we still likely
+[12:35] will have another low in October if we hold here.
+[12:42] If we don't hold here and Bitcoin continues to melt down through June, through like mid to late June or something, then depending on how low it
+[12:51] goes would then depend influence whether I think that would be the actual market cycle bottom. For now,
+[13:00] I have to stick to my guns and say the most likely low would in fact be October. And no amount of mental
+[13:08] gymnastics in my mind can change that unless there's a massive price capitulation. So for now I think it
+[13:18] makes sense to defer to timebased capitulation and say that the most likely low will occur in October.
+[13:28] However, if there is a big drop and all the onchain indicators reset and everything basically resets, then at
+[13:36] that point I would pivot away from timebased capitulation to pricebased capitulation. But the reason I don't
+[13:44] treat price-based capitulation as my main signal right now is because it seems like a fool's errand to know
+[13:52] exactly when Bitcoin might get such a drop. Right? It feels like a fool's errand to say that all right, it's gonna it's going to crash like it did in the pandemic because we're not in a pandemic
+[14:00] right now. This is not, you know, we're not in like this massive surge in the unemployment rate. The unemployment rate just came in and it was still at 4.3%.
+[14:08] All I'm saying is that I think Bitcoin is more likely to evolve like the average of prior midterm years, not like 2019, 2020.
+[14:20] But here's the catch. Here's the catch.
+[14:23] And this is why I think it's a mix of 2018 and 2019, a slight mix.
+[14:29] Because if you look at the average of prior midterm years and look at one standard deviation on that average, what
+[14:38] it shows you is that while we are at the average right now, later in the month, the average would be
+[14:45] a little bit lower. it would be about 45% down from the yearly open and 45%
+[14:53] down from the yearly open. Let's go find where that yearly open was in January.
+[14:58] Uh right about here, right? So, let me just get it on the yearly so I I'm not sort of eyeballing it. So, the yearly
+[15:06] open was at around 87 and a halfK. So, you know, about 45% down from that um
+[15:15] would put Bitcoin, let me let me zoom in here so I I get it exactly. I don't want to mess this up. 45% down from the
+[15:23] yearly open, you know, kind of puts you around that around that 50k level. So, not 40, but but 50. And and again, I I
+[15:32] can't say for sure we're going to go there. If you if you look at the year-to- date ROI, it's not like we've perfectly tracked it. There's definitely been periods where we've outperformed it and so maybe we'll outperform it again.
+[15:43] But you can see that on average Bitcoin goes down to about 45% below the yearly open by about mid June.
+[15:54] Now in 2014, you know, you can see we came down to these levels and then we rallied up out of it. But I would argue that Bitcoin
+[16:02] already did that for this cycle where it kind of rallied up out of it for a while and now it's falling back in. And even when it did that in 2014, you can see that still eventually fell
+[16:10] back in to that October low. If you compare it to 2018, you can see that we'd be actually a lot lower from the
+[16:19] yearly open, right? It was actually a lot lower. And then if you compare it to 2022, you can also see that this is right around the time that there was a
+[16:25] big drop in the market. So when people ask, you know, and and I try to figure out, all right, is this 2018? Is it
+[16:33] 2019? The answer is it's neither. It's 2026 and there's elements of both.
+[16:41] Structurally, you can see there are a lot of similarities between 2018
+[16:49] and 2026. It's just a 10x 10x higher, but we topped on apathy like 2019.
+[17:00] So, it is it is different in in in some sense. And so, what I'm saying is what
+[17:07] if we simply continue following approximately the year-to- date ROI average of prior midterm years where
+[17:16] maybe it goes a little bit lower, but then it doesn't outright collapse and perhaps we leave the final low for Q4.
+[17:27] If I see the market evolve differently, if I see the market capitulate down much
+[17:34] much further, then I would be willing to pivot a lot sooner.
+[17:39] If Bitcoin just holds 60K, then I would probably assume there would
+[17:46] be one final low in Q4. So, it's a lot of if then statements, right? If 60k
+[17:54] holds then Q4 lower low
+[18:04] and if we go sub 60K like down into the low 50s then you could still have a lower low in
+[18:12] Q4. If we capitulate like 2020 then Q4 would likely be a higher low.
+[18:18] One of the things to consider for Bitcoin is when you look at where bare markets historically bottom,
+[18:28] we'll get to the bounce price in a future video, but Bitcoin historically has gone below the realized price in bare markets. Okay? You can see it did
+[18:36] it in 2011. It did it in 2014 and in 2018 and even in 2020 and also in 2022.
+[18:44] And right now the realized price for Bitcoin is around 53 to 54K.
+[18:52] That doesn't mean it has to go there immediately. In 2014, it took until
+[18:58] October to go below it. In 2018, it took until November to go below it.
+[19:05] In 2022, we went below it in June. So, I don't know exactly when we're going to go below it, but I would say there's a
+[19:14] good chance we'll likely see Bitcoin hit the realized price at some point if history is any indication. That would be
+[19:22] my guess. Um, as this is how the cycle does in fact normally play out. That doesn't mean you have to wait to go buy
+[19:30] Bitcoin. Usually, the right strategy in my opinion for Bitcoin is DCAing after the June low. You don't have to time the
+[19:39] bottom, right? I mean, most of the money is made in just DCAing during these uptrends, right? After after they get moving, you don't have to buy the bottom
+[19:47] and then if you miss the bottom, it's not like you can't buy, but oftent times buying Bitcoin in the second half of the
+[19:54] midterm year ends up working out a lot better than buying it in the first half of the midterm year. If you buy it in the first half of the midterm year, you
+[20:02] likely get wrecked. When you buy it in the second half of the midterm year, you tend to get much better entries. And while you might be at a loss for a
+[20:10] little while on some of those entries, the market then tends to come back the following year. So when I look at the
+[20:18] chart, Bitcoin has swept the low. This was always the base case that we would sweep
+[20:25] the low. The only question now is how much lower does it go? And we can't really know the answer to that question
+[20:32] for a couple more weeks. You know, I think it's important to allow the June low to form, look for confirmation that it's in, and then we can start talking about what comes next.
+[20:44] But I can't sit here with a lot of confidence and tell you whether the low is in or not, right? I just I don't know. I I simply do not know. And if it
+[20:52] follows the average of prior midterm years, it'll go a little bit lower.
+[20:57] If it follows 2018, it'll find support now. If it follows 2019, it'll capitulate a lot more. I think it's I think it's somewhere in between. That's
+[21:05] my guess. So, I think it's somewhere in between. I don't think it's either of them exactly. I think it's somewhere in between those.
+[21:13] And I think that is the way you use prior bare markets to say, look, it's not like 28. It's not a carbon copy of
+[21:21] 2018. It's not a carbon copy of 2019, but there's elements of both of those bare markets in the current bare market.
+[21:31] There's elements of both. And so, what if what we're seeing right now has properties that are similar to both of
+[21:40] those bare markets. So, we'll see if it plays out like that. Thank you guys for tuning in. Make sure you subscribe, give the video a thumbs up, and again, check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[21:51] I'll see you guys next time. Bye.

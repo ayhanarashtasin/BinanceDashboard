@@ -1,0 +1,122 @@
+# #1 | Bitcoin: The Nature of Capitulations
+Date: 2026-12-16
+Duration: 14:35
+URL: https://www.youtube.com/watch?v=-3PlpRFHHnY
+Transcript Source: show_transcript
+Segments: 109 | Words: 2550
+Crypto/TA/On-Chain Indicators (2): Moving Averages (20W/21W/50W/200W/200D/50D/SMA/EMA); Social Risk / Social Interest
+Macro/Liquidity Indicators (1): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet)
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and the nature of capitulations. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and check out into the cryptoverse premium at into the cryptoverse.com.
+[0:20] You can also check out benjaminc.com as well. We have some offerings over there. Let's go ahead and jump in. So, I
+[0:27] just wanted to go through, you know, the nature of some Bitcoin capitulations in the past, kind of talk about what's
+[0:35] going on right now and what it it it appears the most similar to. Bitcoin's currently trading between 42 and $43,000.
+[0:44] And one of the things that I have sort of reiterated is that weakness will likely persist through the end of the
+[0:52] year. And one of the reasons for that is when you when you look at at how capitulations for Bitcoin have
+[0:59] previously played out and we'll look at capitulations that led to the low already being in versus for at least a little bit versus the low still being
+[1:08] off in the future. And what you'll find is that as capitulations occur, whether the low was in or not, it often led to
+[1:17] the same short-term outcome over the next two to three weeks. And that's why I continue to sort of just say, look, we're likely in a window of weakness
+[1:26] just through the rest of the year. And and there is precedent like 2015 for the weakness to even extend into the early
+[1:33] part of the following year. But the point is when you look at what Bitcoin is doing now, you can see there was a
+[1:40] capitulation candle that occurred with a lot of volume, right? High
+[1:48] volume. So, if you look at volume and and let's switch this over uh to, you know, to one of these different exchanges, you can see there was a lot
+[1:56] of volume that accompanied this candle, this weekly candle. And so, when you look at 2022, you can see there was also
+[2:04] high volume capitulation candles. In fact, there were three of them.
+[2:10] [clears throat] In 2018, you look at 2018, you'll see there was really just one. But what's interesting
+[2:18] is that in 2022 when we had the final high volume
+[2:24] capitulation, the low did not actually occur during the high volume weekly candle. The low technically occurred 2 weeks later.
+[2:38] Now, if you look at the high volume capitulation candle that occurred in May
+[2:47] of 2022, you'll see that for the next two to three weeks, Bitcoin generally drifted down.
+[2:55] You see that after that capitulation, if you look at the high volume capitulation candle we had in June, you can see that
+[3:05] for the next several weeks after that, Bitcoin still drifted downward. Now, in one of those cases, Bitcoin went on to
+[3:13] more or less immediately put in new lows within about a month or so. In the other case, arguably the low was more or less in with the exception of just sweeping
+[3:22] it a few months later. But in the meantime, right, you know, this was the low in this capitulation wick, Bitcoin
+[3:29] then spent about a three to four weeks holding that low and then after about three to four weeks of holding the low, then there was a larger move back up to
+[3:37] the upside. In the case before it, we were unable to hold, right? And it just continued down. But in both cases, Bitcoin didn't go anywhere for the next
+[3:46] two to three weeks after the high volume capitulation candle. Now look at 2018.
+[3:53] Same thing, right? There was the high volume capitulation weekly candle the week of November 19th. For the next three weeks, Bitcoin didn't go anywhere except slowly drifting to the downside.
+[4:05] And that occurred on less volume, on lower volume than the week where you had that huge spike.
+[4:15] So what you'll notice is that in a lot of these capitulation events with the exception of 2020 when there was a major
+[4:22] policy response, Bitcoin stayed weak for at least a few weeks after the high volume capitulation candle.
+[4:34] Does that make sense? So that's why, you know, when people talk I've seen people say, "Well, you know, this has to be the
+[4:41] low because it was on high volume." And I'm like, oh, it could be, but there's there is some precedent for Bitcoin staying weak and even putting in a new
+[4:49] low even on lower volume. Sometimes that can happen when you have a capitulation
+[4:57] on apathy. Right? We talked about topping on apathy. You can also have capitulations on apathy. What I mean by that is if you
+[5:07] look at the social interest of Bitcoin, it's currently 099, right? It is
+[5:15] currently below 0.1. In 2022, social interest was actually a bit higher. But when you color code
+[5:23] Bitcoin's price by social risk, you'll see that there are two times here that we have where Bitcoin capitulated and no one cared.
+[5:34] In 2020, it capitulated. And guess what?
+[5:37] No one really cared. There weren't a lot of people watching crypto. Back then, people didn't really come back until a
+[5:44] year later. In 2018, we capitulated. And at the actual low, social interest was around 0.1.
+[5:53] People didn't care about it. So in 2022 when we capitulated here there was
+[6:02] actually a lot of social interest right social interest was like 6 to 7. So sometimes the reason Bitcoin drifts
+[6:09] lower is not necessarily because you need another high volume capitulation candle although 2022 showed us that that
+[6:17] can happen. But sometimes just because no one cares, right? like no one cares and then the price just quietly drifts lower and and then what could
+[6:26] theoretically change it is a monetary policy response. Some of the headwinds becoming tailwinds. For instance, one of the reasons why the markets have been so
+[6:34] weak in Q4, in my opinion, are the things we talked about all year. That a rising dollar at the end of the year, coupled with rising yields and then they
+[6:43] fall off due to a growth scare, coupled with the stock market being weak, the warn which is inflationary, would cause
+[6:51] risk assets to fall. That's what we talked about.
+[6:56] So if any of those things become tailwinds for instance, one of the reasons that markets have been so
+[7:03] difficult arguably is because the dollar going up and we've been talking about this for a long time that the dollar this year would likely head up to the
+[7:11] upside and we've talked about the 106 to 107 level a lot and that's where it is right now 106 to 107.
+[7:17] This was the outcome we talked about all year long. And the reason why the dollar has been so strong is because we are,
+[7:26] you know, people are projecting and not only people, but I mean just the Federal Reserve in general are projecting more rate hikes despite the fact that the the
+[7:32] stock market is falling. And as it stands right now, you know, markets are essentially calling for two more rate
+[7:40] hikes. You know, they're kind of believing the Fed here and saying, look, we we need two more rate hikes. So you notice as the stock market goes down, the odds of the rate hikes kind of start
+[7:49] to to wayne a little bit. Now inflation today in 2026 is about 3.7% headline compared to 2018 when it was around 2%.
+[7:58] So just because they did not go through with the rate hikes in 2019 does not mean they can't go through in 2027. They
+[8:05] could, but the point is that some of the things that have been causing inflation to be so high, there's three main
+[8:12] things. the war on tariffs and also the buildout of AI. Now AI over the long term could likely be
+[8:20] disinflationary as it would put downward pressure on wage inflation but in the short term the capital expenditure from AI from the AI buildout has in fact been
+[8:29] inflationary. So you c you you combine the war run tariffs
+[8:36] and AI capex it's inflationary. If any of these things reverse course and all
+[8:43] of a sudden are no longer tailwinds for inflation, they could they could become headwinds for inflation and then you could justify not necessarily needing as
+[8:51] strong of a dollar and maybe rates don't have to go quite as high. But that's not where we are right now, right? Like we're in the throws of capitulation
+[9:00] where Bitcoin is continuing to just kind of melt down. And as I said, normally after these capitulation, like high
+[9:07] volume capitulation candles, it it would behoove you to at least be open-minded to continue weakness for the next several weeks after that, especially
+[9:16] going into the very end of the midterm year. And remember, when the stock market bottomed in 2018,
+[9:23] it wasn't until like December 25th. And I would argue that that 2018 is a worse
+[9:30] version of 20 or sorry 2026 is a worse version of 2018 because back then we had regulatory risk in terms of the fang
+[9:39] stocks. Today it's the MAG7. We had trade war back then with China. Now we got trade war with terrorists with everyone. Back then we had a hawkish Fed
+[9:46] with 2% inflation. Now we have a hawkish Fed with 3.7% inflation. Oh, and by the way we have a war in Iran. So, if anything, it's a worse version of 2018.
+[9:58] Not necessarily in terms of price as it stands, right? And that would not it's not only for the S&P, but you could also look at it through the lens of the
+[10:05] NASDAQ as well and say, all right, like it's kind of tracking. And if you look at Bitcoin, sorry, if you look at Bitcoin, you could
+[10:13] say the same thing, right? I mean, 2026 compared to 2018, 2018 doesn't look uh qu or 2026 doesn't look quite as bad.
+[10:20] But from like the fundamental perspective, you could argue that 2018 was not as bad as 2026. And we don't know exactly where things are going to
+[10:28] end up bottoming out. Like we don't know. So I I I think that the nature of capitulation for Bitcoin, this is what
+[10:37] it would look like, right? I mean this is you know and that doesn't mean that the low has to be in like you would expect a high volume cap pitulation low and then followed by a few more weeks of
+[10:46] relative weakness in the market because I think it would take about a month of holding 40k before you would really
+[10:53] start to see a more durable bounce and if you can't hold 40k over that month then you go into the 30 to 40k range
+[11:00] which again by the way in 2019 and in 2018 when we lost the 3k or sorry when we lost the 6k support level, we went to the 3 to 4K range in both cases, right?
+[11:13] So, this is why I've talked before about that 30 to 40k range coming into play.
+[11:17] We already hit 40K, so we kind of already hit the upper area of that range, but that's where that number was coming from was just saying, "Look guys,
+[11:24] this seems like a really similar outcome as to 2018." Now, back then, Bitcoin bottomed before the stock market, but
+[11:32] maybe it's a little bit more correlated to to it today. It's not really that highly correlated to the stock market, but you could argue there's maybe a little bit more short-term correlation
+[11:40] just because we have the ETFs and and you know that that might affect things and make it behave a little bit more like the stock if the stock market continues to go down. But what I see is
+[11:50] I I see Bitcoin is is in the middle of capitulation. No one knows where the bottom is. A lot of people sound confident about calling the bottom, but
+[11:56] no one really knows. And you know, one of the things we talked about a lot is that when you get a rate hike and you get above the 50we moving average like
+[12:04] we did uh back in 2022, the first rate hike of a rate hiking cycle in both cases, you know, you kind of had a sell-off and then you sort of
+[12:12] consolidated and then you had another sell-off. So, you know, what if we're kind of in the middle of that second selloff? And I don't I'm not saying you have to have another sell-off later, but
+[12:20] the point is is when you when you compare when you compare Bitcoin in the first rate hike of a rate hiking cycle
+[12:29] in back then to today. I there's also December 2015 which we've talked about as well. Uh but this one seems to be following 2022 a lot closer and it was
+[12:38] also a midterm year. So when you look at it, you can kind of see, you know, it's tracking it fairly closely. So, I continue to think that, you know, what
+[12:46] we've outlined continues to make a lot of sense. I know talking about Bitcoin and how it behaves relative to rate hikes and monetary policy isn't always
+[12:55] the most appealing to people, but hopefully you can look at this and say, you know what, maybe there was a reason that we talked about that. Maybe there was a reason to look at what Bitcoin
+[13:04] normally does after after a rate hike in September of a midterm year, even though it sounds kind of crazy. Look at September 2026 to September 2018.
+[13:14] In fact, Bitcoin is basically trading at the valuation, the same valuation as a function of time after the rate hike in September of 2018 as 2026.
+[13:23] The only difference is it didn't go as low, at least not yet.
+[13:28] But these things these things that are happening in Bitcoin, it's Q4 of a midterm year. People telling me the
+[13:35] four-year cycle broke. What are you talking about? It looks intact to me.
+[13:42] So, those are my views and I I just want to sort of highlight those and, you know, continue to say what's happening
+[13:49] is normal and and I I don't think anything's broken. It's just that overfitted models are broken. If you guys like the content, make sure you
+[13:56] subscribe to the channel, give the video a thumbs up. You might have also noticed recently that we have some uh member videos on YouTube. I'm just doing one
+[14:05] member video on YouTube for those people each week, and they occasionally get access to videos early. not all videos, but some people had questions about that
+[14:13] and it's a little bit different than the whole ITC uh platform. Some people just prefer to sort of stay on in the
+[14:20] confines of of YouTube. So, just to sort of, you know, answer those questions, that's what it's about. And um that's all it is, right? It's kind of a subset
+[14:28] of of ITC Premium. Anyways, we'll wrap it up there. Thank you guys for tuning in. Subscribe and I'll see you next time. Bye. Bye.

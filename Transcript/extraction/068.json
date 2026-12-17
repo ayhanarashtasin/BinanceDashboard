@@ -1,0 +1,101 @@
+{
+ "id": 68,
+ "file": "068_2026-07-24_JY_wY8XXjYU_Bitcoin_Between_a_Rock_and_a_Hard_Place.txt",
+ "title": "Bitcoin: Between a Rock and a Hard Place",
+ "date": "2026-07-24",
+ "duration": "10:00",
+ "url": "https://www.youtube.com/watch?v=JY_wY8XXjYU",
+ "speaker": "Benjamin Cowen",
+ "summary": "Bitcoin is ping-ponging between the 200-week MA and the Bear Market Resistance Band, with fakeouts on both sides, and Cowen expects the midterm-year July strength (+9% so far) to end within two to four weeks and the gains to be given back in August-September. His baseline is a breakdown when the S&P 500 tops in August or September and drops 10-20%, retesting or undercutting $57K to reset on-chain indicators and form the cycle bottom; with no breakdown by year-end he would pivot.",
+ "key_takeaways": [
+  "The window of strength likely ends within 2-4 weeks; after green Julys in 2018 and 2022, August and September were red.",
+  "He expects the S&P 500 to top in August or September and fall 10-20%, triggering a BTC breakdown that at least retests $57K.",
+  "2026 is a less volatile 2018: the 20-week MA sits ~20% above the June low versus ~40% above the range low in 2018."
+ ],
+ "items": [
+  {
+   "name": "Bear Market Resistance Band",
+   "type": "indicator",
+   "what_it_is": "The 20-week SMA / 21-week EMA band (the Bull Market Support Band) acting as overhead resistance in a bear market.",
+   "how_used_here": "BTC keeps getting rejected by the band: the first approach barely reached it and the second broke above it in a fakeout. It is one side of the range BTC is stuck in.",
+   "evidence": "[1:26] the bare market resistance band, we got through it. We had a fake out"
+  },
+  {
+   "name": "200-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 200 weeks; a long-term cycle support level for Bitcoin.",
+   "how_used_here": "The downside boundary: the first approach fell short and the second dipped below it in a fakeout. BTC will bounce between it and the resistance band until forced to decide; in 2018 the 200-week was much lower.",
+   "evidence": "[1:46] between the 200E moving average and the bare market resistance band."
+  },
+  {
+   "name": "20-Week SMA",
+   "type": "indicator",
+   "what_it_is": "The average weekly closing price over the last 20 weeks; one half of the Bull Market Support Band.",
+   "how_used_here": "In 2018 the 20-week MA was about 40% above the range low; in 2026 it is only about 20% above the June low, showing this is a less volatile version of 2018.",
+   "evidence": "[8:08] how much higher the 20week moving average was than the range low back then"
+  },
+  {
+   "name": "Midterm-Year Returns",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's historical monthly returns during US midterm-election years, used as a seasonal guide.",
+   "how_used_here": "July 2026 is +9% so far versus +20% (2022), almost +40% (2018) and slightly negative (2014). May-June were deeply red (2022 -17%/-38%, 2018 -21%/-20%), and August-September were red in all three midterm years.",
+   "evidence": "[2:35] in 2026, so far, Bitcoin's up about 9%. In 2022, it was up 20."
+  },
+  {
+   "name": "Midterm-Year Bear Market Playbook",
+   "type": "framework",
+   "what_it_is": "Cowen's seasonal roadmap for Bitcoin in US midterm years: a summer low, a brief July rally, then renewed weakness into a late-year bottom.",
+   "how_used_here": "The post-summer-low rally should end within 2-4 weeks and the gains be given back in August-September: in 2022 the rally lasted into early August (correction mid-August); in 2018 the correction began in late July.",
+   "evidence": "[3:48] to to stay strong will be ending within two to two to four weeks."
+  },
+  {
+   "name": "S&P 500",
+   "type": "macro",
+   "what_it_is": "The US large-cap stock index, used as a gauge of broader risk appetite.",
+   "how_used_here": "In 2014, 2018 and 2022 BTC broke down as stocks fell 10-20%. The S&P topped in August or September in recent midterm years; he expects the same, after a shallow June dip and July bounce.",
+   "evidence": "[5:12] around the time that the stock market gets a 10 to 20% drop."
+  },
+  {
+   "name": "Key Support & Resistance Levels",
+   "type": "indicator",
+   "what_it_is": "Price levels where buying or selling has repeatedly concentrated; breaks often trigger larger moves.",
+   "how_used_here": "It is unclear whether $57K is the low: some on-chain indicators have triggered but many have not, so he expects at least a retest and probably a slightly lower low later in 2026 to fully reset them.",
+   "evidence": "[5:50] So, it's hard to say for sure about 57K."
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year cycle, with lows typically forming late in US midterm years.",
+   "how_used_here": "If the cycle's seasonal weakness holds, the baseline is a breakdown later this year that forms the cycle bottom before the next bull market; with no breakdown by year-end he would pivot and call the bull market back.",
+   "evidence": "[4:46] if the four-year cycle were to remain intact"
+  },
+  {
+   "name": "Market Structure (Higher Highs / Lower Lows)",
+   "type": "indicator",
+   "what_it_is": "The sequence of swing highs and lows that defines a market's trend.",
+   "how_used_here": "Same setup as 2018: lows in February and June, a May high and a counter-trend rally. In 2018 the rally lasted through July, then BTC went sideways until a November breakdown and Q4 liquidity event reset on-chain indicators.",
+   "evidence": "[7:50] the setup was the same, right? You had a low in February and June"
+  },
+  {
+   "name": "Time-Based Capitulation",
+   "type": "framework",
+   "what_it_is": "A bear-market bottom reached through a long, grinding period rather than a single crash.",
+   "how_used_here": "He is not calling for a pandemic-style crash, so he defers to time-based capitulation; if BTC has not broken lower by year-end, he would conclude time-based capitulation is done and the bull market is back.",
+   "evidence": "[9:31] pandemic which is why I'm deferring to timebased capitulation."
+  },
+  {
+   "name": "Price-Based Capitulation",
+   "type": "framework",
+   "what_it_is": "A bear-market bottom reached quickly through a sharp price crash.",
+   "how_used_here": "The only prior apathetic-top cycle (2019) ended with a price-based capitulation caused by the pandemic, an unpredictable black-swan event, so this cycle is the first test without one.",
+   "evidence": "[9:23] it ended on a pricebased capitulation due to the pandemic."
+  },
+  {
+   "name": "Apathetic Top vs Euphoric Top",
+   "type": "framework",
+   "what_it_is": "Distinguishes cycle tops driven by retail euphoria from quieter tops with little retail participation.",
+   "how_used_here": "The biggest counterpoint to a capitulation low: many would-be panic sellers never bought this cycle because BTC topped on apathy.",
+   "evidence": "[9:06] arguably never even bought Bitcoin this past cycle because we topped on apathy."
+  }
+ ]
+}

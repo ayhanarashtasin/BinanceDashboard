@@ -1,0 +1,143 @@
+{
+ "id": 122,
+ "file": "122_2026-03-26_efzBx985xbU_How_Will_Bitcoin_Do_When_the_Business_Cycle_Ends.txt",
+ "title": "How Will Bitcoin Do When the Business Cycle Ends?",
+ "date": "2026-03-26",
+ "duration": "13:51",
+ "url": "https://www.youtube.com/watch?v=efzBx985xbU",
+ "speaker": "Benjamin Cowen",
+ "summary": "Cowen argues markets are in a late business cycle environment (ITC business cycle chart, tight liquidity, a fading labor market), which explains why BTC topped on apathy in Q4 2025, altcoins bled to BTC, BTC bled to stocks and stocks are bleeding to gold. Historically only a recession ends the business cycle, and he expects one within the next couple of years (possibly 2026, possibly as late as 2028).",
+ "key_takeaways": [
+  "Late business cycle: risk rolls down the curve, so fade calls for altcoin rotations; tactical rallies most likely make lower highs.",
+  "Recession likely within ~2 years: payrolls up only 156k over 12 months; initial claims at 210k vs his ~300k recession threshold.",
+  "Stocks are breaking down against gold as in 1973 and 2008; a durable stock-market decline is what triggers layoffs and ends the cycle."
+ ],
+ "items": [
+  {
+   "name": "Business Cycle Framework",
+   "type": "framework",
+   "what_it_is": "Model placing markets in early or late phases of the economic expansion; late phases see shrinking risk appetite until a recession resets the cycle.",
+   "how_used_here": "Late business cycle: risk rolls down the curve (alts to BTC, BTC to stocks, stocks to gold). Only a recession ends it; several 4-year cycles fit in one business cycle (arguably one since 2009, excluding the pandemic).",
+   "evidence": "[5:12] in a late business cycle environment, risk rolls down the curve"
+  },
+  {
+   "name": "ITC Business Cycle Chart",
+   "type": "tool",
+   "what_it_is": "ITC chart built as S&P 500 divided by unemployment rate squared, times YoY inflation, times US interest rates, normalized by M2 money supply.",
+   "how_used_here": "Near zero after 2008-09, so Bitcoin lived in a non-bubble era until 2018-2019, when late-cycle conditions first appeared before the pandemic ended that cycle. Shows the only way back to the lows historically is via a recession.",
+   "evidence": "[3:43] this is the ITC business cycle chart."
+  },
+  {
+   "name": "4-Year Cycle",
+   "type": "framework",
+   "what_it_is": "Bitcoin's recurring roughly four-year pattern tied to the halving: a top in the post-halving year followed by a bear market.",
+   "how_used_here": "The cycle repeated on timing: BTC topped in Q4 of every post-halving year (Q4 2013, 2017, 2021 and Q4 2025), but it differed in character because it topped on apathy instead of euphoria.",
+   "evidence": "[1:11] how every Q4, every posth having year, Bitcoin finds a top."
+  },
+  {
+   "name": "Social Interest (YouTube Views / Google Trends / App Rank)",
+   "type": "indicator",
+   "what_it_is": "Measures of public attention to crypto; Cowen color-codes the BTC price by social interest to tell euphoric tops from apathetic ones.",
+   "how_used_here": "Crypto social interest has trended down since May 2021; BTC topped on apathy, not euphoria. The only prior apathy top was 2019 (a mid-cycle top); we are now in a post-apathetic-top downtrend like 2019.",
+   "evidence": "[3:00] if we color code Bitcoin by social interest, you'll see that we topped on apathy"
+  },
+  {
+   "name": "Crypto Advance-Decline Index (Top 100)",
+   "type": "indicator",
+   "what_it_is": "Market-breadth gauge tracking how many of the top 100 cryptocurrencies are rising versus falling over time.",
+   "how_used_here": "Trending down since about November 2021, showing that the frothiest, furthest-up-the-risk-curve part of the market has been fading for years, consistent with a late business cycle.",
+   "evidence": "[1:58] advanced decline index of the top 100 cryptocurrencies has been trending down since 2021"
+  },
+  {
+   "name": "Altcoin/BTC Pairs",
+   "type": "indicator",
+   "what_it_is": "Altcoin prices measured in bitcoin, showing whether altcoins outperform or underperform BTC.",
+   "how_used_here": "After the 2019 top there was no rotation from BTC into altcoins, and none in 2025 either; altcoins bled to BTC because lower-risk assets win within each class late in the business cycle.",
+   "evidence": "[5:04] it's why altcoins bled to Bitcoin."
+  },
+  {
+   "name": "Fade Altcoin-Rotation Calls (Favor Lower-Risk Assets Late in the Cycle)",
+   "type": "strategy",
+   "what_it_is": "Positioning approach: in a late business cycle, prefer the lower-risk asset in each class and do not bet on money rotating into altcoins.",
+   "how_used_here": "He keeps fading people calling for rotations into altcoins; tactical rallies can happen but are most likely to result in lower highs.",
+   "evidence": "[10:12] continue to fade people that are calling for things like, you know, rotations into altcoins"
+  },
+  {
+   "name": "BTC vs S&P 500 / Nasdaq",
+   "type": "indicator",
+   "what_it_is": "Bitcoin's performance relative to the US stock market.",
+   "how_used_here": "Bitcoin has recently been bleeding to stocks, another sign of risk rolling down the curve in a late business cycle.",
+   "evidence": "[5:04] It's why Bitcoin has been bleeding to stocks"
+  },
+  {
+   "name": "S&P 500 / Gold Ratio",
+   "type": "macro",
+   "what_it_is": "The stock market priced in gold; a falling ratio means stocks underperform gold, a defensive signal.",
+   "how_used_here": "Stocks have been bleeding to gold and are now breaking down against it, as in 1973 (recession by year-end) and 2008 (recession immediately). Gold also outperformed most other metals until recently.",
+   "evidence": "[8:52] it's been bleeding to gold. And in fact, the stock market is now breaking down."
+  },
+  {
+   "name": "S&P 500",
+   "type": "macro",
+   "what_it_is": "The main US large-cap stock index.",
+   "how_used_here": "A durable stock-market decline is what leads to layoffs, recession and the end of the cycle; a dip that bounces back to all-time highs is not enough. In 1990 stocks fell only ~20%, so a 50% drop is not required.",
+   "evidence": "[12:28] But it's the stock market going down that leads to the recession"
+  },
+  {
+   "name": "Nonfarm Payrolls / Jobs Report",
+   "type": "macro",
+   "what_it_is": "Monthly count of US jobs added (establishment survey); its year-over-year change shows labor-market momentum.",
+   "how_used_here": "YoY change is almost negative: only 156k jobs added over 12 months versus millions in 2022-2023, ~1M in 2024 and 600-700k in 2025. Past major contractions came after this metric turned negative.",
+   "evidence": "[6:52] we've only added 156,000 jobs over the last 12 months."
+  },
+  {
+   "name": "Unemployment Rate",
+   "type": "macro",
+   "what_it_is": "Share of the US labor force that is jobless and looking for work.",
+   "how_used_here": "Every prior business cycle ends with unemployment drifting up slowly and then breaking higher; he thinks we are not far from its nonlinear uptrend starting.",
+   "evidence": "[11:14] not that far away, in my opinion, of the unemployment rate starting its nonlinear uptrend"
+  },
+  {
+   "name": "JOLTS (Hires, Job Openings, Layoffs & Discharges)",
+   "type": "macro",
+   "what_it_is": "US Job Openings and Labor Turnover Survey data on hiring, open positions and layoffs.",
+   "how_used_here": "Hires and job openings have been dropping for years (hiring drops first); layoffs and discharges remain relatively low, as in late 2007 before they spiked into 2008.",
+   "evidence": "[11:29] the reason it breaks higher is because hiring drops first."
+  },
+  {
+   "name": "Initial Jobless Claims",
+   "type": "macro",
+   "what_it_is": "Weekly count of new US unemployment-insurance filings; an early gauge of layoffs.",
+   "how_used_here": "Layoffs have not started: claims are around 210k, and he does not consider it recession territory until about 300k.",
+   "evidence": "[11:53] think it's recession territory until you see this at 300k and it's currently at 210."
+  },
+  {
+   "name": "Recession Risk",
+   "type": "macro",
+   "what_it_is": "The likelihood that the US economy enters a recession.",
+   "how_used_here": "A recession is needed to end this late cycle; he expects it within the next couple of years, possibly as early as 2026 and as late as 2028, either via a slow grind or a crisis.",
+   "evidence": "[7:54] I think it will start within the next couple of years"
+  },
+  {
+   "name": "ITC Liquidity Risk Dashboard",
+   "type": "tool",
+   "what_it_is": "ITC liquidity risk metric built from policy rates, yields, dollar strength, central bank liquidity and funding-stress proxies.",
+   "how_used_here": "Liquidity remains very tight, a larger version of 2019 and similar to the end of the 2006-2007 business cycle, confirming a late-cycle environment.",
+   "evidence": "[10:32] the liquidity risk metric that we have over at ITC."
+  },
+  {
+   "name": "World Uncertainty Index / Economic Policy Uncertainty Index",
+   "type": "macro",
+   "what_it_is": "Indexes measuring economic and policy uncertainty from news and reports.",
+   "how_used_here": "Both have been elevated since late 2024, similar to the 2008-09 era when markets struggled for years.",
+   "evidence": "[9:38] when you look at something like the world uncertainty index, it's been elevated since 2024."
+  },
+  {
+   "name": "Oil",
+   "type": "macro",
+   "what_it_is": "Crude oil price; spikes can act as an economic shock.",
+   "how_used_here": "In 1990 an oil price spike caused a recession and the business cycle ended quickly, showing a crisis can accelerate the end of a cycle.",
+   "evidence": "[12:53] crisis in the price of oil. And guess what? The business cycle ended relatively quickly."
+  }
+ ]
+}

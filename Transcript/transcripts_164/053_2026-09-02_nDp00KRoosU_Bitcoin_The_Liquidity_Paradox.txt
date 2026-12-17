@@ -1,0 +1,125 @@
+# #53 | Bitcoin: The Liquidity Paradox
+Date: 2026-09-02
+Duration: 14:44
+URL: https://www.youtube.com/watch?v=nDp00KRoosU
+Transcript Source: show_transcript
+Segments: 112 | Words: 2438
+Crypto/TA/On-Chain Indicators (1): ITC Risk Metric / Risk Levels (0–1 Scale)
+Macro/Liquidity Indicators (2): Inflation (CPI / PCE) & Fed Policy (FOMC / Rates / QT / Balance Sheet); Liquidity / Global M2 / Yield Curve / DXY / Stablecoin Market Cap
+Actionable Strategies (0): None
+Cycle/Playbook Frameworks (1): 4-Year Cycle / Midterm-Year & Bear-Market Stage Positioning
+Tools / Dashboards / Platforms (0): None
+
+--- TRANSCRIPT ---
+[0:00] Hey everyone and thanks for jumping back into the cryptoverse.
+[0:04] Today we're going to talk about Bitcoin and the liquidity paradox. If you guys like the content, make sure you
+[0:12] subscribe to the channel, give the video a thumbs up, and also check out the sale on into the cryptoverse premium at into the cryptoverse.com.
+[0:20] I've mentioned this uh before, but I wanted to mention it again. I am going to New Zealand uh in just about a week.
+[0:31] So, I'm actually speaking at a tech conference in New Zealand. I've always wanted to go to New Zealand. It's been the like the uh the top of the list for
+[0:40] me for forever basically. I've always wanted to go there, but I'm actually going to go there uh next week and I'll be there, you know, for about a week or
+[0:48] so. And if any of you guys are from New Zealand, which I know some of you are because I looked at my uh the audience
+[0:55] statistics. If any of you guys are in New Zealand, it'd be great to see you.
+[0:59] Um I will be speaking at the Tech Summit um in Christ Church, New Zealand on
+[1:07] September 16th. And then on September 17th, if you go up here to the program and you click on post tech summit
+[1:14] workshops, I'm actually doing a workshop the day the day after on the 17th uh where we're going through sort of the
+[1:23] Bitcoin cycle playbook. So if any of you guys are already in New Zealand, it'd be really cool to see you guys there. Um and I hope to see some of you guys at
+[1:30] that conference. Now, in this video, what I'd like to do is talk about this liquidity paradox, which is not really a
+[1:39] paradox, but it it's uh it comes up time and time again throughout this year and even last year. And I want to showcase
+[1:48] why Bitcoin has actually responded appropriately to liquidity conditions and not
+[1:58] and instead of what people think and that was that Bitcoin is follow supposed to follow M2. Right? So here's the thing.
+[2:08] The global money supply M2 is at all-time highs. Okay? Now, this one that we're showing right here is
+[2:15] just of the United States, but of uh if you go and look at it for the entire world, it's the same thing, right? You can go to international and and just see
+[2:24] that the money supply for basically everywhere, especially if you add it all up, is at all-time highs. So, M2 all-time highs.
+[2:35] The stock market all-time highs. Now, technically, it's not an all-time high right this minute, right? but it was
+[2:42] like 3 to 4 weeks ago. So, cut me some slack on that. Basically, we're in the neighborhood of all-time highs. So, if
+[2:50] you have the money supply at all-time highs and you have the stock market at
+[3:00] all-time highs, and what you're told by a lot, uh, you know, what a lot of people say is that Bitcoin just follows the money supply.
+[3:10] How does it make sense that Bitcoin is not at all-time highs? And the reason
+[3:17] for this is the flow, right? It it's the rate of change. If you're in mathematics, you might even be
+[3:24] interested in the second derivative. So, what a lot of people are looking at and with Bitcoin is that they were thinking,
+[3:32] okay, if the money supply goes up, then Bitcoin will go up. And we can actually look we can actually overlay Bitcoin on
+[3:40] here rather than rather than just uh the stock market. So if you if the money supply goes up then Bitcoin should go up. But the money supply is at alltime
+[3:47] highs and it's well beyond where where it was back in 2022. But yet Bitcoin isn't really following to all-time
+[3:54] highs. So why is the question because the stock market had no problem following. So why is Bitcoin different?
+[4:04] Well, we actually know the reason. And the reason was actually showcased to us in 2019.
+[4:13] And I know a lot of you guys when I talk about 2019, you're like, "Not this again." You know, if you guys had a
+[4:21] Satoshi for every time I said 2019 over the last few years, you'd probably would have a full Bitcoin by now. Okay? So, I
+[4:28] understand. But that's the the the best comparison we have for what we've experienced is that
+[4:36] in 2019, so too was the money supply going up and Bitcoin still ended up dropping even
+[4:45] though the stock market went to all-time highs. But I would argue that liquidity
+[4:53] is more than it's more than just what is the money supply. All right. Now, I've shown this chart many times, and I'm
+[5:01] going to show it again, and we're going to go through the same thing again, but it's global net liquidity. So there's
+[5:09] M2, which is what everyone and their mom talks about, but there's global net
+[5:18] liquidity, which in this case, we're trying to represent net liquidity, and we're defining it as the central bank
+[5:27] balance sheet, right? The the sum of at least a lot of major economies in the world. So in this case, we're summing up
+[5:35] the balance sheet of the Fed, the Bank of Japan, Bank of China, UK, ECB, and we're subtracting out the reverse repo
+[5:42] and the TGA. All right? So by aggregating all of them into a single metric, it helps us to gauge whether
+[5:52] conditions are truly supportive or if they're restrictive. So, on one hand, you have people saying, "Well, the money supply is at all-time highs and and and
+[6:00] and that's what made a lot of people bullish on Bitcoin going into 2026." Like, well, M2 is at all-time highs, but so what, right? I mean, M2 was at all
+[6:08] time highs in 2014, and it was at all time highs in 2018, and it was at all-time highs in 2022, even going even as late as March, but it didn't stop
+[6:16] Bitcoin from going down. So, why is this the case? Well, it's because Bitcoin
+[6:24] is sensitive to liquidity. And if you look at global net liquidity, it's nowhere near the highs
+[6:34] in 2021 and 2022, right? I mean, look at it. Look how far down it is. In back then in 2022, global net liquidity or
+[6:42] the approximation of it in this case was around 30 trillion. But we're still sitting at around 25 trillion. So that's $5 trillion less.
+[6:52] aggregated across those central banks.
+[6:55] Now remember the balance sheet of central banks is also when we're aggregating it and summing it up is
+[7:02] going to be dependent on the dollar because we have to convert the denominator, right? We have to convert it into the same currency. It doesn't
+[7:10] make sense to add up US dollars to euros. We have to convert that over. So if the dollar is going up, then
+[7:17] liquidity is going down. And if liquidity, if the dollar is going down, then typically liquidity is going up because the purchasing power of the
+[7:26] other fiat currencies that we're summing up is higher because we're measuring it in US dollars. Okay? So, when you look
+[7:34] at a chart like this and if you overlay Bitcoin instead of the stock market, right? And so if we overlay Bitcoin
+[7:41] here, what you'll see is that there was also a time when Bitcoin kind of stalled out and didn't do anything for a while.
+[7:51] Right now look at 2017 and then look at the bare market. And then you see how Bitcoin stalled out in 2019 and just kind of went down for a while. It didn't
+[7:59] pick back up until there was a reason for global net liquidity to head back up very quickly. You see that? What did it head up in response to? the pandemic.
+[8:11] But it doesn't matter that it was a pandemic. It could have been anything.
+[8:13] The point is there was a reason to print. There was a reason for the
+[8:20] central banks to add to their balance sheet. The problem for Bitcoin that that it has been for many years now is that
+[8:29] the buildout in AI has led to very narrow leadership in the stock market.
+[8:35] There's a lot of companies that are not doing well that make up the S&P 500, but there are the few that are the mega
+[8:43] caps. Google, right? Microsoft, Amazon, um, Apple, etc., okay, Alphabet is what
+[8:51] I should say for that, but for for Google. But those are all doing great and they're lifting the index up. But
+[8:59] because they're lifting the index up, there's not really a reason for the Fed to be too worried about things.
+[9:07] So what happens? Net liquidity continues to stay low.
+[9:13] So when you look at this and say, well, this has never happened before. It has.
+[9:20] It happened in 2019 and 2020. This is just a much larger version of what we saw happen in 2019, 2020. Bitcoin just
+[9:28] had a four-year cycle bull market that existed with that with within the entire within the entire confines of quantitative tightening
+[9:37] in 2019. It existed within the confines of quantitative tightening. It's just that that cycle something interrupted it midcycle and allowed us to have a QT
+[9:45] bull market and also a money printing QE bull market. But last cycle we only had a QT bull market and with high interest rates. Now people are getting spooked.
+[9:55] The Fed's about to raise rates and we know Kevin Wars is a fan of reducing the balance sheet of the Federal Reserve.
+[10:00] We'll see if he wants to do that or not, but we know he's a fan of it. So, you have to ask yourself,
+[10:07] is this really is Bitcoin doing something different or is it doing what it's always done and that is respond to
+[10:15] the actual appropriate liquidity measure. So, while a lot of people are so focused on the money supply and how
+[10:23] many weeks we should lag it in order to find some type of correlation, I think people really should be looking
+[10:30] at global net liquidity and recognizing that Bitcoin or sorry that the central bank's balance sheet is nowhere near it was in 2021.
+[10:40] It's just been hanging out around 25 trillion for the last several years.
+[10:46] So there's not really a paradox, is there? The paradox that people thinks exists, the only reason they think it's
+[10:53] a paradox is because they think that Bitcoin responds to the total money supply. But that is not what Bitcoin is
+[11:02] responding to in this case. Yes, if they print money, asset prices can go up over a long period of time. But Bitcoin is
+[11:10] responding to one of the more important liquidity risk metric or one of the more important liquidity metrics and that is global net liquidity. So you can see
+[11:19] that when net liquidity stalls out like in 2018, 2019, 2020, Bitcoin also stalls out. Doesn't and and when I say stalls
+[11:27] out, I mean underperforms basically everything else. Basically, it underperforms the stock market. Okay, that doesn't mean it can't go up. And then if you look at the last several
+[11:36] years, you may say, "Well, hold on a second, Ben. Bitcoin went to new all-time highs.
+[11:42] So what?" Right? I mean, so what? It it if you look at its valuation against the S&P 500, it's been going down.
+[11:51] And it really it's it's it barely made new highs this cycle. And right now, it's at the same valuation it was at in
+[11:57] 2021 and also in early 2022. But guess what happened in early 2022?
+[12:04] global net liquidity started to drop. So the reason why Bitcoin has been stuck in traffic on Struggle Street for the last
+[12:13] 5 years arguably is because net liquidity remains low.
+[12:19] And until there's a reason for this to really go up, you could still simply see Bitcoin underperform over a long period
+[12:26] of time the stock market. But whenever we reach the point where there's a reason for this to change,
+[12:35] that's when Bitcoin starts to outperform.
+[12:38] There could be a scenario soon where this happens, right? We'll have to see.
+[12:44] I I don't know for sure, but it's going to happen at some point, right? I mean, I don't think anyone's here under the illusion that that this won't continue to go up into the right over a long
+[12:52] enough period of time. it probably will, but a lot of people lost a lot of money betting that, you know, that that they were going to just really start printing
+[13:00] like crazy and and there was going to be an alt season. But really, if you just look at this chart, you can see like why that hasn't happened. So, while the
+[13:08] money supply is at all-time highs and the stock market's at all-time highs, Bitcoin is not. It's not because Bitcoin no longer has a, you know, some type of
+[13:16] relationship with with money or liquidity. It's just that the relationship that people are focusing on which is M2 is not the right one.
+[13:27] Net liquidity in this case I think goes a lot further and it fully explains why Bitcoin topped on apathy. It explains
+[13:34] why there was no rotation into altcoins and it explains why the draw down has
+[13:40] been a lot slower and it it hasn't gone uh nearly as deep as what you've previously seen. Right? So if you look at Bitcoin after from from peak to peak
+[13:49] like look at this cycle compared to the last three right it's not nearly as bad but the reason arguably is because we
+[13:58] topped on apathy rather than euphoria and we topped on apathy rather than euphoria because net liquidity remains
+[14:07] low and it has nothing to do with the money supply. So the paradox is
+[14:15] resolved. The answer was always there and it's been there since 2019. Those are my views. If you guys like the content, subscribe to the channel. Give
+[14:22] the video a thumbs up. Hopefully I'll see see you guys in New Zealand. Uh if you're in that part of the world again, I'll be speaking on September 16th. If
+[14:30] you want to go to that conference and or go to the workshop after on the next day, I will leave a link down in the description below and the pinned
+[14:38] comment. And I hope to see you guys uh at the conference. Thank you guys for tuning in. I'll see you next time.
